@@ -1,0 +1,94 @@
+﻿<!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pagina speciale di Orbita Vintage dedicata a Il pianeta proibito, il film preferito di Marco Parenzan.">
+  <title>Il pianeta proibito — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html#catalogo" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">← Torna all'archivio</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative isolate overflow-hidden border-b border-white/15">
+      <div class="absolute inset-0 -z-20 bg-[radial-gradient(circle_at_72%_42%,rgba(226,91,57,.35),transparent_18%),radial-gradient(circle_at_73%_43%,rgba(215,255,63,.12),transparent_33%)]"></div>
+      <div class="absolute right-[8%] top-1/2 -z-10 size-[22rem] -translate-y-1/2 rounded-full border border-rust/40 shadow-[0_0_90px_rgba(226,91,57,.18)] sm:size-[34rem]"></div>
+      <div class="mx-auto grid min-h-[44rem] max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-[1.2fr_.8fr] lg:px-8">
+        <div>
+          <div class="mb-7 flex flex-wrap items-center gap-3 font-mono text-[10px] uppercase tracking-[.25em]"><span class="bg-rust px-3 py-2 text-white">Il preferito di Marco</span><span class="text-paper/50">Dossier speciale 01</span></div>
+          <p class="font-mono text-xs uppercase tracking-[.35em] text-acid">Forbidden Planet · 1956</p>
+          <h1 class="mt-5 max-w-4xl font-display text-6xl leading-[.9] tracking-tight sm:text-7xl lg:text-8xl">Il pianeta<br><em class="font-normal text-rust">proibito.</em></h1>
+          <p class="mt-8 max-w-2xl text-xl leading-relaxed text-paper/65">Un classico visionario: Shakespeare nello spazio, una civiltà scomparsa e i mostri che portiamo dentro di noi.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="https://it.wikipedia.org/wiki/Il_pianeta_proibito" target="_blank" rel="noopener noreferrer" class="bg-acid px-5 py-3 font-mono text-[10px] uppercase tracking-widest text-ink transition hover:bg-paper">Wikipedia ↗</a>
+            <a href="https://www.imdb.com/title/tt0049223/" target="_blank" rel="noopener noreferrer" class="border border-paper/40 px-5 py-3 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">IMDb ↗</a>
+          </div>
+        </div>
+        <div aria-label="Illustrazione astratta del pianeta Altair IV" class="relative mx-auto aspect-square w-full max-w-md">
+          <div class="absolute inset-[8%] rounded-full border border-rust/30 bg-[radial-gradient(circle_at_35%_30%,#e8e1d1_0%,#e25b39_8%,#3b1714_38%,#090b0d_72%)] shadow-[0_0_80px_rgba(226,91,57,.28)]"></div>
+          <div class="absolute left-0 right-0 top-1/2 h-px -rotate-12 bg-gradient-to-r from-transparent via-acid/70 to-transparent"></div>
+          <div class="absolute bottom-[8%] right-[5%] font-mono text-[9px] uppercase tracking-[.35em] text-paper/40">Altair IV · 16.7 ly</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+      <div class="grid gap-12 lg:grid-cols-[.65fr_1.35fr]">
+        <aside>
+          <p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Scheda di volo</p>
+          <dl class="mt-6 divide-y divide-white/10 border-y border-white/15 text-sm">
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Anno</dt><dd class="col-span-2">1956</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Regia</dt><dd class="col-span-2">Fred M. Wilcox</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Produzione</dt><dd class="col-span-2">Metro-Goldwyn-Mayer</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Durata</dt><dd class="col-span-2">98 minuti</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Musica</dt><dd class="col-span-2">Bebe e Louis Barron</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Ispirazione</dt><dd class="col-span-2"><em>La tempesta</em> di Shakespeare</dd></div>
+          </dl>
+        </aside>
+
+        <div>
+          <div id="detail-tabs" role="tablist" aria-label="Approfondimenti" class="mb-8 inline-flex border border-white/15 p-1 font-mono text-[10px] uppercase tracking-widest">
+            <button data-tab="trama" role="tab" aria-controls="trama" class="px-4 py-3">Trama</button>
+            <button data-tab="cast" role="tab" aria-controls="cast" class="px-4 py-3">Cast</button>
+            <button data-tab="eredita" role="tab" aria-controls="eredita" class="px-4 py-3">Perché è speciale</button>
+          </div>
+          <div id="trama" data-panel role="tabpanel" class="max-w-3xl">
+            <h2 class="font-display text-4xl">Altair IV non risponde.</h2>
+            <p class="mt-5 text-lg leading-relaxed text-paper/65">Nel XXIII secolo, l'incrociatore stellare C-57D raggiunge Altair IV per scoprire cosa sia accaduto a una spedizione scomparsa vent'anni prima. Sul pianeta restano il dottor Morbius, sua figlia Altaira e Robby il robot. Sotto la superficie dormono le meraviglie dei Krell — e una forza invisibile che nessuna tecnologia sembra poter fermare.</p>
+            <p class="mt-4 font-mono text-[10px] uppercase tracking-widest text-paper/35">Sinossi senza rivelare il finale</p>
+          </div>
+          <div id="cast" data-panel role="tabpanel" class="hidden">
+            <ul class="grid gap-px overflow-hidden bg-white/10 sm:grid-cols-2">
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Walter Pidgeon</strong><span class="text-sm text-paper/45">Dottor Edward Morbius</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Anne Francis</strong><span class="text-sm text-paper/45">Altaira Morbius</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Leslie Nielsen</strong><span class="text-sm text-paper/45">Comandante J. J. Adams</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Robby the Robot</strong><span class="text-sm text-paper/45">Robby</span></li>
+            </ul>
+          </div>
+          <div id="eredita" data-panel role="tabpanel" class="hidden max-w-3xl">
+            <h2 class="font-display text-4xl">Fantascienza adulta, prima di tutto.</h2>
+            <div class="mt-5 space-y-4 text-lg leading-relaxed text-paper/65"><p>È uno dei primi grandi film ambientati interamente su un altro pianeta, con una produzione a colori e in CinemaScope di ambizione rara per l'epoca.</p><p>La colonna sonora elettronica dei Barron, Robby e l'immenso apparato dei Krell hanno lasciato una traccia riconoscibile nella fantascienza televisiva e cinematografica successiva.</p><p>Ma al centro non c'è la tecnologia: c'è l'inconscio. È questo incontro fra meraviglia, mistero e fragilità umana a renderlo ancora moderno.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-white/15 bg-white/[.025]">
+      <div class="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-[1fr_auto] lg:items-center lg:px-8">
+        <div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Segnale non ancora acquisito</p><h2 class="mt-3 font-display text-4xl">Il film completo non è disponibile nell'archivio.</h2><p class="mt-4 max-w-3xl leading-relaxed text-paper/55">Marco possiede il DVD, ma non è stato ancora trovato un caricamento YouTube completo e funzionante. La pagina rimarrà qui in attesa di una fonte legittima: nessun player vuoto e nessun collegamento ingannevole.</p></div>
+        <a href="https://www.youtube.com/results?search_query=Forbidden+Planet+1956+official+trailer" target="_blank" rel="noopener noreferrer" class="border border-rust px-6 py-4 text-center font-mono text-[10px] uppercase tracking-widest text-rust transition hover:bg-rust hover:text-white">Cerca il trailer su YouTube ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="px-5 py-10 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/45 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Il film preferito di <a href="https://www.linkedin.com/n/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline decoration-paper/30 underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="index.html" class="hover:text-acid">Torna alla base ↑</a></div></footer>
+  <script type="module" src="js/favorite.js"></script>
+</body>
+</html>
