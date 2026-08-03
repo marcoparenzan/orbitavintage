@@ -6,40 +6,30 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ### 3 agosto 2026
 
-#### Interfaccia e player
+#### Interfaccia e pagine editoriali
 
-- Aggiornato il profilo LinkedIn di Marco Parenzan a <https://www.linkedin.com/in/marcoparenzan/> in entrambe le pagine e nel README.
-- Completata una revisione responsive per smartphone: navigazioni più compatte, titoli fluidi, tab orizzontali scrollabili nella pagina editoriale, tab homepage leggibili su schermi stretti, dialog limitati all'altezza del viewport e footer adattivo.
-- Corretto il player YouTube per mitigare **Error 153**: endpoint embed standard, `referrerpolicy="strict-origin-when-cross-origin"`, parametri dinamici `origin` e `widget_referrer`.
-- Aggiunto nel dialog un collegamento di riserva **Apri su YouTube**.
-- Aggiunti nel footer i link a RalfAI e alle Issue GitHub.
-- Trasformate **Novità**, **In evidenza** e **Il catalogo** in tre schede, con il catalogo selezionato inizialmente.
-- Resa fissa in alto la navigazione della homepage.
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
 
 #### Manutenzione del catalogo
 
-- Ripristinato **Meteor** con il nuovo collegamento YouTube e inserito in fondo come novità corrente.
-- Rimossi Destination Moon, il precedente collegamento di Meteor e sette titoli segnalati come non disponibili.
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
 - Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
 
 #### Pagina “Il pianeta proibito”
 
-- Creata la pagina editoriale dedicata a *Il pianeta proibito* con scheda tecnica, trama, cast e approfondimenti.
-- Aggiunta la scheda **I Krell** sulla civiltà di Altair IV.
-- Aggiunta la locandina storica locale.
-- Creata una gallery responsive con 10 immagini, lightbox, navigazione, zoom e controlli da tastiera.
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
 
-#### Documentazione e repository
+#### Documentazione
 
-- Ampliato il README con descrizione, architettura, avvio locale, workflow, disclaimer, crediti e capitolo RalfAI.
-- Aggiunto il logo GitHub alla homepage.
-- Creati questo registro e `docs/UPDATE_WORKFLOW.md`.
-
-#### Funzioni editoriali
-
-- Stabilito che l'ordine fisico in `FilmRepository.js` rappresenta l'ordine di inserimento e che i nuovi record vanno aggiunti in fondo.
-- Introdotti i flag `isNew` e `featured`.
-- Aggiunti link ai canali YouTube tramite oEmbed e disclaimer sui diritti.
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
 
 ### Prima versione del progetto
 

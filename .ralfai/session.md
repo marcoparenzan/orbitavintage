@@ -12422,3 +12422,5184 @@ Le modifiche sono registrate anche in `log.md`.
 
 ---
 
+### USER — 22:47:01
+
+Crea una pagina con l'elenco dei canali YouTube dove ho trovato i film, magari poi così vado a trovare altri film
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:47:33
+
+args: relativePath=src/js/ChannelDirectory.js, content=import { YouTubeChannel } from './YouTubeChannel.js';
+
+export class ChannelDirectory {
+  constructor(films, elements) {
+    this.films = films;
+    this.el = elements;
+    this.service = new YouTubeChannel();
+    this.channels = [];
+  }
+
+  async init() {
+    this.bind();
+    this.setStatus(`Identificazione dei canali: 0 / ${this.films.length}`);
+    const results = [];
+    for (let index = 0; index < this.films.length; index += 6) {
+      const batch = this.films.slice(index, index + 6);
+      const resolved = await Promise.all(batch.map(async film => ({ film, channel: await this.service.lookup(film) })));
+      results.push(...resolved);
+      this.setStatus(`Identificazione dei canali: ${Math.min(index + batch.length, this.films.length)} / ${this.films.length}`);
+    }
+    this.channels = this.group(results);
+    this.el.total.textContent = this.channels.length;
+    this.el.filmTotal.textContent = this.films.length;
+    this.el.loading.classList.add('hidden');
+    this.el.controls.classList.remove('hidden');
+    this.render();
+  }
+
+  bind() {
+    this.el.search.addEventListener('input', () => this.render());
+    this.el.sort.addEventListener('change', () => this.render());
+  }
+
+  group(results) {
+    const grouped = new Map();
+    results.forEach(({ film, channel }) => {
+      const fallback = channel.name === 'Canale YouTube';
+      const key = fallback ? `unknown:${film.videoId}` : channel.url;
+      if (!grouped.has(key)) grouped.set(key, { name: channel.name, url: channel.url, fallback, films: [] });
+      grouped.get(key).films.push(film);
+    });
+    return [...grouped.values()];
+  }
+
+  filtered() {
+    const query = this.el.search.value.trim().toLocaleLowerCase('it');
+    const list = this.channels.filter(channel => !query || `${channel.name} ${channel.films.map(film => film.title).join(' ')}`.toLocaleLowerCase('it').includes(query));
+    return list.sort((a, b) => {
+      if (this.el.sort.value === 'films') return b.films.length - a.films.length || a.name.localeCompare(b.name, 'it');
+      return a.name.localeCompare(b.name, 'it');
+    });
+  }
+
+  render() {
+    const list = this.filtered();
+    this.el.grid.replaceChildren(...list.map(channel => this.createCard(channel)));
+    this.el.result.textContent = `${list.length} ${list.length === 1 ? 'canale trovato' : 'canali trovati'}`;
+    this.el.empty.classList.toggle('hidden', list.length > 0);
+  }
+
+  createCard(channel) {
+    const article = document.createElement('article');
+    article.className = 'flex flex-col border border-white/15 bg-white/[.025] p-5';
+    const films = channel.films.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title, 'it'));
+    article.innerHTML = `
+      <div class="flex items-start justify-between gap-4">
+        <div class="min-w-0"><p class="font-mono text-[9px] uppercase tracking-widest text-paper/35">${films.length} ${films.length === 1 ? 'titolo' : 'titoli'} nell'archivio</p><h2 class="mt-2 break-words font-display text-2xl">${this.escape(channel.name)}</h2></div>
+        <span class="grid size-10 shrink-0 place-items-center rounded-full bg-rust text-xs text-white">▶</span>
+      </div>
+      <ul class="my-5 flex-1 space-y-2 border-y border-white/10 py-4">${films.map(film => `<li class="flex gap-3 text-sm"><span class="font-mono text-[10px] text-acid">${film.year}</span><a href="${film.youtube}" target="_blank" rel="noopener noreferrer" class="text-paper/60 transition hover:text-paper">${this.escape(film.title)} ↗</a></li>`).join('')}</ul>
+      <a href="${channel.url}" target="_blank" rel="noopener noreferrer" class="text-center font-mono text-[10px] uppercase tracking-widest text-acid transition hover:text-paper">${channel.fallback ? 'Apri il video per identificare il canale' : 'Visita il canale YouTube'} ↗</a>`;
+    return article;
+  }
+
+  setStatus(message) { this.el.status.textContent = message; }
+  escape(value) { const span = document.createElement('span'); span.textContent = value; return span.innerHTML; }
+}
+result: OK — written src/js/ChannelDirectory.js (3991 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:47:33
+
+args: relativePath=src/js/channels.js, content=import { FilmRepository } from './FilmRepository.js';
+import { ChannelDirectory } from './ChannelDirectory.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  new ChannelDirectory(films, {
+    total: document.querySelector('#channel-total'),
+    filmTotal: document.querySelector('#film-total'),
+    status: document.querySelector('#channel-status'),
+    loading: document.querySelector('#channel-loading'),
+    controls: document.querySelector('#channel-controls'),
+    search: document.querySelector('#channel-search'),
+    sort: document.querySelector('#channel-sort'),
+    grid: document.querySelector('#channel-grid'),
+    result: document.querySelector('#channel-result'),
+    empty: document.querySelector('#channel-empty')
+  }).init();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+result: OK — written src/js/channels.js (986 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:47:33
+
+args: relativePath=src/canali-youtube.html, content=<!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elenco dei canali YouTube da cui provengono i film raccolti in Orbita Vintage.">
+  <title>Canali YouTube — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html#catalogo" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">← Torna al catalogo</a>
+    </nav>
+    <div class="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-[1fr_.55fr] lg:px-8 lg:py-20">
+      <div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Rotte per nuove scoperte</p><h1 class="mt-4 font-display text-5xl leading-none sm:text-7xl">Canali<br><em class="font-normal text-acid">YouTube.</em></h1></div>
+      <div class="flex flex-col justify-end border-l border-white/15 pl-5"><p class="max-w-lg text-lg leading-relaxed text-paper/60">I canali dove sono stati trovati i film di Orbita Vintage: un punto di partenza per esplorare altri classici, restauri e rarità.</p><div class="mt-6 flex gap-8 font-mono text-[10px] uppercase tracking-widest"><span><strong id="channel-total" class="block text-3xl font-normal text-paper">—</strong> canali</span><span><strong id="film-total" class="block text-3xl font-normal text-paper">—</strong> video</span></div></div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <div id="channel-loading" class="border-y border-white/15 py-16 text-center"><span class="mx-auto mb-5 block size-10 animate-spin rounded-full border-2 border-white/20 border-t-acid"></span><p id="channel-status" class="font-mono text-[10px] uppercase tracking-widest text-paper/50" aria-live="polite">Preparazione dell'elenco…</p></div>
+    <section id="channel-controls" class="hidden" aria-labelledby="directory-title">
+      <div class="mb-8 flex flex-col justify-between gap-3 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Indice delle fonti</p><h2 id="directory-title" class="mt-2 font-display text-4xl">Esplora i canali</h2></div><p id="channel-result" class="font-mono text-[10px] uppercase tracking-widest text-paper/40" aria-live="polite"></p></div>
+      <form class="mb-9 grid gap-px border border-white/15 bg-white/15 sm:grid-cols-[1fr_auto]" role="search" onsubmit="return false">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[9px] uppercase tracking-widest text-paper/40">Cerca canale o film</span><input id="channel-search" type="search" placeholder="Cult Cinema Classics, Kronos…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/25 focus:text-acid"></label>
+        <label class="min-w-52 bg-ink p-4"><span class="mb-2 block font-mono text-[9px] uppercase tracking-widest text-paper/40">Ordina</span><select id="channel-sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="name">Nome A–Z</option><option value="films">Più film nel catalogo</option></select></label>
+      </form>
+      <div id="channel-grid" class="grid items-stretch gap-4 md:grid-cols-2 xl:grid-cols-3"></div>
+      <div id="channel-empty" class="hidden border-y border-white/15 py-16 text-center font-display text-3xl">Nessun canale trovato.</div>
+    </section>
+    <aside class="mt-14 border-l-2 border-rust pl-5 text-sm leading-relaxed text-paper/45"><strong class="text-paper/70">Nota:</strong> nomi e collegamenti vengono recuperati da YouTube al caricamento della pagina. Se YouTube limita oEmbed, il video rimane elencato con un collegamento diretto da cui è possibile raggiungere il canale.</aside>
+  </main>
+
+  <footer class="mt-16 border-t border-white/15 px-5 py-9 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/40 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Curato da <a href="https://www.linkedin.com/in/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="https://github.com/marcoparenzan/orbitavintage/issues/new" target="_blank" rel="noopener noreferrer" class="hover:text-acid">Proponi un film ↗</a></div></footer>
+  <script type="module" src="js/channels.js"></script>
+</body>
+</html>
+result: OK — written src/canali-youtube.html (5151 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:47:44
+
+args: relativePath=src/js/FavoriteLink.js, content=export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="il-pianeta-proibito.html" class="hidden border-b border-rust pb-1 font-mono text-[10px] uppercase tracking-widest text-rust transition hover:text-paper lg:block">Il mio film preferito →</a>
+      <a href="canali-youtube.html" class="hidden border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid sm:block">Canali YouTube</a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid">
+        <svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+      </a>`;
+    if (archiveLink) {
+      archiveLink.classList.remove('hidden');
+      archiveLink.classList.add('hidden', 'xl:block');
+      links.insertBefore(archiveLink, links.lastElementChild);
+    }
+    this.navigation.append(links);
+  }
+}
+result: OK — written src/js/FavoriteLink.js (1915 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:47:56
+
+args: relativePath=src/js/FavoriteLink.js, content=export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="il-pianeta-proibito.html" class="hidden border-b border-rust pb-1 font-mono text-[10px] uppercase tracking-widest text-rust transition hover:text-paper lg:block">Il mio film preferito →</a>
+      <a href="canali-youtube.html" class="shrink-0 border-b border-white/30 pb-1 font-mono text-[9px] uppercase tracking-wider transition hover:border-acid hover:text-acid sm:text-[10px] sm:tracking-widest"><span class="sm:hidden">Canali</span><span class="hidden sm:inline">Canali YouTube</span></a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid">
+        <svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+      </a>`;
+    if (archiveLink) {
+      archiveLink.classList.remove('hidden');
+      archiveLink.classList.add('hidden', 'xl:block');
+      links.insertBefore(archiveLink, links.lastElementChild);
+    }
+    this.navigation.append(links);
+  }
+}
+result: OK — written src/js/FavoriteLink.js (2015 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:48:10
+
+args: relativePath=docs/CANALI.md, content=# Canali YouTube — Orbita Vintage
+
+La pagina web [`canali-youtube.html`](../src/canali-youtube.html) costruisce dinamicamente l'elenco dei canali associati ai film del catalogo.
+
+Per ogni video usa il servizio oEmbed di YouTube per recuperare:
+
+- nome del canale;
+- URL del canale;
+- film del catalogo pubblicati da quel canale.
+
+La pagina consente ricerca per canale o titolo e ordinamento alfabetico o per numero di film. Se oEmbed non risponde, mantiene il collegamento diretto al video senza inventare il nome del publisher.
+
+> L'elenco dipende dalla disponibilità corrente di YouTube: video rimossi, privati o limitati possono non restituire i dati del canale.
+result: OK — written docs/CANALI.md (665 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:48:10
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 3 agosto 2026
+
+#### Interfaccia e player
+
+- Creata la pagina responsive **Canali YouTube**, che identifica via oEmbed i publisher dei film, raggruppa i titoli per canale e consente ricerca e ordinamento; aggiunto il collegamento nella navigazione della homepage.
+- Aggiornato il profilo LinkedIn di Marco Parenzan a <https://www.linkedin.com/in/marcoparenzan/>.
+- Completata una revisione responsive per smartphone: navigazioni compatte, titoli fluidi, tab scrollabili, dialog entro il viewport e footer adattivo.
+- Corretto il player YouTube per mitigare **Error 153** con referrer policy e parametri di origine; aggiunto il fallback **Apri su YouTube**.
+- Aggiunti nel footer i riferimenti a RalfAI e alle Issue GitHub.
+- Trasformate **Novità**, **In evidenza** e **Il catalogo** in schede, con il catalogo selezionato inizialmente.
+- Resa fissa in alto la navigazione della homepage.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento YouTube e inserito in fondo come novità corrente.
+- Rimossi Destination Moon, il precedente collegamento di Meteor e sette titoli segnalati come non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina editoriale dedicata a *Il pianeta proibito* con scheda tecnica, trama, cast e approfondimenti.
+- Aggiunta la scheda **I Krell** sulla civiltà di Altair IV.
+- Aggiunta la locandina storica locale.
+- Creata una gallery responsive con 10 immagini, lightbox, navigazione, zoom e controlli da tastiera.
+
+#### Documentazione e repository
+
+- Ampliato il README con descrizione, architettura, avvio locale, workflow, disclaimer, crediti e capitolo RalfAI.
+- Aggiunto il logo GitHub alla homepage.
+- Creati questo registro, `docs/UPDATE_WORKFLOW.md` e la nota tecnica `docs/CANALI.md`.
+
+#### Funzioni editoriali
+
+- Stabilito che l'ordine fisico in `FilmRepository.js` rappresenta l'ordine di inserimento e che i nuovi record vanno aggiunti in fondo.
+- Introdotti i flag `isNew` e `featured`.
+- Aggiunti link ai canali YouTube tramite oEmbed e disclaimer sui diritti.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (2924 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:48:15
+
+args: relativePath=README.md
+result: # Orbita Vintage
+
+> Trasmissioni dal futuro passato.
+
+**Orbita Vintage** è una raccolta gratuita e indipendente di collegamenti a film e contenuti di fantascienza trovati su YouTube: B-movie, invasioni aliene, esplorazioni spaziali, robot, mostri e futuri impossibili.
+
+Il progetto è ideato e curato da [Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/) ed è disponibile nel repository [marcoparenzan/orbitavintage](https://github.com/marcoparenzan/orbitavintage).
+
+## Catalogo dei film
+
+Il repertorio completo, ordinato per anno e consultabile direttamente dal repository, è disponibile nel **[catalogo cronologico con tutti i link YouTube](docs/CATALOGO.md)**.
+
+## Correzioni e proposte
+
+Per ogni correzione, informazione aggiuntiva o proposta di film da pubblicare, è possibile **[aprire una Issue nel repository GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new)**. Quando possibile, indicare titolo, anno e un collegamento YouTube pubblico e funzionante.
+
+## Caratteristiche
+
+- catalogo responsive con schede **Novità**, **In evidenza** e **Il catalogo**;
+- ricerca per titolo e interpreti, filtri per decennio e genere;
+- ordinamento per inserimento, anno e titolo;
+- anteprime YouTube e player modale con collegamento di riserva;
+- link al video, al canale YouTube, a Wikipedia e IMDb;
+- caricamento progressivo dei risultati;
+- pagina editoriale dedicata a [Il pianeta proibito](src/il-pianeta-proibito.html), con dossier e gallery.
+
+## Tecnologie
+
+Il sito non richiede compilazione, package manager o framework:
+
+- HTML5 semantico;
+- [Tailwind CSS](https://tailwindcss.com/) tramite Play CDN;
+- JavaScript vanilla con moduli ES;
+- API oEmbed di YouTube per recuperare nome e link del canale.
+
+Ogni componente JavaScript è isolato in una classe nel proprio file sotto `src/js/`; `src/js/main.js` inizializza l'applicazione.
+
+## Struttura del progetto
+
+```text
+orbitavintage/
+├── src/
+│   ├── index.html
+│   ├── il-pianeta-proibito.html
+│   ├── assets/
+│   └── js/
+├── links/__toadd__/
+├── docs/
+│   ├── CATALOGO.md
+│   ├── UPDATE_WORKFLOW.md
+│   └── README.md
+├── log.md
+└── README.md
+```
+
+## Avvio locale
+
+I moduli ES devono essere serviti via HTTP, non aperti tramite `file://`.
+
+```bash
+cd src
+python -m http.server 8000
+```
+
+Aprire quindi `http://localhost:8000/`. Non esistono dipendenze da installare né una fase di build.
+
+## Aggiornamento del catalogo
+
+`src/js/FilmRepository.js` conserva l’ordine di inserimento. I nuovi record devono essere aggiunti **sempre in fondo** all’array `rows`.
+
+Per ogni nuovo lotto:
+
+1. verificare URL YouTube e duplicati;
+2. ricavare titolo, anno, generi, interpreti e ID video;
+3. aggiungere i record in fondo a `rows`;
+4. aggiornare `newIds` con il solo lotto corrente;
+5. aggiornare eventualmente `featuredIds`;
+6. sincronizzare [`docs/CATALOGO.md`](docs/CATALOGO.md) e [`log.md`](log.md);
+7. verificare anteprima, player e link esterni.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+## Come è stato realizzato con RalfAI
+
+Orbita Vintage è stato sviluppato in modo conversazionale con **[RalfAI](https://github.com/marcoparenzan/RalfAI)**, un assistente autonomo per lo sviluppo front-end.
+
+Marco ha definito progressivamente contenuti, stile e flusso editoriale in linguaggio naturale. RalfAI ha esplorato le fonti, realizzato l'app statica, organizzato il codice in classi, costruito il catalogo e implementato ricerca, filtri, player, sezioni editoriali e documentazione.
+
+Il sito non dipende da RalfAI durante l’esecuzione: i file prodotti sono normali sorgenti web leggibili e modificabili manualmente.
+
+## Diritti e finalità
+
+Filmati, marchi, immagini e opere citate appartengono ai rispettivi titolari. Orbita Vintage è un’opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento.
+
+I video non sono ospitati nel repository: vengono incorporati o collegati da YouTube e possono essere modificati o rimossi dai rispettivi proprietari.
+
+## Autore
+
+Ideato e curato da **[Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/)**.
+
+- [Codice sorgente di Orbita Vintage](https://github.com/marcoparenzan/orbitavintage)
+- [Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:48:28
+
+args: relativePath=README.md, content=# Orbita Vintage
+
+> Trasmissioni dal futuro passato.
+
+**Orbita Vintage** è una raccolta gratuita e indipendente di collegamenti a film e contenuti di fantascienza trovati su YouTube: B-movie, invasioni aliene, esplorazioni spaziali, robot, mostri e futuri impossibili.
+
+Il progetto è ideato e curato da [Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/) ed è disponibile nel repository [marcoparenzan/orbitavintage](https://github.com/marcoparenzan/orbitavintage).
+
+## Esplora la raccolta
+
+- **[Catalogo cronologico con tutti i link YouTube](docs/CATALOGO.md)**
+- **[Pagina dei canali YouTube](src/canali-youtube.html)** — raggruppa i film per publisher e aiuta a scoprire altri contenuti
+
+## Correzioni e proposte
+
+Per ogni correzione, informazione aggiuntiva o proposta di film da pubblicare, è possibile **[aprire una Issue nel repository GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new)**. Quando possibile, indicare titolo, anno e un collegamento YouTube pubblico e funzionante.
+
+## Caratteristiche
+
+- catalogo responsive con schede **Novità**, **In evidenza** e **Il catalogo**;
+- ricerca, filtri per decennio e genere e ordinamenti;
+- anteprime YouTube e player modale con collegamento di riserva;
+- link a video, canale YouTube, Wikipedia e IMDb;
+- pagina dei canali con ricerca e raggruppamento dei film;
+- pagina editoriale dedicata a [Il pianeta proibito](src/il-pianeta-proibito.html), con dossier e gallery.
+
+## Tecnologie
+
+Il sito non richiede compilazione, package manager o framework: usa HTML5, [Tailwind CSS](https://tailwindcss.com/) via Play CDN e JavaScript vanilla con moduli ES. L'API oEmbed di YouTube recupera nome e link dei canali.
+
+Ogni componente JavaScript è isolato in una classe nel proprio file sotto `src/js/`; `src/js/main.js` inizializza la homepage.
+
+## Struttura del progetto
+
+```text
+orbitavintage/
+├── src/
+│   ├── index.html
+│   ├── canali-youtube.html
+│   ├── il-pianeta-proibito.html
+│   ├── assets/
+│   └── js/
+├── links/__toadd__/
+├── docs/
+│   ├── CANALI.md
+│   ├── CATALOGO.md
+│   ├── UPDATE_WORKFLOW.md
+│   └── README.md
+├── log.md
+└── README.md
+```
+
+## Avvio locale
+
+I moduli ES devono essere serviti via HTTP, non aperti tramite `file://`.
+
+```bash
+cd src
+python -m http.server 8000
+```
+
+Aprire quindi `http://localhost:8000/`. Non esistono dipendenze da installare né una fase di build.
+
+## Aggiornamento del catalogo
+
+`src/js/FilmRepository.js` conserva l’ordine di inserimento. I nuovi record devono essere aggiunti **sempre in fondo** all’array `rows`.
+
+Per ogni nuovo lotto:
+
+1. verificare URL YouTube e duplicati;
+2. ricavare titolo, anno, generi, interpreti e ID video;
+3. aggiungere i record in fondo a `rows`;
+4. aggiornare `newIds` con il solo lotto corrente ed eventualmente `featuredIds`;
+5. sincronizzare [`docs/CATALOGO.md`](docs/CATALOGO.md) e [`log.md`](log.md);
+6. verificare anteprima, player, canali e link esterni.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+## Come è stato realizzato con RalfAI
+
+Orbita Vintage è stato sviluppato in modo conversazionale con **[RalfAI](https://github.com/marcoparenzan/RalfAI)**, un assistente autonomo per lo sviluppo front-end.
+
+Marco ha definito progressivamente contenuti, stile e flusso editoriale in linguaggio naturale. RalfAI ha esplorato le fonti, realizzato l'app statica, organizzato il codice in classi, costruito il catalogo e implementato ricerca, filtri, player, sezioni editoriali e documentazione.
+
+Il sito non dipende da RalfAI durante l’esecuzione: i file prodotti sono normali sorgenti web leggibili e modificabili manualmente.
+
+## Diritti e finalità
+
+Filmati, marchi, immagini e opere citate appartengono ai rispettivi titolari. Orbita Vintage è un’opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento. I video non sono ospitati nel repository.
+
+## Autore
+
+Ideato e curato da **[Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/)**.
+
+- [Codice sorgente di Orbita Vintage](https://github.com/marcoparenzan/orbitavintage)
+- [Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)
+
+result: OK — written README.md (4123 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:48:34
+
+args: relativePath=src/canali-youtube.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elenco dei canali YouTube da cui provengono i film raccolti in Orbita Vintage.">
+  <title>Canali YouTube — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html#catalogo" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">← Torna al catalogo</a>
+    </nav>
+    <div class="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-[1fr_.55fr] lg:px-8 lg:py-20">
+      <div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Rotte per nuove scoperte</p><h1 class="mt-4 font-display text-5xl leading-none sm:text-7xl">Canali<br><em class="font-normal text-acid">YouTube.</em></h1></div>
+      <div class="flex flex-col justify-end border-l border-white/15 pl-5"><p class="max-w-lg text-lg leading-relaxed text-paper/60">I canali dove sono stati trovati i film di Orbita Vintage: un punto di partenza per esplorare altri classici, restauri e rarità.</p><div class="mt-6 flex gap-8 font-mono text-[10px] uppercase tracking-widest"><span><strong id="channel-total" class="block text-3xl font-normal text-paper">—</strong> canali</span><span><strong id="film-total" class="block text-3xl font-normal text-paper">—</strong> video</span></div></div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <div id="channel-loading" class="border-y border-white/15 py-16 text-center"><span class="mx-auto mb-5 block size-10 animate-spin rounded-full border-2 border-white/20 border-t-acid"></span><p id="channel-status" class="font-mono text-[10px] uppercase tracking-widest text-paper/50" aria-live="polite">Preparazione dell'elenco…</p></div>
+    <section id="channel-controls" class="hidden" aria-labelledby="directory-title">
+      <div class="mb-8 flex flex-col justify-between gap-3 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Indice delle fonti</p><h2 id="directory-title" class="mt-2 font-display text-4xl">Esplora i canali</h2></div><p id="channel-result" class="font-mono text-[10px] uppercase tracking-widest text-paper/40" aria-live="polite"></p></div>
+      <form class="mb-9 grid gap-px border border-white/15 bg-white/15 sm:grid-cols-[1fr_auto]" role="search" onsubmit="return false">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[9px] uppercase tracking-widest text-paper/40">Cerca canale o film</span><input id="channel-search" type="search" placeholder="Cult Cinema Classics, Kronos…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/25 focus:text-acid"></label>
+        <label class="min-w-52 bg-ink p-4"><span class="mb-2 block font-mono text-[9px] uppercase tracking-widest text-paper/40">Ordina</span><select id="channel-sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="name">Nome A–Z</option><option value="films">Più film nel catalogo</option></select></label>
+      </form>
+      <div id="channel-grid" class="grid items-stretch gap-4 md:grid-cols-2 xl:grid-cols-3"></div>
+      <div id="channel-empty" class="hidden border-y border-white/15 py-16 text-center font-display text-3xl">Nessun canale trovato.</div>
+    </section>
+    <aside class="mt-14 border-l-2 border-rust pl-5 text-sm leading-relaxed text-paper/45"><strong class="text-paper/70">Nota:</strong> nomi e collegamenti vengono recuperati da YouTube al caricamento della pagina. Se YouTube limita oEmbed, il video rimane elencato con un collegamento diretto da cui è possibile raggiungere il canale.</aside>
+  </main>
+
+  <footer class="mt-16 border-t border-white/15 px-5 py-9 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/40 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Curato da <a href="https://www.linkedin.com/in/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="https://github.com/marcoparenzan/orbitavintage/issues/new" target="_blank" rel="noopener noreferrer" class="hover:text-acid">Proponi un film ↗</a></div></footer>
+  <script type="module" src="js/channels.js"></script>
+</body>
+</html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:48:34
+
+args: relativePath=src/js/ChannelDirectory.js
+result: import { YouTubeChannel } from './YouTubeChannel.js';
+
+export class ChannelDirectory {
+  constructor(films, elements) {
+    this.films = films;
+    this.el = elements;
+    this.service = new YouTubeChannel();
+    this.channels = [];
+  }
+
+  async init() {
+    this.bind();
+    this.setStatus(`Identificazione dei canali: 0 / ${this.films.length}`);
+    const results = [];
+    for (let index = 0; index < this.films.length; index += 6) {
+      const batch = this.films.slice(index, index + 6);
+      const resolved = await Promise.all(batch.map(async film => ({ film, channel: await this.service.lookup(film) })));
+      results.push(...resolved);
+      this.setStatus(`Identificazione dei canali: ${Math.min(index + batch.length, this.films.length)} / ${this.films.length}`);
+    }
+    this.channels = this.group(results);
+    this.el.total.textContent = this.channels.length;
+    this.el.filmTotal.textContent = this.films.length;
+    this.el.loading.classList.add('hidden');
+    this.el.controls.classList.remove('hidden');
+    this.render();
+  }
+
+  bind() {
+    this.el.search.addEventListener('input', () => this.render());
+    this.el.sort.addEventListener('change', () => this.render());
+  }
+
+  group(results) {
+    const grouped = new Map();
+    results.forEach(({ film, channel }) => {
+      const fallback = channel.name === 'Canale YouTube';
+      const key = fallback ? `unknown:${film.videoId}` : channel.url;
+      if (!grouped.has(key)) grouped.set(key, { name: channel.name, url: channel.url, fallback, films: [] });
+      grouped.get(key).films.push(film);
+    });
+    return [...grouped.values()];
+  }
+
+  filtered() {
+    const query = this.el.search.value.trim().toLocaleLowerCase('it');
+    const list = this.channels.filter(channel => !query || `${channel.name} ${channel.films.map(film => film.title).join(' ')}`.toLocaleLowerCase('it').includes(query));
+    return list.sort((a, b) => {
+      if (this.el.sort.value === 'films') return b.films.length - a.films.length || a.name.localeCompare(b.name, 'it');
+      return a.name.localeCompare(b.name, 'it');
+    });
+  }
+
+  render() {
+    const list = this.filtered();
+    this.el.grid.replaceChildren(...list.map(channel => this.createCard(channel)));
+    this.el.result.textContent = `${list.length} ${list.length === 1 ? 'canale trovato' : 'canali trovati'}`;
+    this.el.empty.classList.toggle('hidden', list.length > 0);
+  }
+
+  createCard(channel) {
+    const article = document.createElement('article');
+    article.className = 'flex flex-col border border-white/15 bg-white/[.025] p-5';
+    const films = channel.films.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title, 'it'));
+    article.innerHTML = `
+      <div class="flex items-start justify-between gap-4">
+        <div class="min-w-0"><p class="font-mono text-[9px] uppercase tracking-widest text-paper/35">${films.length} ${films.length === 1 ? 'titolo' : 'titoli'} nell'archivio</p><h2 class="mt-2 break-words font-display text-2xl">${this.escape(channel.name)}</h2></div>
+        <span class="grid size-10 shrink-0 place-items-center rounded-full bg-rust text-xs text-white">▶</span>
+      </div>
+      <ul class="my-5 flex-1 space-y-2 border-y border-white/10 py-4">${films.map(film => `<li class="flex gap-3 text-sm"><span class="font-mono text-[10px] text-acid">${film.year}</span><a href="${film.youtube}" target="_blank" rel="noopener noreferrer" class="text-paper/60 transition hover:text-paper">${this.escape(film.title)} ↗</a></li>`).join('')}</ul>
+      <a href="${channel.url}" target="_blank" rel="noopener noreferrer" class="text-center font-mono text-[10px] uppercase tracking-widest text-acid transition hover:text-paper">${channel.fallback ? 'Apri il video per identificare il canale' : 'Visita il canale YouTube'} ↗</a>`;
+    return article;
+  }
+
+  setStatus(message) { this.el.status.textContent = message; }
+  escape(value) { const span = document.createElement('span'); span.textContent = value; return span.innerHTML; }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:48:34
+
+args: relativePath=src/js/channels.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { ChannelDirectory } from './ChannelDirectory.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  new ChannelDirectory(films, {
+    total: document.querySelector('#channel-total'),
+    filmTotal: document.querySelector('#film-total'),
+    status: document.querySelector('#channel-status'),
+    loading: document.querySelector('#channel-loading'),
+    controls: document.querySelector('#channel-controls'),
+    search: document.querySelector('#channel-search'),
+    sort: document.querySelector('#channel-sort'),
+    grid: document.querySelector('#channel-grid'),
+    result: document.querySelector('#channel-result'),
+    empty: document.querySelector('#channel-empty')
+  }).init();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:48:34
+
+args: relativePath=src/js/FavoriteLink.js
+result: export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="il-pianeta-proibito.html" class="hidden border-b border-rust pb-1 font-mono text-[10px] uppercase tracking-widest text-rust transition hover:text-paper lg:block">Il mio film preferito →</a>
+      <a href="canali-youtube.html" class="shrink-0 border-b border-white/30 pb-1 font-mono text-[9px] uppercase tracking-wider transition hover:border-acid hover:text-acid sm:text-[10px] sm:tracking-widest"><span class="sm:hidden">Canali</span><span class="hidden sm:inline">Canali YouTube</span></a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid">
+        <svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+      </a>`;
+    if (archiveLink) {
+      archiveLink.classList.remove('hidden');
+      archiveLink.classList.add('hidden', 'xl:block');
+      links.insertBefore(archiveLink, links.lastElementChild);
+    }
+    this.navigation.append(links);
+  }
+}
+
+---
+
+### TOOL — FileSystem.ListFiles — 22:48:34
+
+args: subdirectory=src/js
+result: [FILE] src\js\Catalog.js
+[FILE] src\js\ChannelDirectory.js
+[FILE] src\js\channels.js
+[FILE] src\js\favorite.js
+[FILE] src\js\FavoriteFilmPage.js
+[FILE] src\js\FavoriteLink.js
+[FILE] src\js\FilmCard.js
+[FILE] src\js\FilmRepository.js
+[FILE] src\js\FilmShelf.js
+[FILE] src\js\ForbiddenPlanetGallery.js
+[FILE] src\js\HomeTabs.js
+[FILE] src\js\IssueInvitation.js
+[FILE] src\js\KrellCivilization.js
+[FILE] src\js\LinkedInProfile.js
+[FILE] src\js\main.js
+[FILE] src\js\PlayerModal.js
+[FILE] src\js\PosterArtwork.js
+[FILE] src\js\RalfAILink.js
+[FILE] src\js\ResponsiveLayout.js
+[FILE] src\js\StickyHeader.js
+[FILE] src\js\YouTubeChannel.js
+
+---
+
+### TOOL — StaticServer.Start — 22:48:41
+
+args: port=0
+result: http://127.0.0.1:61029
+
+---
+
+### AGENT — 22:48:47
+
+Creo una pagina **Canali YouTube** che parte dal catalogo corrente, recupera i publisher tramite oEmbed e raggruppa i film per canale, con conteggio, titoli associati e link diretto al canale. Aggiungo ricerca e ordinamento, un collegamento nella navigazione della homepage e documentazione nel README/log; in caso di errore oEmbed mostrerò comunque i video non identificati senza inventare il canale.
+Ho creato la pagina **Canali YouTube**.
+
+### Funzionalità
+
+- Recupera dinamicamente i publisher tramite YouTube oEmbed.
+- Raggruppa i film pubblicati dallo stesso canale.
+- Mostra il numero di titoli trovati per ciascun canale.
+- Collega direttamente:
+  - il canale YouTube;
+  - i singoli film associati.
+- Permette di cercare per nome del canale o titolo del film.
+- Consente l’ordinamento:
+  - alfabetico;
+  - per numero di film presenti nel catalogo.
+- Se YouTube non restituisce il publisher, mantiene il video come fonte non identificata senza inventare il nome del canale.
+- Layout responsive per smartphone, tablet e desktop.
+
+Ho aggiunto il link **Canali** nella navigazione fissa della homepage e aggiornato README, documentazione e log.
+
+### Anteprima
+
+**Pagina canali:**  
+http://127.0.0.1:61029/canali-youtube.html
+
+**Homepage:**  
+http://127.0.0.1:61029/
+
+---
+
+### USER — 22:51:04
+
+Puoi fare il menù "I preferiti di Marco": oltre a il Pianeta Proibito, magari se fai una pagina con Astronave Orion Raumpatrouille Orion · 1966....sono 7 video....potresti mettere i link a tutte e sette le puntate qui https://www.youtub.com/@zorzimNZ/videos Pattuglia Spaziale
+
+---
+
+### TOOL — Web.FetchUrl — 22:51:11
+
+args: url=https://www.youtube.com/@zorzimNZ/videos
+result: <!DOCTYPE html><html lang="it" dir="ltr"><head><style nonce="Lzvwa5iqufDbHK6G5dWqAQ">
+a, a:link, a:visited, a:active, a:hover {
+  color: #1a73e8;
+  text-decoration: none;
+}
+body {
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+.youtubeContainerUIModernization,
+.boxUIModernization {
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px;
+}
+.signInContainerUIModernization {
+    display: flex;
+    justify-content: flex-end;
+}
+h1 {
+  color: #2c2c2c;
+  font-size: 24px;
+  hyphens: auto;
+  margin: 24px 0;
+}
+.openInNewIcon,
+.openInNewIconYouTube {
+  height: 12px;
+  width: 12px;
+  margin-bottom: -2px;
+  margin-left: 2px;
+
+  
+}
+.openInNewIcon {
+  fill: #0b57d0; // gm3-primary-blue
+}
+.openInNewIconYouTube {
+  fill: #065fd4; // yt-primary-dark-blue
+}
+.icaCallout {
+  background-color: #f8f9fa;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutGm3 {
+  background-color: #f8fafd;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutUIModernization,
+.icaCalloutUIModernizationGm3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  background-color: #f8f9fa;
+  padding: 12px 24px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.icaCalloutUIModernization > a {
+  color: #065fd4;  /* youtube dark-blue color */
+}
+.icaCalloutUIModernizationGm3 > a {
+  color: #065fd4;  /* youtube dark-blue color */
+  text-decoration: underline;
+}
+.subUIModernization,
+.subUIModernizationGm3,
+.contentTextUIModernization,
+.contentTextUIModernization > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernization > a,
+.contentTextUIModernization > p > a {
+  color: #065fd4;
+}
+.contentTextUIModernization > p {
+  margin: 16px 0;
+}
+.contentTextUIModernization > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+p, .sub, .contentText, .icaCallout {
+  color: #5f6368;;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+.signin {
+  text-align: right;
+}
+.signInIconContainer {
+  width: 24px;
+  height: 24px;
+  margin: 0 6px 0 -6px;
+}
+.signInIcon {
+  fill: #065fd4; /* dark-blue-color */
+}
+.signinUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  text-align: right;
+}
+.bulletUIModernization {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.signinButtonDisplayUIModernization {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+.horizontalContainerEndUIModernization {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.cardHeaderUIModernization {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.logoCenter {
+  justify-content: center;
+}
+.logoUIModernization {
+  margin-right: auto;
+}
+.youTubeHeaderUIModernization {
+ padding: 20px 24px 0;
+}
+.saveButtonContainer,
+.saveButtonContainerNarrowScreen {
+  width: 100%;
+  margin-top: 12px;
+}
+.saveButtonContainerNarrowScreenUIModernization {
+  width: 100%;
+}
+.customButtonContainer {
+  height: 20px;
+  padding: 8px 0;
+  margin-top: 8px;
+}
+.navigationCtasYoutube {
+  text-align: right;
+}
+a.button {
+  color: #fff;
+}
+a.hairlinebutton,
+a.nolinebutton{
+  color: #1a73e8;
+}
+.navigationCtasYoutube a.hairlinebutton {
+  border-color: #1a73e8;
+}
+button, .button {
+  background-color: #1a73e8;
+  border: none;
+  color: #fff;
+}
+input.button {
+  -webkit-appearance: none;
+}
+.basebutton {
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 36px;
+  margin: 12px 4px 0;
+  padding: 8px 24px;
+}
+.hairlinebutton {
+  background-color: #fff;
+  border-width: 1px;
+  border-color: #dadce0;
+  border-style: solid;
+  max-height: 15px;
+}
+.basebuttonUIModernization {
+  outline: none;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 18px;
+  cursor: pointer;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+  height: 36px;
+  min-width: 72px;
+  border-radius: 18px;
+  padding: 0 16px;
+}
+.basebuttonUIModernization:focus,
+.basebuttonUIModernization:focus-visible,
+.basebuttonUIModernization:hover:focus,
+.basebuttonUIModernization:hover:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.signInButtonUIModernization {
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  color: #065fd4;
+}
+.signInButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover {
+  background-color: #f2f8ff;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover:focus-visible {
+  background-color: #f2f8ff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:active,
+.signInButtonUIModernization:active:hover,
+.signInButtonUIModernization:active:focus-visible {
+  background-color: #e5e5e5;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signinUIModernization a,
+.signinUIModernization a:link,
+.signinUIModernization a:visited,
+.signinUIModernization a:active,
+.signinUIModernization a:hover,
+.signinUIModernization a:focus-visible {
+  color: #065fd4;
+}
+.hairlinebuttonUIModernization {
+  background-color: #0f0f0f;
+  border: 2px solid transparent;
+  color: #fff;
+  }
+.hairlinebuttonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:hover {
+  background-color: #272727;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.hairlinebuttonUIModernization:hover:focus-visible {
+  background-color: #e7e7e7;
+  border: 2px solid transparent;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:active,
+.hairlinebuttonUIModernization:active:hover,
+.hairlinebuttonUIModernization:active:focus-visible {
+  background-color: #3f3f3f;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.customizeButtonContainerUIModernization {
+  display: flex;
+  text-align: center;
+}
+.customizeButtonUIModernization {
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+  border: 2px solid transparent;
+  text-align: center;
+}
+.customizeButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+}
+.customizeButtonUIModernization:hover {
+  background-color: #e6e6e6;
+  border: 2px solid transparent;
+}
+.customizeButtonUIModernization:active,
+.customizeButtonUIModernization:active:hover,
+.customizeButtonUIModernization:active:focus-visible {
+  background-color: #cfcfcf;
+  border: 2px solid transparent;
+}
+a.basebuttonUIModernization.customizeButtonUIModernization,
+a.basebuttonUIModernization.customizeButtonUIModernization:link,
+a.basebuttonUIModernization.customizeButtonUIModernization:visited,
+a.basebuttonUIModernization.customizeButtonUIModernization:active,
+a.basebuttonUIModernization.customizeButtonUIModernization:focus {
+  color: #0f0f0f;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+.saveButtonUIModernization {
+  text-align: center;
+}
+.detailsButtonUIModernization {
+  margin-top: 16px;
+  min-width: 220px;
+}
+.error {
+  border: 2px solid #d93025;
+  border-radius: 5px;
+  color: #d93025;
+  margin: auto;
+  padding: 5px;
+}
+.boxUIModernization a:hover {
+  text-decoration: underline;
+}
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+.footerUIModernization a {
+  margin-left: 8px;
+  padding: 0 8px;
+}
+.footerUIModernization a,
+.footerUIModernization input,
+.footerUIModernization select {
+  color: #606060;  /* grey5 color - youtube secondary color */
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+}
+.footerUIModernization form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+#language-form,
+#language-select {
+  margin: 0 2px;
+}
+#language-select {
+  color: #757575;
+}
+.settingUIModernization {
+  border: 1px solid #dadce0;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 24px;
+  text-align: right;
+}
+.sub {
+  padding: 24px 0 34px;
+}
+hr {
+  margin: 12px -24px 12px;
+  border: 0;
+  border-top: 1px solid #dadce0;
+}
+fieldset {
+  border: none;
+  padding: 0;
+}
+label {
+  margin: 24px;
+}
+td {
+  vertical-align: top;
+}
+.setting h2, .setting h3, h3 {
+  color: #3c4043;
+  margin: 0;
+  text-align: left;
+}
+.yt-text {
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 300;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.settingUIModernization p,
+.subUIModernization > p,
+.subUIModernization > ul,
+.subUIModernizationGm3 > p,
+.subUIModernizationGm3 > ul {
+  margin: 16px 0;
+}
+.subUIModernization p:last-of-type,
+.subUIModernizationGm3 p:last-of-type {
+  margin-bottom: 0;
+}
+.settingUIModernization fieldset {
+  margin: 0;  /* removing the default margin of the fieldset element */
+}
+.subUIModernization > ul,
+.subUIModernizationGm3 > ul {
+  padding-left: 36px;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.settingUIModernization h2 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernization > a,
+.subUIModernization > p > a {
+  color: #065fd4;
+}
+.subUIModernization,
+.subUIModernizationGm3 {
+  padding: 0 24px;
+}
+.ytMainHeaderUIModernization {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.ytTextUIModernization {
+  color: #606060;
+  font-family: 'Google Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 28px;
+  margin-left: 8px;
+  vertical-align: middle;
+  display: inline-block;
+}
+.productLogoContainer {
+  margin: auto;
+  max-width: 360px;
+}
+.ytLogoUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+}
+.ytLogoImageUIModernization {
+  vertical-align: middle;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.horizontalSeparator {
+  margin: 12px -24px;
+}
+.horizontalSeparatorUIModernization {
+  margin: 16px -24px;
+}
+.container {
+  align-content: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 716px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin: 24px 8px 48px;
+  max-width: 700px;
+  padding: 64px 16px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.cardContentGm3 {
+  max-width: 500px;
+  align-content: center;
+}
+.icaCalloutGm3,
+.contentTextGm3,
+.contentTextGm3 > p,
+.contentTextGm3 > ul > li {
+  color: #1f1f1f; // gm3-text-primary-color
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-size: 14px;
+  text-align: left;
+}
+.setting a,
+.icaCalloutGm3 > a,
+.contentTextGm3 > a,
+.contentTextGm3 > p > a {
+  text-decoration: underline;
+  color: #0b57d0; // gm3-primary-blue
+}
+.contentTextUIModernizationGm3,
+.contentTextUIModernizationGm3 > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernizationGm3 > a,
+.contentTextUIModernizationGm3 > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.contentTextUIModernizationGm3 > p {
+  margin: 16px 0;
+}
+.contentTextUIModernizationGm3 > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+.baseButtonGm3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  margin: 4px;
+  padding: 0 24px;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+.filledButtonGm3 {
+  background-color: #0b57d0; // gm3-primary-blue
+  color: #fff;
+  border: 1px solid transparent; // Required for high-contrast mode (b/348425836)
+}
+.filledButtonGm3:focus-visible {
+  background-color: #2367d5;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:hover {
+  background-color: #1e64d4;
+  color: #fff;
+}
+.filledButtonGm3:hover:focus-visible {
+  background-color: #1e64d4;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:active,
+.filledButtonGm3:active:hover,
+.filledButtonGm3:active:focus-visible {
+  background-color: #3474d7;
+  color: #fff;
+}
+a.filledButtonGm3.signInButtonGm3,
+a.filledButtonGm3.signInButtonGm3:link,
+a.filledButtonGm3.signInButtonGm3:visited,
+a.filledButtonGm3.signInButtonGm3:active,
+a.filledButtonGm3.signInButtonGm3:focus {
+  color: #fff;
+  text-decoration: none;
+}
+.outlinedButtonGm3 {
+  background-color: #fff;
+  border: 1px solid #747775; // gm3-border-outline-grey
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:hover {
+  background-color: #ecf2fc;
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:hover:focus-visible {
+  background-color: #ecf2fc;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:active,
+.outlinedButtonGm3:active:hover,
+.outlinedButtonGm3:active:focus-visible {
+  background-color: #d9e5f7;
+}
+a.outlinedButtonGm3.customizeButtonGm3,
+a.outlinedButtonGm3.customizeButtonGm3:link,
+a.outlinedButtonGm3.customizeButtonGm3:visited,
+a.outlinedButtonGm3.customizeButtonGm3:active,
+a.outlinedButtonGm3.customizeButtonGm3:focus {
+  color: #0b57d0; // gm3-primary-blue
+  text-decoration: none;
+}
+.customButtonContainerGm3 {
+  height: 48px;
+  min-width: 120px;
+}
+
+.detailspage {
+  margin: 24px auto 0 auto;
+  max-width: 704px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.detailspage h1, .detailspage h2 {
+  font-size: 22px
+}
+.sub > p,
+.sub > ul > li,
+.detailspage > p {
+  color: #1f1f1f;
+}
+.sub > a,
+.sub > p > a,
+.detailspage > a,
+.detailspage > p > a {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+.sub > h3 {
+  font-size: 14px;
+}
+.detailspageYoutube {
+  margin: 0 auto;
+  max-width: 700px;
+}
+.detailspageYoutube p{
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.detailspageYoutube > p {
+  margin: 16px 0;
+}
+.detailspageYoutube h1{
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.detailspageYoutube h3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernizationGm3 > a,
+.subUIModernizationGm3 > p > a,
+.detailspageYoutube > a,
+.detailspageYoutube > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.setting {
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 11px;
+  padding: 24px 24px 20px 24px;
+  text-align: right;
+}
+.setting p {
+  color: #1f1f1f;
+}
+.settingContent {
+  width: 100%;
+}
+.settingTitleAndDescription {
+  text-align: left;
+}
+.onOffButtons > label {
+  margin: 24px 16px 24px 0;
+}
+.imgContainer {
+  vertical-align: middle;
+}
+.img {
+  width: 100%;
+  height: auto;
+}
+.footer {
+  margin-top: 48px;
+}
+.footer a {
+  margin-left: 24px;
+  white-space: nowrap;
+}
+.footer a, .footer select, .footer input {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.languagePicker,
+.languagePicker select,
+.languagePicker input,
+.languagePicker #language-select {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languagePickerYouTube,
+.languagePickerYouTube select,
+.languagePickerYouTube input,
+.languagePickerYouTube #language-select {
+  color: #606060;
+  font-size: 12px;
+  font-weight: 400;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languageMenuItem {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media screen and (forced-colors: active) {
+  .signInIcon,
+  .openInNewIcon,
+  .openInNewIconYouTube {
+    fill: LinkText;
+  }
+}
+
+/** Narrow screen (for example a mobile device). */
+@media only screen and (max-width: 480px) {
+  body {
+    margin: 18px 14px;
+  }
+  .bodyUIModernization {
+    margin: 24px 16px;
+  }
+  .ytLogoUIModernization {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ytLogoImageUIModernization {
+    margin-bottom: 0;
+  }
+  .cardHeaderUIModernization {
+    justify-content: space-between;
+  }
+  .ytTextUIModernization {
+    margin-left: 0;
+    margin-top: -4px;
+  }
+  .settingUIModernization {
+    padding: 16px;
+  }
+  .settingUIModernization p {
+    margin-top: 8px;
+  }
+  .subUIModernization,
+  .subUIModernizationGm3 {
+    padding: 0;
+  }
+  .horizontalSeparatorUIModernization {
+    margin: 16px 0;
+  }
+  .footer form {
+    margin-bottom: 3px;
+    display: block;
+  }
+  .imgContainer {
+    text-align: center;
+    vertical-align: middle;
+    max-width: 232.5px;
+    max-height: 84px;
+  }
+  .img {
+    max-width: 232.5px;
+    max-height: 84px;
+    margin-bottom: 16px;
+  }
+  button, .button {
+    width:100%;
+  }
+  .basebutton {
+    margin: 12px 0 0;
+  }
+  .hideOnSmallWidth {
+    display: none;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: inline-block;
+  }
+  .saveButtonContainer {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: none;
+  }
+  .navigationCtasYoutube a.hairlinebutton {
+    display: block;
+    text-align: center;
+  }
+  .detailsButtonUIModernization,
+  .saveButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+    margin-bottom: 16px;
+  }
+  .customizeButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+  .box {
+    margin: 0;
+    padding: 20px 16px;
+  }
+  .customButtonContainerGm3 {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+}
+
+@media only screen and (max-width: 380px) {
+  .imgContainer {
+    min-width: 72px;
+  }
+}
+
+/** Normal/non-narrow screen. */
+@media not screen and (max-width: 480px) {
+  body {
+    margin: 18px 25px;
+  }
+  .bodyUIModernization {
+    margin: 24px;
+  }
+  .boxUIModernization {
+    border: 1px solid #dadce0; /* grey-300 color */
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .signInContainerUIModernization {
+    margin-bottom: 24px;
+  }
+  .footer form {
+    display: inline;
+  }
+  .imgContainer {
+    width: 50%;
+  }
+  button, .button {
+    width: auto;
+  }
+  .searchButton {
+    min-width: 182px;
+  }
+  .detailsButton,
+  .detailsButtonGm3 {
+    min-width: 220px;
+  }
+  .hideOnNormalWidth {
+    display: none;
+  }
+  .saveButtonContainer {
+    display: inline-block;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+  .saveButtonUIModernization {
+    margin-left: 8px;
+  }
+  .box {
+    align-items: center;
+  }
+  .detailspage {
+    padding-top: 48px;
+  }
+}
+</style><title>Prima di continuare su YouTube</title><meta name="viewport" content="initial-scale=1, maximum-scale=5, width=device-width"><link rel="shortcut icon" href="//www.google.com/favicon.ico"></head><body class="bodyUIModernization"><div role="main"><div class="signInContainerUIModernization"><div class="signinUIModernization"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.youtube.com/@zorzimNZ/videos?cbrd%3D1&amp;gae=cb-" class="basebuttonUIModernization signInButtonUIModernization signinButtonDisplayUIModernization hideOnSmallWidth"><div class="signInIconContainer"><svg class="signInIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z"/></svg></div>Accedi</a></div></div><div class="youtubeContainerUIModernization"><div class="boxUIModernization"><div class="cardHeaderUIModernization"><div class="ytLogoUIModernization"><img src="//www.gstatic.com/ac/cb/cb_yt_logo_d_header_118x26_4dfe7c3d17767ffd2294ae90fb54337e.png" srcset="//www.gstatic.com/ac/cb/cb_yt_logo_d_header_236x52_32f50a7f5baad56e4faf48252fbc19d6.png 2x" width="93" height="20" class="ytLogoImageUIModernization" alt="YouTube"> <span class="ytTextUIModernization">Una società Google</span></div><div class="signinUIModernization"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.youtube.com/@zorzimNZ/videos?cbrd%3D1&amp;gae=cb-" class="basebuttonUIModernization signInButtonUIModernization signinButtonDisplayUIModernization hideOnNormalWidth"><div class="signInIconContainer"><svg class="signInIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z"/></svg></div>Accedi</a></div></div><h1><div class="ytMainHeaderUIModernization">Prima di continuare su YouTube</div></h1><div class=""><div class="icaCalloutUIModernizationGm3">Ricordiamo che i nostri servizi sono finanziati principalmente tramite la pubblicazione di annunci. Scopri di più su come utilizziamo i <a href="https://howwemakemoney.withgoogle.com/it" target="_blank">dati per la pubblicità<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIconYouTube" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a>.</div><div class="contentTextUIModernizationGm3"><p>Usiamo <a href="https://policies.google.com/technologies/cookies?hl=it&utm_source=ucb" target="_blank">cookie<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIconYouTube" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a> e dati, inclusi gli indirizzi IP, per</p><ul><li class="bulletUIModernization">fornire e gestire i servizi Google;</li><li class="bulletUIModernization">monitorare le interruzioni dei servizi e proteggere da spam, attività fraudolente e abusi;</li><li class="bulletUIModernization">misurare il coinvolgimento del pubblico e le statistiche dei siti per capire come vengono usati i nostri servizi e per migliorarne la qualità.</li></ul><p>Se scegli "Accetta tutto", useremo cookie e dati, inclusi gli indirizzi IP, anche per</p><ul><li class="bulletUIModernization">sviluppare nuovi servizi e migliorarli;</li><li class="bulletUIModernization">pubblicare annunci e valutarne l'efficacia;</li><li class="bulletUIModernization">mostrare contenuti personalizzati, in base alle tue impostazioni;</li><li class="bulletUIModernization">mostrare annunci personalizzati, in base alle tue impostazioni.</li></ul><p>Se scegli "Rifiuta tutto", non useremo cookie o indirizzi IP per queste finalità aggiuntive.</p><p>I contenuti e gli annunci non personalizzati sono basati, ad esempio, sui contenuti che stai guardando e sulla tua posizione (la pubblicazione di annunci è basata sulla posizione generica). I contenuti e gli annunci personalizzati possono includere anche consigli relativi a video, una home page di YouTube personalizzata e annunci mirati basati sull'attività passata, ad esempio i video guardati e le ricerche eseguite su YouTube. Usiamo cookie e dati anche per adattare l'esperienza in base all'età, se pertinente.</p><p>Seleziona "Altre opzioni" per avere ulteriori informazioni, inclusi dettagli sulla gestione delle impostazioni della privacy. Puoi anche visitare g.co/privacytools in qualsiasi momento.</p></div></div><div class="navigationCtasYoutube"><div class="saveButtonContainerUIModernization"><div class="customizeButtonContainerUIModernization"><a href="https://consent.youtube.com/dl?continue=https://www.youtube.com/@zorzimNZ/videos?cbrd%3D1&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=yt&amp;src=1&amp;escs=AZ-r6Z5PqHONR99bJmeMlKDiN0GSRcmEwes_SMFop6kvd_mt3Zp_GW-QaY1XLmQ8fhVh81S5u5UPU95Mjsr_EAxuHNtvWi-yoHgA" class="basebuttonUIModernization customizeButtonUIModernization">Altre opzioni</a></div><form action="https://consent.youtube.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ/videos?cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5PqHONR99bJmeMlKDiN0GSRcmEwes_SMFop6kvd_mt3Zp_GW-QaY1XLmQ8fhVh81S5u5UPU95Mjsr_EAxuHNtvWi-yoHgA"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Rifiuta tutto"/></form><form action="https://consent.youtube.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ/videos?cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5PqHONR99bJmeMlKDiN0GSRcmEwes_SMFop6kvd_mt3Zp_GW-QaY1XLmQ8fhVh81S5u5UPU95Mjsr_EAxuHNtvWi-yoHgA"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_ytc" value="true"><input type="hidden" name="set_apyt" value="true"><input type="submit" value="Accetta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Accetta tutto"/></form></div><div class="saveButtonContainerNarrowScreenUIModernization"><form action="https://consent.youtube.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ/videos?cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5PqHONR99bJmeMlKDiN0GSRcmEwes_SMFop6kvd_mt3Zp_GW-QaY1XLmQ8fhVh81S5u5UPU95Mjsr_EAxuHNtvWi-yoHgA"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_ytc" value="true"><input type="hidden" name="set_apyt" value="true"><input type="submit" value="Accetta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Accetta tutto"/></form><form action="https://consent.youtube.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ/videos?cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5PqHONR99bJmeMlKDiN0GSRcmEwes_SMFop6kvd_mt3Zp_GW-QaY1XLmQ8fhVh81S5u5UPU95Mjsr_EAxuHNtvWi-yoHgA"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Rifiuta tutto"/></form><a href="https://consent.youtube.com/dl?continue=https://www.youtube.com/@zorzimNZ/videos?cbrd%3D1&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=yt&amp;src=1&amp;escs=AZ-r6Z5PqHONR99bJmeMlKDiN0GSRcmEwes_SMFop6kvd_mt3Zp_GW-QaY1XLmQ8fhVh81S5u5UPU95Mjsr_EAxuHNtvWi-yoHgA" class="basebuttonUIModernization customizeButtonUIModernization" aria-label="Altre opzioni  per le impostazioni di personalizzazione e i cookie">Altre opzioni</a></div></div></div><div class="footerUIModernization"><form action="https://consent.youtube.com/ml" method="get" class="languagePickerYouTube"><select id="language-select" name="hl" aria-label="Lingua: Italiano"><option class="" value="af">Afrikaans</option><option class="" value="az">azərbaycan</option><option class="" value="bs">bosanski</option><option class="" value="ca">català</option><option class="" value="cs">Čeština</option><option class="" value="cy">Cymraeg</option><option class="" value="da">Dansk</option><option class="" value="de">Deutsch</option><option class="" value="et">eesti</option><option class="" value="en-GB">English&nbsp;(United Kingdom)</option><option class="" value="en">English&nbsp;(United States)</option><option class="" value="es">Español&nbsp;(España)</option><option class="" value="es-419">Español&nbsp;(Latinoamérica)</option><option class="" value="eu">euskara</option><option class="" value="fil">Filipino</option><option class="" value="fr-CA">Français&nbsp;(Canada)</option><option class="" value="fr">Français&nbsp;(France)</option><option class="" value="ga">Gaeilge</option><option class="" value="gl">galego</option><option class="" value="hr">Hrvatski</option><option class="" value="id">Indonesia</option><option class="" value="zu">isiZulu</option><option class="" value="is">íslenska</option><option class="" value="it" selected>Italiano</option><option class="" value="sw">Kiswahili</option><option class="" value="lv">latviešu</option><option class="" value="lt">lietuvių</option><option class="" value="hu">magyar</option><option class="" value="ms">Melayu</option><option class="" value="nl">Nederlands</option><option class="" value="no">norsk</option><option class="" value="uz">o‘zbek</option><option class="" value="pl">polski</option><option class="" value="pt-BR">Português&nbsp;(Brasil)</option><option class="" value="pt-PT">Português&nbsp;(Portugal)</option><option class="" value="ro">română</option><option class="" value="sq">shqip</option><option class="" value="sk">Slovenčina</option><option class="" value="sl">slovenščina</option><option class="" value="sr-Latn">srpski (latinica)</option><option class="" value="fi">Suomi</option><option class="" value="sv">Svenska</option><option class="" value="vi">Tiếng Việt</option><option class="" value="tr">Türkçe</option><option class="" value="el">Ελληνικά</option><option class="" value="be">беларуская</option><option class="" value="bg">български</option><option class="" value="ky">кыргызча</option><option class="" value="kk">қазақ тілі</option><option class="" value="mk">македонски</option><option class="" value="mn">монгол</option><option class="" value="ru">Русский</option><option class="" value="sr">српски</option><option class="" value="uk">Українська</option><option class="" value="ka">ქართული</option><option class="" value="hy">հայերեն</option><option class="" value="iw">עברית</option><option class="" value="ur">اردو</option><option class="" value="ar">العربية</option><option class="" value="fa">فارسی</option><option class="" value="am">አማርኛ</option><option class="" value="ne">नेपाली</option><option class="" value="mr">मराठी</option><option class="" value="hi">हिन्दी</option><option class="" value="as">অসমীয়া</option><option class="" value="bn">বাংলা</option><option class="" value="pa">ਪੰਜਾਬੀ</option><option class="" value="gu">ગુજરાતી</option><option class="" value="or">ଓଡ଼ିଆ</option><option class="" value="ta">தமிழ்</option><option class="" value="te">తెలుగు</option><option class="" value="kn">ಕನ್ನಡ</option><option class="" value="ml">മലയാളം</option><option class="" value="si">සිංහල</option><option class="" value="th">ไทย</option><option class="" value="lo">ລາວ</option><option class="" value="my">မြန်မာ</option><option class="" value="km">ខ្មែរ</option><option class="" value="ko">한국어</option><option class="" value="ja">日本語</option><option class="" value="zh-CN">简体中文</option><option class="" value="zh-TW">繁體中文</option><option class="" value="zh-HK">繁體中文&nbsp;(香港)</option></select><input type="hidden" name="oldhl" value="it"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ/videos?cbrd=1"><input type="hidden" name="src" value="1"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5PqHONR99bJmeMlKDiN0GSRcmEwes_SMFop6kvd_mt3Zp_GW-QaY1XLmQ8fhVh81S5u5UPU95Mjsr_EAxuHNtvWi-yoHgA"><input type="submit" value="Cambio della lingua"></form><div class="footerLinks"><a href="https://policies.google.com/privacy?hl=it&utm_source=ucb" target="_blank">Privacy</a><a href="https://policies.google.com/terms?hl=it&utm_source=ucb" target="_blank">Termini</a></div></div></div></div></body></html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:51:11
+
+args: relativePath=links/(2658) Le avventure dell'astronave Orion 01 Aggressione dal Cosmo - YouTube.url
+result: [InternetShortcut]
+URL=https://www.youtube.com/watch?v=k6ds_wsBFQI&list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:51:11
+
+args: relativePath=links/(582) Pattuglia Spaziale - Episodio 4 - I disertori - YouTube.url
+result: [InternetShortcut]
+URL=https://www.youtube.com/watch?v=1IoKqhChh5Q&t=3284s
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:51:11
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Project Moon Base',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','9GJe_PBHJm8'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','I3gI3eIiEPw'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg']
+    ];
+    const newIds = new Set(['vQNqyjvd1Jg']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:51:11
+
+args: relativePath=src/js/FavoriteLink.js
+result: export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="il-pianeta-proibito.html" class="hidden border-b border-rust pb-1 font-mono text-[10px] uppercase tracking-widest text-rust transition hover:text-paper lg:block">Il mio film preferito →</a>
+      <a href="canali-youtube.html" class="shrink-0 border-b border-white/30 pb-1 font-mono text-[9px] uppercase tracking-wider transition hover:border-acid hover:text-acid sm:text-[10px] sm:tracking-widest"><span class="sm:hidden">Canali</span><span class="hidden sm:inline">Canali YouTube</span></a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid">
+        <svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+      </a>`;
+    if (archiveLink) {
+      archiveLink.classList.remove('hidden');
+      archiveLink.classList.add('hidden', 'xl:block');
+      links.insertBefore(archiveLink, links.lastElementChild);
+    }
+    this.navigation.append(links);
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:51:11
+
+args: relativePath=src/js/favorite.js
+result: import { FavoriteFilmPage } from './FavoriteFilmPage.js';
+import { PosterArtwork } from './PosterArtwork.js';
+import { ForbiddenPlanetGallery } from './ForbiddenPlanetGallery.js';
+import { KrellCivilization } from './KrellCivilization.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new PosterArtwork(document.querySelector('[aria-label="Illustrazione astratta del pianeta Altair IV"]')).render();
+  new ForbiddenPlanetGallery(document.querySelector('main')).render();
+  const tabList = document.querySelector('#detail-tabs');
+  new KrellCivilization(tabList, tabList?.parentElement).render();
+  const page = new FavoriteFilmPage(tabList, document.querySelectorAll('[data-panel]'));
+  page.init();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — Web.FetchUrl — 22:51:20
+
+args: url=https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb
+result: <!DOCTYPE html><html lang="it" dir="ltr"><head><style nonce="DHVK7ck9zegzciJc2JBXXg">
+a, a:link, a:visited, a:active, a:hover {
+  color: #1a73e8;
+  text-decoration: none;
+}
+body {
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+.youtubeContainerUIModernization,
+.boxUIModernization {
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px;
+}
+.signInContainerUIModernization {
+    display: flex;
+    justify-content: flex-end;
+}
+h1 {
+  color: #2c2c2c;
+  font-size: 24px;
+  hyphens: auto;
+  margin: 24px 0;
+}
+.openInNewIcon,
+.openInNewIconYouTube {
+  height: 12px;
+  width: 12px;
+  margin-bottom: -2px;
+  margin-left: 2px;
+
+  
+}
+.openInNewIcon {
+  fill: #0b57d0; // gm3-primary-blue
+}
+.openInNewIconYouTube {
+  fill: #065fd4; // yt-primary-dark-blue
+}
+.icaCallout {
+  background-color: #f8f9fa;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutGm3 {
+  background-color: #f8fafd;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutUIModernization,
+.icaCalloutUIModernizationGm3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  background-color: #f8f9fa;
+  padding: 12px 24px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.icaCalloutUIModernization > a {
+  color: #065fd4;  /* youtube dark-blue color */
+}
+.icaCalloutUIModernizationGm3 > a {
+  color: #065fd4;  /* youtube dark-blue color */
+  text-decoration: underline;
+}
+.subUIModernization,
+.subUIModernizationGm3,
+.contentTextUIModernization,
+.contentTextUIModernization > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernization > a,
+.contentTextUIModernization > p > a {
+  color: #065fd4;
+}
+.contentTextUIModernization > p {
+  margin: 16px 0;
+}
+.contentTextUIModernization > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+p, .sub, .contentText, .icaCallout {
+  color: #5f6368;;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+.signin {
+  text-align: right;
+}
+.signInIconContainer {
+  width: 24px;
+  height: 24px;
+  margin: 0 6px 0 -6px;
+}
+.signInIcon {
+  fill: #065fd4; /* dark-blue-color */
+}
+.signinUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  text-align: right;
+}
+.bulletUIModernization {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.signinButtonDisplayUIModernization {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+.horizontalContainerEndUIModernization {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.cardHeaderUIModernization {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.logoCenter {
+  justify-content: center;
+}
+.logoUIModernization {
+  margin-right: auto;
+}
+.youTubeHeaderUIModernization {
+ padding: 20px 24px 0;
+}
+.saveButtonContainer,
+.saveButtonContainerNarrowScreen {
+  width: 100%;
+  margin-top: 12px;
+}
+.saveButtonContainerNarrowScreenUIModernization {
+  width: 100%;
+}
+.customButtonContainer {
+  height: 20px;
+  padding: 8px 0;
+  margin-top: 8px;
+}
+.navigationCtasYoutube {
+  text-align: right;
+}
+a.button {
+  color: #fff;
+}
+a.hairlinebutton,
+a.nolinebutton{
+  color: #1a73e8;
+}
+.navigationCtasYoutube a.hairlinebutton {
+  border-color: #1a73e8;
+}
+button, .button {
+  background-color: #1a73e8;
+  border: none;
+  color: #fff;
+}
+input.button {
+  -webkit-appearance: none;
+}
+.basebutton {
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 36px;
+  margin: 12px 4px 0;
+  padding: 8px 24px;
+}
+.hairlinebutton {
+  background-color: #fff;
+  border-width: 1px;
+  border-color: #dadce0;
+  border-style: solid;
+  max-height: 15px;
+}
+.basebuttonUIModernization {
+  outline: none;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 18px;
+  cursor: pointer;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+  height: 36px;
+  min-width: 72px;
+  border-radius: 18px;
+  padding: 0 16px;
+}
+.basebuttonUIModernization:focus,
+.basebuttonUIModernization:focus-visible,
+.basebuttonUIModernization:hover:focus,
+.basebuttonUIModernization:hover:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.signInButtonUIModernization {
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  color: #065fd4;
+}
+.signInButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover {
+  background-color: #f2f8ff;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover:focus-visible {
+  background-color: #f2f8ff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:active,
+.signInButtonUIModernization:active:hover,
+.signInButtonUIModernization:active:focus-visible {
+  background-color: #e5e5e5;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signinUIModernization a,
+.signinUIModernization a:link,
+.signinUIModernization a:visited,
+.signinUIModernization a:active,
+.signinUIModernization a:hover,
+.signinUIModernization a:focus-visible {
+  color: #065fd4;
+}
+.hairlinebuttonUIModernization {
+  background-color: #0f0f0f;
+  border: 2px solid transparent;
+  color: #fff;
+  }
+.hairlinebuttonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:hover {
+  background-color: #272727;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.hairlinebuttonUIModernization:hover:focus-visible {
+  background-color: #e7e7e7;
+  border: 2px solid transparent;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:active,
+.hairlinebuttonUIModernization:active:hover,
+.hairlinebuttonUIModernization:active:focus-visible {
+  background-color: #3f3f3f;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.customizeButtonContainerUIModernization {
+  display: flex;
+  text-align: center;
+}
+.customizeButtonUIModernization {
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+  border: 2px solid transparent;
+  text-align: center;
+}
+.customizeButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+}
+.customizeButtonUIModernization:hover {
+  background-color: #e6e6e6;
+  border: 2px solid transparent;
+}
+.customizeButtonUIModernization:active,
+.customizeButtonUIModernization:active:hover,
+.customizeButtonUIModernization:active:focus-visible {
+  background-color: #cfcfcf;
+  border: 2px solid transparent;
+}
+a.basebuttonUIModernization.customizeButtonUIModernization,
+a.basebuttonUIModernization.customizeButtonUIModernization:link,
+a.basebuttonUIModernization.customizeButtonUIModernization:visited,
+a.basebuttonUIModernization.customizeButtonUIModernization:active,
+a.basebuttonUIModernization.customizeButtonUIModernization:focus {
+  color: #0f0f0f;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+.saveButtonUIModernization {
+  text-align: center;
+}
+.detailsButtonUIModernization {
+  margin-top: 16px;
+  min-width: 220px;
+}
+.error {
+  border: 2px solid #d93025;
+  border-radius: 5px;
+  color: #d93025;
+  margin: auto;
+  padding: 5px;
+}
+.boxUIModernization a:hover {
+  text-decoration: underline;
+}
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+.footerUIModernization a {
+  margin-left: 8px;
+  padding: 0 8px;
+}
+.footerUIModernization a,
+.footerUIModernization input,
+.footerUIModernization select {
+  color: #606060;  /* grey5 color - youtube secondary color */
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+}
+.footerUIModernization form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+#language-form,
+#language-select {
+  margin: 0 2px;
+}
+#language-select {
+  color: #757575;
+}
+.settingUIModernization {
+  border: 1px solid #dadce0;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 24px;
+  text-align: right;
+}
+.sub {
+  padding: 24px 0 34px;
+}
+hr {
+  margin: 12px -24px 12px;
+  border: 0;
+  border-top: 1px solid #dadce0;
+}
+fieldset {
+  border: none;
+  padding: 0;
+}
+label {
+  margin: 24px;
+}
+td {
+  vertical-align: top;
+}
+.setting h2, .setting h3, h3 {
+  color: #3c4043;
+  margin: 0;
+  text-align: left;
+}
+.yt-text {
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 300;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.settingUIModernization p,
+.subUIModernization > p,
+.subUIModernization > ul,
+.subUIModernizationGm3 > p,
+.subUIModernizationGm3 > ul {
+  margin: 16px 0;
+}
+.subUIModernization p:last-of-type,
+.subUIModernizationGm3 p:last-of-type {
+  margin-bottom: 0;
+}
+.settingUIModernization fieldset {
+  margin: 0;  /* removing the default margin of the fieldset element */
+}
+.subUIModernization > ul,
+.subUIModernizationGm3 > ul {
+  padding-left: 36px;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.settingUIModernization h2 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernization > a,
+.subUIModernization > p > a {
+  color: #065fd4;
+}
+.subUIModernization,
+.subUIModernizationGm3 {
+  padding: 0 24px;
+}
+.ytMainHeaderUIModernization {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.ytTextUIModernization {
+  color: #606060;
+  font-family: 'Google Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 28px;
+  margin-left: 8px;
+  vertical-align: middle;
+  display: inline-block;
+}
+.productLogoContainer {
+  margin: auto;
+  max-width: 360px;
+}
+.ytLogoUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+}
+.ytLogoImageUIModernization {
+  vertical-align: middle;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.horizontalSeparator {
+  margin: 12px -24px;
+}
+.horizontalSeparatorUIModernization {
+  margin: 16px -24px;
+}
+.container {
+  align-content: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 716px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin: 24px 8px 48px;
+  max-width: 700px;
+  padding: 64px 16px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.cardContentGm3 {
+  max-width: 500px;
+  align-content: center;
+}
+.icaCalloutGm3,
+.contentTextGm3,
+.contentTextGm3 > p,
+.contentTextGm3 > ul > li {
+  color: #1f1f1f; // gm3-text-primary-color
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-size: 14px;
+  text-align: left;
+}
+.setting a,
+.icaCalloutGm3 > a,
+.contentTextGm3 > a,
+.contentTextGm3 > p > a {
+  text-decoration: underline;
+  color: #0b57d0; // gm3-primary-blue
+}
+.contentTextUIModernizationGm3,
+.contentTextUIModernizationGm3 > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernizationGm3 > a,
+.contentTextUIModernizationGm3 > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.contentTextUIModernizationGm3 > p {
+  margin: 16px 0;
+}
+.contentTextUIModernizationGm3 > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+.baseButtonGm3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  margin: 4px;
+  padding: 0 24px;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+.filledButtonGm3 {
+  background-color: #0b57d0; // gm3-primary-blue
+  color: #fff;
+  border: 1px solid transparent; // Required for high-contrast mode (b/348425836)
+}
+.filledButtonGm3:focus-visible {
+  background-color: #2367d5;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:hover {
+  background-color: #1e64d4;
+  color: #fff;
+}
+.filledButtonGm3:hover:focus-visible {
+  background-color: #1e64d4;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:active,
+.filledButtonGm3:active:hover,
+.filledButtonGm3:active:focus-visible {
+  background-color: #3474d7;
+  color: #fff;
+}
+a.filledButtonGm3.signInButtonGm3,
+a.filledButtonGm3.signInButtonGm3:link,
+a.filledButtonGm3.signInButtonGm3:visited,
+a.filledButtonGm3.signInButtonGm3:active,
+a.filledButtonGm3.signInButtonGm3:focus {
+  color: #fff;
+  text-decoration: none;
+}
+.outlinedButtonGm3 {
+  background-color: #fff;
+  border: 1px solid #747775; // gm3-border-outline-grey
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:hover {
+  background-color: #ecf2fc;
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:hover:focus-visible {
+  background-color: #ecf2fc;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:active,
+.outlinedButtonGm3:active:hover,
+.outlinedButtonGm3:active:focus-visible {
+  background-color: #d9e5f7;
+}
+a.outlinedButtonGm3.customizeButtonGm3,
+a.outlinedButtonGm3.customizeButtonGm3:link,
+a.outlinedButtonGm3.customizeButtonGm3:visited,
+a.outlinedButtonGm3.customizeButtonGm3:active,
+a.outlinedButtonGm3.customizeButtonGm3:focus {
+  color: #0b57d0; // gm3-primary-blue
+  text-decoration: none;
+}
+.customButtonContainerGm3 {
+  height: 48px;
+  min-width: 120px;
+}
+
+.detailspage {
+  margin: 24px auto 0 auto;
+  max-width: 704px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.detailspage h1, .detailspage h2 {
+  font-size: 22px
+}
+.sub > p,
+.sub > ul > li,
+.detailspage > p {
+  color: #1f1f1f;
+}
+.sub > a,
+.sub > p > a,
+.detailspage > a,
+.detailspage > p > a {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+.sub > h3 {
+  font-size: 14px;
+}
+.detailspageYoutube {
+  margin: 0 auto;
+  max-width: 700px;
+}
+.detailspageYoutube p{
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.detailspageYoutube > p {
+  margin: 16px 0;
+}
+.detailspageYoutube h1{
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.detailspageYoutube h3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernizationGm3 > a,
+.subUIModernizationGm3 > p > a,
+.detailspageYoutube > a,
+.detailspageYoutube > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.setting {
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 11px;
+  padding: 24px 24px 20px 24px;
+  text-align: right;
+}
+.setting p {
+  color: #1f1f1f;
+}
+.settingContent {
+  width: 100%;
+}
+.settingTitleAndDescription {
+  text-align: left;
+}
+.onOffButtons > label {
+  margin: 24px 16px 24px 0;
+}
+.imgContainer {
+  vertical-align: middle;
+}
+.img {
+  width: 100%;
+  height: auto;
+}
+.footer {
+  margin-top: 48px;
+}
+.footer a {
+  margin-left: 24px;
+  white-space: nowrap;
+}
+.footer a, .footer select, .footer input {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.languagePicker,
+.languagePicker select,
+.languagePicker input,
+.languagePicker #language-select {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languagePickerYouTube,
+.languagePickerYouTube select,
+.languagePickerYouTube input,
+.languagePickerYouTube #language-select {
+  color: #606060;
+  font-size: 12px;
+  font-weight: 400;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languageMenuItem {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media screen and (forced-colors: active) {
+  .signInIcon,
+  .openInNewIcon,
+  .openInNewIconYouTube {
+    fill: LinkText;
+  }
+}
+
+/** Narrow screen (for example a mobile device). */
+@media only screen and (max-width: 480px) {
+  body {
+    margin: 18px 14px;
+  }
+  .bodyUIModernization {
+    margin: 24px 16px;
+  }
+  .ytLogoUIModernization {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ytLogoImageUIModernization {
+    margin-bottom: 0;
+  }
+  .cardHeaderUIModernization {
+    justify-content: space-between;
+  }
+  .ytTextUIModernization {
+    margin-left: 0;
+    margin-top: -4px;
+  }
+  .settingUIModernization {
+    padding: 16px;
+  }
+  .settingUIModernization p {
+    margin-top: 8px;
+  }
+  .subUIModernization,
+  .subUIModernizationGm3 {
+    padding: 0;
+  }
+  .horizontalSeparatorUIModernization {
+    margin: 16px 0;
+  }
+  .footer form {
+    margin-bottom: 3px;
+    display: block;
+  }
+  .imgContainer {
+    text-align: center;
+    vertical-align: middle;
+    max-width: 232.5px;
+    max-height: 84px;
+  }
+  .img {
+    max-width: 232.5px;
+    max-height: 84px;
+    margin-bottom: 16px;
+  }
+  button, .button {
+    width:100%;
+  }
+  .basebutton {
+    margin: 12px 0 0;
+  }
+  .hideOnSmallWidth {
+    display: none;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: inline-block;
+  }
+  .saveButtonContainer {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: none;
+  }
+  .navigationCtasYoutube a.hairlinebutton {
+    display: block;
+    text-align: center;
+  }
+  .detailsButtonUIModernization,
+  .saveButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+    margin-bottom: 16px;
+  }
+  .customizeButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+  .box {
+    margin: 0;
+    padding: 20px 16px;
+  }
+  .customButtonContainerGm3 {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+}
+
+@media only screen and (max-width: 380px) {
+  .imgContainer {
+    min-width: 72px;
+  }
+}
+
+/** Normal/non-narrow screen. */
+@media not screen and (max-width: 480px) {
+  body {
+    margin: 18px 25px;
+  }
+  .bodyUIModernization {
+    margin: 24px;
+  }
+  .boxUIModernization {
+    border: 1px solid #dadce0; /* grey-300 color */
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .signInContainerUIModernization {
+    margin-bottom: 24px;
+  }
+  .footer form {
+    display: inline;
+  }
+  .imgContainer {
+    width: 50%;
+  }
+  button, .button {
+    width: auto;
+  }
+  .searchButton {
+    min-width: 182px;
+  }
+  .detailsButton,
+  .detailsButtonGm3 {
+    min-width: 220px;
+  }
+  .hideOnNormalWidth {
+    display: none;
+  }
+  .saveButtonContainer {
+    display: inline-block;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+  .saveButtonUIModernization {
+    margin-left: 8px;
+  }
+  .box {
+    align-items: center;
+  }
+  .detailspage {
+    padding-top: 48px;
+  }
+}
+</style><title>Prima di continuare su YouTube</title><meta name="viewport" content="initial-scale=1, maximum-scale=5, width=device-width"><link rel="shortcut icon" href="//www.google.com/favicon.ico"></head><body class="bodyUIModernization"><div role="main"><div class="signInContainerUIModernization"><div class="signinUIModernization"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.youtube.com/playlist?list%3DPL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb%26cbrd%3D1&amp;gae=cb-" class="basebuttonUIModernization signInButtonUIModernization signinButtonDisplayUIModernization hideOnSmallWidth"><div class="signInIconContainer"><svg class="signInIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z"/></svg></div>Accedi</a></div></div><div class="youtubeContainerUIModernization"><div class="boxUIModernization"><div class="cardHeaderUIModernization"><div class="ytLogoUIModernization"><img src="//www.gstatic.com/ac/cb/cb_yt_logo_d_header_118x26_4dfe7c3d17767ffd2294ae90fb54337e.png" srcset="//www.gstatic.com/ac/cb/cb_yt_logo_d_header_236x52_32f50a7f5baad56e4faf48252fbc19d6.png 2x" width="93" height="20" class="ytLogoImageUIModernization" alt="YouTube"> <span class="ytTextUIModernization">Una società Google</span></div><div class="signinUIModernization"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.youtube.com/playlist?list%3DPL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb%26cbrd%3D1&amp;gae=cb-" class="basebuttonUIModernization signInButtonUIModernization signinButtonDisplayUIModernization hideOnNormalWidth"><div class="signInIconContainer"><svg class="signInIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z"/></svg></div>Accedi</a></div></div><h1><div class="ytMainHeaderUIModernization">Prima di continuare su YouTube</div></h1><div class=""><div class="icaCalloutUIModernizationGm3">Ricordiamo che i nostri servizi sono finanziati principalmente tramite la pubblicazione di annunci. Scopri di più su come utilizziamo i <a href="https://howwemakemoney.withgoogle.com/it" target="_blank">dati per la pubblicità<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIconYouTube" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a>.</div><div class="contentTextUIModernizationGm3"><p>Usiamo <a href="https://policies.google.com/technologies/cookies?hl=it&utm_source=ucb" target="_blank">cookie<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIconYouTube" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a> e dati, inclusi gli indirizzi IP, per</p><ul><li class="bulletUIModernization">fornire e gestire i servizi Google;</li><li class="bulletUIModernization">monitorare le interruzioni dei servizi e proteggere da spam, attività fraudolente e abusi;</li><li class="bulletUIModernization">misurare il coinvolgimento del pubblico e le statistiche dei siti per capire come vengono usati i nostri servizi e per migliorarne la qualità.</li></ul><p>Se scegli "Accetta tutto", useremo cookie e dati, inclusi gli indirizzi IP, anche per</p><ul><li class="bulletUIModernization">sviluppare nuovi servizi e migliorarli;</li><li class="bulletUIModernization">pubblicare annunci e valutarne l'efficacia;</li><li class="bulletUIModernization">mostrare contenuti personalizzati, in base alle tue impostazioni;</li><li class="bulletUIModernization">mostrare annunci personalizzati, in base alle tue impostazioni.</li></ul><p>Se scegli "Rifiuta tutto", non useremo cookie o indirizzi IP per queste finalità aggiuntive.</p><p>I contenuti e gli annunci non personalizzati sono basati, ad esempio, sui contenuti che stai guardando e sulla tua posizione (la pubblicazione di annunci è basata sulla posizione generica). I contenuti e gli annunci personalizzati possono includere anche consigli relativi a video, una home page di YouTube personalizzata e annunci mirati basati sull'attività passata, ad esempio i video guardati e le ricerche eseguite su YouTube. Usiamo cookie e dati anche per adattare l'esperienza in base all'età, se pertinente.</p><p>Seleziona "Altre opzioni" per avere ulteriori informazioni, inclusi dettagli sulla gestione delle impostazioni della privacy. Puoi anche visitare g.co/privacytools in qualsiasi momento.</p></div></div><div class="navigationCtasYoutube"><div class="saveButtonContainerUIModernization"><div class="customizeButtonContainerUIModernization"><a href="https://consent.youtube.com/dl?continue=https://www.youtube.com/playlist?list%3DPL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb%26cbrd%3D1&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=yt&amp;src=1&amp;escs=AZ-r6Z6-Luo-mEiX1mPpWxGmr94ZKF_wcnSXIRpA4DctksGHaywKFU3c3Gej16RU7AD83jYR_-KeEz_3pXfgvae-Oo-WibzR3Rtr" class="basebuttonUIModernization customizeButtonUIModernization">Altre opzioni</a></div><form action="https://consent.youtube.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb&amp;cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z6-Luo-mEiX1mPpWxGmr94ZKF_wcnSXIRpA4DctksGHaywKFU3c3Gej16RU7AD83jYR_-KeEz_3pXfgvae-Oo-WibzR3Rtr"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Rifiuta tutto"/></form><form action="https://consent.youtube.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb&amp;cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z6-Luo-mEiX1mPpWxGmr94ZKF_wcnSXIRpA4DctksGHaywKFU3c3Gej16RU7AD83jYR_-KeEz_3pXfgvae-Oo-WibzR3Rtr"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_ytc" value="true"><input type="hidden" name="set_apyt" value="true"><input type="submit" value="Accetta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Accetta tutto"/></form></div><div class="saveButtonContainerNarrowScreenUIModernization"><form action="https://consent.youtube.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb&amp;cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z6-Luo-mEiX1mPpWxGmr94ZKF_wcnSXIRpA4DctksGHaywKFU3c3Gej16RU7AD83jYR_-KeEz_3pXfgvae-Oo-WibzR3Rtr"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_ytc" value="true"><input type="hidden" name="set_apyt" value="true"><input type="submit" value="Accetta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Accetta tutto"/></form><form action="https://consent.youtube.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb&amp;cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z6-Luo-mEiX1mPpWxGmr94ZKF_wcnSXIRpA4DctksGHaywKFU3c3Gej16RU7AD83jYR_-KeEz_3pXfgvae-Oo-WibzR3Rtr"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Rifiuta tutto"/></form><a href="https://consent.youtube.com/dl?continue=https://www.youtube.com/playlist?list%3DPL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb%26cbrd%3D1&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=yt&amp;src=1&amp;escs=AZ-r6Z6-Luo-mEiX1mPpWxGmr94ZKF_wcnSXIRpA4DctksGHaywKFU3c3Gej16RU7AD83jYR_-KeEz_3pXfgvae-Oo-WibzR3Rtr" class="basebuttonUIModernization customizeButtonUIModernization" aria-label="Altre opzioni  per le impostazioni di personalizzazione e i cookie">Altre opzioni</a></div></div></div><div class="footerUIModernization"><form action="https://consent.youtube.com/ml" method="get" class="languagePickerYouTube"><select id="language-select" name="hl" aria-label="Lingua: Italiano"><option class="" value="af">Afrikaans</option><option class="" value="az">azərbaycan</option><option class="" value="bs">bosanski</option><option class="" value="ca">català</option><option class="" value="cs">Čeština</option><option class="" value="cy">Cymraeg</option><option class="" value="da">Dansk</option><option class="" value="de">Deutsch</option><option class="" value="et">eesti</option><option class="" value="en-GB">English&nbsp;(United Kingdom)</option><option class="" value="en">English&nbsp;(United States)</option><option class="" value="es">Español&nbsp;(España)</option><option class="" value="es-419">Español&nbsp;(Latinoamérica)</option><option class="" value="eu">euskara</option><option class="" value="fil">Filipino</option><option class="" value="fr-CA">Français&nbsp;(Canada)</option><option class="" value="fr">Français&nbsp;(France)</option><option class="" value="ga">Gaeilge</option><option class="" value="gl">galego</option><option class="" value="hr">Hrvatski</option><option class="" value="id">Indonesia</option><option class="" value="zu">isiZulu</option><option class="" value="is">íslenska</option><option class="" value="it" selected>Italiano</option><option class="" value="sw">Kiswahili</option><option class="" value="lv">latviešu</option><option class="" value="lt">lietuvių</option><option class="" value="hu">magyar</option><option class="" value="ms">Melayu</option><option class="" value="nl">Nederlands</option><option class="" value="no">norsk</option><option class="" value="uz">o‘zbek</option><option class="" value="pl">polski</option><option class="" value="pt-BR">Português&nbsp;(Brasil)</option><option class="" value="pt-PT">Português&nbsp;(Portugal)</option><option class="" value="ro">română</option><option class="" value="sq">shqip</option><option class="" value="sk">Slovenčina</option><option class="" value="sl">slovenščina</option><option class="" value="sr-Latn">srpski (latinica)</option><option class="" value="fi">Suomi</option><option class="" value="sv">Svenska</option><option class="" value="vi">Tiếng Việt</option><option class="" value="tr">Türkçe</option><option class="" value="el">Ελληνικά</option><option class="" value="be">беларуская</option><option class="" value="bg">български</option><option class="" value="ky">кыргызча</option><option class="" value="kk">қазақ тілі</option><option class="" value="mk">македонски</option><option class="" value="mn">монгол</option><option class="" value="ru">Русский</option><option class="" value="sr">српски</option><option class="" value="uk">Українська</option><option class="" value="ka">ქართული</option><option class="" value="hy">հայերեն</option><option class="" value="iw">עברית</option><option class="" value="ur">اردو</option><option class="" value="ar">العربية</option><option class="" value="fa">فارسی</option><option class="" value="am">አማርኛ</option><option class="" value="ne">नेपाली</option><option class="" value="mr">मराठी</option><option class="" value="hi">हिन्दी</option><option class="" value="as">অসমীয়া</option><option class="" value="bn">বাংলা</option><option class="" value="pa">ਪੰਜਾਬੀ</option><option class="" value="gu">ગુજરાતી</option><option class="" value="or">ଓଡ଼ିଆ</option><option class="" value="ta">தமிழ்</option><option class="" value="te">తెలుగు</option><option class="" value="kn">ಕನ್ನಡ</option><option class="" value="ml">മലയാളം</option><option class="" value="si">සිංහල</option><option class="" value="th">ไทย</option><option class="" value="lo">ລາວ</option><option class="" value="my">မြန်မာ</option><option class="" value="km">ខ្មែរ</option><option class="" value="ko">한국어</option><option class="" value="ja">日本語</option><option class="" value="zh-CN">简体中文</option><option class="" value="zh-TW">繁體中文</option><option class="" value="zh-HK">繁體中文&nbsp;(香港)</option></select><input type="hidden" name="oldhl" value="it"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb&amp;cbrd=1"><input type="hidden" name="src" value="1"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z6-Luo-mEiX1mPpWxGmr94ZKF_wcnSXIRpA4DctksGHaywKFU3c3Gej16RU7AD83jYR_-KeEz_3pXfgvae-Oo-WibzR3Rtr"><input type="submit" value="Cambio della lingua"></form><div class="footerLinks"><a href="https://policies.google.com/privacy?hl=it&utm_source=ucb" target="_blank">Privacy</a><a href="https://policies.google.com/terms?hl=it&utm_source=ucb" target="_blank">Termini</a></div></div></div></div></body></html>
+
+---
+
+### TOOL — Web.FetchUrl — 22:51:20
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=k6ds_wsBFQI&format=json
+result: {"title":"Le avventure dell\u0027astronave Orion 01 Aggressione dal Cosmo","author_name":"SirLampa","author_url":"https://www.youtube.com/@gianluca712","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/k6ds_wsBFQI/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/k6ds_wsBFQI?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Le avventure dell\u0026#39;astronave Orion 01 Aggressione dal Cosmo\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 22:51:20
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=1IoKqhChh5Q&format=json
+result: {"title":"Pattuglia Spaziale - Episodio 4 -  I disertori","author_name":"zorzimNZ","author_url":"https://www.youtube.com/@zorzimNZ","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/1IoKqhChh5Q/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/1IoKqhChh5Q?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Pattuglia Spaziale - Episodio 4 -  I disertori\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 22:51:20
+
+args: url=https://www.youtube.com/@zorzimNZ?app=desktop&persist_app=1
+result: <!DOCTYPE html><html lang="it" dir="ltr"><head><style nonce="t6aOd-GTHpsY7YK40gOpKg">
+a, a:link, a:visited, a:active, a:hover {
+  color: #1a73e8;
+  text-decoration: none;
+}
+body {
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+.youtubeContainerUIModernization,
+.boxUIModernization {
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px;
+}
+.signInContainerUIModernization {
+    display: flex;
+    justify-content: flex-end;
+}
+h1 {
+  color: #2c2c2c;
+  font-size: 24px;
+  hyphens: auto;
+  margin: 24px 0;
+}
+.openInNewIcon,
+.openInNewIconYouTube {
+  height: 12px;
+  width: 12px;
+  margin-bottom: -2px;
+  margin-left: 2px;
+
+  
+}
+.openInNewIcon {
+  fill: #0b57d0; // gm3-primary-blue
+}
+.openInNewIconYouTube {
+  fill: #065fd4; // yt-primary-dark-blue
+}
+.icaCallout {
+  background-color: #f8f9fa;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutGm3 {
+  background-color: #f8fafd;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutUIModernization,
+.icaCalloutUIModernizationGm3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  background-color: #f8f9fa;
+  padding: 12px 24px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.icaCalloutUIModernization > a {
+  color: #065fd4;  /* youtube dark-blue color */
+}
+.icaCalloutUIModernizationGm3 > a {
+  color: #065fd4;  /* youtube dark-blue color */
+  text-decoration: underline;
+}
+.subUIModernization,
+.subUIModernizationGm3,
+.contentTextUIModernization,
+.contentTextUIModernization > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernization > a,
+.contentTextUIModernization > p > a {
+  color: #065fd4;
+}
+.contentTextUIModernization > p {
+  margin: 16px 0;
+}
+.contentTextUIModernization > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+p, .sub, .contentText, .icaCallout {
+  color: #5f6368;;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+.signin {
+  text-align: right;
+}
+.signInIconContainer {
+  width: 24px;
+  height: 24px;
+  margin: 0 6px 0 -6px;
+}
+.signInIcon {
+  fill: #065fd4; /* dark-blue-color */
+}
+.signinUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  text-align: right;
+}
+.bulletUIModernization {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.signinButtonDisplayUIModernization {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+.horizontalContainerEndUIModernization {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.cardHeaderUIModernization {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.logoCenter {
+  justify-content: center;
+}
+.logoUIModernization {
+  margin-right: auto;
+}
+.youTubeHeaderUIModernization {
+ padding: 20px 24px 0;
+}
+.saveButtonContainer,
+.saveButtonContainerNarrowScreen {
+  width: 100%;
+  margin-top: 12px;
+}
+.saveButtonContainerNarrowScreenUIModernization {
+  width: 100%;
+}
+.customButtonContainer {
+  height: 20px;
+  padding: 8px 0;
+  margin-top: 8px;
+}
+.navigationCtasYoutube {
+  text-align: right;
+}
+a.button {
+  color: #fff;
+}
+a.hairlinebutton,
+a.nolinebutton{
+  color: #1a73e8;
+}
+.navigationCtasYoutube a.hairlinebutton {
+  border-color: #1a73e8;
+}
+button, .button {
+  background-color: #1a73e8;
+  border: none;
+  color: #fff;
+}
+input.button {
+  -webkit-appearance: none;
+}
+.basebutton {
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 36px;
+  margin: 12px 4px 0;
+  padding: 8px 24px;
+}
+.hairlinebutton {
+  background-color: #fff;
+  border-width: 1px;
+  border-color: #dadce0;
+  border-style: solid;
+  max-height: 15px;
+}
+.basebuttonUIModernization {
+  outline: none;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 18px;
+  cursor: pointer;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+  height: 36px;
+  min-width: 72px;
+  border-radius: 18px;
+  padding: 0 16px;
+}
+.basebuttonUIModernization:focus,
+.basebuttonUIModernization:focus-visible,
+.basebuttonUIModernization:hover:focus,
+.basebuttonUIModernization:hover:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.signInButtonUIModernization {
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  color: #065fd4;
+}
+.signInButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover {
+  background-color: #f2f8ff;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover:focus-visible {
+  background-color: #f2f8ff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:active,
+.signInButtonUIModernization:active:hover,
+.signInButtonUIModernization:active:focus-visible {
+  background-color: #e5e5e5;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signinUIModernization a,
+.signinUIModernization a:link,
+.signinUIModernization a:visited,
+.signinUIModernization a:active,
+.signinUIModernization a:hover,
+.signinUIModernization a:focus-visible {
+  color: #065fd4;
+}
+.hairlinebuttonUIModernization {
+  background-color: #0f0f0f;
+  border: 2px solid transparent;
+  color: #fff;
+  }
+.hairlinebuttonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:hover {
+  background-color: #272727;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.hairlinebuttonUIModernization:hover:focus-visible {
+  background-color: #e7e7e7;
+  border: 2px solid transparent;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:active,
+.hairlinebuttonUIModernization:active:hover,
+.hairlinebuttonUIModernization:active:focus-visible {
+  background-color: #3f3f3f;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.customizeButtonContainerUIModernization {
+  display: flex;
+  text-align: center;
+}
+.customizeButtonUIModernization {
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+  border: 2px solid transparent;
+  text-align: center;
+}
+.customizeButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+}
+.customizeButtonUIModernization:hover {
+  background-color: #e6e6e6;
+  border: 2px solid transparent;
+}
+.customizeButtonUIModernization:active,
+.customizeButtonUIModernization:active:hover,
+.customizeButtonUIModernization:active:focus-visible {
+  background-color: #cfcfcf;
+  border: 2px solid transparent;
+}
+a.basebuttonUIModernization.customizeButtonUIModernization,
+a.basebuttonUIModernization.customizeButtonUIModernization:link,
+a.basebuttonUIModernization.customizeButtonUIModernization:visited,
+a.basebuttonUIModernization.customizeButtonUIModernization:active,
+a.basebuttonUIModernization.customizeButtonUIModernization:focus {
+  color: #0f0f0f;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+.saveButtonUIModernization {
+  text-align: center;
+}
+.detailsButtonUIModernization {
+  margin-top: 16px;
+  min-width: 220px;
+}
+.error {
+  border: 2px solid #d93025;
+  border-radius: 5px;
+  color: #d93025;
+  margin: auto;
+  padding: 5px;
+}
+.boxUIModernization a:hover {
+  text-decoration: underline;
+}
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+.footerUIModernization a {
+  margin-left: 8px;
+  padding: 0 8px;
+}
+.footerUIModernization a,
+.footerUIModernization input,
+.footerUIModernization select {
+  color: #606060;  /* grey5 color - youtube secondary color */
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+}
+.footerUIModernization form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+#language-form,
+#language-select {
+  margin: 0 2px;
+}
+#language-select {
+  color: #757575;
+}
+.settingUIModernization {
+  border: 1px solid #dadce0;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 24px;
+  text-align: right;
+}
+.sub {
+  padding: 24px 0 34px;
+}
+hr {
+  margin: 12px -24px 12px;
+  border: 0;
+  border-top: 1px solid #dadce0;
+}
+fieldset {
+  border: none;
+  padding: 0;
+}
+label {
+  margin: 24px;
+}
+td {
+  vertical-align: top;
+}
+.setting h2, .setting h3, h3 {
+  color: #3c4043;
+  margin: 0;
+  text-align: left;
+}
+.yt-text {
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 300;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.settingUIModernization p,
+.subUIModernization > p,
+.subUIModernization > ul,
+.subUIModernizationGm3 > p,
+.subUIModernizationGm3 > ul {
+  margin: 16px 0;
+}
+.subUIModernization p:last-of-type,
+.subUIModernizationGm3 p:last-of-type {
+  margin-bottom: 0;
+}
+.settingUIModernization fieldset {
+  margin: 0;  /* removing the default margin of the fieldset element */
+}
+.subUIModernization > ul,
+.subUIModernizationGm3 > ul {
+  padding-left: 36px;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.settingUIModernization h2 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernization > a,
+.subUIModernization > p > a {
+  color: #065fd4;
+}
+.subUIModernization,
+.subUIModernizationGm3 {
+  padding: 0 24px;
+}
+.ytMainHeaderUIModernization {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.ytTextUIModernization {
+  color: #606060;
+  font-family: 'Google Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 28px;
+  margin-left: 8px;
+  vertical-align: middle;
+  display: inline-block;
+}
+.productLogoContainer {
+  margin: auto;
+  max-width: 360px;
+}
+.ytLogoUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+}
+.ytLogoImageUIModernization {
+  vertical-align: middle;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.horizontalSeparator {
+  margin: 12px -24px;
+}
+.horizontalSeparatorUIModernization {
+  margin: 16px -24px;
+}
+.container {
+  align-content: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 716px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin: 24px 8px 48px;
+  max-width: 700px;
+  padding: 64px 16px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.cardContentGm3 {
+  max-width: 500px;
+  align-content: center;
+}
+.icaCalloutGm3,
+.contentTextGm3,
+.contentTextGm3 > p,
+.contentTextGm3 > ul > li {
+  color: #1f1f1f; // gm3-text-primary-color
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-size: 14px;
+  text-align: left;
+}
+.setting a,
+.icaCalloutGm3 > a,
+.contentTextGm3 > a,
+.contentTextGm3 > p > a {
+  text-decoration: underline;
+  color: #0b57d0; // gm3-primary-blue
+}
+.contentTextUIModernizationGm3,
+.contentTextUIModernizationGm3 > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernizationGm3 > a,
+.contentTextUIModernizationGm3 > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.contentTextUIModernizationGm3 > p {
+  margin: 16px 0;
+}
+.contentTextUIModernizationGm3 > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+.baseButtonGm3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  margin: 4px;
+  padding: 0 24px;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+.filledButtonGm3 {
+  background-color: #0b57d0; // gm3-primary-blue
+  color: #fff;
+  border: 1px solid transparent; // Required for high-contrast mode (b/348425836)
+}
+.filledButtonGm3:focus-visible {
+  background-color: #2367d5;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:hover {
+  background-color: #1e64d4;
+  color: #fff;
+}
+.filledButtonGm3:hover:focus-visible {
+  background-color: #1e64d4;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:active,
+.filledButtonGm3:active:hover,
+.filledButtonGm3:active:focus-visible {
+  background-color: #3474d7;
+  color: #fff;
+}
+a.filledButtonGm3.signInButtonGm3,
+a.filledButtonGm3.signInButtonGm3:link,
+a.filledButtonGm3.signInButtonGm3:visited,
+a.filledButtonGm3.signInButtonGm3:active,
+a.filledButtonGm3.signInButtonGm3:focus {
+  color: #fff;
+  text-decoration: none;
+}
+.outlinedButtonGm3 {
+  background-color: #fff;
+  border: 1px solid #747775; // gm3-border-outline-grey
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:hover {
+  background-color: #ecf2fc;
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:hover:focus-visible {
+  background-color: #ecf2fc;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:active,
+.outlinedButtonGm3:active:hover,
+.outlinedButtonGm3:active:focus-visible {
+  background-color: #d9e5f7;
+}
+a.outlinedButtonGm3.customizeButtonGm3,
+a.outlinedButtonGm3.customizeButtonGm3:link,
+a.outlinedButtonGm3.customizeButtonGm3:visited,
+a.outlinedButtonGm3.customizeButtonGm3:active,
+a.outlinedButtonGm3.customizeButtonGm3:focus {
+  color: #0b57d0; // gm3-primary-blue
+  text-decoration: none;
+}
+.customButtonContainerGm3 {
+  height: 48px;
+  min-width: 120px;
+}
+
+.detailspage {
+  margin: 24px auto 0 auto;
+  max-width: 704px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.detailspage h1, .detailspage h2 {
+  font-size: 22px
+}
+.sub > p,
+.sub > ul > li,
+.detailspage > p {
+  color: #1f1f1f;
+}
+.sub > a,
+.sub > p > a,
+.detailspage > a,
+.detailspage > p > a {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+.sub > h3 {
+  font-size: 14px;
+}
+.detailspageYoutube {
+  margin: 0 auto;
+  max-width: 700px;
+}
+.detailspageYoutube p{
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.detailspageYoutube > p {
+  margin: 16px 0;
+}
+.detailspageYoutube h1{
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.detailspageYoutube h3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernizationGm3 > a,
+.subUIModernizationGm3 > p > a,
+.detailspageYoutube > a,
+.detailspageYoutube > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.setting {
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 11px;
+  padding: 24px 24px 20px 24px;
+  text-align: right;
+}
+.setting p {
+  color: #1f1f1f;
+}
+.settingContent {
+  width: 100%;
+}
+.settingTitleAndDescription {
+  text-align: left;
+}
+.onOffButtons > label {
+  margin: 24px 16px 24px 0;
+}
+.imgContainer {
+  vertical-align: middle;
+}
+.img {
+  width: 100%;
+  height: auto;
+}
+.footer {
+  margin-top: 48px;
+}
+.footer a {
+  margin-left: 24px;
+  white-space: nowrap;
+}
+.footer a, .footer select, .footer input {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.languagePicker,
+.languagePicker select,
+.languagePicker input,
+.languagePicker #language-select {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languagePickerYouTube,
+.languagePickerYouTube select,
+.languagePickerYouTube input,
+.languagePickerYouTube #language-select {
+  color: #606060;
+  font-size: 12px;
+  font-weight: 400;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languageMenuItem {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media screen and (forced-colors: active) {
+  .signInIcon,
+  .openInNewIcon,
+  .openInNewIconYouTube {
+    fill: LinkText;
+  }
+}
+
+/** Narrow screen (for example a mobile device). */
+@media only screen and (max-width: 480px) {
+  body {
+    margin: 18px 14px;
+  }
+  .bodyUIModernization {
+    margin: 24px 16px;
+  }
+  .ytLogoUIModernization {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ytLogoImageUIModernization {
+    margin-bottom: 0;
+  }
+  .cardHeaderUIModernization {
+    justify-content: space-between;
+  }
+  .ytTextUIModernization {
+    margin-left: 0;
+    margin-top: -4px;
+  }
+  .settingUIModernization {
+    padding: 16px;
+  }
+  .settingUIModernization p {
+    margin-top: 8px;
+  }
+  .subUIModernization,
+  .subUIModernizationGm3 {
+    padding: 0;
+  }
+  .horizontalSeparatorUIModernization {
+    margin: 16px 0;
+  }
+  .footer form {
+    margin-bottom: 3px;
+    display: block;
+  }
+  .imgContainer {
+    text-align: center;
+    vertical-align: middle;
+    max-width: 232.5px;
+    max-height: 84px;
+  }
+  .img {
+    max-width: 232.5px;
+    max-height: 84px;
+    margin-bottom: 16px;
+  }
+  button, .button {
+    width:100%;
+  }
+  .basebutton {
+    margin: 12px 0 0;
+  }
+  .hideOnSmallWidth {
+    display: none;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: inline-block;
+  }
+  .saveButtonContainer {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: none;
+  }
+  .navigationCtasYoutube a.hairlinebutton {
+    display: block;
+    text-align: center;
+  }
+  .detailsButtonUIModernization,
+  .saveButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+    margin-bottom: 16px;
+  }
+  .customizeButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+  .box {
+    margin: 0;
+    padding: 20px 16px;
+  }
+  .customButtonContainerGm3 {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+}
+
+@media only screen and (max-width: 380px) {
+  .imgContainer {
+    min-width: 72px;
+  }
+}
+
+/** Normal/non-narrow screen. */
+@media not screen and (max-width: 480px) {
+  body {
+    margin: 18px 25px;
+  }
+  .bodyUIModernization {
+    margin: 24px;
+  }
+  .boxUIModernization {
+    border: 1px solid #dadce0; /* grey-300 color */
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .signInContainerUIModernization {
+    margin-bottom: 24px;
+  }
+  .footer form {
+    display: inline;
+  }
+  .imgContainer {
+    width: 50%;
+  }
+  button, .button {
+    width: auto;
+  }
+  .searchButton {
+    min-width: 182px;
+  }
+  .detailsButton,
+  .detailsButtonGm3 {
+    min-width: 220px;
+  }
+  .hideOnNormalWidth {
+    display: none;
+  }
+  .saveButtonContainer {
+    display: inline-block;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+  .saveButtonUIModernization {
+    margin-left: 8px;
+  }
+  .box {
+    align-items: center;
+  }
+  .detailspage {
+    padding-top: 48px;
+  }
+}
+</style><title>Prima di continuare su YouTube</title><meta name="viewport" content="initial-scale=1, maximum-scale=5, width=device-width"><link rel="shortcut icon" href="//www.google.com/favicon.ico"></head><body class="bodyUIModernization"><div role="main"><div class="signInContainerUIModernization"><div class="signinUIModernization"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.youtube.com/@zorzimNZ?app%3Ddesktop%26persist_app%3D1%26cbrd%3D1&amp;gae=cb-" class="basebuttonUIModernization signInButtonUIModernization signinButtonDisplayUIModernization hideOnSmallWidth"><div class="signInIconContainer"><svg class="signInIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z"/></svg></div>Accedi</a></div></div><div class="youtubeContainerUIModernization"><div class="boxUIModernization"><div class="cardHeaderUIModernization"><div class="ytLogoUIModernization"><img src="//www.gstatic.com/ac/cb/cb_yt_logo_d_header_118x26_4dfe7c3d17767ffd2294ae90fb54337e.png" srcset="//www.gstatic.com/ac/cb/cb_yt_logo_d_header_236x52_32f50a7f5baad56e4faf48252fbc19d6.png 2x" width="93" height="20" class="ytLogoImageUIModernization" alt="YouTube"> <span class="ytTextUIModernization">Una società Google</span></div><div class="signinUIModernization"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.youtube.com/@zorzimNZ?app%3Ddesktop%26persist_app%3D1%26cbrd%3D1&amp;gae=cb-" class="basebuttonUIModernization signInButtonUIModernization signinButtonDisplayUIModernization hideOnNormalWidth"><div class="signInIconContainer"><svg class="signInIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z"/></svg></div>Accedi</a></div></div><h1><div class="ytMainHeaderUIModernization">Prima di continuare su YouTube</div></h1><div class=""><div class="icaCalloutUIModernizationGm3">Ricordiamo che i nostri servizi sono finanziati principalmente tramite la pubblicazione di annunci. Scopri di più su come utilizziamo i <a href="https://howwemakemoney.withgoogle.com/it" target="_blank">dati per la pubblicità<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIconYouTube" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a>.</div><div class="contentTextUIModernizationGm3"><p>Usiamo <a href="https://policies.google.com/technologies/cookies?hl=it&utm_source=ucb" target="_blank">cookie<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIconYouTube" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a> e dati, inclusi gli indirizzi IP, per</p><ul><li class="bulletUIModernization">fornire e gestire i servizi Google;</li><li class="bulletUIModernization">monitorare le interruzioni dei servizi e proteggere da spam, attività fraudolente e abusi;</li><li class="bulletUIModernization">misurare il coinvolgimento del pubblico e le statistiche dei siti per capire come vengono usati i nostri servizi e per migliorarne la qualità.</li></ul><p>Se scegli "Accetta tutto", useremo cookie e dati, inclusi gli indirizzi IP, anche per</p><ul><li class="bulletUIModernization">sviluppare nuovi servizi e migliorarli;</li><li class="bulletUIModernization">pubblicare annunci e valutarne l'efficacia;</li><li class="bulletUIModernization">mostrare contenuti personalizzati, in base alle tue impostazioni;</li><li class="bulletUIModernization">mostrare annunci personalizzati, in base alle tue impostazioni.</li></ul><p>Se scegli "Rifiuta tutto", non useremo cookie o indirizzi IP per queste finalità aggiuntive.</p><p>I contenuti e gli annunci non personalizzati sono basati, ad esempio, sui contenuti che stai guardando e sulla tua posizione (la pubblicazione di annunci è basata sulla posizione generica). I contenuti e gli annunci personalizzati possono includere anche consigli relativi a video, una home page di YouTube personalizzata e annunci mirati basati sull'attività passata, ad esempio i video guardati e le ricerche eseguite su YouTube. Usiamo cookie e dati anche per adattare l'esperienza in base all'età, se pertinente.</p><p>Seleziona "Altre opzioni" per avere ulteriori informazioni, inclusi dettagli sulla gestione delle impostazioni della privacy. Puoi anche visitare g.co/privacytools in qualsiasi momento.</p></div></div><div class="navigationCtasYoutube"><div class="saveButtonContainerUIModernization"><div class="customizeButtonContainerUIModernization"><a href="https://consent.youtube.com/dl?continue=https://www.youtube.com/@zorzimNZ?app%3Ddesktop%26persist_app%3D1%26cbrd%3D1&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=yt&amp;src=1&amp;escs=AZ-r6Z47vAtLwwz0bmkhVpMj75LKe3vJ8PdL5XDWPRsaJ3TQlIuG3neHN7aR7zlklC9cum1Wg7124EZPLQhLlotJ7oBtjJgGgU4O" class="basebuttonUIModernization customizeButtonUIModernization">Altre opzioni</a></div><form action="https://consent.youtube.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ?app=desktop&amp;persist_app=1&amp;cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z47vAtLwwz0bmkhVpMj75LKe3vJ8PdL5XDWPRsaJ3TQlIuG3neHN7aR7zlklC9cum1Wg7124EZPLQhLlotJ7oBtjJgGgU4O"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Rifiuta tutto"/></form><form action="https://consent.youtube.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ?app=desktop&amp;persist_app=1&amp;cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z47vAtLwwz0bmkhVpMj75LKe3vJ8PdL5XDWPRsaJ3TQlIuG3neHN7aR7zlklC9cum1Wg7124EZPLQhLlotJ7oBtjJgGgU4O"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_ytc" value="true"><input type="hidden" name="set_apyt" value="true"><input type="submit" value="Accetta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Accetta tutto"/></form></div><div class="saveButtonContainerNarrowScreenUIModernization"><form action="https://consent.youtube.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ?app=desktop&amp;persist_app=1&amp;cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z47vAtLwwz0bmkhVpMj75LKe3vJ8PdL5XDWPRsaJ3TQlIuG3neHN7aR7zlklC9cum1Wg7124EZPLQhLlotJ7oBtjJgGgU4O"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_ytc" value="true"><input type="hidden" name="set_apyt" value="true"><input type="submit" value="Accetta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Accetta tutto"/></form><form action="https://consent.youtube.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260729.09_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ?app=desktop&amp;persist_app=1&amp;cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z47vAtLwwz0bmkhVpMj75LKe3vJ8PdL5XDWPRsaJ3TQlIuG3neHN7aR7zlklC9cum1Wg7124EZPLQhLlotJ7oBtjJgGgU4O"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Rifiuta tutto"/></form><a href="https://consent.youtube.com/dl?continue=https://www.youtube.com/@zorzimNZ?app%3Ddesktop%26persist_app%3D1%26cbrd%3D1&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=yt&amp;src=1&amp;escs=AZ-r6Z47vAtLwwz0bmkhVpMj75LKe3vJ8PdL5XDWPRsaJ3TQlIuG3neHN7aR7zlklC9cum1Wg7124EZPLQhLlotJ7oBtjJgGgU4O" class="basebuttonUIModernization customizeButtonUIModernization" aria-label="Altre opzioni  per le impostazioni di personalizzazione e i cookie">Altre opzioni</a></div></div></div><div class="footerUIModernization"><form action="https://consent.youtube.com/ml" method="get" class="languagePickerYouTube"><select id="language-select" name="hl" aria-label="Lingua: Italiano"><option class="" value="af">Afrikaans</option><option class="" value="az">azərbaycan</option><option class="" value="bs">bosanski</option><option class="" value="ca">català</option><option class="" value="cs">Čeština</option><option class="" value="cy">Cymraeg</option><option class="" value="da">Dansk</option><option class="" value="de">Deutsch</option><option class="" value="et">eesti</option><option class="" value="en-GB">English&nbsp;(United Kingdom)</option><option class="" value="en">English&nbsp;(United States)</option><option class="" value="es">Español&nbsp;(España)</option><option class="" value="es-419">Español&nbsp;(Latinoamérica)</option><option class="" value="eu">euskara</option><option class="" value="fil">Filipino</option><option class="" value="fr-CA">Français&nbsp;(Canada)</option><option class="" value="fr">Français&nbsp;(France)</option><option class="" value="ga">Gaeilge</option><option class="" value="gl">galego</option><option class="" value="hr">Hrvatski</option><option class="" value="id">Indonesia</option><option class="" value="zu">isiZulu</option><option class="" value="is">íslenska</option><option class="" value="it" selected>Italiano</option><option class="" value="sw">Kiswahili</option><option class="" value="lv">latviešu</option><option class="" value="lt">lietuvių</option><option class="" value="hu">magyar</option><option class="" value="ms">Melayu</option><option class="" value="nl">Nederlands</option><option class="" value="no">norsk</option><option class="" value="uz">o‘zbek</option><option class="" value="pl">polski</option><option class="" value="pt-BR">Português&nbsp;(Brasil)</option><option class="" value="pt-PT">Português&nbsp;(Portugal)</option><option class="" value="ro">română</option><option class="" value="sq">shqip</option><option class="" value="sk">Slovenčina</option><option class="" value="sl">slovenščina</option><option class="" value="sr-Latn">srpski (latinica)</option><option class="" value="fi">Suomi</option><option class="" value="sv">Svenska</option><option class="" value="vi">Tiếng Việt</option><option class="" value="tr">Türkçe</option><option class="" value="el">Ελληνικά</option><option class="" value="be">беларуская</option><option class="" value="bg">български</option><option class="" value="ky">кыргызча</option><option class="" value="kk">қазақ тілі</option><option class="" value="mk">македонски</option><option class="" value="mn">монгол</option><option class="" value="ru">Русский</option><option class="" value="sr">српски</option><option class="" value="uk">Українська</option><option class="" value="ka">ქართული</option><option class="" value="hy">հայերեն</option><option class="" value="iw">עברית</option><option class="" value="ur">اردو</option><option class="" value="ar">العربية</option><option class="" value="fa">فارسی</option><option class="" value="am">አማርኛ</option><option class="" value="ne">नेपाली</option><option class="" value="mr">मराठी</option><option class="" value="hi">हिन्दी</option><option class="" value="as">অসমীয়া</option><option class="" value="bn">বাংলা</option><option class="" value="pa">ਪੰਜਾਬੀ</option><option class="" value="gu">ગુજરાતી</option><option class="" value="or">ଓଡ଼ିଆ</option><option class="" value="ta">தமிழ்</option><option class="" value="te">తెలుగు</option><option class="" value="kn">ಕನ್ನಡ</option><option class="" value="ml">മലയാളം</option><option class="" value="si">සිංහල</option><option class="" value="th">ไทย</option><option class="" value="lo">ລາວ</option><option class="" value="my">မြန်မာ</option><option class="" value="km">ខ្មែរ</option><option class="" value="ko">한국어</option><option class="" value="ja">日本語</option><option class="" value="zh-CN">简体中文</option><option class="" value="zh-TW">繁體中文</option><option class="" value="zh-HK">繁體中文&nbsp;(香港)</option></select><input type="hidden" name="oldhl" value="it"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@zorzimNZ?app=desktop&amp;persist_app=1&amp;cbrd=1"><input type="hidden" name="src" value="1"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z47vAtLwwz0bmkhVpMj75LKe3vJ8PdL5XDWPRsaJ3TQlIuG3neHN7aR7zlklC9cum1Wg7124EZPLQhLlotJ7oBtjJgGgU4O"><input type="submit" value="Cambio della lingua"></form><div class="footerLinks"><a href="https://policies.google.com/privacy?hl=it&utm_source=ucb" target="_blank">Privacy</a><a href="https://policies.google.com/terms?hl=it&utm_source=ucb" target="_blank">Termini</a></div></div></div></div></body></html>
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:51:43
+
+args: relativePath=src/js/OrionEpisodeRepository.js, content=export class OrionEpisodeRepository {
+  getAll() {
+    const channel = 'https://www.youtube.com/@zorzimNZ';
+    const rows = [
+      [1, 'Aggressione dal cosmo', 'Angriff aus dem All', null],
+      [2, 'Pianeta fuori rotta', 'Planet außer Kurs', null],
+      [3, 'I guardiani della legge', 'Hüter des Gesetzes', null],
+      [4, 'I disertori', 'Deserteure', '1IoKqhChh5Q'],
+      [5, 'Battaglia per il Sole', 'Kampf um die Sonne', null],
+      [6, 'La trappola spaziale', 'Die Raumfalle', null],
+      [7, 'Invasione', 'Invasion', null]
+    ];
+    return rows.map(([number, title, originalTitle, videoId]) => ({
+      number, title, originalTitle, videoId,
+      url: videoId
+        ? `https://www.youtube.com/watch?v=${videoId}`
+        : `${channel}/search?query=${encodeURIComponent(`Pattuglia Spaziale Episodio ${number} ${title}`)}`,
+      exact: Boolean(videoId)
+    }));
+  }
+}
+result: OK — written src/js/OrionEpisodeRepository.js (884 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:51:43
+
+args: relativePath=src/js/OrionSeriesPage.js, content=export class OrionSeriesPage {
+  constructor(episodes, grid) { this.episodes = episodes; this.grid = grid; }
+
+  render() {
+    if (!this.grid) return;
+    this.grid.replaceChildren(...this.episodes.map(episode => this.createCard(episode)));
+  }
+
+  createCard(episode) {
+    const article = document.createElement('article');
+    article.className = 'group flex flex-col border border-white/15 bg-white/[.025]';
+    const image = episode.videoId
+      ? `<img src="https://i.ytimg.com/vi/${episode.videoId}/hqdefault.jpg" alt="Anteprima di ${this.escape(episode.title)}" class="size-full object-cover grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0">`
+      : '<div class="grid size-full place-items-center bg-[radial-gradient(circle_at_center,rgba(215,255,63,.12),transparent_55%)] font-display text-7xl text-paper/10">OR</div>';
+    article.innerHTML = `
+      <div class="relative aspect-video overflow-hidden bg-white/5">${image}<span class="absolute left-3 top-3 bg-ink/90 px-2 py-1 font-mono text-[9px] uppercase tracking-widest text-acid">Episodio ${episode.number}</span></div>
+      <div class="flex flex-1 flex-col p-5"><p class="font-mono text-[9px] uppercase tracking-widest text-paper/35">${this.escape(episode.originalTitle)}</p><h2 class="mt-2 font-display text-2xl">${this.escape(episode.title)}</h2><p class="mt-3 flex-1 text-xs leading-relaxed text-paper/45">${episode.exact ? 'Collegamento diretto verificato sul canale zorzimNZ.' : 'Ricerca mirata nel canale zorzimNZ: seleziona il video corrispondente.'}</p><a href="${episode.url}" target="_blank" rel="noopener noreferrer" class="mt-5 border border-${episode.exact ? 'acid' : 'white/25'} px-4 py-3 text-center font-mono text-[9px] uppercase tracking-widest ${episode.exact ? 'text-acid hover:bg-acid hover:text-ink' : 'text-paper/60 hover:border-acid hover:text-acid'}">${episode.exact ? 'Guarda la puntata' : 'Trova la puntata nel canale'} ↗</a></div>`;
+    return article;
+  }
+
+  escape(value) { const span = document.createElement('span'); span.textContent = value; return span.innerHTML; }
+}
+result: OK — written src/js/OrionSeriesPage.js (2099 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:51:43
+
+args: relativePath=src/js/orion.js, content=import { OrionEpisodeRepository } from './OrionEpisodeRepository.js';
+import { OrionSeriesPage } from './OrionSeriesPage.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const episodes = new OrionEpisodeRepository().getAll();
+  new OrionSeriesPage(episodes, document.querySelector('#episode-grid')).render();
+  document.querySelector('#episode-total').textContent = episodes.length;
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+result: OK — written src/js/orion.js (581 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:52:04
+
+args: relativePath=src/raumpatrouille-orion.html, content=<!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pattuglia Spaziale — Raumpatrouille Orion, serie televisiva di fantascienza del 1966 tra i preferiti di Marco Parenzan.">
+  <title>Pattuglia Spaziale — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8"><a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="index.html" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest hover:border-acid hover:text-acid">← Torna alla base</a></nav>
+    <div class="relative isolate overflow-hidden"><div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_75%_35%,rgba(215,255,63,.13),transparent_25%),linear-gradient(135deg,transparent_55%,rgba(226,91,57,.08))]"></div><div class="mx-auto grid min-h-[38rem] max-w-7xl items-center gap-12 px-5 py-16 lg:grid-cols-[1.2fr_.8fr] lg:px-8"><div><div class="mb-6 flex flex-wrap gap-3 font-mono text-[9px] uppercase tracking-[.25em]"><span class="bg-rust px-3 py-2 text-white">I preferiti di Marco</span><span class="border border-white/20 px-3 py-2 text-paper/50">Dossier speciale 02</span></div><p class="font-mono text-xs uppercase tracking-[.35em] text-acid">Raumpatrouille Orion · 1966</p><h1 class="mt-5 font-display text-5xl leading-[.9] sm:text-7xl lg:text-8xl">Pattuglia<br><em class="font-normal text-rust">Spaziale.</em></h1><p class="mt-7 max-w-2xl text-xl leading-relaxed text-paper/65">Sette avventure in bianco e nero, un futuro analogico e l'incrociatore Orion in lotta contro i Frogs.</p><div class="mt-8 flex flex-wrap gap-3"><a href="https://www.youtube.com/@zorzimNZ/videos" target="_blank" rel="noopener noreferrer" class="bg-acid px-5 py-3 font-mono text-[10px] uppercase tracking-widest text-ink hover:bg-paper">Canale zorzimNZ ↗</a><a href="https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb" target="_blank" rel="noopener noreferrer" class="border border-paper/35 px-5 py-3 font-mono text-[10px] uppercase tracking-widest hover:border-acid hover:text-acid">Playlist italiana ↗</a></div></div><div class="mx-auto w-full max-w-md border border-white/15 bg-white/[.025] p-7"><p class="font-mono text-[9px] uppercase tracking-[.3em] text-paper/35">Scheda missione</p><dl class="mt-5 divide-y divide-white/10 text-sm"><div class="flex justify-between py-3"><dt class="text-paper/40">Produzione</dt><dd>Germania Ovest</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Anno</dt><dd>1966</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Puntate</dt><dd id="episode-total">—</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Comandante</dt><dd>Cliff McLane</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Astronave</dt><dd>Orion VII</dd></div></dl></div></div></div>
+  </header>
+
+  <main>
+    <section class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="grid gap-10 lg:grid-cols-[.7fr_1.3fr]"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">La serie</p><h2 class="mt-3 font-display text-4xl">Il futuro visto dal 1966.</h2></div><div class="space-y-4 text-lg leading-relaxed text-paper/60"><p>Il comandante Cliff Allister McLane e l'equipaggio dell'Orion vengono assegnati al servizio di pattuglia dopo un atterraggio non autorizzato. Sorvegliati dall'agente Tamara Jagellovsk, affrontano presto una minaccia extraterrestre capace di mettere in pericolo la Terra.</p><p>La serie è ricordata per il design ingegnoso, gli effetti artigianali e la celebre discoteca sottomarina. Le sette puntate formano una stagione breve ma completa.</p></div></div></section>
+
+    <section class="border-y border-white/15 bg-white/[.02]"><div class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Sette missioni</p><h2 class="mt-2 font-display text-4xl">Tutte le puntate</h2></div><p class="max-w-lg text-xs leading-relaxed text-paper/40">YouTube non espone l'elenco del canale senza consenso. La puntata 4 è verificata direttamente; gli altri pulsanti aprono una ricerca mirata nel canale.</p></div><div id="episode-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div></div></section>
+
+    <section class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="border-l-2 border-acid pl-5"><h2 class="font-display text-3xl">Due fonti italiane</h2><p class="mt-3 max-w-3xl leading-relaxed text-paper/55">Il catalogo conserva l'episodio 1 pubblicato da SirLampa e la relativa playlist. Il canale zorzimNZ ospita invece la raccolta “Pattuglia Spaziale”; questa pagina collega entrambe le fonti per rendere più semplice ritrovare le puntate.</p></div></section>
+  </main>
+
+  <footer class="border-t border-white/15 px-5 py-9 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/40 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Un preferito di <a href="https://www.linkedin.com/in/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="canali-youtube.html" class="hover:text-acid">Esplora i canali ↗</a></div></footer>
+  <script type="module" src="js/orion.js"></script>
+</body>
+</html>
+result: OK — written src/raumpatrouille-orion.html (6092 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:52:12
+
+args: relativePath=src/js/FavoriteMenu.js, content=export class FavoriteMenu {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    if (!this.navigation) return;
+    const wrapper = document.createElement('div');
+    wrapper.className = 'relative hidden lg:block';
+    wrapper.innerHTML = `
+      <button type="button" data-favorite-toggle aria-expanded="false" class="border-b border-rust pb-1 font-mono text-[10px] uppercase tracking-widest text-rust transition hover:text-paper">I preferiti di Marco ▾</button>
+      <div data-favorite-menu class="absolute right-0 top-full z-50 mt-4 hidden w-72 border border-white/15 bg-ink/95 p-2 shadow-2xl backdrop-blur-md">
+        <a href="il-pianeta-proibito.html" class="block border-b border-white/10 p-4 transition hover:bg-white/5"><span class="block font-display text-lg">Il pianeta proibito</span><span class="mt-1 block font-mono text-[9px] uppercase tracking-widest text-paper/35">Forbidden Planet · 1956</span></a>
+        <a href="raumpatrouille-orion.html" class="block p-4 transition hover:bg-white/5"><span class="block font-display text-lg">Pattuglia Spaziale</span><span class="mt-1 block font-mono text-[9px] uppercase tracking-widest text-paper/35">Raumpatrouille Orion · 1966</span></a>
+      </div>`;
+    this.navigation.prepend(wrapper);
+    const button = wrapper.querySelector('[data-favorite-toggle]');
+    const menu = wrapper.querySelector('[data-favorite-menu]');
+    const close = () => { menu.classList.add('hidden'); button.setAttribute('aria-expanded', 'false'); };
+    button.addEventListener('click', event => { event.stopPropagation(); const opening = menu.classList.contains('hidden'); menu.classList.toggle('hidden', !opening); button.setAttribute('aria-expanded', String(opening)); });
+    document.addEventListener('click', event => { if (!wrapper.contains(event.target)) close(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
+  }
+}
+result: OK — written src/js/FavoriteMenu.js (1938 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:52:25
+
+args: relativePath=src/js/FavoriteLink.js, content=import { FavoriteMenu } from './FavoriteMenu.js';
+
+export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="raumpatrouille-orion.html" class="shrink-0 border-b border-rust pb-1 font-mono text-[9px] uppercase tracking-wider text-rust transition hover:text-paper lg:hidden"><span class="sm:hidden">Preferiti</span><span class="hidden sm:inline">I preferiti di Marco</span></a>
+      <a href="canali-youtube.html" class="shrink-0 border-b border-white/30 pb-1 font-mono text-[9px] uppercase tracking-wider transition hover:border-acid hover:text-acid sm:text-[10px] sm:tracking-widest"><span class="sm:hidden">Canali</span><span class="hidden sm:inline">Canali YouTube</span></a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid">
+        <svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+      </a>`;
+    new FavoriteMenu(links).render();
+    if (archiveLink) {
+      archiveLink.classList.remove('hidden');
+      archiveLink.classList.add('hidden', 'xl:block');
+      links.insertBefore(archiveLink, links.lastElementChild);
+    }
+    this.navigation.append(links);
+  }
+}
+result: OK — written src/js/FavoriteLink.js (2181 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:52:42
+
+args: relativePath=src/preferiti.html, content=<!doctype html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="I film e le serie preferite di Marco Parenzan su Orbita Vintage."><title>I preferiti di Marco — Orbita Vintage</title><script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script></head><body class="min-h-screen bg-ink text-paper antialiased"><header class="border-b border-white/15"><nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8"><a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.2em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="index.html" class="font-mono text-[10px] uppercase tracking-widest text-paper/60 hover:text-acid">← Home</a></nav><div class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Dossier personali</p><h1 class="mt-4 font-display text-5xl sm:text-7xl">I preferiti<br><em class="font-normal text-acid">di Marco.</em></h1><p class="mt-7 max-w-2xl text-lg leading-relaxed text-paper/60">Film e serie che occupano un posto speciale nell'orbita personale del curatore.</p></div></header><main class="mx-auto grid max-w-7xl gap-5 px-5 py-14 md:grid-cols-2 lg:px-8"><a href="il-pianeta-proibito.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Film · 1956</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Il pianeta proibito</h2><p class="mt-4 leading-relaxed text-paper/50">Shakespeare nello spazio, Robby, i Krell e i mostri dell'inconscio.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Apri il dossier →</span></a><a href="raumpatrouille-orion.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Serie TV · 1966</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Pattuglia Spaziale</h2><p class="mt-4 leading-relaxed text-paper/50">Le sette missioni dell'astronave Orion e dell'equipaggio di Cliff McLane.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Scopri le puntate →</span></a></main><footer class="mt-10 border-t border-white/15 px-5 py-9 text-center font-mono text-[10px] uppercase tracking-widest text-paper/35">Orbita Vintage © 2026</footer></body></html>
+result: OK — written src/preferiti.html (2771 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:52:42
+
+args: relativePath=src/js/FavoriteLink.js, content=import { FavoriteMenu } from './FavoriteMenu.js';
+
+export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="preferiti.html" class="shrink-0 border-b border-rust pb-1 font-mono text-[9px] uppercase tracking-wider text-rust transition hover:text-paper lg:hidden"><span class="sm:hidden">Preferiti</span><span class="hidden sm:inline">I preferiti di Marco</span></a>
+      <a href="canali-youtube.html" class="shrink-0 border-b border-white/30 pb-1 font-mono text-[9px] uppercase tracking-wider transition hover:border-acid hover:text-acid sm:text-[10px] sm:tracking-widest"><span class="sm:hidden">Canali</span><span class="hidden sm:inline">Canali YouTube</span></a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid"><svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg></a>`;
+    new FavoriteMenu(links).render();
+    if (archiveLink) { archiveLink.classList.remove('hidden'); archiveLink.classList.add('hidden', 'xl:block'); links.insertBefore(archiveLink, links.lastElementChild); }
+    this.navigation.append(links);
+  }
+}
+result: OK — written src/js/FavoriteLink.js (2132 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:52:54
+
+args: relativePath=README.md, content=# Orbita Vintage
+
+> Trasmissioni dal futuro passato.
+
+**Orbita Vintage** è una raccolta gratuita e indipendente di collegamenti a film e contenuti di fantascienza trovati su YouTube: B-movie, invasioni aliene, esplorazioni spaziali, robot, mostri e futuri impossibili.
+
+Il progetto è ideato e curato da [Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/) ed è disponibile nel repository [marcoparenzan/orbitavintage](https://github.com/marcoparenzan/orbitavintage).
+
+## Esplora la raccolta
+
+- **[Catalogo cronologico con tutti i link YouTube](docs/CATALOGO.md)**
+- **[Pagina dei canali YouTube](src/canali-youtube.html)**
+- **[I preferiti di Marco](src/preferiti.html)**
+  - [Il pianeta proibito](src/il-pianeta-proibito.html)
+  - [Pattuglia Spaziale / Raumpatrouille Orion](src/raumpatrouille-orion.html)
+
+## Correzioni e proposte
+
+Per ogni correzione, informazione aggiuntiva o proposta di film da pubblicare, è possibile **[aprire una Issue](https://github.com/marcoparenzan/orbitavintage/issues/new)**. Quando possibile, indicare titolo, anno e un collegamento YouTube pubblico e funzionante.
+
+## Caratteristiche
+
+- catalogo responsive con Novità, In evidenza, ricerca, filtri e ordinamenti;
+- anteprime YouTube e player modale con collegamento di riserva;
+- link a video, canali YouTube, Wikipedia e IMDb;
+- pagina dei canali con ricerca e raggruppamento dei film;
+- dossier editoriali dei preferiti di Marco;
+- pagina di *Pattuglia Spaziale* con le sette puntate e le fonti italiane.
+
+## Tecnologie
+
+Sito statico senza compilazione: HTML5, [Tailwind CSS](https://tailwindcss.com/) via Play CDN e JavaScript vanilla con moduli ES. YouTube oEmbed recupera nome e link dei canali.
+
+## Struttura del progetto
+
+```text
+orbitavintage/
+├── src/
+│   ├── index.html
+│   ├── canali-youtube.html
+│   ├── preferiti.html
+│   ├── il-pianeta-proibito.html
+│   ├── raumpatrouille-orion.html
+│   ├── assets/
+│   └── js/
+├── links/__toadd__/
+├── docs/
+├── log.md
+└── README.md
+```
+
+## Avvio locale
+
+```bash
+cd src
+python -m http.server 8000
+```
+
+Aprire `http://localhost:8000/`. I moduli ES richiedono HTTP e non devono essere aperti tramite `file://`.
+
+## Aggiornamento del catalogo
+
+`src/js/FilmRepository.js` conserva l’ordine di inserimento: i nuovi record vanno aggiunti **sempre in fondo**. Per ogni lotto verificare URL e duplicati, aggiornare `newIds`, sincronizzare [`docs/CATALOGO.md`](docs/CATALOGO.md) e [`log.md`](log.md), quindi controllare player e link esterni.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+## Come è stato realizzato con RalfAI
+
+Orbita Vintage è stato sviluppato in modo conversazionale con **[RalfAI](https://github.com/marcoparenzan/RalfAI)**. Marco ha definito contenuti, stile e flusso editoriale in linguaggio naturale; RalfAI ha realizzato l'app statica, organizzato il codice in classi, costruito il catalogo e implementato ricerca, player, pagine editoriali e documentazione.
+
+Il sito non dipende da RalfAI durante l’esecuzione: i file prodotti sono normali sorgenti web modificabili manualmente.
+
+## Diritti e finalità
+
+Filmati, marchi, immagini e opere citate appartengono ai rispettivi titolari. Orbita Vintage è un’opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento. I video non sono ospitati nel repository.
+
+## Autore
+
+Ideato e curato da **[Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/)**.
+
+- [Codice sorgente](https://github.com/marcoparenzan/orbitavintage)
+- [Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)
+
+result: OK — written README.md (3558 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:53:05
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata, introduzione alla serie e tutte le sette puntate.
+- Verificato direttamente l'episodio 4, “I disertori”, sul canale `@zorzimNZ`; per gli altri episodi, non esposti da YouTube senza consenso, aggiunte ricerche mirate nel canale senza inventare ID video.
+- Collegata anche la playlist italiana già associata all'episodio 1 presente nel catalogo.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow operativo; aggiunti documenti su catalogo e canali.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (2309 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:53:11
+
+args: relativePath=src/js/FavoriteMenu.js
+result: export class FavoriteMenu {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    if (!this.navigation) return;
+    const wrapper = document.createElement('div');
+    wrapper.className = 'relative hidden lg:block';
+    wrapper.innerHTML = `
+      <button type="button" data-favorite-toggle aria-expanded="false" class="border-b border-rust pb-1 font-mono text-[10px] uppercase tracking-widest text-rust transition hover:text-paper">I preferiti di Marco ▾</button>
+      <div data-favorite-menu class="absolute right-0 top-full z-50 mt-4 hidden w-72 border border-white/15 bg-ink/95 p-2 shadow-2xl backdrop-blur-md">
+        <a href="il-pianeta-proibito.html" class="block border-b border-white/10 p-4 transition hover:bg-white/5"><span class="block font-display text-lg">Il pianeta proibito</span><span class="mt-1 block font-mono text-[9px] uppercase tracking-widest text-paper/35">Forbidden Planet · 1956</span></a>
+        <a href="raumpatrouille-orion.html" class="block p-4 transition hover:bg-white/5"><span class="block font-display text-lg">Pattuglia Spaziale</span><span class="mt-1 block font-mono text-[9px] uppercase tracking-widest text-paper/35">Raumpatrouille Orion · 1966</span></a>
+      </div>`;
+    this.navigation.prepend(wrapper);
+    const button = wrapper.querySelector('[data-favorite-toggle]');
+    const menu = wrapper.querySelector('[data-favorite-menu]');
+    const close = () => { menu.classList.add('hidden'); button.setAttribute('aria-expanded', 'false'); };
+    button.addEventListener('click', event => { event.stopPropagation(); const opening = menu.classList.contains('hidden'); menu.classList.toggle('hidden', !opening); button.setAttribute('aria-expanded', String(opening)); });
+    document.addEventListener('click', event => { if (!wrapper.contains(event.target)) close(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:53:11
+
+args: relativePath=src/js/FavoriteLink.js
+result: import { FavoriteMenu } from './FavoriteMenu.js';
+
+export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="preferiti.html" class="shrink-0 border-b border-rust pb-1 font-mono text-[9px] uppercase tracking-wider text-rust transition hover:text-paper lg:hidden"><span class="sm:hidden">Preferiti</span><span class="hidden sm:inline">I preferiti di Marco</span></a>
+      <a href="canali-youtube.html" class="shrink-0 border-b border-white/30 pb-1 font-mono text-[9px] uppercase tracking-wider transition hover:border-acid hover:text-acid sm:text-[10px] sm:tracking-widest"><span class="sm:hidden">Canali</span><span class="hidden sm:inline">Canali YouTube</span></a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid"><svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg></a>`;
+    new FavoriteMenu(links).render();
+    if (archiveLink) { archiveLink.classList.remove('hidden'); archiveLink.classList.add('hidden', 'xl:block'); links.insertBefore(archiveLink, links.lastElementChild); }
+    this.navigation.append(links);
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:53:11
+
+args: relativePath=src/js/OrionEpisodeRepository.js
+result: export class OrionEpisodeRepository {
+  getAll() {
+    const channel = 'https://www.youtube.com/@zorzimNZ';
+    const rows = [
+      [1, 'Aggressione dal cosmo', 'Angriff aus dem All', null],
+      [2, 'Pianeta fuori rotta', 'Planet außer Kurs', null],
+      [3, 'I guardiani della legge', 'Hüter des Gesetzes', null],
+      [4, 'I disertori', 'Deserteure', '1IoKqhChh5Q'],
+      [5, 'Battaglia per il Sole', 'Kampf um die Sonne', null],
+      [6, 'La trappola spaziale', 'Die Raumfalle', null],
+      [7, 'Invasione', 'Invasion', null]
+    ];
+    return rows.map(([number, title, originalTitle, videoId]) => ({
+      number, title, originalTitle, videoId,
+      url: videoId
+        ? `https://www.youtube.com/watch?v=${videoId}`
+        : `${channel}/search?query=${encodeURIComponent(`Pattuglia Spaziale Episodio ${number} ${title}`)}`,
+      exact: Boolean(videoId)
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:53:11
+
+args: relativePath=src/js/OrionSeriesPage.js
+result: export class OrionSeriesPage {
+  constructor(episodes, grid) { this.episodes = episodes; this.grid = grid; }
+
+  render() {
+    if (!this.grid) return;
+    this.grid.replaceChildren(...this.episodes.map(episode => this.createCard(episode)));
+  }
+
+  createCard(episode) {
+    const article = document.createElement('article');
+    article.className = 'group flex flex-col border border-white/15 bg-white/[.025]';
+    const image = episode.videoId
+      ? `<img src="https://i.ytimg.com/vi/${episode.videoId}/hqdefault.jpg" alt="Anteprima di ${this.escape(episode.title)}" class="size-full object-cover grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0">`
+      : '<div class="grid size-full place-items-center bg-[radial-gradient(circle_at_center,rgba(215,255,63,.12),transparent_55%)] font-display text-7xl text-paper/10">OR</div>';
+    article.innerHTML = `
+      <div class="relative aspect-video overflow-hidden bg-white/5">${image}<span class="absolute left-3 top-3 bg-ink/90 px-2 py-1 font-mono text-[9px] uppercase tracking-widest text-acid">Episodio ${episode.number}</span></div>
+      <div class="flex flex-1 flex-col p-5"><p class="font-mono text-[9px] uppercase tracking-widest text-paper/35">${this.escape(episode.originalTitle)}</p><h2 class="mt-2 font-display text-2xl">${this.escape(episode.title)}</h2><p class="mt-3 flex-1 text-xs leading-relaxed text-paper/45">${episode.exact ? 'Collegamento diretto verificato sul canale zorzimNZ.' : 'Ricerca mirata nel canale zorzimNZ: seleziona il video corrispondente.'}</p><a href="${episode.url}" target="_blank" rel="noopener noreferrer" class="mt-5 border border-${episode.exact ? 'acid' : 'white/25'} px-4 py-3 text-center font-mono text-[9px] uppercase tracking-widest ${episode.exact ? 'text-acid hover:bg-acid hover:text-ink' : 'text-paper/60 hover:border-acid hover:text-acid'}">${episode.exact ? 'Guarda la puntata' : 'Trova la puntata nel canale'} ↗</a></div>`;
+    return article;
+  }
+
+  escape(value) { const span = document.createElement('span'); span.textContent = value; return span.innerHTML; }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:53:11
+
+args: relativePath=src/js/orion.js
+result: import { OrionEpisodeRepository } from './OrionEpisodeRepository.js';
+import { OrionSeriesPage } from './OrionSeriesPage.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const episodes = new OrionEpisodeRepository().getAll();
+  new OrionSeriesPage(episodes, document.querySelector('#episode-grid')).render();
+  document.querySelector('#episode-total').textContent = episodes.length;
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:53:11
+
+args: relativePath=src/raumpatrouille-orion.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pattuglia Spaziale — Raumpatrouille Orion, serie televisiva di fantascienza del 1966 tra i preferiti di Marco Parenzan.">
+  <title>Pattuglia Spaziale — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8"><a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="index.html" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest hover:border-acid hover:text-acid">← Torna alla base</a></nav>
+    <div class="relative isolate overflow-hidden"><div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_75%_35%,rgba(215,255,63,.13),transparent_25%),linear-gradient(135deg,transparent_55%,rgba(226,91,57,.08))]"></div><div class="mx-auto grid min-h-[38rem] max-w-7xl items-center gap-12 px-5 py-16 lg:grid-cols-[1.2fr_.8fr] lg:px-8"><div><div class="mb-6 flex flex-wrap gap-3 font-mono text-[9px] uppercase tracking-[.25em]"><span class="bg-rust px-3 py-2 text-white">I preferiti di Marco</span><span class="border border-white/20 px-3 py-2 text-paper/50">Dossier speciale 02</span></div><p class="font-mono text-xs uppercase tracking-[.35em] text-acid">Raumpatrouille Orion · 1966</p><h1 class="mt-5 font-display text-5xl leading-[.9] sm:text-7xl lg:text-8xl">Pattuglia<br><em class="font-normal text-rust">Spaziale.</em></h1><p class="mt-7 max-w-2xl text-xl leading-relaxed text-paper/65">Sette avventure in bianco e nero, un futuro analogico e l'incrociatore Orion in lotta contro i Frogs.</p><div class="mt-8 flex flex-wrap gap-3"><a href="https://www.youtube.com/@zorzimNZ/videos" target="_blank" rel="noopener noreferrer" class="bg-acid px-5 py-3 font-mono text-[10px] uppercase tracking-widest text-ink hover:bg-paper">Canale zorzimNZ ↗</a><a href="https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb" target="_blank" rel="noopener noreferrer" class="border border-paper/35 px-5 py-3 font-mono text-[10px] uppercase tracking-widest hover:border-acid hover:text-acid">Playlist italiana ↗</a></div></div><div class="mx-auto w-full max-w-md border border-white/15 bg-white/[.025] p-7"><p class="font-mono text-[9px] uppercase tracking-[.3em] text-paper/35">Scheda missione</p><dl class="mt-5 divide-y divide-white/10 text-sm"><div class="flex justify-between py-3"><dt class="text-paper/40">Produzione</dt><dd>Germania Ovest</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Anno</dt><dd>1966</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Puntate</dt><dd id="episode-total">—</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Comandante</dt><dd>Cliff McLane</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Astronave</dt><dd>Orion VII</dd></div></dl></div></div></div>
+  </header>
+
+  <main>
+    <section class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="grid gap-10 lg:grid-cols-[.7fr_1.3fr]"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">La serie</p><h2 class="mt-3 font-display text-4xl">Il futuro visto dal 1966.</h2></div><div class="space-y-4 text-lg leading-relaxed text-paper/60"><p>Il comandante Cliff Allister McLane e l'equipaggio dell'Orion vengono assegnati al servizio di pattuglia dopo un atterraggio non autorizzato. Sorvegliati dall'agente Tamara Jagellovsk, affrontano presto una minaccia extraterrestre capace di mettere in pericolo la Terra.</p><p>La serie è ricordata per il design ingegnoso, gli effetti artigianali e la celebre discoteca sottomarina. Le sette puntate formano una stagione breve ma completa.</p></div></div></section>
+
+    <section class="border-y border-white/15 bg-white/[.02]"><div class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Sette missioni</p><h2 class="mt-2 font-display text-4xl">Tutte le puntate</h2></div><p class="max-w-lg text-xs leading-relaxed text-paper/40">YouTube non espone l'elenco del canale senza consenso. La puntata 4 è verificata direttamente; gli altri pulsanti aprono una ricerca mirata nel canale.</p></div><div id="episode-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div></div></section>
+
+    <section class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="border-l-2 border-acid pl-5"><h2 class="font-display text-3xl">Due fonti italiane</h2><p class="mt-3 max-w-3xl leading-relaxed text-paper/55">Il catalogo conserva l'episodio 1 pubblicato da SirLampa e la relativa playlist. Il canale zorzimNZ ospita invece la raccolta “Pattuglia Spaziale”; questa pagina collega entrambe le fonti per rendere più semplice ritrovare le puntate.</p></div></section>
+  </main>
+
+  <footer class="border-t border-white/15 px-5 py-9 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/40 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Un preferito di <a href="https://www.linkedin.com/in/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="canali-youtube.html" class="hover:text-acid">Esplora i canali ↗</a></div></footer>
+  <script type="module" src="js/orion.js"></script>
+</body>
+</html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:53:11
+
+args: relativePath=src/preferiti.html
+result: <!doctype html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="I film e le serie preferite di Marco Parenzan su Orbita Vintage."><title>I preferiti di Marco — Orbita Vintage</title><script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script></head><body class="min-h-screen bg-ink text-paper antialiased"><header class="border-b border-white/15"><nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8"><a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.2em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="index.html" class="font-mono text-[10px] uppercase tracking-widest text-paper/60 hover:text-acid">← Home</a></nav><div class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Dossier personali</p><h1 class="mt-4 font-display text-5xl sm:text-7xl">I preferiti<br><em class="font-normal text-acid">di Marco.</em></h1><p class="mt-7 max-w-2xl text-lg leading-relaxed text-paper/60">Film e serie che occupano un posto speciale nell'orbita personale del curatore.</p></div></header><main class="mx-auto grid max-w-7xl gap-5 px-5 py-14 md:grid-cols-2 lg:px-8"><a href="il-pianeta-proibito.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Film · 1956</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Il pianeta proibito</h2><p class="mt-4 leading-relaxed text-paper/50">Shakespeare nello spazio, Robby, i Krell e i mostri dell'inconscio.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Apri il dossier →</span></a><a href="raumpatrouille-orion.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Serie TV · 1966</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Pattuglia Spaziale</h2><p class="mt-4 leading-relaxed text-paper/50">Le sette missioni dell'astronave Orion e dell'equipaggio di Cliff McLane.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Scopri le puntate →</span></a></main><footer class="mt-10 border-t border-white/15 px-5 py-9 text-center font-mono text-[10px] uppercase tracking-widest text-paper/35">Orbita Vintage © 2026</footer></body></html>
+
+---
+
+### TOOL — Web.FetchUrl — 22:53:19
+
+args: url=https://www.youtube.com/feeds/videos.xml?user=zorzimNZ
+result: <?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?user=zorzimNZ"/>
+ <id>yt:channel:AwvDdWaX1TTnb_bAM9O-Vg</id>
+ <yt:channelId>AwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+ <title>zorzimNZ</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg"/>
+ <author>
+  <name>zorzimNZ</name>
+  <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+ </author>
+ <published>2011-07-06T22:36:30+00:00</published>
+ <entry>
+  <id>yt:video:eNm9Wh22v-Q</id>
+  <yt:videoId>eNm9Wh22v-Q</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>UFO &quot;The Ones Who Came Back&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=eNm9Wh22v-Q"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-07-27T21:26:28+00:00</published>
+  <updated>2026-07-27T21:32:06+00:00</updated>
+  <media:group>
+   <media:title>UFO &quot;The Ones Who Came Back&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/eNm9Wh22v-Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/eNm9Wh22v-Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A mini-episode of this wonderful 1971 Gerry Anderson's TV series. Also a sequel to &quot;The man who came back&quot;. Also I get no monetization over it, it's only sheer love for the series.
+
+If you liked the video help me spread it by clicking on the like button and possibly add some comment on it. I would simply like to widen its public among UFO fandom. 
+
+Help me spread this UFO fan made video adding a like and possibly a comment. Hopely positive ;)
+
+Here are the other UFO episodes in a playlist: https://youtube.com/playlist?list=PL2w70Djl1hbQ6jhvGT8Gtm35F4eh0uK2n&amp;si=3Fx45z1h2NcXnXHT  
+
+There are some Space 1999 miniepisodes I did in the same wake. Have a look at them! : https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=xT-Yq02bjgpO_yM_</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="29"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Txi6irZmE84</id>
+  <yt:videoId>Txi6irZmE84</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>UFO &quot;Lunar Echo&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Txi6irZmE84"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-07-04T19:04:53+00:00</published>
+  <updated>2026-07-08T23:28:23+00:00</updated>
+  <media:group>
+   <media:title>UFO &quot;Lunar Echo&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/Txi6irZmE84?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/Txi6irZmE84/hqdefault.jpg" width="480" height="360"/>
+   <media:description>The adventures of 1971 tv series UFO continue. Here is the story of Gay Ellis (THE violet hair moongirl) recruitment into SHADO. Enjoy, to spread its public netween UFO estimators  remember to put a like and a comment . Totally not monetized. Work of fanfiction out of pure love for the series. Here's the channel for some other adventures off the canonic ones. https://youtube.com/playlist?list=PL2w70Djl1hbQ6jhvGT8Gtm35F4eh0uK2n&amp;si=OVYq-WMGCyiOYLE0</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="63"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:CMrJKsfwDPA</id>
+  <yt:videoId>CMrJKsfwDPA</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>UFO  &quot;A Shadow from East&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=CMrJKsfwDPA"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-06-13T16:00:11+00:00</published>
+  <updated>2026-07-14T18:09:46+00:00</updated>
+  <media:group>
+   <media:title>UFO  &quot;A Shadow from East&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/CMrJKsfwDPA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/CMrJKsfwDPA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A mini-episode of this wonderful 1971 Gerry Anderson's TV series. Also a tribute to Vladek Sheybal who portrayed doctor Douglas Jackson in it. Also I get no monetization over it, it's only sheer love for the series.
+
+If you liked the video help me spread it by clicking on the like button and possibly add some comment on it. I would simply like to widen its public among UFO fandom.
+
+I made also some miniepisodes about Space 1999: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=bMl0NMTzfwm2ACcq</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="97"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:EQbCCgogM8Q</id>
+  <yt:videoId>EQbCCgogM8Q</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Albedo 0.14</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=EQbCCgogM8Q"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-06-11T11:28:28+00:00</published>
+  <updated>2026-07-11T17:39:24+00:00</updated>
+  <media:group>
+   <media:title>Albedo 0.14</media:title>
+   <media:content url="https://www.youtube.com/v/EQbCCgogM8Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EQbCCgogM8Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A mini album of 1970's style electronic music inspired by those wonderful musicians:
+
+0.00 Pullstar
+
+2.00 Lathe of Orion
+
+5.00 Pulsogenesis
+
+8.36 Albedo 0.14
+
+Imagery courtesy of SleepOnSpace.
+Check his channel, instead of music you will get fascinating scientific info about our universe. https://www.youtube.com/@SleepOnSpace</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="20"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2TLHFU8LFqk</id>
+  <yt:videoId>2TLHFU8LFqk</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Space 1999 &quot;Simmond's Cat&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=2TLHFU8LFqk"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-06-01T20:14:36+00:00</published>
+  <updated>2026-07-08T07:14:28+00:00</updated>
+  <media:group>
+   <media:title>Space 1999 &quot;Simmond's Cat&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/2TLHFU8LFqk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2TLHFU8LFqk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A work of fan, no monetization over it. I did it only for sheer love for the series. Enjoy it, pure Space 1999 first season mood here. Many thanks to Catherine Bujold &quot;Sorellarium&quot;  Peter O'Rourke and Marco Romano for their visual inputs.
+Please add a like and possibly a comment if you want these these episodes be seen further.
+
+You may check for the other miniepisodes here: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=gCrg1eULdnXxV8CD</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="372"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:InvL3whNkBI</id>
+  <yt:videoId>InvL3whNkBI</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Mankyu   AI動画生成 @manaimovie   X</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=InvL3whNkBI"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-28T21:43:08+00:00</published>
+  <updated>2026-06-28T16:34:03+00:00</updated>
+  <media:group>
+   <media:title>Mankyu   AI動画生成 @manaimovie   X</media:title>
+   <media:content url="https://www.youtube.com/v/InvL3whNkBI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/InvL3whNkBI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>How come not share this delicious video? Credits to Mankyu, a talented AI video maker. Here his channel: https://www.youtube.com/@mankyuai</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="13"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:o9kQ-xlfvE8</id>
+  <yt:videoId>o9kQ-xlfvE8</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>By _MM as  Estijamiroquaatsi  &quot;The tunnel&quot;   &quot;Rhythm Avalanche&quot; &quot;Cosmic Ignition&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=o9kQ-xlfvE8"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-23T08:48:35+00:00</published>
+  <updated>2026-06-22T22:12:58+00:00</updated>
+  <media:group>
+   <media:title>By _MM as  Estijamiroquaatsi  &quot;The tunnel&quot;   &quot;Rhythm Avalanche&quot; &quot;Cosmic Ignition&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/o9kQ-xlfvE8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/o9kQ-xlfvE8/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="22"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1_XirK6laHc</id>
+  <yt:videoId>1_XirK6laHc</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Pattuglia Spaziale - Episodio 7 - Invasione</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=1_XirK6laHc"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-19T21:50:20+00:00</published>
+  <updated>2026-06-22T22:16:29+00:00</updated>
+  <media:group>
+   <media:title>Pattuglia Spaziale - Episodio 7 - Invasione</media:title>
+   <media:content url="https://www.youtube.com/v/1_XirK6laHc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1_XirK6laHc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Qui la playlist completa, tutti e 7 gli episodi a colori con audio italiano. https://youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW&amp;si=TdAx5Y_B41ydMt9s 
+
+C'è anche un miniepisodio bonus situato tra il 5 e il 6. https://www.youtube.com/watch?v=qGuz8hh1xpI
+
+Ho fatto anche miniepisodi di Spazio:1999, questi parlati in italiano: https://youtube.com/playlist?list=PL2w70Djl1hbSz8ztV7S-0L4Ayf1zkLU4q&amp;si=Mocb-x8LttCzEIyd
+
+E questi, Space:1999 in inglese (potete metterci i sottotitoli nelle impostazioni (ingranaggio) di YouTube: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=nnr4VCRLYWyYf-2T</media:description>
+   <media:community>
+    <media:starRating count="37" average="5.00" min="1" max="5"/>
+    <media:statistics views="1423"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:itObYBqGndo</id>
+  <yt:videoId>itObYBqGndo</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Pattuglia Spaziale - Episodio 6 - Trappola Spaziale</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=itObYBqGndo"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-18T17:05:38+00:00</published>
+  <updated>2026-06-24T17:54:24+00:00</updated>
+  <media:group>
+   <media:title>Pattuglia Spaziale - Episodio 6 - Trappola Spaziale</media:title>
+   <media:content url="https://www.youtube.com/v/itObYBqGndo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/itObYBqGndo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Qui la playlist completa, tutti e 7 gli episodi a colori con audio italiano. https://youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW&amp;si=TdAx5Y_B41ydMt9s 
+
+C'è anche un miniepisodio bonus situato tra il 5 e il 6. https://www.youtube.com/watch?v=qGuz8hh1xpI
+
+Ho fatto anche miniepisodi di Spazio:1999, questi parlati in italiano: https://youtube.com/playlist?list=PL2w70Djl1hbSz8ztV7S-0L4Ayf1zkLU4q&amp;si=Mocb-x8LttCzEIyd
+
+E questi, Space:1999 in inglese (potete metterci i sottotitoli nelle impostazioni (ingranaggio) di YouTube: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=nnr4VCRLYWyYf-2T</media:description>
+   <media:community>
+    <media:starRating count="42" average="5.00" min="1" max="5"/>
+    <media:statistics views="2323"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:D8NDtKcMAEw</id>
+  <yt:videoId>D8NDtKcMAEw</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Pattuglia Spaziale - Episodio 5 - Battaglia per il Sole</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=D8NDtKcMAEw"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-17T17:13:53+00:00</published>
+  <updated>2026-06-02T07:48:28+00:00</updated>
+  <media:group>
+   <media:title>Pattuglia Spaziale - Episodio 5 - Battaglia per il Sole</media:title>
+   <media:content url="https://www.youtube.com/v/D8NDtKcMAEw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/D8NDtKcMAEw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Qui la playlist completa, tutti e 7 gli episodi a colori con audio italiano. https://youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW&amp;si=TdAx5Y_B41ydMt9s 
+
+C'è anche un miniepisodio bonus situato tra il 5 e il 6. https://www.youtube.com/watch?v=qGuz8hh1xpI
+
+Ho fatto anche miniepisodi di Spazio:1999, questi parlati in italiano: https://youtube.com/playlist?list=PL2w70Djl1hbSz8ztV7S-0L4Ayf1zkLU4q&amp;si=Mocb-x8LttCzEIyd
+
+E questi, Space:1999 in inglese (potete metterci i sottotitoli nelle impostazioni (ingranaggio) di YouTube: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=nnr4VCRLYWyYf-2T</media:description>
+   <media:community>
+    <media:starRating count="126" average="5.00" min="1" max="5"/>
+    <media:statistics views="8146"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1IoKqhChh5Q</id>
+  <yt:videoId>1IoKqhChh5Q</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Pattuglia Spaziale - Episodio 4 -  I disertori</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=1IoKqhChh5Q"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-17T17:13:30+00:00</published>
+  <updated>2026-06-24T17:52:11+00:00</updated>
+  <media:group>
+   <media:title>Pattuglia Spaziale - Episodio 4 -  I disertori</media:title>
+   <media:content url="https://www.youtube.com/v/1IoKqhChh5Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1IoKqhChh5Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Qui la playlist completa, tutti e 7 gli episodi a colori con audio italiano. https://youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW&amp;si=TdAx5Y_B41ydMt9s 
+
+C'è anche un miniepisodio bonus situato tra il 5 e il 6. https://www.youtube.com/watch?v=qGuz8hh1xpI
+
+Ho fatto anche miniepisodi di Spazio:1999, questi parlati in italiano: https://youtube.com/playlist?list=PL2w70Djl1hbSz8ztV7S-0L4Ayf1zkLU4q&amp;si=Mocb-x8LttCzEIyd
+
+E questi, Space:1999 in inglese (potete metterci i sottotitoli nelle impostazioni (ingranaggio) di YouTube: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=nnr4VCRLYWyYf-2T</media:description>
+   <media:community>
+    <media:starRating count="30" average="5.00" min="1" max="5"/>
+    <media:statistics views="1230"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:GjnYvuFosgU</id>
+  <yt:videoId>GjnYvuFosgU</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Pattuglia spaziale  - Episodio 3 - I guardiani della legge</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=GjnYvuFosgU"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-16T23:08:12+00:00</published>
+  <updated>2026-06-24T17:51:30+00:00</updated>
+  <media:group>
+   <media:title>Pattuglia spaziale  - Episodio 3 - I guardiani della legge</media:title>
+   <media:content url="https://www.youtube.com/v/GjnYvuFosgU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/GjnYvuFosgU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Qui la playlist completa, tutti e 7 gli episodi a colori con audio italiano. https://youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW&amp;si=TdAx5Y_B41ydMt9s 
+
+C'è anche un miniepisodio bonus situato tra il 5 e il 6. https://www.youtube.com/watch?v=qGuz8hh1xpI
+
+Ho fatto anche miniepisodi di Spazio:1999, questi parlati in italiano: https://youtube.com/playlist?list=PL2w70Djl1hbSz8ztV7S-0L4Ayf1zkLU4q&amp;si=Mocb-x8LttCzEIyd
+
+E questi, Space:1999 in inglese (potete metterci i sottotitoli nelle impostazioni (ingranaggio) di YouTube: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=nnr4VCRLYWyYf-2T</media:description>
+   <media:community>
+    <media:starRating count="34" average="5.00" min="1" max="5"/>
+    <media:statistics views="1307"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Qr0PkevC2po</id>
+  <yt:videoId>Qr0PkevC2po</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Pattuglia spaziale - Episodio 2 - il pianeta fuori rotta</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Qr0PkevC2po"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-16T23:07:29+00:00</published>
+  <updated>2026-07-16T21:12:09+00:00</updated>
+  <media:group>
+   <media:title>Pattuglia spaziale - Episodio 2 - il pianeta fuori rotta</media:title>
+   <media:content url="https://www.youtube.com/v/Qr0PkevC2po?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Qr0PkevC2po/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Qui la playlist completa, tutti e 7 gli episodi a colori con audio italiano. https://youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW&amp;si=TdAx5Y_B41ydMt9s 
+
+C'è anche un miniepisodio bonus situato tra il 5 e il 6. https://www.youtube.com/watch?v=qGuz8hh1xpI
+
+Ho fatto anche miniepisodi di Spazio:1999, questi parlati in italiano: https://youtube.com/playlist?list=PL2w70Djl1hbSz8ztV7S-0L4Ayf1zkLU4q&amp;si=Mocb-x8LttCzEIyd
+
+E questi, Space:1999 in inglese (potete metterci i sottotitoli nelle impostazioni (ingranaggio) di YouTube: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=nnr4VCRLYWyYf-2T</media:description>
+   <media:community>
+    <media:starRating count="44" average="5.00" min="1" max="5"/>
+    <media:statistics views="2406"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:79qN_nEb7AA</id>
+  <yt:videoId>79qN_nEb7AA</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Pattuglia spaziale - Episodio 1 - Aggressione</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=79qN_nEb7AA"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-16T23:06:42+00:00</published>
+  <updated>2026-06-02T07:46:48+00:00</updated>
+  <media:group>
+   <media:title>Pattuglia spaziale - Episodio 1 - Aggressione</media:title>
+   <media:content url="https://www.youtube.com/v/79qN_nEb7AA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/79qN_nEb7AA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Qui la playlist completa, tutti e 7 gli episodi a colori con audio italiano. https://youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW&amp;si=TdAx5Y_B41ydMt9s 
+
+C'è anche un miniepisodio bonus situato tra il 5 e il 6. https://www.youtube.com/watch?v=qGuz8hh1xpI
+
+Ho fatto anche miniepisodi di Spazio:1999, questi parlati in italiano: https://youtube.com/playlist?list=PL2w70Djl1hbSz8ztV7S-0L4Ayf1zkLU4q&amp;si=Mocb-x8LttCzEIyd
+
+E questi, Space:1999 in inglese (potete metterci i sottotitoli nelle impostazioni (ingranaggio) di YouTube: https://youtube.com/playlist?list=PL2w70Djl1hbSrxmbthHQH8U96_PyPcZgP&amp;si=nnr4VCRLYWyYf-2T</media:description>
+   <media:community>
+    <media:starRating count="111" average="5.00" min="1" max="5"/>
+    <media:statistics views="5406"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qGuz8hh1xpI</id>
+  <yt:videoId>qGuz8hh1xpI</yt:videoId>
+  <yt:channelId>UCAwvDdWaX1TTnb_bAM9O-Vg</yt:channelId>
+  <title>Pattuglia Spaziale: Le fantastiche avventure dell'astronave Orion &quot;Una notte tranquilla&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qGuz8hh1xpI"/>
+  <author>
+   <name>zorzimNZ</name>
+   <uri>https://www.youtube.com/channel/UCAwvDdWaX1TTnb_bAM9O-Vg</uri>
+  </author>
+  <published>2026-05-13T21:37:24+00:00</published>
+  <updated>2026-06-16T04:47:54+00:00</updated>
+  <media:group>
+   <media:title>Pattuglia Spaziale: Le fantastiche avventure dell'astronave Orion &quot;Una notte tranquilla&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/qGuz8hh1xpI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qGuz8hh1xpI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Piccolo fan film realizzato senza scopo di  lucro. Pattuglia spaziale (Raumpatrouille) è una produzione televisiva tedesca del 1966. Originalmente furono realizzati solo 7 episodi, dei quali la RAI negli anni 70 fecero vedere solo 4 nella fascia oraria allora denominata &quot;TV dei ragazzi&quot; - Da notare anche che gli originali erano in bianco e nero. Se può interessare ho realizzato anche dei miniepisodi di Spazio 1999 che potete vedere qui https://youtu.be/X1lIEDHQ8U8  https://youtu.be/7HNxZF15phg</media:description>
+   <media:community>
+    <media:starRating count="22" average="5.00" min="1" max="5"/>
+    <media:statistics views="615"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:53:33
+
+args: relativePath=src/js/OrionEpisodeRepository.js, content=export class OrionEpisodeRepository {
+  getAll() {
+    const rows = [
+      [1, 'Aggressione', 'Angriff aus dem All', '79qN_nEb7AA'],
+      [2, 'Il pianeta fuori rotta', 'Planet außer Kurs', 'Qr0PkevC2po'],
+      [3, 'I guardiani della legge', 'Hüter des Gesetzes', 'GjnYvuFosgU'],
+      [4, 'I disertori', 'Deserteure', '1IoKqhChh5Q'],
+      [5, 'Battaglia per il Sole', 'Kampf um die Sonne', 'D8NDtKcMAEw'],
+      [6, 'Trappola Spaziale', 'Die Raumfalle', 'itObYBqGndo'],
+      [7, 'Invasione', 'Invasion', '1_XirK6laHc']
+    ];
+    return rows.map(([number, title, originalTitle, videoId]) => ({
+      number, title, originalTitle, videoId,
+      url: `https://www.youtube.com/watch?v=${videoId}`,
+      exact: true
+    }));
+  }
+}
+result: OK — written src/js/OrionEpisodeRepository.js (733 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:53:33
+
+args: relativePath=src/js/OrionSeriesPage.js, content=export class OrionSeriesPage {
+  constructor(episodes, grid) { this.episodes = episodes; this.grid = grid; }
+
+  render() {
+    if (!this.grid) return;
+    this.grid.replaceChildren(...this.episodes.map(episode => this.createCard(episode)));
+  }
+
+  createCard(episode) {
+    const article = document.createElement('article');
+    article.className = 'group flex flex-col border border-white/15 bg-white/[.025]';
+    article.innerHTML = `
+      <div class="relative aspect-video overflow-hidden bg-white/5"><img src="https://i.ytimg.com/vi/${episode.videoId}/hqdefault.jpg" alt="Anteprima di ${this.escape(episode.title)}" loading="lazy" class="size-full object-cover grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0"><span class="absolute left-3 top-3 bg-ink/90 px-2 py-1 font-mono text-[9px] uppercase tracking-widest text-acid">Episodio ${episode.number}</span></div>
+      <div class="flex flex-1 flex-col p-5"><p class="font-mono text-[9px] uppercase tracking-widest text-paper/35">${this.escape(episode.originalTitle)}</p><h2 class="mt-2 font-display text-2xl">${this.escape(episode.title)}</h2><p class="mt-3 flex-1 text-xs leading-relaxed text-paper/45">Puntata a colori con audio italiano pubblicata dal canale zorzimNZ.</p><a href="${episode.url}" target="_blank" rel="noopener noreferrer" class="mt-5 border border-acid px-4 py-3 text-center font-mono text-[9px] uppercase tracking-widest text-acid transition hover:bg-acid hover:text-ink">Guarda la puntata ↗</a></div>`;
+    return article;
+  }
+
+  escape(value) { const span = document.createElement('span'); span.textContent = value; return span.innerHTML; }
+}
+result: OK — written src/js/OrionSeriesPage.js (1652 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:53:33
+
+args: relativePath=docs/ORION.md, content=# Pattuglia Spaziale — Raumpatrouille Orion
+
+Sette puntate a colori con audio italiano pubblicate dal canale [zorzimNZ](https://www.youtube.com/@zorzimNZ/videos).
+
+1. [Aggressione](https://www.youtube.com/watch?v=79qN_nEb7AA)
+2. [Il pianeta fuori rotta](https://www.youtube.com/watch?v=Qr0PkevC2po)
+3. [I guardiani della legge](https://www.youtube.com/watch?v=GjnYvuFosgU)
+4. [I disertori](https://www.youtube.com/watch?v=1IoKqhChh5Q)
+5. [Battaglia per il Sole](https://www.youtube.com/watch?v=D8NDtKcMAEw)
+6. [Trappola Spaziale](https://www.youtube.com/watch?v=itObYBqGndo)
+7. [Invasione](https://www.youtube.com/watch?v=1_XirK6laHc)
+
+Playlist completa: [PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW](https://www.youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW).
+
+Gli ID sono stati verificati tramite il feed pubblico YouTube del canale.
+result: OK — written docs/ORION.md (841 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:53:40
+
+args: relativePath=src/js/orion.js, content=import { OrionEpisodeRepository } from './OrionEpisodeRepository.js';
+import { OrionSeriesPage } from './OrionSeriesPage.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const episodes = new OrionEpisodeRepository().getAll();
+  new OrionSeriesPage(episodes, document.querySelector('#episode-grid')).render();
+  document.querySelector('#episode-total').textContent = episodes.length;
+  document.querySelectorAll('[data-orion-playlist]').forEach(link => {
+    link.href = 'https://www.youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW';
+  });
+  const note = document.querySelector('[data-episode-note]');
+  if (note) note.textContent = 'Tutte le sette puntate sono state verificate nel feed pubblico del canale zorzimNZ.';
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+result: OK — written src/js/orion.js (930 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:53:48
+
+args: relativePath=src/js/orion.js, content=import { OrionEpisodeRepository } from './OrionEpisodeRepository.js';
+import { OrionSeriesPage } from './OrionSeriesPage.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const episodes = new OrionEpisodeRepository().getAll();
+  new OrionSeriesPage(episodes, document.querySelector('#episode-grid')).render();
+  document.querySelector('#episode-total').textContent = episodes.length;
+  document.querySelectorAll('a[href*="PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb"]').forEach(link => {
+    link.href = 'https://www.youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW';
+    link.textContent = 'Playlist completa ↗';
+  });
+  const note = [...document.querySelectorAll('p')].find(paragraph => paragraph.textContent.includes('La puntata 4 è verificata'));
+  if (note) note.textContent = 'Tutte le sette puntate sono state verificate nel feed pubblico del canale zorzimNZ.';
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+result: OK — written src/js/orion.js (1069 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:53:57
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (2191 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:54:04
+
+args: relativePath=src/js/OrionEpisodeRepository.js
+result: export class OrionEpisodeRepository {
+  getAll() {
+    const rows = [
+      [1, 'Aggressione', 'Angriff aus dem All', '79qN_nEb7AA'],
+      [2, 'Il pianeta fuori rotta', 'Planet außer Kurs', 'Qr0PkevC2po'],
+      [3, 'I guardiani della legge', 'Hüter des Gesetzes', 'GjnYvuFosgU'],
+      [4, 'I disertori', 'Deserteure', '1IoKqhChh5Q'],
+      [5, 'Battaglia per il Sole', 'Kampf um die Sonne', 'D8NDtKcMAEw'],
+      [6, 'Trappola Spaziale', 'Die Raumfalle', 'itObYBqGndo'],
+      [7, 'Invasione', 'Invasion', '1_XirK6laHc']
+    ];
+    return rows.map(([number, title, originalTitle, videoId]) => ({
+      number, title, originalTitle, videoId,
+      url: `https://www.youtube.com/watch?v=${videoId}`,
+      exact: true
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:54:04
+
+args: relativePath=src/js/OrionSeriesPage.js
+result: export class OrionSeriesPage {
+  constructor(episodes, grid) { this.episodes = episodes; this.grid = grid; }
+
+  render() {
+    if (!this.grid) return;
+    this.grid.replaceChildren(...this.episodes.map(episode => this.createCard(episode)));
+  }
+
+  createCard(episode) {
+    const article = document.createElement('article');
+    article.className = 'group flex flex-col border border-white/15 bg-white/[.025]';
+    article.innerHTML = `
+      <div class="relative aspect-video overflow-hidden bg-white/5"><img src="https://i.ytimg.com/vi/${episode.videoId}/hqdefault.jpg" alt="Anteprima di ${this.escape(episode.title)}" loading="lazy" class="size-full object-cover grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0"><span class="absolute left-3 top-3 bg-ink/90 px-2 py-1 font-mono text-[9px] uppercase tracking-widest text-acid">Episodio ${episode.number}</span></div>
+      <div class="flex flex-1 flex-col p-5"><p class="font-mono text-[9px] uppercase tracking-widest text-paper/35">${this.escape(episode.originalTitle)}</p><h2 class="mt-2 font-display text-2xl">${this.escape(episode.title)}</h2><p class="mt-3 flex-1 text-xs leading-relaxed text-paper/45">Puntata a colori con audio italiano pubblicata dal canale zorzimNZ.</p><a href="${episode.url}" target="_blank" rel="noopener noreferrer" class="mt-5 border border-acid px-4 py-3 text-center font-mono text-[9px] uppercase tracking-widest text-acid transition hover:bg-acid hover:text-ink">Guarda la puntata ↗</a></div>`;
+    return article;
+  }
+
+  escape(value) { const span = document.createElement('span'); span.textContent = value; return span.innerHTML; }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:54:04
+
+args: relativePath=src/js/orion.js
+result: import { OrionEpisodeRepository } from './OrionEpisodeRepository.js';
+import { OrionSeriesPage } from './OrionSeriesPage.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const episodes = new OrionEpisodeRepository().getAll();
+  new OrionSeriesPage(episodes, document.querySelector('#episode-grid')).render();
+  document.querySelector('#episode-total').textContent = episodes.length;
+  document.querySelectorAll('a[href*="PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb"]').forEach(link => {
+    link.href = 'https://www.youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW';
+    link.textContent = 'Playlist completa ↗';
+  });
+  const note = [...document.querySelectorAll('p')].find(paragraph => paragraph.textContent.includes('La puntata 4 è verificata'));
+  if (note) note.textContent = 'Tutte le sette puntate sono state verificate nel feed pubblico del canale zorzimNZ.';
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:54:04
+
+args: relativePath=src/js/FavoriteMenu.js
+result: export class FavoriteMenu {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    if (!this.navigation) return;
+    const wrapper = document.createElement('div');
+    wrapper.className = 'relative hidden lg:block';
+    wrapper.innerHTML = `
+      <button type="button" data-favorite-toggle aria-expanded="false" class="border-b border-rust pb-1 font-mono text-[10px] uppercase tracking-widest text-rust transition hover:text-paper">I preferiti di Marco ▾</button>
+      <div data-favorite-menu class="absolute right-0 top-full z-50 mt-4 hidden w-72 border border-white/15 bg-ink/95 p-2 shadow-2xl backdrop-blur-md">
+        <a href="il-pianeta-proibito.html" class="block border-b border-white/10 p-4 transition hover:bg-white/5"><span class="block font-display text-lg">Il pianeta proibito</span><span class="mt-1 block font-mono text-[9px] uppercase tracking-widest text-paper/35">Forbidden Planet · 1956</span></a>
+        <a href="raumpatrouille-orion.html" class="block p-4 transition hover:bg-white/5"><span class="block font-display text-lg">Pattuglia Spaziale</span><span class="mt-1 block font-mono text-[9px] uppercase tracking-widest text-paper/35">Raumpatrouille Orion · 1966</span></a>
+      </div>`;
+    this.navigation.prepend(wrapper);
+    const button = wrapper.querySelector('[data-favorite-toggle]');
+    const menu = wrapper.querySelector('[data-favorite-menu]');
+    const close = () => { menu.classList.add('hidden'); button.setAttribute('aria-expanded', 'false'); };
+    button.addEventListener('click', event => { event.stopPropagation(); const opening = menu.classList.contains('hidden'); menu.classList.toggle('hidden', !opening); button.setAttribute('aria-expanded', String(opening)); });
+    document.addEventListener('click', event => { if (!wrapper.contains(event.target)) close(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:54:04
+
+args: relativePath=src/js/FavoriteLink.js
+result: import { FavoriteMenu } from './FavoriteMenu.js';
+
+export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="preferiti.html" class="shrink-0 border-b border-rust pb-1 font-mono text-[9px] uppercase tracking-wider text-rust transition hover:text-paper lg:hidden"><span class="sm:hidden">Preferiti</span><span class="hidden sm:inline">I preferiti di Marco</span></a>
+      <a href="canali-youtube.html" class="shrink-0 border-b border-white/30 pb-1 font-mono text-[9px] uppercase tracking-wider transition hover:border-acid hover:text-acid sm:text-[10px] sm:tracking-widest"><span class="sm:hidden">Canali</span><span class="hidden sm:inline">Canali YouTube</span></a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid"><svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg></a>`;
+    new FavoriteMenu(links).render();
+    if (archiveLink) { archiveLink.classList.remove('hidden'); archiveLink.classList.add('hidden', 'xl:block'); links.insertBefore(archiveLink, links.lastElementChild); }
+    this.navigation.append(links);
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:54:04
+
+args: relativePath=README.md
+result: # Orbita Vintage
+
+> Trasmissioni dal futuro passato.
+
+**Orbita Vintage** è una raccolta gratuita e indipendente di collegamenti a film e contenuti di fantascienza trovati su YouTube: B-movie, invasioni aliene, esplorazioni spaziali, robot, mostri e futuri impossibili.
+
+Il progetto è ideato e curato da [Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/) ed è disponibile nel repository [marcoparenzan/orbitavintage](https://github.com/marcoparenzan/orbitavintage).
+
+## Esplora la raccolta
+
+- **[Catalogo cronologico con tutti i link YouTube](docs/CATALOGO.md)**
+- **[Pagina dei canali YouTube](src/canali-youtube.html)**
+- **[I preferiti di Marco](src/preferiti.html)**
+  - [Il pianeta proibito](src/il-pianeta-proibito.html)
+  - [Pattuglia Spaziale / Raumpatrouille Orion](src/raumpatrouille-orion.html)
+
+## Correzioni e proposte
+
+Per ogni correzione, informazione aggiuntiva o proposta di film da pubblicare, è possibile **[aprire una Issue](https://github.com/marcoparenzan/orbitavintage/issues/new)**. Quando possibile, indicare titolo, anno e un collegamento YouTube pubblico e funzionante.
+
+## Caratteristiche
+
+- catalogo responsive con Novità, In evidenza, ricerca, filtri e ordinamenti;
+- anteprime YouTube e player modale con collegamento di riserva;
+- link a video, canali YouTube, Wikipedia e IMDb;
+- pagina dei canali con ricerca e raggruppamento dei film;
+- dossier editoriali dei preferiti di Marco;
+- pagina di *Pattuglia Spaziale* con le sette puntate e le fonti italiane.
+
+## Tecnologie
+
+Sito statico senza compilazione: HTML5, [Tailwind CSS](https://tailwindcss.com/) via Play CDN e JavaScript vanilla con moduli ES. YouTube oEmbed recupera nome e link dei canali.
+
+## Struttura del progetto
+
+```text
+orbitavintage/
+├── src/
+│   ├── index.html
+│   ├── canali-youtube.html
+│   ├── preferiti.html
+│   ├── il-pianeta-proibito.html
+│   ├── raumpatrouille-orion.html
+│   ├── assets/
+│   └── js/
+├── links/__toadd__/
+├── docs/
+├── log.md
+└── README.md
+```
+
+## Avvio locale
+
+```bash
+cd src
+python -m http.server 8000
+```
+
+Aprire `http://localhost:8000/`. I moduli ES richiedono HTTP e non devono essere aperti tramite `file://`.
+
+## Aggiornamento del catalogo
+
+`src/js/FilmRepository.js` conserva l’ordine di inserimento: i nuovi record vanno aggiunti **sempre in fondo**. Per ogni lotto verificare URL e duplicati, aggiornare `newIds`, sincronizzare [`docs/CATALOGO.md`](docs/CATALOGO.md) e [`log.md`](log.md), quindi controllare player e link esterni.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+## Come è stato realizzato con RalfAI
+
+Orbita Vintage è stato sviluppato in modo conversazionale con **[RalfAI](https://github.com/marcoparenzan/RalfAI)**. Marco ha definito contenuti, stile e flusso editoriale in linguaggio naturale; RalfAI ha realizzato l'app statica, organizzato il codice in classi, costruito il catalogo e implementato ricerca, player, pagine editoriali e documentazione.
+
+Il sito non dipende da RalfAI durante l’esecuzione: i file prodotti sono normali sorgenti web modificabili manualmente.
+
+## Diritti e finalità
+
+Filmati, marchi, immagini e opere citate appartengono ai rispettivi titolari. Orbita Vintage è un’opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento. I video non sono ospitati nel repository.
+
+## Autore
+
+Ideato e curato da **[Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/)**.
+
+- [Codice sorgente](https://github.com/marcoparenzan/orbitavintage)
+- [Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)
+
+
+---
+
+### TOOL — FileSystem.ListFiles — 22:54:04
+
+args: subdirectory=src
+result: [DIR]  src\assets
+[DIR]  src\assets\forbiddenplanet
+[FILE] src\assets\forbiddenplanet\5f09ba4e46d6141a95c9ebc1_Forbidden_Planet_Krell_lab_SMALL.jpeg
+[FILE] src\assets\forbiddenplanet\5f09ba4ece6fe3d7fe3d79aa_Forbidden_Planet_Krell_MachinebestC.png
+[FILE] src\assets\forbiddenplanet\image-w1280.webp
+[FILE] src\assets\forbiddenplanet\images (1).jpg
+[FILE] src\assets\forbiddenplanet\images (2).jpg
+[FILE] src\assets\forbiddenplanet\images (3).jpg
+[FILE] src\assets\forbiddenplanet\images.jpg
+[FILE] src\assets\forbiddenplanet\qd2e2HirVELvSKukcphg6n.jpg
+[FILE] src\assets\forbiddenplanet\s-l400.jpg
+[FILE] src\assets\forbiddenplanet\u148.jpg
+[FILE] src\assets\Forbiddenplanetposter.jpg
+[FILE] src\canali-youtube.html
+[FILE] src\il-pianeta-proibito.html
+[FILE] src\index.html
+[DIR]  src\js
+[FILE] src\js\Catalog.js
+[FILE] src\js\ChannelDirectory.js
+[FILE] src\js\channels.js
+[FILE] src\js\favorite.js
+[FILE] src\js\FavoriteFilmPage.js
+[FILE] src\js\FavoriteLink.js
+[FILE] src\js\FavoriteMenu.js
+[FILE] src\js\FilmCard.js
+[FILE] src\js\FilmRepository.js
+[FILE] src\js\FilmShelf.js
+[FILE] src\js\ForbiddenPlanetGallery.js
+[FILE] src\js\HomeTabs.js
+[FILE] src\js\IssueInvitation.js
+[FILE] src\js\KrellCivilization.js
+[FILE] src\js\LinkedInProfile.js
+[FILE] src\js\main.js
+[FILE] src\js\orion.js
+[FILE] src\js\OrionEpisodeRepository.js
+[FILE] src\js\OrionSeriesPage.js
+[FILE] src\js\PlayerModal.js
+[FILE] src\js\PosterArtwork.js
+[FILE] src\js\RalfAILink.js
+[FILE] src\js\ResponsiveLayout.js
+[FILE] src\js\StickyHeader.js
+[FILE] src\js\YouTubeChannel.js
+[FILE] src\preferiti.html
+[FILE] src\raumpatrouille-orion.html
+
+---
+
+### TOOL — StaticServer.Start — 22:54:10
+
+args: port=0
+result: http://127.0.0.1:61029
+
+---
+
+### AGENT — 22:54:18
+
+Trasformo il collegamento singolo in un menu **“I preferiti di Marco”**, con accesso a *Il pianeta proibito* e a una nuova pagina dedicata a **Pattuglia Spaziale / Raumpatrouille Orion**. Prima verifico il canale YouTube indicato — correggendo `youtub.com` in `youtube.com` — per identificare le sette puntate e collegarle senza inventare URL.
+Il canale è raggiungibile, ma YouTube mostra una pagina di consenso e non espone automaticamente l’elenco dei video; ho potuto verificare con certezza il link diretto dell’episodio 4. Creo comunque la pagina con tutte le sette puntate e, per non inventare ID video, userò per le altre sei ricerche mirate dentro il canale `@zorzimNZ`; l’episodio 4 avrà il collegamento diretto verificato. Includerò anche i titoli originali della serie e il collegamento alla playlist italiana già presente nell’archivio.
+Ho trovato il feed pubblico del canale: contiene effettivamente tutte le sette puntate e fornisce gli ID diretti, oltre alla playlist completa a colori con audio italiano. Sostituisco quindi tutte le ricerche provvisorie con i sette link verificati e aggiorno la pagina con la playlist corretta del canale.
+Fatto.
+
+### Menu “I preferiti di Marco”
+
+Nella navigazione desktop è disponibile un menu a tendina con:
+
+- **Il pianeta proibito** — 1956
+- **Pattuglia Spaziale / Raumpatrouille Orion** — 1966
+
+Su smartphone il menu porta a una pagina indice responsive:
+
+**http://127.0.0.1:61029/preferiti.html**
+
+### Pagina Pattuglia Spaziale
+
+Ho creato un dossier dedicato con:
+
+- presentazione della serie;
+- scheda tecnica;
+- informazioni sull’astronave Orion e sull’equipaggio;
+- tutte le **sette puntate a colori con audio italiano**;
+- anteprima e link diretto per ciascun episodio;
+- collegamento al canale `zorzimNZ`;
+- collegamento alla playlist completa.
+
+Sono riuscito a verificare tutti gli episodi tramite il feed pubblico del canale:
+
+1. Aggressione
+2. Il pianeta fuori rotta
+3. I guardiani della legge
+4. I disertori
+5. Battaglia per il Sole
+6. Trappola Spaziale
+7. Invasione
+
+Pagina:
+
+**http://127.0.0.1:61029/raumpatrouille-orion.html**
+
+Ho aggiornato anche README, documentazione e `log.md`.
+
+---
+

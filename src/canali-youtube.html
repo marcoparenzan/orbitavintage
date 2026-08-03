@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elenco dei canali YouTube da cui provengono i film raccolti in Orbita Vintage.">
+  <title>Canali YouTube — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html#catalogo" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">← Torna al catalogo</a>
+    </nav>
+    <div class="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-[1fr_.55fr] lg:px-8 lg:py-20">
+      <div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Rotte per nuove scoperte</p><h1 class="mt-4 font-display text-5xl leading-none sm:text-7xl">Canali<br><em class="font-normal text-acid">YouTube.</em></h1></div>
+      <div class="flex flex-col justify-end border-l border-white/15 pl-5"><p class="max-w-lg text-lg leading-relaxed text-paper/60">I canali dove sono stati trovati i film di Orbita Vintage: un punto di partenza per esplorare altri classici, restauri e rarità.</p><div class="mt-6 flex gap-8 font-mono text-[10px] uppercase tracking-widest"><span><strong id="channel-total" class="block text-3xl font-normal text-paper">—</strong> canali</span><span><strong id="film-total" class="block text-3xl font-normal text-paper">—</strong> video</span></div></div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <div id="channel-loading" class="border-y border-white/15 py-16 text-center"><span class="mx-auto mb-5 block size-10 animate-spin rounded-full border-2 border-white/20 border-t-acid"></span><p id="channel-status" class="font-mono text-[10px] uppercase tracking-widest text-paper/50" aria-live="polite">Preparazione dell'elenco…</p></div>
+    <section id="channel-controls" class="hidden" aria-labelledby="directory-title">
+      <div class="mb-8 flex flex-col justify-between gap-3 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Indice delle fonti</p><h2 id="directory-title" class="mt-2 font-display text-4xl">Esplora i canali</h2></div><p id="channel-result" class="font-mono text-[10px] uppercase tracking-widest text-paper/40" aria-live="polite"></p></div>
+      <form class="mb-9 grid gap-px border border-white/15 bg-white/15 sm:grid-cols-[1fr_auto]" role="search" onsubmit="return false">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[9px] uppercase tracking-widest text-paper/40">Cerca canale o film</span><input id="channel-search" type="search" placeholder="Cult Cinema Classics, Kronos…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/25 focus:text-acid"></label>
+        <label class="min-w-52 bg-ink p-4"><span class="mb-2 block font-mono text-[9px] uppercase tracking-widest text-paper/40">Ordina</span><select id="channel-sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="name">Nome A–Z</option><option value="films">Più film nel catalogo</option></select></label>
+      </form>
+      <div id="channel-grid" class="grid items-stretch gap-4 md:grid-cols-2 xl:grid-cols-3"></div>
+      <div id="channel-empty" class="hidden border-y border-white/15 py-16 text-center font-display text-3xl">Nessun canale trovato.</div>
+    </section>
+    <aside class="mt-14 border-l-2 border-rust pl-5 text-sm leading-relaxed text-paper/45"><strong class="text-paper/70">Nota:</strong> nomi e collegamenti vengono recuperati da YouTube al caricamento della pagina. Se YouTube limita oEmbed, il video rimane elencato con un collegamento diretto da cui è possibile raggiungere il canale.</aside>
+  </main>
+
+  <footer class="mt-16 border-t border-white/15 px-5 py-9 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/40 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Curato da <a href="https://www.linkedin.com/in/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="https://github.com/marcoparenzan/orbitavintage/issues/new" target="_blank" rel="noopener noreferrer" class="hover:text-acid">Proponi un film ↗</a></div></footer>
+  <script type="module" src="js/channels.js"></script>
+</body>
+</html>
