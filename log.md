@@ -6,13 +6,14 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ### 3 agosto 2026
 
-#### Interfaccia
+#### Interfaccia e player
 
+- Corretto il player YouTube per mitigare **Error 153** sul sito pubblico: endpoint embed standard, `referrerpolicy="strict-origin-when-cross-origin"`, parametri dinamici `origin` e `widget_referrer`.
+- Aggiunto nel dialog del player un collegamento di riserva permanente **Apri su YouTube**, utile anche per i video il cui proprietario vieta l'incorporamento.
 - Aggiunto nel footer il link **[Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)** e corretto il riferimento al repository RalfAI nel README.
-- Aggiunto nel footer un invito a proporre correzioni, informazioni e nuovi film tramite una [Issue GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new); aggiunto lo stesso riferimento nel README.
-- Trasformate le sezioni **Novità**, **In evidenza** e **Il catalogo** della homepage in tre schede, con **Il catalogo** selezionato inizialmente.
-- Aggiunta navigazione accessibile tra le schede tramite frecce, `Home` ed `End`; il collegamento “Esplora l'archivio” attiva direttamente il catalogo.
-- Resa fissa in alto la barra di navigazione della homepage, con sfondo semitrasparente, blur e bordo, affinché resti accessibile durante lo scorrimento.
+- Aggiunto nel footer un invito a proporre correzioni, informazioni e nuovi film tramite una [Issue GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new).
+- Trasformate le sezioni **Novità**, **In evidenza** e **Il catalogo** in tre schede, con **Il catalogo** selezionato inizialmente.
+- Resa fissa in alto la barra di navigazione della homepage.
 
 #### Manutenzione del catalogo
 
@@ -28,8 +29,7 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 - Aggiunti scheda tecnica, trama senza spoiler, cast, approfondimento e collegamenti a Wikipedia e IMDb.
 - Aggiunta la scheda **I Krell**, dedicata alla civiltà scomparsa di Altair IV, alla Grande Macchina, all'educatore plastico e al significato tematico della loro tecnologia.
 - Segnalata in modo trasparente l'assenza di un film completo disponibile su YouTube.
-- Aggiunta la locandina storica e il collegamento alla scheda IMDb.
-- Sostituito il riferimento remoto della locandina con il file locale `src/assets/Forbiddenplanetposter.jpg` e rimosso il precedente wrapper SVG.
+- Aggiunta la locandina storica locale e il collegamento alla scheda IMDb.
 - Creata una gallery responsive con le 10 immagini in `src/assets/forbiddenplanet`, lightbox, navigazione, zoom e controlli da tastiera.
 - Aggiunto in homepage il collegamento “Il mio film preferito”.
 
@@ -37,25 +37,22 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 - Ampliato il `README.md` con descrizione, funzionalità, architettura, avvio locale, gestione del catalogo, disclaimer e crediti.
 - Aggiunto un capitolo sulla realizzazione conversazionale del progetto con RalfAI.
-- Aggiunto in alto a destra nella homepage il logo GitHub con collegamento al repository `marcoparenzan/orbitavintage`.
-- Creato questo registro degli aggiornamenti.
-- Creata la procedura persistente `docs/UPDATE_WORKFLOW.md` per le future importazioni.
+- Aggiunto in alto a destra nella homepage il logo GitHub con collegamento al repository.
+- Creato questo registro e la procedura persistente `docs/UPDATE_WORKFLOW.md`.
 
 #### Funzioni editoriali
 
 - Stabilito che l'ordine fisico dei record in `FilmRepository.js` rappresenta l'ordine di inserimento e che ogni nuovo record va aggiunto in fondo.
-- Introdotti i flag logici `isNew` e `featured` e le sezioni **Novità** e **In evidenza**.
-- Aggiunti alle schede i collegamenti ai canali YouTube, recuperati tramite oEmbed con fallback al video.
-- Inserito il disclaimer sui diritti e sulle finalità gratuite e non commerciali del progetto.
+- Introdotti i flag `isNew` e `featured` e le sezioni **Novità** e **In evidenza**.
+- Aggiunti alle schede i collegamenti ai canali YouTube tramite oEmbed con fallback al video.
+- Inserito il disclaimer sui diritti e sulle finalità gratuite e non commerciali.
 
 ### Prima versione del progetto
 
 - Creato il sito statico responsive **Orbita Vintage** con HTML, JavaScript vanilla e Tailwind CSS via CDN.
 - Importato e ripulito il primo gruppo di collegamenti YouTube.
-- Implementati ricerca per titolo e interpreti, filtri per decennio e genere e ordinamento per inserimento, anno e titolo.
-- Aggiunti anteprime YouTube, player modale, collegamenti a Wikipedia e IMDb e caricamento progressivo.
+- Implementati ricerca, filtri, ordinamento, anteprime, player modale, link Wikipedia/IMDb e caricamento progressivo.
 - Inseriti il nome e i crediti di Marco Parenzan con collegamento LinkedIn.
-- Aggiornati titolo e descrizione della homepage.
 
 ## Convenzione per i prossimi aggiornamenti
 

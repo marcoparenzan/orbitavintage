@@ -18,6 +18,7 @@ Questa checklist è la memoria operativa persistente di Orbita Vintage. Deve ess
 - Se viene fornito un URL, estrarre e verificare l'ID YouTube.
 - Provare YouTube oEmbed quando possibile per controllare titolo, disponibilità e canale.
 - Controllare che l'ID e il titolo non siano già presenti nel repository.
+- Controllare separatamente se il proprietario consente l'incorporamento: un link funzionante non garantisce che il player embedded sia autorizzato.
 - Se il collegamento non è verificabile automaticamente, dichiararlo senza sostenere che sia sicuramente funzionante.
 
 ### 2. Raccolta dei metadati
@@ -61,29 +62,25 @@ Il catalogo Markdown è cronologico per anno; il repository JavaScript resta inv
 
 ### 5. Aggiornamento del log
 
-Aggiungere in cima alla cronologia di `log.md`:
-
-- data;
-- titoli aggiunti, rimossi o sostituiti;
-- URL nuovi o corretti;
-- eventuali variazioni ai film in evidenza;
-- nuovo totale del catalogo.
+Aggiungere in cima alla cronologia di `log.md` data, titoli aggiunti/rimossi/sostituiti, URL corretti, variazioni ai film in evidenza e nuovo totale.
 
 ### 6. Controllo tecnico
 
 - Rileggere i file modificati.
 - Controllare virgole, parentesi, import/export e ID duplicati.
 - Verificare che `newIds` contenga soltanto il lotto corrente.
-- Verificare che tutti i titoli di `FilmRepository.js` compaiano in `docs/CATALOGO.md` e viceversa.
-- Avviare il server statico e controllare homepage, Novità, In evidenza, ricerca e player.
-- Comunicare chiaramente eventuali limiti di verifica o incorporamento.
+- Verificare che repository e catalogo Markdown siano sincronizzati.
+- Avviare il server statico e controllare homepage, schede, ricerca e player.
+- Controllare il player anche sul dominio pubblico: YouTube Error 153 può dipendere dall'assenza del referrer o dalle policy di hosting.
+- Non impostare sul sito `Referrer-Policy: no-referrer`; il player usa `strict-origin-when-cross-origin`.
+- Conservare sempre il fallback “Apri su YouTube”, perché il proprietario può disabilitare l'incorporamento.
 
 ## Rimozione o sostituzione di un video
 
 Quando Marco segnala un video privato o non funzionante:
 
 - se non esiste un'alternativa, rimuovere il titolo dal repository e dal catalogo Markdown;
-- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**, perché è un nuovo inserimento operativo;
+- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**;
 - aggiornare `newIds` se la sostituzione deve essere presentata come novità;
 - aggiornare `featuredIds` se conteneva il vecchio ID;
 - registrare l'operazione in `log.md`.

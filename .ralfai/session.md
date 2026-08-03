@@ -10504,3 +10504,656 @@ Anteprima:
 
 ---
 
+### USER — 22:31:45
+
+Quando l'ho pubblicato in internet, i video embeddati danno errore Error 153. Il link funziona ma non riesce ad embeddare nella dialog. Si può fare qualcosa?
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:31:53
+
+args: relativePath=src/js/PlayerModal.js
+result: export class PlayerModal {
+  constructor(dialog, frame, title, closeButton) {
+    this.dialog = dialog; this.frame = frame; this.title = title;
+    closeButton.addEventListener('click', () => this.close());
+    dialog.addEventListener('click', e => { if (e.target === dialog) this.close(); });
+    dialog.addEventListener('close', () => { this.frame.src = ''; });
+  }
+  open(film) {
+    this.title.textContent = `${film.title} · ${film.year}`;
+    this.frame.src = `https://www.youtube-nocookie.com/embed/${film.videoId}?autoplay=1&rel=0`;
+    this.dialog.showModal();
+  }
+  close() { this.dialog.close(); }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:31:53
+
+args: relativePath=src/index.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Archivio di cinema di fantascienza classico curato da Marco Parenzan.">
+  <title>Orbita Vintage — Cinema sci-fi d'epoca</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale"><a href="#" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="#catalogo" class="hidden border-b border-acid pb-1 font-mono text-xs uppercase tracking-widest sm:block">Esplora l'archivio ↓</a></nav>
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-16 lg:grid-cols-[1fr_.58fr] lg:px-8 lg:py-24"><div><p class="mb-5 font-mono text-xs uppercase tracking-[.35em] text-acid">Trasmissioni dal futuro passato</p><h1 class="max-w-4xl font-display text-6xl leading-[.88] tracking-tight sm:text-7xl lg:text-8xl">Orbita<br><em class="font-normal text-rust">Vintage.</em></h1></div><div class="flex flex-col justify-end border-l border-white/20 pl-6"><p class="max-w-md text-lg leading-relaxed text-paper/70">Una raccolta di link a video trovati su YouTube: B-movie, invasioni, esplorazioni spaziali e futuri impossibili.</p><div class="mt-8 flex gap-8 font-mono text-xs uppercase tracking-widest"><span><strong id="hero-count" class="block text-3xl font-normal text-paper">—</strong> titoli</span><span><strong class="block text-3xl font-normal text-paper">1936</strong> dal</span></div></div></div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <section id="novita" aria-labelledby="new-title" class="mb-20"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Appena intercettati</p><h2 id="new-title" class="mt-2 font-display text-4xl">Novità</h2></div><div id="new-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="evidenza" aria-labelledby="featured-title" class="mb-20 border-y border-white/15 py-14"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Scelti dal curatore</p><h2 id="featured-title" class="mt-2 font-display text-4xl">In evidenza</h2></div><div id="featured-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="catalogo" aria-labelledby="catalog-title">
+      <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Archivio 01</p><h2 id="catalog-title" class="mt-2 font-display text-4xl">Il catalogo</h2></div><p id="result-count" class="font-mono text-xs uppercase tracking-widest text-paper/55" aria-live="polite"></p></div>
+      <form id="filters" class="mb-10 grid gap-px overflow-hidden rounded-sm border border-white/15 bg-white/15 md:grid-cols-[1.6fr_1fr_1fr_1fr]" role="search">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Cerca</span><input id="search" type="search" placeholder="Titolo o protagonista…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/30 focus:text-acid"></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Decennio</span><select id="decade" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i periodi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Genere</span><select id="genre" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i generi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Ordina</span><select id="sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="added-desc">Aggiunti di recente</option><option value="year-asc">Anno: meno recenti</option><option value="year-desc">Anno: più recenti</option><option value="title-asc">Titolo: A–Z</option></select></label>
+      </form>
+      <div id="film-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div><div id="empty" class="hidden border-y border-white/15 py-20 text-center"><p class="font-display text-3xl">Nessun segnale ricevuto.</p><button id="reset" class="mt-5 font-mono text-xs uppercase tracking-widest text-acid">Azzera i filtri</button></div><div class="mt-14 text-center"><button id="load-more" class="border border-paper/50 px-8 py-4 font-mono text-xs uppercase tracking-[.2em] transition hover:border-acid hover:bg-acid hover:text-ink">Carica altre trasmissioni</button></div>
+    </section>
+  </main>
+
+  <footer class="mt-20 border-t border-white/15 px-5 py-10 lg:px-8"><div class="mx-auto max-w-7xl"><div class="mb-8 border-l-2 border-rust pl-5"><h2 class="font-mono text-xs uppercase tracking-[.25em] text-rust">Disclaimer</h2><p class="mt-3 max-w-4xl text-sm leading-relaxed text-paper/55">I filmati, i marchi e le opere citate appartengono ai rispettivi titolari dei diritti. Orbita Vintage è un'opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento. I video non sono ospitati su questo sito: vengono incorporati o collegati da YouTube e possono essere rimossi dai rispettivi proprietari.</p></div><div class="flex flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/45 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Ideato e curato da <a href="https://www.linkedin.com/n/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline decoration-paper/30 underline-offset-4 transition hover:text-acid">Marco Parenzan ↗</a></p><p>Video ospitati da YouTube</p></div></div></footer>
+
+  <dialog id="player-dialog" class="m-auto w-[min(100%-2rem,64rem)] bg-black p-0 text-paper backdrop:bg-black/85"><div class="border border-white/20 bg-ink"><div class="flex items-center justify-between border-b border-white/15 p-4"><div><p class="font-mono text-[10px] uppercase tracking-widest text-acid">Ora in proiezione</p><h2 id="player-title" class="mt-1 font-display text-xl"></h2></div><button id="close-player" class="grid size-10 place-items-center border border-white/20 text-xl hover:bg-white hover:text-black" aria-label="Chiudi player">×</button></div><div class="aspect-video"><iframe id="player-frame" class="size-full" title="Player YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div></dialog>
+  <script type="module" src="js/main.js"></script>
+</body></html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:31:53
+
+args: relativePath=docs/UPDATE_WORKFLOW.md
+result: # Procedura di aggiornamento del catalogo
+
+Questa checklist è la memoria operativa persistente di Orbita Vintage. Deve essere riletta ogni volta che Marco fornisce nuovi nomi o collegamenti da aggiungere.
+
+## Regole fondamentali
+
+1. **Non riordinare fisicamente `rows`.** La posizione in `src/js/FilmRepository.js` rappresenta l'ordine storico di inserimento.
+2. **Aggiungere sempre in fondo.** Anche se un film è più vecchio degli altri, il suo nuovo record va in coda.
+3. **Un solo lotto “Novità”.** Quando arriva un nuovo lotto, tutti i precedenti smettono di essere nuovi e `newIds` deve contenere soltanto gli ID appena aggiunti.
+4. **Non inventare disponibilità.** Un video privato, rimosso, non incorporabile o dubbio va segnalato e non presentato come funzionante.
+5. **Tenere sincronizzati sito e documentazione.** `FilmRepository.js`, `docs/CATALOGO.md` e `log.md` devono descrivere lo stesso catalogo.
+
+## Checklist per ogni nuovo titolo
+
+### 1. Interpretazione e verifica
+
+- Correggere refusi evidenti nei titoli e nei protocolli URL, per esempio `htps://` → `https://`.
+- Se viene fornito un URL, estrarre e verificare l'ID YouTube.
+- Provare YouTube oEmbed quando possibile per controllare titolo, disponibilità e canale.
+- Controllare che l'ID e il titolo non siano già presenti nel repository.
+- Se il collegamento non è verificabile automaticamente, dichiararlo senza sostenere che sia sicuramente funzionante.
+
+### 2. Raccolta dei metadati
+
+Per ogni film determinare:
+
+- titolo corretto;
+- anno dell'opera;
+- uno o più generi coerenti con quelli già usati;
+- protagonisti principali;
+- ID del video YouTube;
+- eventuale scelta manuale `featured`.
+
+I collegamenti YouTube, Wikipedia e IMDb vengono derivati dal repository. Verificare comunque che le ricerche generate siano sensate.
+
+### 3. Aggiornamento di `FilmRepository.js`
+
+- Aggiungere ogni nuovo record **alla fine** dell'array `rows`.
+- Non spostare i record esistenti per anno o titolo.
+- Sostituire `newIds` con l'insieme degli ID del nuovo lotto.
+- Lasciare invariato `featuredIds`, salvo richiesta di Marco o necessità dovuta a una rimozione.
+- Se un titolo viene rimosso, cancellarlo anche da `newIds` e `featuredIds`.
+
+Formato corrente del record:
+
+```js
+['Titolo', 1956, 'Genere, Altro genere', 'Interprete, Interprete', 'youtubeId']
+```
+
+### 4. Aggiornamento del catalogo Markdown
+
+Aggiornare `docs/CATALOGO.md`:
+
+- inserire il titolo nella sezione del decennio corretto;
+- mantenere l'ordinamento per anno all'interno del documento;
+- aggiungere il link YouTube completo;
+- aggiornare data e numero totale dei titoli;
+- aggiornare la nota sull'ultimo inserimento, se necessario.
+
+Il catalogo Markdown è cronologico per anno; il repository JavaScript resta invece ordinato per inserimento.
+
+### 5. Aggiornamento del log
+
+Aggiungere in cima alla cronologia di `log.md`:
+
+- data;
+- titoli aggiunti, rimossi o sostituiti;
+- URL nuovi o corretti;
+- eventuali variazioni ai film in evidenza;
+- nuovo totale del catalogo.
+
+### 6. Controllo tecnico
+
+- Rileggere i file modificati.
+- Controllare virgole, parentesi, import/export e ID duplicati.
+- Verificare che `newIds` contenga soltanto il lotto corrente.
+- Verificare che tutti i titoli di `FilmRepository.js` compaiano in `docs/CATALOGO.md` e viceversa.
+- Avviare il server statico e controllare homepage, Novità, In evidenza, ricerca e player.
+- Comunicare chiaramente eventuali limiti di verifica o incorporamento.
+
+## Rimozione o sostituzione di un video
+
+Quando Marco segnala un video privato o non funzionante:
+
+- se non esiste un'alternativa, rimuovere il titolo dal repository e dal catalogo Markdown;
+- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**, perché è un nuovo inserimento operativo;
+- aggiornare `newIds` se la sostituzione deve essere presentata come novità;
+- aggiornare `featuredIds` se conteneva il vecchio ID;
+- registrare l'operazione in `log.md`.
+
+## File da controllare sempre
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `README.md`, solo quando cambiano struttura, funzioni o istruzioni
+- `docs/README.md`, solo quando cambia il flusso operativo
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:31:53
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 3 agosto 2026
+
+#### Interfaccia
+
+- Aggiunto nel footer il link **[Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)** e corretto il riferimento al repository RalfAI nel README.
+- Aggiunto nel footer un invito a proporre correzioni, informazioni e nuovi film tramite una [Issue GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new); aggiunto lo stesso riferimento nel README.
+- Trasformate le sezioni **Novità**, **In evidenza** e **Il catalogo** della homepage in tre schede, con **Il catalogo** selezionato inizialmente.
+- Aggiunta navigazione accessibile tra le schede tramite frecce, `Home` ed `End`; il collegamento “Esplora l'archivio” attiva direttamente il catalogo.
+- Resa fissa in alto la barra di navigazione della homepage, con sfondo semitrasparente, blur e bordo, affinché resti accessibile durante lo scorrimento.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento YouTube: <https://www.youtube.com/watch?v=vQNqyjvd1Jg> e inserito in fondo al repository come novità corrente.
+- Rimossi perché privati o non più disponibili: Destination Moon e il precedente collegamento di Meteor.
+- Rimossi su richiesta: Frankenstein Meets the Space Monster, The Blob, Missile to the Moon, The Brain from Planet Arous, Earth vs. the Flying Saucers, Target Earth e Devil Girl from Mars.
+- Aggiornato il catalogo a **42 titoli** e riallineata la selezione dei film in evidenza.
+- Creato `docs/CATALOGO.md`, catalogo cronologico consultabile da GitHub con tutti i collegamenti YouTube attivi.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata una pagina editoriale dedicata a **Il pianeta proibito** (*Forbidden Planet*, 1956), il film preferito di Marco Parenzan.
+- Aggiunti scheda tecnica, trama senza spoiler, cast, approfondimento e collegamenti a Wikipedia e IMDb.
+- Aggiunta la scheda **I Krell**, dedicata alla civiltà scomparsa di Altair IV, alla Grande Macchina, all'educatore plastico e al significato tematico della loro tecnologia.
+- Segnalata in modo trasparente l'assenza di un film completo disponibile su YouTube.
+- Aggiunta la locandina storica e il collegamento alla scheda IMDb.
+- Sostituito il riferimento remoto della locandina con il file locale `src/assets/Forbiddenplanetposter.jpg` e rimosso il precedente wrapper SVG.
+- Creata una gallery responsive con le 10 immagini in `src/assets/forbiddenplanet`, lightbox, navigazione, zoom e controlli da tastiera.
+- Aggiunto in homepage il collegamento “Il mio film preferito”.
+
+#### Documentazione e repository
+
+- Ampliato il `README.md` con descrizione, funzionalità, architettura, avvio locale, gestione del catalogo, disclaimer e crediti.
+- Aggiunto un capitolo sulla realizzazione conversazionale del progetto con RalfAI.
+- Aggiunto in alto a destra nella homepage il logo GitHub con collegamento al repository `marcoparenzan/orbitavintage`.
+- Creato questo registro degli aggiornamenti.
+- Creata la procedura persistente `docs/UPDATE_WORKFLOW.md` per le future importazioni.
+
+#### Funzioni editoriali
+
+- Stabilito che l'ordine fisico dei record in `FilmRepository.js` rappresenta l'ordine di inserimento e che ogni nuovo record va aggiunto in fondo.
+- Introdotti i flag logici `isNew` e `featured` e le sezioni **Novità** e **In evidenza**.
+- Aggiunti alle schede i collegamenti ai canali YouTube, recuperati tramite oEmbed con fallback al video.
+- Inserito il disclaimer sui diritti e sulle finalità gratuite e non commerciali del progetto.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive **Orbita Vintage** con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Importato e ripulito il primo gruppo di collegamenti YouTube.
+- Implementati ricerca per titolo e interpreti, filtri per decennio e genere e ordinamento per inserimento, anno e titolo.
+- Aggiunti anteprime YouTube, player modale, collegamenti a Wikipedia e IMDb e caricamento progressivo.
+- Inseriti il nome e i crediti di Marco Parenzan con collegamento LinkedIn.
+- Aggiornati titolo e descrizione della homepage.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:32:08
+
+args: relativePath=src/js/PlayerModal.js, content=export class PlayerModal {
+  constructor(dialog, frame, title, closeButton) {
+    this.dialog = dialog;
+    this.frame = frame;
+    this.title = title;
+    this.configureFrame();
+    this.createFallback();
+    closeButton.addEventListener('click', () => this.close());
+    dialog.addEventListener('click', event => { if (event.target === dialog) this.close(); });
+    dialog.addEventListener('close', () => { this.frame.src = 'about:blank'; });
+  }
+
+  configureFrame() {
+    this.frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    this.frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    this.frame.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    this.frame.setAttribute('allowfullscreen', '');
+  }
+
+  createFallback() {
+    const container = document.createElement('div');
+    container.className = 'flex flex-col gap-3 border-t border-white/15 p-4 sm:flex-row sm:items-center sm:justify-between';
+    container.innerHTML = `
+      <p class="text-xs leading-relaxed text-paper/50">Se YouTube non consente la riproduzione incorporata, puoi aprire direttamente il video.</p>
+      <a data-youtube-fallback target="_blank" rel="noopener noreferrer" class="shrink-0 border border-acid px-4 py-2 text-center font-mono text-[10px] uppercase tracking-widest text-acid transition hover:bg-acid hover:text-ink">Apri su YouTube ↗</a>`;
+    this.frame.closest('.aspect-video').after(container);
+    this.fallback = container.querySelector('[data-youtube-fallback]');
+  }
+
+  open(film) {
+    const pageOrigin = window.location.origin;
+    const validOrigin = pageOrigin.startsWith('http') ? pageOrigin : '';
+    const parameters = new URLSearchParams({
+      autoplay: '1',
+      rel: '0',
+      playsinline: '1',
+      widget_referrer: window.location.href
+    });
+    if (validOrigin) parameters.set('origin', validOrigin);
+
+    this.title.textContent = `${film.title} · ${film.year}`;
+    this.fallback.href = film.youtube;
+    this.fallback.setAttribute('aria-label', `Apri ${film.title} su YouTube`);
+    this.frame.src = `https://www.youtube.com/embed/${encodeURIComponent(film.videoId)}?${parameters}`;
+    this.dialog.showModal();
+  }
+
+  close() {
+    if (this.dialog.open) this.dialog.close();
+  }
+}
+result: OK — written src/js/PlayerModal.js (2315 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:32:20
+
+args: relativePath=docs/UPDATE_WORKFLOW.md, content=# Procedura di aggiornamento del catalogo
+
+Questa checklist è la memoria operativa persistente di Orbita Vintage. Deve essere riletta ogni volta che Marco fornisce nuovi nomi o collegamenti da aggiungere.
+
+## Regole fondamentali
+
+1. **Non riordinare fisicamente `rows`.** La posizione in `src/js/FilmRepository.js` rappresenta l'ordine storico di inserimento.
+2. **Aggiungere sempre in fondo.** Anche se un film è più vecchio degli altri, il suo nuovo record va in coda.
+3. **Un solo lotto “Novità”.** Quando arriva un nuovo lotto, tutti i precedenti smettono di essere nuovi e `newIds` deve contenere soltanto gli ID appena aggiunti.
+4. **Non inventare disponibilità.** Un video privato, rimosso, non incorporabile o dubbio va segnalato e non presentato come funzionante.
+5. **Tenere sincronizzati sito e documentazione.** `FilmRepository.js`, `docs/CATALOGO.md` e `log.md` devono descrivere lo stesso catalogo.
+
+## Checklist per ogni nuovo titolo
+
+### 1. Interpretazione e verifica
+
+- Correggere refusi evidenti nei titoli e nei protocolli URL, per esempio `htps://` → `https://`.
+- Se viene fornito un URL, estrarre e verificare l'ID YouTube.
+- Provare YouTube oEmbed quando possibile per controllare titolo, disponibilità e canale.
+- Controllare che l'ID e il titolo non siano già presenti nel repository.
+- Controllare separatamente se il proprietario consente l'incorporamento: un link funzionante non garantisce che il player embedded sia autorizzato.
+- Se il collegamento non è verificabile automaticamente, dichiararlo senza sostenere che sia sicuramente funzionante.
+
+### 2. Raccolta dei metadati
+
+Per ogni film determinare:
+
+- titolo corretto;
+- anno dell'opera;
+- uno o più generi coerenti con quelli già usati;
+- protagonisti principali;
+- ID del video YouTube;
+- eventuale scelta manuale `featured`.
+
+I collegamenti YouTube, Wikipedia e IMDb vengono derivati dal repository. Verificare comunque che le ricerche generate siano sensate.
+
+### 3. Aggiornamento di `FilmRepository.js`
+
+- Aggiungere ogni nuovo record **alla fine** dell'array `rows`.
+- Non spostare i record esistenti per anno o titolo.
+- Sostituire `newIds` con l'insieme degli ID del nuovo lotto.
+- Lasciare invariato `featuredIds`, salvo richiesta di Marco o necessità dovuta a una rimozione.
+- Se un titolo viene rimosso, cancellarlo anche da `newIds` e `featuredIds`.
+
+Formato corrente del record:
+
+```js
+['Titolo', 1956, 'Genere, Altro genere', 'Interprete, Interprete', 'youtubeId']
+```
+
+### 4. Aggiornamento del catalogo Markdown
+
+Aggiornare `docs/CATALOGO.md`:
+
+- inserire il titolo nella sezione del decennio corretto;
+- mantenere l'ordinamento per anno all'interno del documento;
+- aggiungere il link YouTube completo;
+- aggiornare data e numero totale dei titoli;
+- aggiornare la nota sull'ultimo inserimento, se necessario.
+
+Il catalogo Markdown è cronologico per anno; il repository JavaScript resta invece ordinato per inserimento.
+
+### 5. Aggiornamento del log
+
+Aggiungere in cima alla cronologia di `log.md` data, titoli aggiunti/rimossi/sostituiti, URL corretti, variazioni ai film in evidenza e nuovo totale.
+
+### 6. Controllo tecnico
+
+- Rileggere i file modificati.
+- Controllare virgole, parentesi, import/export e ID duplicati.
+- Verificare che `newIds` contenga soltanto il lotto corrente.
+- Verificare che repository e catalogo Markdown siano sincronizzati.
+- Avviare il server statico e controllare homepage, schede, ricerca e player.
+- Controllare il player anche sul dominio pubblico: YouTube Error 153 può dipendere dall'assenza del referrer o dalle policy di hosting.
+- Non impostare sul sito `Referrer-Policy: no-referrer`; il player usa `strict-origin-when-cross-origin`.
+- Conservare sempre il fallback “Apri su YouTube”, perché il proprietario può disabilitare l'incorporamento.
+
+## Rimozione o sostituzione di un video
+
+Quando Marco segnala un video privato o non funzionante:
+
+- se non esiste un'alternativa, rimuovere il titolo dal repository e dal catalogo Markdown;
+- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**;
+- aggiornare `newIds` se la sostituzione deve essere presentata come novità;
+- aggiornare `featuredIds` se conteneva il vecchio ID;
+- registrare l'operazione in `log.md`.
+
+## File da controllare sempre
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `README.md`, solo quando cambiano struttura, funzioni o istruzioni
+- `docs/README.md`, solo quando cambia il flusso operativo
+
+result: OK — written docs/UPDATE_WORKFLOW.md (4470 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:32:32
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 3 agosto 2026
+
+#### Interfaccia e player
+
+- Corretto il player YouTube per mitigare **Error 153** sul sito pubblico: endpoint embed standard, `referrerpolicy="strict-origin-when-cross-origin"`, parametri dinamici `origin` e `widget_referrer`.
+- Aggiunto nel dialog del player un collegamento di riserva permanente **Apri su YouTube**, utile anche per i video il cui proprietario vieta l'incorporamento.
+- Aggiunto nel footer il link **[Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)** e corretto il riferimento al repository RalfAI nel README.
+- Aggiunto nel footer un invito a proporre correzioni, informazioni e nuovi film tramite una [Issue GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new).
+- Trasformate le sezioni **Novità**, **In evidenza** e **Il catalogo** in tre schede, con **Il catalogo** selezionato inizialmente.
+- Resa fissa in alto la barra di navigazione della homepage.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento YouTube: <https://www.youtube.com/watch?v=vQNqyjvd1Jg> e inserito in fondo al repository come novità corrente.
+- Rimossi perché privati o non più disponibili: Destination Moon e il precedente collegamento di Meteor.
+- Rimossi su richiesta: Frankenstein Meets the Space Monster, The Blob, Missile to the Moon, The Brain from Planet Arous, Earth vs. the Flying Saucers, Target Earth e Devil Girl from Mars.
+- Aggiornato il catalogo a **42 titoli** e riallineata la selezione dei film in evidenza.
+- Creato `docs/CATALOGO.md`, catalogo cronologico consultabile da GitHub con tutti i collegamenti YouTube attivi.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata una pagina editoriale dedicata a **Il pianeta proibito** (*Forbidden Planet*, 1956), il film preferito di Marco Parenzan.
+- Aggiunti scheda tecnica, trama senza spoiler, cast, approfondimento e collegamenti a Wikipedia e IMDb.
+- Aggiunta la scheda **I Krell**, dedicata alla civiltà scomparsa di Altair IV, alla Grande Macchina, all'educatore plastico e al significato tematico della loro tecnologia.
+- Segnalata in modo trasparente l'assenza di un film completo disponibile su YouTube.
+- Aggiunta la locandina storica locale e il collegamento alla scheda IMDb.
+- Creata una gallery responsive con le 10 immagini in `src/assets/forbiddenplanet`, lightbox, navigazione, zoom e controlli da tastiera.
+- Aggiunto in homepage il collegamento “Il mio film preferito”.
+
+#### Documentazione e repository
+
+- Ampliato il `README.md` con descrizione, funzionalità, architettura, avvio locale, gestione del catalogo, disclaimer e crediti.
+- Aggiunto un capitolo sulla realizzazione conversazionale del progetto con RalfAI.
+- Aggiunto in alto a destra nella homepage il logo GitHub con collegamento al repository.
+- Creato questo registro e la procedura persistente `docs/UPDATE_WORKFLOW.md`.
+
+#### Funzioni editoriali
+
+- Stabilito che l'ordine fisico dei record in `FilmRepository.js` rappresenta l'ordine di inserimento e che ogni nuovo record va aggiunto in fondo.
+- Introdotti i flag `isNew` e `featured` e le sezioni **Novità** e **In evidenza**.
+- Aggiunti alle schede i collegamenti ai canali YouTube tramite oEmbed con fallback al video.
+- Inserito il disclaimer sui diritti e sulle finalità gratuite e non commerciali.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive **Orbita Vintage** con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Importato e ripulito il primo gruppo di collegamenti YouTube.
+- Implementati ricerca, filtri, ordinamento, anteprime, player modale, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti il nome e i crediti di Marco Parenzan con collegamento LinkedIn.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (4201 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:32:36
+
+args: relativePath=src/js/PlayerModal.js
+result: export class PlayerModal {
+  constructor(dialog, frame, title, closeButton) {
+    this.dialog = dialog;
+    this.frame = frame;
+    this.title = title;
+    this.configureFrame();
+    this.createFallback();
+    closeButton.addEventListener('click', () => this.close());
+    dialog.addEventListener('click', event => { if (event.target === dialog) this.close(); });
+    dialog.addEventListener('close', () => { this.frame.src = 'about:blank'; });
+  }
+
+  configureFrame() {
+    this.frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    this.frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    this.frame.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    this.frame.setAttribute('allowfullscreen', '');
+  }
+
+  createFallback() {
+    const container = document.createElement('div');
+    container.className = 'flex flex-col gap-3 border-t border-white/15 p-4 sm:flex-row sm:items-center sm:justify-between';
+    container.innerHTML = `
+      <p class="text-xs leading-relaxed text-paper/50">Se YouTube non consente la riproduzione incorporata, puoi aprire direttamente il video.</p>
+      <a data-youtube-fallback target="_blank" rel="noopener noreferrer" class="shrink-0 border border-acid px-4 py-2 text-center font-mono text-[10px] uppercase tracking-widest text-acid transition hover:bg-acid hover:text-ink">Apri su YouTube ↗</a>`;
+    this.frame.closest('.aspect-video').after(container);
+    this.fallback = container.querySelector('[data-youtube-fallback]');
+  }
+
+  open(film) {
+    const pageOrigin = window.location.origin;
+    const validOrigin = pageOrigin.startsWith('http') ? pageOrigin : '';
+    const parameters = new URLSearchParams({
+      autoplay: '1',
+      rel: '0',
+      playsinline: '1',
+      widget_referrer: window.location.href
+    });
+    if (validOrigin) parameters.set('origin', validOrigin);
+
+    this.title.textContent = `${film.title} · ${film.year}`;
+    this.fallback.href = film.youtube;
+    this.fallback.setAttribute('aria-label', `Apri ${film.title} su YouTube`);
+    this.frame.src = `https://www.youtube.com/embed/${encodeURIComponent(film.videoId)}?${parameters}`;
+    this.dialog.showModal();
+  }
+
+  close() {
+    if (this.dialog.open) this.dialog.close();
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:32:36
+
+args: relativePath=src/js/main.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:32:36
+
+args: relativePath=src/index.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Archivio di cinema di fantascienza classico curato da Marco Parenzan.">
+  <title>Orbita Vintage — Cinema sci-fi d'epoca</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale"><a href="#" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="#catalogo" class="hidden border-b border-acid pb-1 font-mono text-xs uppercase tracking-widest sm:block">Esplora l'archivio ↓</a></nav>
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-16 lg:grid-cols-[1fr_.58fr] lg:px-8 lg:py-24"><div><p class="mb-5 font-mono text-xs uppercase tracking-[.35em] text-acid">Trasmissioni dal futuro passato</p><h1 class="max-w-4xl font-display text-6xl leading-[.88] tracking-tight sm:text-7xl lg:text-8xl">Orbita<br><em class="font-normal text-rust">Vintage.</em></h1></div><div class="flex flex-col justify-end border-l border-white/20 pl-6"><p class="max-w-md text-lg leading-relaxed text-paper/70">Una raccolta di link a video trovati su YouTube: B-movie, invasioni, esplorazioni spaziali e futuri impossibili.</p><div class="mt-8 flex gap-8 font-mono text-xs uppercase tracking-widest"><span><strong id="hero-count" class="block text-3xl font-normal text-paper">—</strong> titoli</span><span><strong class="block text-3xl font-normal text-paper">1936</strong> dal</span></div></div></div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <section id="novita" aria-labelledby="new-title" class="mb-20"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Appena intercettati</p><h2 id="new-title" class="mt-2 font-display text-4xl">Novità</h2></div><div id="new-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="evidenza" aria-labelledby="featured-title" class="mb-20 border-y border-white/15 py-14"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Scelti dal curatore</p><h2 id="featured-title" class="mt-2 font-display text-4xl">In evidenza</h2></div><div id="featured-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="catalogo" aria-labelledby="catalog-title">
+      <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Archivio 01</p><h2 id="catalog-title" class="mt-2 font-display text-4xl">Il catalogo</h2></div><p id="result-count" class="font-mono text-xs uppercase tracking-widest text-paper/55" aria-live="polite"></p></div>
+      <form id="filters" class="mb-10 grid gap-px overflow-hidden rounded-sm border border-white/15 bg-white/15 md:grid-cols-[1.6fr_1fr_1fr_1fr]" role="search">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Cerca</span><input id="search" type="search" placeholder="Titolo o protagonista…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/30 focus:text-acid"></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Decennio</span><select id="decade" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i periodi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Genere</span><select id="genre" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i generi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Ordina</span><select id="sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="added-desc">Aggiunti di recente</option><option value="year-asc">Anno: meno recenti</option><option value="year-desc">Anno: più recenti</option><option value="title-asc">Titolo: A–Z</option></select></label>
+      </form>
+      <div id="film-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div><div id="empty" class="hidden border-y border-white/15 py-20 text-center"><p class="font-display text-3xl">Nessun segnale ricevuto.</p><button id="reset" class="mt-5 font-mono text-xs uppercase tracking-widest text-acid">Azzera i filtri</button></div><div class="mt-14 text-center"><button id="load-more" class="border border-paper/50 px-8 py-4 font-mono text-xs uppercase tracking-[.2em] transition hover:border-acid hover:bg-acid hover:text-ink">Carica altre trasmissioni</button></div>
+    </section>
+  </main>
+
+  <footer class="mt-20 border-t border-white/15 px-5 py-10 lg:px-8"><div class="mx-auto max-w-7xl"><div class="mb-8 border-l-2 border-rust pl-5"><h2 class="font-mono text-xs uppercase tracking-[.25em] text-rust">Disclaimer</h2><p class="mt-3 max-w-4xl text-sm leading-relaxed text-paper/55">I filmati, i marchi e le opere citate appartengono ai rispettivi titolari dei diritti. Orbita Vintage è un'opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento. I video non sono ospitati su questo sito: vengono incorporati o collegati da YouTube e possono essere rimossi dai rispettivi proprietari.</p></div><div class="flex flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/45 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Ideato e curato da <a href="https://www.linkedin.com/n/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline decoration-paper/30 underline-offset-4 transition hover:text-acid">Marco Parenzan ↗</a></p><p>Video ospitati da YouTube</p></div></div></footer>
+
+  <dialog id="player-dialog" class="m-auto w-[min(100%-2rem,64rem)] bg-black p-0 text-paper backdrop:bg-black/85"><div class="border border-white/20 bg-ink"><div class="flex items-center justify-between border-b border-white/15 p-4"><div><p class="font-mono text-[10px] uppercase tracking-widest text-acid">Ora in proiezione</p><h2 id="player-title" class="mt-1 font-display text-xl"></h2></div><button id="close-player" class="grid size-10 place-items-center border border-white/20 text-xl hover:bg-white hover:text-black" aria-label="Chiudi player">×</button></div><div class="aspect-video"><iframe id="player-frame" class="size-full" title="Player YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div></dialog>
+  <script type="module" src="js/main.js"></script>
+</body></html>
+
+---
+
+### TOOL — StaticServer.Start — 22:32:40
+
+args: port=0
+result: http://127.0.0.1:61029
+
+---
+
+### AGENT — 22:32:48
+
+L’errore YouTube **153** indica in genere che il player non riceve un `Referer`/identificatore client valido. Aggiorno l’iframe con una policy esplicita, passo l’origine pubblica al player, uso l’endpoint embed standard di YouTube e aggiungo nel dialog un collegamento di riserva “Apri su YouTube” qualora uno specifico canale vieti comunque l’incorporamento.
+Applico la correzione direttamente al player: `youtube.com/embed`, `referrerpolicy="strict-origin-when-cross-origin"`, parametri `origin` e `widget_referrer` basati sul dominio pubblico. Il fallback verso YouTube resterà sempre visibile sotto al player, perché alcuni video possono vietare l’incorporamento indipendentemente dall’errore 153.
+Sì. **YouTube Error 153** normalmente indica che il player incorporato non riceve un `Referer` o un’identificazione valida del sito che lo ospita.
+
+Ho aggiornato il player con:
+
+- endpoint standard `youtube.com/embed`;
+- `referrerpolicy="strict-origin-when-cross-origin"`;
+- parametro `origin` ricavato automaticamente dal dominio pubblico;
+- parametro `widget_referrer` con l’URL della pagina;
+- pulsante permanente **“Apri su YouTube”** sotto al player, come fallback.
+
+### Importante per il sito pubblicato
+
+Controlla che il servizio di hosting non invii questo header:
+
+```http
+Referrer-Policy: no-referrer
+```
+
+È preferibile:
+
+```http
+Referrer-Policy: strict-origin-when-cross-origin
+```
+
+Dopo la pubblicazione potrebbe essere necessario svuotare la cache del browser o della CDN.
+
+Alcuni proprietari possono comunque disabilitare l’incorporamento per singoli video: in quei casi non è possibile aggirare legittimamente il blocco, ma il nuovo pulsante permette di aprire immediatamente il video su YouTube.
+
+Anteprima locale:
+
+**http://127.0.0.1:61029/**
+
+---
+
