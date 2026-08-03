@@ -2,6 +2,8 @@
 import { PosterArtwork } from './PosterArtwork.js';
 import { ForbiddenPlanetGallery } from './ForbiddenPlanetGallery.js';
 import { KrellCivilization } from './KrellCivilization.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   new PosterArtwork(document.querySelector('[aria-label="Illustrazione astratta del pianeta Altair IV"]')).render();
@@ -10,4 +12,6 @@ document.addEventListener('DOMContentLoaded', () => {
   new KrellCivilization(tabList, tabList?.parentElement).render();
   const page = new FavoriteFilmPage(tabList, document.querySelectorAll('[data-panel]'));
   page.init();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
 });

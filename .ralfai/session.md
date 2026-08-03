@@ -11157,3 +11157,1268 @@ Anteprima locale:
 
 ---
 
+### USER — 22:36:48
+
+Puoi aggiornare il mio link? htps://www.linkedin.com/in/marcoparenzan/
+Puoi verificare che sia anche mobile e responsivo il sito?
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:36:55
+
+args: relativePath=src/index.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Archivio di cinema di fantascienza classico curato da Marco Parenzan.">
+  <title>Orbita Vintage — Cinema sci-fi d'epoca</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale"><a href="#" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="#catalogo" class="hidden border-b border-acid pb-1 font-mono text-xs uppercase tracking-widest sm:block">Esplora l'archivio ↓</a></nav>
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-16 lg:grid-cols-[1fr_.58fr] lg:px-8 lg:py-24"><div><p class="mb-5 font-mono text-xs uppercase tracking-[.35em] text-acid">Trasmissioni dal futuro passato</p><h1 class="max-w-4xl font-display text-6xl leading-[.88] tracking-tight sm:text-7xl lg:text-8xl">Orbita<br><em class="font-normal text-rust">Vintage.</em></h1></div><div class="flex flex-col justify-end border-l border-white/20 pl-6"><p class="max-w-md text-lg leading-relaxed text-paper/70">Una raccolta di link a video trovati su YouTube: B-movie, invasioni, esplorazioni spaziali e futuri impossibili.</p><div class="mt-8 flex gap-8 font-mono text-xs uppercase tracking-widest"><span><strong id="hero-count" class="block text-3xl font-normal text-paper">—</strong> titoli</span><span><strong class="block text-3xl font-normal text-paper">1936</strong> dal</span></div></div></div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <section id="novita" aria-labelledby="new-title" class="mb-20"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Appena intercettati</p><h2 id="new-title" class="mt-2 font-display text-4xl">Novità</h2></div><div id="new-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="evidenza" aria-labelledby="featured-title" class="mb-20 border-y border-white/15 py-14"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Scelti dal curatore</p><h2 id="featured-title" class="mt-2 font-display text-4xl">In evidenza</h2></div><div id="featured-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="catalogo" aria-labelledby="catalog-title">
+      <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Archivio 01</p><h2 id="catalog-title" class="mt-2 font-display text-4xl">Il catalogo</h2></div><p id="result-count" class="font-mono text-xs uppercase tracking-widest text-paper/55" aria-live="polite"></p></div>
+      <form id="filters" class="mb-10 grid gap-px overflow-hidden rounded-sm border border-white/15 bg-white/15 md:grid-cols-[1.6fr_1fr_1fr_1fr]" role="search">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Cerca</span><input id="search" type="search" placeholder="Titolo o protagonista…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/30 focus:text-acid"></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Decennio</span><select id="decade" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i periodi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Genere</span><select id="genre" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i generi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Ordina</span><select id="sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="added-desc">Aggiunti di recente</option><option value="year-asc">Anno: meno recenti</option><option value="year-desc">Anno: più recenti</option><option value="title-asc">Titolo: A–Z</option></select></label>
+      </form>
+      <div id="film-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div><div id="empty" class="hidden border-y border-white/15 py-20 text-center"><p class="font-display text-3xl">Nessun segnale ricevuto.</p><button id="reset" class="mt-5 font-mono text-xs uppercase tracking-widest text-acid">Azzera i filtri</button></div><div class="mt-14 text-center"><button id="load-more" class="border border-paper/50 px-8 py-4 font-mono text-xs uppercase tracking-[.2em] transition hover:border-acid hover:bg-acid hover:text-ink">Carica altre trasmissioni</button></div>
+    </section>
+  </main>
+
+  <footer class="mt-20 border-t border-white/15 px-5 py-10 lg:px-8"><div class="mx-auto max-w-7xl"><div class="mb-8 border-l-2 border-rust pl-5"><h2 class="font-mono text-xs uppercase tracking-[.25em] text-rust">Disclaimer</h2><p class="mt-3 max-w-4xl text-sm leading-relaxed text-paper/55">I filmati, i marchi e le opere citate appartengono ai rispettivi titolari dei diritti. Orbita Vintage è un'opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento. I video non sono ospitati su questo sito: vengono incorporati o collegati da YouTube e possono essere rimossi dai rispettivi proprietari.</p></div><div class="flex flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/45 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Ideato e curato da <a href="https://www.linkedin.com/n/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline decoration-paper/30 underline-offset-4 transition hover:text-acid">Marco Parenzan ↗</a></p><p>Video ospitati da YouTube</p></div></div></footer>
+
+  <dialog id="player-dialog" class="m-auto w-[min(100%-2rem,64rem)] bg-black p-0 text-paper backdrop:bg-black/85"><div class="border border-white/20 bg-ink"><div class="flex items-center justify-between border-b border-white/15 p-4"><div><p class="font-mono text-[10px] uppercase tracking-widest text-acid">Ora in proiezione</p><h2 id="player-title" class="mt-1 font-display text-xl"></h2></div><button id="close-player" class="grid size-10 place-items-center border border-white/20 text-xl hover:bg-white hover:text-black" aria-label="Chiudi player">×</button></div><div class="aspect-video"><iframe id="player-frame" class="size-full" title="Player YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div></dialog>
+  <script type="module" src="js/main.js"></script>
+</body></html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:36:55
+
+args: relativePath=src/il-pianeta-proibito.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pagina speciale di Orbita Vintage dedicata a Il pianeta proibito, il film preferito di Marco Parenzan.">
+  <title>Il pianeta proibito — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html#catalogo" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">← Torna all'archivio</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative isolate overflow-hidden border-b border-white/15">
+      <div class="absolute inset-0 -z-20 bg-[radial-gradient(circle_at_72%_42%,rgba(226,91,57,.35),transparent_18%),radial-gradient(circle_at_73%_43%,rgba(215,255,63,.12),transparent_33%)]"></div>
+      <div class="absolute right-[8%] top-1/2 -z-10 size-[22rem] -translate-y-1/2 rounded-full border border-rust/40 shadow-[0_0_90px_rgba(226,91,57,.18)] sm:size-[34rem]"></div>
+      <div class="mx-auto grid min-h-[44rem] max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-[1.2fr_.8fr] lg:px-8">
+        <div>
+          <div class="mb-7 flex flex-wrap items-center gap-3 font-mono text-[10px] uppercase tracking-[.25em]"><span class="bg-rust px-3 py-2 text-white">Il preferito di Marco</span><span class="text-paper/50">Dossier speciale 01</span></div>
+          <p class="font-mono text-xs uppercase tracking-[.35em] text-acid">Forbidden Planet · 1956</p>
+          <h1 class="mt-5 max-w-4xl font-display text-6xl leading-[.9] tracking-tight sm:text-7xl lg:text-8xl">Il pianeta<br><em class="font-normal text-rust">proibito.</em></h1>
+          <p class="mt-8 max-w-2xl text-xl leading-relaxed text-paper/65">Un classico visionario: Shakespeare nello spazio, una civiltà scomparsa e i mostri che portiamo dentro di noi.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="https://it.wikipedia.org/wiki/Il_pianeta_proibito" target="_blank" rel="noopener noreferrer" class="bg-acid px-5 py-3 font-mono text-[10px] uppercase tracking-widest text-ink transition hover:bg-paper">Wikipedia ↗</a>
+            <a href="https://www.imdb.com/title/tt0049223/" target="_blank" rel="noopener noreferrer" class="border border-paper/40 px-5 py-3 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">IMDb ↗</a>
+          </div>
+        </div>
+        <div aria-label="Illustrazione astratta del pianeta Altair IV" class="relative mx-auto aspect-square w-full max-w-md">
+          <div class="absolute inset-[8%] rounded-full border border-rust/30 bg-[radial-gradient(circle_at_35%_30%,#e8e1d1_0%,#e25b39_8%,#3b1714_38%,#090b0d_72%)] shadow-[0_0_80px_rgba(226,91,57,.28)]"></div>
+          <div class="absolute left-0 right-0 top-1/2 h-px -rotate-12 bg-gradient-to-r from-transparent via-acid/70 to-transparent"></div>
+          <div class="absolute bottom-[8%] right-[5%] font-mono text-[9px] uppercase tracking-[.35em] text-paper/40">Altair IV · 16.7 ly</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+      <div class="grid gap-12 lg:grid-cols-[.65fr_1.35fr]">
+        <aside>
+          <p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Scheda di volo</p>
+          <dl class="mt-6 divide-y divide-white/10 border-y border-white/15 text-sm">
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Anno</dt><dd class="col-span-2">1956</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Regia</dt><dd class="col-span-2">Fred M. Wilcox</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Produzione</dt><dd class="col-span-2">Metro-Goldwyn-Mayer</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Durata</dt><dd class="col-span-2">98 minuti</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Musica</dt><dd class="col-span-2">Bebe e Louis Barron</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Ispirazione</dt><dd class="col-span-2"><em>La tempesta</em> di Shakespeare</dd></div>
+          </dl>
+        </aside>
+
+        <div>
+          <div id="detail-tabs" role="tablist" aria-label="Approfondimenti" class="mb-8 inline-flex border border-white/15 p-1 font-mono text-[10px] uppercase tracking-widest">
+            <button data-tab="trama" role="tab" aria-controls="trama" class="px-4 py-3">Trama</button>
+            <button data-tab="cast" role="tab" aria-controls="cast" class="px-4 py-3">Cast</button>
+            <button data-tab="eredita" role="tab" aria-controls="eredita" class="px-4 py-3">Perché è speciale</button>
+          </div>
+          <div id="trama" data-panel role="tabpanel" class="max-w-3xl">
+            <h2 class="font-display text-4xl">Altair IV non risponde.</h2>
+            <p class="mt-5 text-lg leading-relaxed text-paper/65">Nel XXIII secolo, l'incrociatore stellare C-57D raggiunge Altair IV per scoprire cosa sia accaduto a una spedizione scomparsa vent'anni prima. Sul pianeta restano il dottor Morbius, sua figlia Altaira e Robby il robot. Sotto la superficie dormono le meraviglie dei Krell — e una forza invisibile che nessuna tecnologia sembra poter fermare.</p>
+            <p class="mt-4 font-mono text-[10px] uppercase tracking-widest text-paper/35">Sinossi senza rivelare il finale</p>
+          </div>
+          <div id="cast" data-panel role="tabpanel" class="hidden">
+            <ul class="grid gap-px overflow-hidden bg-white/10 sm:grid-cols-2">
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Walter Pidgeon</strong><span class="text-sm text-paper/45">Dottor Edward Morbius</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Anne Francis</strong><span class="text-sm text-paper/45">Altaira Morbius</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Leslie Nielsen</strong><span class="text-sm text-paper/45">Comandante J. J. Adams</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Robby the Robot</strong><span class="text-sm text-paper/45">Robby</span></li>
+            </ul>
+          </div>
+          <div id="eredita" data-panel role="tabpanel" class="hidden max-w-3xl">
+            <h2 class="font-display text-4xl">Fantascienza adulta, prima di tutto.</h2>
+            <div class="mt-5 space-y-4 text-lg leading-relaxed text-paper/65"><p>È uno dei primi grandi film ambientati interamente su un altro pianeta, con una produzione a colori e in CinemaScope di ambizione rara per l'epoca.</p><p>La colonna sonora elettronica dei Barron, Robby e l'immenso apparato dei Krell hanno lasciato una traccia riconoscibile nella fantascienza televisiva e cinematografica successiva.</p><p>Ma al centro non c'è la tecnologia: c'è l'inconscio. È questo incontro fra meraviglia, mistero e fragilità umana a renderlo ancora moderno.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-white/15 bg-white/[.025]">
+      <div class="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-[1fr_auto] lg:items-center lg:px-8">
+        <div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Segnale non ancora acquisito</p><h2 class="mt-3 font-display text-4xl">Il film completo non è disponibile nell'archivio.</h2><p class="mt-4 max-w-3xl leading-relaxed text-paper/55">Marco possiede il DVD, ma non è stato ancora trovato un caricamento YouTube completo e funzionante. La pagina rimarrà qui in attesa di una fonte legittima: nessun player vuoto e nessun collegamento ingannevole.</p></div>
+        <a href="https://www.youtube.com/results?search_query=Forbidden+Planet+1956+official+trailer" target="_blank" rel="noopener noreferrer" class="border border-rust px-6 py-4 text-center font-mono text-[10px] uppercase tracking-widest text-rust transition hover:bg-rust hover:text-white">Cerca il trailer su YouTube ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="px-5 py-10 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/45 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Il film preferito di <a href="https://www.linkedin.com/n/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline decoration-paper/30 underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="index.html" class="hover:text-acid">Torna alla base ↑</a></div></footer>
+  <script type="module" src="js/favorite.js"></script>
+</body>
+</html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:36:55
+
+args: relativePath=src/js/FavoriteLink.js
+result: export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex items-center gap-4 sm:gap-5';
+    links.innerHTML = `
+      <a href="il-pianeta-proibito.html" class="hidden border-b border-rust pb-1 font-mono text-[10px] uppercase tracking-widest text-rust transition hover:text-paper sm:block">Il mio film preferito →</a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid">
+        <svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+      </a>`;
+    if (archiveLink) {
+      archiveLink.classList.remove('hidden');
+      archiveLink.classList.add('hidden', 'md:block');
+      links.insertBefore(archiveLink, links.lastElementChild);
+    }
+    this.navigation.append(links);
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:36:55
+
+args: relativePath=src/js/HomeTabs.js
+result: export class HomeTabs {
+  constructor(main, panels, initialId = 'catalogo') {
+    this.main = main;
+    this.panels = panels.filter(Boolean);
+    this.initialId = initialId;
+  }
+
+  render() {
+    if (!this.main || !this.panels.length) return;
+    this.tabList = document.createElement('div');
+    this.tabList.id = 'home-tabs';
+    this.tabList.setAttribute('role', 'tablist');
+    this.tabList.setAttribute('aria-label', 'Sezioni della raccolta');
+    this.tabList.className = 'mb-12 grid grid-cols-3 border border-white/15 bg-white/5 p-1 font-mono text-[10px] uppercase tracking-widest sm:inline-grid sm:min-w-[32rem]';
+
+    const labels = { novita: 'Novità', evidenza: 'In evidenza', catalogo: 'Il catalogo' };
+    this.panels.forEach(panel => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.homeTab = panel.id;
+      button.id = `tab-${panel.id}`;
+      button.setAttribute('role', 'tab');
+      button.setAttribute('aria-controls', panel.id);
+      button.className = 'px-3 py-4 transition sm:px-6';
+      button.textContent = labels[panel.id] || panel.id;
+      button.addEventListener('click', () => this.select(panel.id));
+      button.addEventListener('keydown', event => this.onKeydown(event));
+      this.tabList.append(button);
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', button.id);
+    });
+
+    this.main.prepend(this.tabList);
+    document.querySelectorAll('a[href="#catalogo"]').forEach(link => link.addEventListener('click', () => this.select('catalogo')));
+    this.select(this.initialId);
+  }
+
+  select(id) {
+    if (!this.panels.some(panel => panel.id === id)) return;
+    this.tabList.querySelectorAll('[data-home-tab]').forEach(button => {
+      const active = button.dataset.homeTab === id;
+      button.setAttribute('aria-selected', String(active));
+      button.tabIndex = active ? 0 : -1;
+      button.classList.toggle('bg-acid', active);
+      button.classList.toggle('text-ink', active);
+      button.classList.toggle('text-paper/50', !active);
+    });
+    this.panels.forEach(panel => panel.classList.toggle('hidden', panel.id !== id));
+  }
+
+  onKeydown(event) {
+    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    const tabs = [...this.tabList.querySelectorAll('[data-home-tab]')];
+    const current = tabs.indexOf(event.currentTarget);
+    const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (current + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+    this.select(tabs[next].dataset.homeTab);
+    tabs[next].focus();
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:36:55
+
+args: relativePath=src/js/ForbiddenPlanetGallery.js
+result: export class ForbiddenPlanetGallery {
+  constructor(main) {
+    this.main = main; this.index = 0; this.scale = 1;
+    this.images = [
+      ['assets/forbiddenplanet/5f09ba4e46d6141a95c9ebc1_Forbidden_Planet_Krell_lab_SMALL.jpeg', 'Il laboratorio dei Krell'],
+      ['assets/forbiddenplanet/5f09ba4ece6fe3d7fe3d79aa_Forbidden_Planet_Krell_MachinebestC.png', 'La grande macchina dei Krell'],
+      ['assets/forbiddenplanet/image-w1280.webp', 'Visioni da Altair IV'],
+      ['assets/forbiddenplanet/images%20(1).jpg', 'Il mondo di Forbidden Planet'],
+      ['assets/forbiddenplanet/images%20(2).jpg', 'Scena dal film'],
+      ['assets/forbiddenplanet/images%20(3).jpg', 'Un’altra immagine da Altair IV'],
+      ['assets/forbiddenplanet/images.jpg', 'Forbidden Planet, 1956'],
+      ['assets/forbiddenplanet/qd2e2HirVELvSKukcphg6n.jpg', 'Esplorando il pianeta proibito'],
+      ['assets/forbiddenplanet/s-l400.jpg', 'Memorabilia di Forbidden Planet'],
+      ['assets/forbiddenplanet/u148.jpg', 'Immagine d’archivio del film']
+    ];
+  }
+
+  render() {
+    if (!this.main) return;
+    const anchor = [...this.main.querySelectorAll('section')].at(-1);
+    const section = document.createElement('section');
+    section.className = 'border-t border-white/15'; section.setAttribute('aria-labelledby', 'gallery-title');
+    section.innerHTML = `<div class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><div class="mb-9 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Archivio visuale</p><h2 id="gallery-title" class="mt-2 font-display text-4xl">Immagini da Altair IV</h2></div><p class="font-mono text-[10px] uppercase tracking-widest text-paper/40">Seleziona un'immagine per ingrandirla</p></div><div data-gallery-grid class="grid auto-rows-[13rem] gap-3 sm:grid-cols-2 lg:grid-cols-3"></div></div>`;
+    anchor.before(section);
+    section.querySelector('[data-gallery-grid]').replaceChildren(...this.images.map(([src, caption], index) => this.createTile(src, caption, index)));
+    this.createLightbox();
+  }
+
+  createTile(src, caption, index) {
+    const figure = document.createElement('figure');
+    figure.className = `group relative overflow-hidden bg-white/5 ${index === 0 || index === 6 ? 'sm:row-span-2' : ''}`;
+    figure.innerHTML = `<button type="button" class="size-full text-left" aria-label="Ingrandisci: ${caption}"><img src="${src}" alt="${caption}" loading="lazy" class="size-full object-cover grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0"><span class="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-black/90 to-transparent p-4 pt-12"><span class="font-display text-lg">${caption}</span><span class="grid size-8 shrink-0 place-items-center rounded-full bg-acid text-lg text-ink">＋</span></span></button>`;
+    figure.querySelector('button').addEventListener('click', () => this.open(index)); return figure;
+  }
+
+  createLightbox() {
+    this.dialog = document.createElement('dialog');
+    this.dialog.className = 'm-auto h-[min(92vh,60rem)] w-[min(96vw,80rem)] max-w-none overflow-hidden bg-black p-0 text-paper backdrop:bg-black/90';
+    this.dialog.setAttribute('aria-label', 'Galleria immagini ingrandite');
+    this.dialog.innerHTML = `<div class="flex h-full flex-col border border-white/20 bg-ink"><div class="flex items-center justify-between gap-3 border-b border-white/15 p-3"><div class="min-w-0"><p data-counter class="font-mono text-[9px] uppercase tracking-widest text-acid"></p><h3 data-caption class="truncate font-display text-lg"></h3></div><div class="flex shrink-0 gap-2"><button data-zoom-out class="grid size-9 place-items-center border border-white/20 hover:bg-white hover:text-black" aria-label="Riduci">−</button><button data-reset class="hidden border border-white/20 px-3 font-mono text-[9px] uppercase tracking-widest hover:bg-white hover:text-black sm:block">100%</button><button data-zoom-in class="grid size-9 place-items-center border border-white/20 hover:bg-white hover:text-black" aria-label="Ingrandisci">＋</button><button data-close class="grid size-9 place-items-center border border-white/20 text-xl hover:bg-white hover:text-black" aria-label="Chiudi">×</button></div></div><div class="relative min-h-0 flex-1 overflow-auto bg-black/70"><div class="flex min-h-full min-w-full items-center justify-center p-4"><img data-full alt="" class="max-h-full max-w-full origin-center object-contain transition-transform duration-200"></div><button data-prev class="absolute left-3 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-black/70 text-2xl hover:bg-acid hover:text-ink" aria-label="Immagine precedente">‹</button><button data-next class="absolute right-3 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-black/70 text-2xl hover:bg-acid hover:text-ink" aria-label="Immagine successiva">›</button></div></div>`;
+    document.body.append(this.dialog); this.full = this.dialog.querySelector('[data-full]'); this.caption = this.dialog.querySelector('[data-caption]'); this.counter = this.dialog.querySelector('[data-counter]');
+    this.dialog.querySelector('[data-close]').addEventListener('click', () => this.dialog.close());
+    this.dialog.querySelector('[data-prev]').addEventListener('click', () => this.move(-1)); this.dialog.querySelector('[data-next]').addEventListener('click', () => this.move(1));
+    this.dialog.querySelector('[data-zoom-in]').addEventListener('click', () => this.zoom(.25)); this.dialog.querySelector('[data-zoom-out]').addEventListener('click', () => this.zoom(-.25)); this.dialog.querySelector('[data-reset]').addEventListener('click', () => this.resetZoom());
+    this.dialog.addEventListener('click', event => { if (event.target === this.dialog) this.dialog.close(); });
+    this.dialog.addEventListener('keydown', event => { if (event.key === 'ArrowLeft') this.move(-1); if (event.key === 'ArrowRight') this.move(1); if (event.key === '+' || event.key === '=') this.zoom(.25); if (event.key === '-') this.zoom(-.25); });
+  }
+
+  open(index) { this.index = index; this.update(); this.dialog.showModal(); }
+  move(step) { this.index = (this.index + step + this.images.length) % this.images.length; this.update(); }
+  update() { const [src, caption] = this.images[this.index]; this.full.src = src; this.full.alt = caption; this.caption.textContent = caption; this.counter.textContent = `${this.index + 1} / ${this.images.length}`; this.resetZoom(); }
+  zoom(amount) { this.scale = Math.min(3, Math.max(.5, this.scale + amount)); this.applyZoom(); }
+  resetZoom() { this.scale = 1; this.applyZoom(); }
+  applyZoom() { this.full.style.transform = `scale(${this.scale})`; }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:36:55
+
+args: relativePath=README.md
+result: # Orbita Vintage
+
+> Trasmissioni dal futuro passato.
+
+**Orbita Vintage** è una raccolta gratuita e indipendente di collegamenti a film e contenuti di fantascienza trovati su YouTube: B-movie, invasioni aliene, esplorazioni spaziali, robot, mostri e futuri impossibili.
+
+Il progetto è ideato e curato da [Marco Parenzan](https://www.linkedin.com/n/marcoparenzan/) ed è disponibile nel repository [marcoparenzan/orbitavintage](https://github.com/marcoparenzan/orbitavintage).
+
+## Catalogo dei film
+
+Il repertorio completo, ordinato per anno e consultabile direttamente dal repository, è disponibile nel **[catalogo cronologico con tutti i link YouTube](docs/CATALOGO.md)**.
+
+## Correzioni e proposte
+
+Per ogni correzione, informazione aggiuntiva o proposta di film da pubblicare, è possibile **[aprire una Issue nel repository GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new)**.
+
+Quando possibile, indicare il titolo, l'anno e un collegamento YouTube pubblico e funzionante.
+
+## Caratteristiche
+
+- catalogo responsive di film e contenuti sci-fi;
+- ricerca per titolo e interpreti;
+- filtri per decennio e genere;
+- ordinamento per data di inserimento, anno e titolo;
+- schede **Novità**, **In evidenza** e **Il catalogo**;
+- anteprime ricavate da YouTube;
+- riproduzione dei video incorporabili in un player modale;
+- collegamento al video e al canale YouTube che lo ha pubblicato;
+- collegamenti alle schede Wikipedia e IMDb;
+- caricamento progressivo dei risultati;
+- pagina editoriale dedicata a [Il pianeta proibito](src/il-pianeta-proibito.html), il film preferito del curatore.
+
+## Tecnologie
+
+Il sito non richiede compilazione, package manager o framework:
+
+- HTML5 semantico;
+- [Tailwind CSS](https://tailwindcss.com/) tramite Play CDN;
+- JavaScript vanilla con moduli ES;
+- API oEmbed di YouTube per recuperare il nome e il link del canale;
+- immagini di anteprima fornite da YouTube.
+
+Ogni componente o responsabilità JavaScript è isolato in una classe nel proprio file sotto `src/js/`. `src/js/main.js` crea i servizi e collega i componenti alla pagina.
+
+## Struttura del progetto
+
+```text
+orbitavintage/
+├── src/
+│   ├── index.html                  # homepage e catalogo
+│   ├── il-pianeta-proibito.html   # dossier editoriale
+│   └── js/                         # componenti JavaScript
+├── links/
+│   └── __toadd__/                  # collegamenti da elaborare
+├── docs/
+│   ├── CATALOGO.md                 # elenco cronologico e link ai film
+│   ├── UPDATE_WORKFLOW.md          # procedura di aggiornamento
+│   └── README.md                   # note operative
+├── log.md                          # cronologia delle modifiche
+└── README.md
+```
+
+## Avvio locale
+
+I moduli ES non devono essere caricati aprendo `index.html` con `file://`. Servire invece la cartella `src/` con un server HTTP statico.
+
+```bash
+cd src
+python -m http.server 8000
+```
+
+Aprire quindi `http://localhost:8000/`. Non esistono dipendenze da installare né una fase di build.
+
+## Aggiornamento del catalogo
+
+`src/js/FilmRepository.js` conserva l’ordine cronologico di inserimento. I nuovi record devono essere aggiunti **sempre in fondo** all’array `rows`.
+
+Per ogni nuovo lotto proveniente da `links/__toadd__/`:
+
+1. verificare il collegamento YouTube ed evitare duplicati;
+2. ricavare titolo, anno, generi, interpreti e ID del video;
+3. aggiungere il record in fondo a `rows`;
+4. aggiornare `newIds`, affinché soltanto l’ultimo lotto abbia `isNew: true`;
+5. aggiornare facoltativamente `featuredIds`;
+6. aggiornare [`docs/CATALOGO.md`](docs/CATALOGO.md), mantenendo l'elenco ordinato per anno;
+7. aggiornare [`log.md`](log.md);
+8. verificare anteprima, player, Wikipedia, IMDb e canale YouTube.
+
+La procedura completa è disponibile in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+## Come è stato realizzato con RalfAI
+
+Orbita Vintage è stato sviluppato in modo conversazionale con **[RalfAI](https://github.com/marcoparenzan/RalfAI)**, un assistente autonomo per lo sviluppo front-end.
+
+Marco ha definito progressivamente contenuti, stile e flusso editoriale attraverso richieste in linguaggio naturale. RalfAI ha quindi:
+
+1. esplorato i file e i collegamenti disponibili senza modificare le fonti originali;
+2. trasformato l’idea in un’applicazione statica con HTML, Tailwind CSS e JavaScript vanilla;
+3. organizzato la logica in piccole classi indipendenti;
+4. costruito il repository dei film e i metadati necessari;
+5. implementato ricerca, filtri, ordinamento, player, novità e titoli in evidenza;
+6. aggiunto progressivamente crediti, disclaimer, link ai canali e pagine editoriali;
+7. riletto i file generati e avviato un server statico per ogni anteprima.
+
+Il risultato non dipende da RalfAI durante l’esecuzione: tutti i file prodotti sono normali sorgenti web, leggibili e modificabili manualmente. RalfAI è stato lo strumento usato per progettare, implementare e rifinire il sito, non una dipendenza dell’applicazione.
+
+## Diritti e finalità
+
+Filmati, marchi, immagini e opere citate appartengono ai rispettivi titolari dei diritti. Orbita Vintage è un’opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento.
+
+I video non sono ospitati nel repository: vengono incorporati o collegati da YouTube e possono essere modificati o rimossi dai rispettivi proprietari. La presenza di un link non implica la proprietà o l’approvazione del contenuto da parte di Orbita Vintage.
+
+## Autore
+
+Ideato e curato da **[Marco Parenzan](https://www.linkedin.com/n/marcoparenzan/)**.
+
+Codice sorgente: **[github.com/marcoparenzan/orbitavintage](https://github.com/marcoparenzan/orbitavintage)**.
+
+**[Creato con RalfAI](https://github.com/marcoparenzan/RalfAI).**
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:36:55
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 3 agosto 2026
+
+#### Interfaccia e player
+
+- Corretto il player YouTube per mitigare **Error 153** sul sito pubblico: endpoint embed standard, `referrerpolicy="strict-origin-when-cross-origin"`, parametri dinamici `origin` e `widget_referrer`.
+- Aggiunto nel dialog del player un collegamento di riserva permanente **Apri su YouTube**, utile anche per i video il cui proprietario vieta l'incorporamento.
+- Aggiunto nel footer il link **[Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)** e corretto il riferimento al repository RalfAI nel README.
+- Aggiunto nel footer un invito a proporre correzioni, informazioni e nuovi film tramite una [Issue GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new).
+- Trasformate le sezioni **Novità**, **In evidenza** e **Il catalogo** in tre schede, con **Il catalogo** selezionato inizialmente.
+- Resa fissa in alto la barra di navigazione della homepage.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento YouTube: <https://www.youtube.com/watch?v=vQNqyjvd1Jg> e inserito in fondo al repository come novità corrente.
+- Rimossi perché privati o non più disponibili: Destination Moon e il precedente collegamento di Meteor.
+- Rimossi su richiesta: Frankenstein Meets the Space Monster, The Blob, Missile to the Moon, The Brain from Planet Arous, Earth vs. the Flying Saucers, Target Earth e Devil Girl from Mars.
+- Aggiornato il catalogo a **42 titoli** e riallineata la selezione dei film in evidenza.
+- Creato `docs/CATALOGO.md`, catalogo cronologico consultabile da GitHub con tutti i collegamenti YouTube attivi.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata una pagina editoriale dedicata a **Il pianeta proibito** (*Forbidden Planet*, 1956), il film preferito di Marco Parenzan.
+- Aggiunti scheda tecnica, trama senza spoiler, cast, approfondimento e collegamenti a Wikipedia e IMDb.
+- Aggiunta la scheda **I Krell**, dedicata alla civiltà scomparsa di Altair IV, alla Grande Macchina, all'educatore plastico e al significato tematico della loro tecnologia.
+- Segnalata in modo trasparente l'assenza di un film completo disponibile su YouTube.
+- Aggiunta la locandina storica locale e il collegamento alla scheda IMDb.
+- Creata una gallery responsive con le 10 immagini in `src/assets/forbiddenplanet`, lightbox, navigazione, zoom e controlli da tastiera.
+- Aggiunto in homepage il collegamento “Il mio film preferito”.
+
+#### Documentazione e repository
+
+- Ampliato il `README.md` con descrizione, funzionalità, architettura, avvio locale, gestione del catalogo, disclaimer e crediti.
+- Aggiunto un capitolo sulla realizzazione conversazionale del progetto con RalfAI.
+- Aggiunto in alto a destra nella homepage il logo GitHub con collegamento al repository.
+- Creato questo registro e la procedura persistente `docs/UPDATE_WORKFLOW.md`.
+
+#### Funzioni editoriali
+
+- Stabilito che l'ordine fisico dei record in `FilmRepository.js` rappresenta l'ordine di inserimento e che ogni nuovo record va aggiunto in fondo.
+- Introdotti i flag `isNew` e `featured` e le sezioni **Novità** e **In evidenza**.
+- Aggiunti alle schede i collegamenti ai canali YouTube tramite oEmbed con fallback al video.
+- Inserito il disclaimer sui diritti e sulle finalità gratuite e non commerciali.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive **Orbita Vintage** con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Importato e ripulito il primo gruppo di collegamenti YouTube.
+- Implementati ricerca, filtri, ordinamento, anteprime, player modale, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti il nome e i crediti di Marco Parenzan con collegamento LinkedIn.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:37:15
+
+args: relativePath=src/js/LinkedInProfile.js, content=export class LinkedInProfile {
+  constructor(root = document) { this.root = root; }
+
+  update() {
+    this.root.querySelectorAll('a[href*="linkedin.com"][href*="marcoparenzan"]').forEach(link => {
+      link.href = 'https://www.linkedin.com/in/marcoparenzan/';
+      link.rel = 'noopener noreferrer';
+    });
+  }
+}
+result: OK — written src/js/LinkedInProfile.js (314 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:37:15
+
+args: relativePath=src/js/ResponsiveLayout.js, content=export class ResponsiveLayout {
+  constructor(page = document) { this.page = page; }
+
+  apply() {
+    this.improveNavigation();
+    this.improveTypography();
+    this.improveTabs();
+    this.improveDialogs();
+    this.improveFooter();
+  }
+
+  improveNavigation() {
+    this.page.querySelectorAll('header nav').forEach(nav => {
+      nav.classList.add('min-w-0', 'gap-3', 'py-3', 'sm:py-5');
+      const brand = nav.firstElementChild;
+      brand?.classList.add('min-w-0', 'shrink');
+      const brandText = brand?.lastChild;
+      if (brandText?.nodeType === Node.TEXT_NODE) {
+        const label = document.createElement('span');
+        label.className = 'truncate tracking-[.15em] sm:tracking-[.25em]';
+        label.textContent = brandText.textContent;
+        brandText.replaceWith(label);
+      }
+    });
+  }
+
+  improveTypography() {
+    this.page.querySelectorAll('h1').forEach(title => {
+      title.classList.remove('text-6xl');
+      title.classList.add('text-5xl', 'min-[380px]:text-6xl');
+    });
+    this.page.querySelectorAll('h2').forEach(title => title.classList.add('break-words'));
+  }
+
+  improveTabs() {
+    const detailTabs = this.page.querySelector('#detail-tabs');
+    if (detailTabs) {
+      detailTabs.classList.remove('inline-flex');
+      detailTabs.classList.add('flex', 'max-w-full', 'overflow-x-auto', 'overscroll-x-contain');
+      detailTabs.querySelectorAll('button').forEach(button => button.classList.add('shrink-0', 'whitespace-nowrap'));
+    }
+    const homeTabs = this.page.querySelector('#home-tabs');
+    homeTabs?.classList.add('w-full', 'overflow-hidden');
+    homeTabs?.querySelectorAll('button').forEach(button => button.classList.add('min-w-0', 'leading-tight'));
+  }
+
+  improveDialogs() {
+    this.page.querySelectorAll('dialog').forEach(dialog => dialog.classList.add('max-h-[95dvh]'));
+    const player = this.page.querySelector('#player-dialog');
+    player?.classList.add('w-[calc(100%-1rem)]', 'sm:w-[min(100%-2rem,64rem)]');
+  }
+
+  improveFooter() {
+    this.page.querySelectorAll('footer .sm\\:flex-row').forEach(row => {
+      row.classList.add('flex-wrap', 'items-start', 'sm:items-center');
+    });
+  }
+}
+result: OK — written src/js/ResponsiveLayout.js (2158 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:37:15
+
+args: relativePath=src/js/RalfAILink.js, content=export class RalfAILink {
+  constructor(footer) { this.footer = footer; }
+
+  render() {
+    if (!this.footer) return;
+    const credits = this.footer.querySelector('.sm\\:flex-row');
+    if (!credits) return;
+    const link = document.createElement('a');
+    link.href = 'https://github.com/marcoparenzan/RalfAI';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.className = 'text-paper underline decoration-paper/30 underline-offset-4 transition hover:text-acid';
+    link.textContent = 'Creato con RalfAI ↗';
+    credits.append(link);
+  }
+}
+result: OK — written src/js/RalfAILink.js (568 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:37:25
+
+args: relativePath=src/js/main.js, content=import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+result: OK — written src/js/main.js (2350 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:37:25
+
+args: relativePath=src/js/favorite.js, content=import { FavoriteFilmPage } from './FavoriteFilmPage.js';
+import { PosterArtwork } from './PosterArtwork.js';
+import { ForbiddenPlanetGallery } from './ForbiddenPlanetGallery.js';
+import { KrellCivilization } from './KrellCivilization.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new PosterArtwork(document.querySelector('[aria-label="Illustrazione astratta del pianeta Altair IV"]')).render();
+  new ForbiddenPlanetGallery(document.querySelector('main')).render();
+  const tabList = document.querySelector('#detail-tabs');
+  new KrellCivilization(tabList, tabList?.parentElement).render();
+  const page = new FavoriteFilmPage(tabList, document.querySelectorAll('[data-panel]'));
+  page.init();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+result: OK — written src/js/favorite.js (897 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:37:43
+
+args: relativePath=src/js/ResponsiveLayout.js, content=export class ResponsiveLayout {
+  constructor(page = document) { this.page = page; }
+
+  apply() {
+    this.improveNavigation();
+    this.improveTypography();
+    this.improveTabs();
+    this.improveDialogs();
+    this.improveFooter();
+  }
+
+  improveNavigation() {
+    this.page.querySelectorAll('header nav').forEach(nav => {
+      nav.classList.add('min-w-0', 'gap-3', 'py-3', 'sm:py-5');
+      const brand = nav.firstElementChild;
+      brand?.classList.add('min-w-0', 'shrink');
+      const brandText = brand?.lastChild;
+      if (brandText?.nodeType === Node.TEXT_NODE) {
+        const label = document.createElement('span');
+        label.className = 'truncate tracking-[.15em] sm:tracking-[.25em]';
+        label.textContent = brandText.textContent;
+        brandText.replaceWith(label);
+      }
+    });
+  }
+
+  improveTypography() {
+    this.page.querySelectorAll('h1').forEach(title => {
+      title.classList.remove('text-6xl');
+      title.classList.add('text-5xl', 'min-[380px]:text-6xl');
+    });
+    this.page.querySelectorAll('h2').forEach(title => title.classList.add('break-words'));
+  }
+
+  improveTabs() {
+    const detailTabs = this.page.querySelector('#detail-tabs');
+    if (detailTabs) {
+      detailTabs.classList.remove('inline-flex');
+      detailTabs.classList.add('flex', 'max-w-full', 'overflow-x-auto', 'overscroll-x-contain');
+      detailTabs.querySelectorAll('button').forEach(button => button.classList.add('shrink-0', 'whitespace-nowrap'));
+    }
+    const homeTabs = this.page.querySelector('#home-tabs');
+    homeTabs?.classList.add('w-full', 'overflow-hidden', 'tracking-normal', 'sm:tracking-widest');
+    homeTabs?.querySelectorAll('button').forEach(button => button.classList.add('min-w-0', 'px-1', 'text-[9px]', 'leading-tight', 'sm:px-6', 'sm:text-[10px]'));
+  }
+
+  improveDialogs() {
+    this.page.querySelectorAll('dialog').forEach(dialog => dialog.classList.add('max-h-[95dvh]'));
+    const player = this.page.querySelector('#player-dialog');
+    player?.classList.add('w-[calc(100%-1rem)]', 'sm:w-[min(100%-2rem,64rem)]');
+  }
+
+  improveFooter() {
+    this.page.querySelectorAll('footer .sm\\:flex-row').forEach(row => row.classList.add('flex-wrap', 'items-start', 'sm:items-center'));
+  }
+}
+result: OK — written src/js/ResponsiveLayout.js (2235 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:38:01
+
+args: relativePath=README.md, content=# Orbita Vintage
+
+> Trasmissioni dal futuro passato.
+
+**Orbita Vintage** è una raccolta gratuita e indipendente di collegamenti a film e contenuti di fantascienza trovati su YouTube: B-movie, invasioni aliene, esplorazioni spaziali, robot, mostri e futuri impossibili.
+
+Il progetto è ideato e curato da [Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/) ed è disponibile nel repository [marcoparenzan/orbitavintage](https://github.com/marcoparenzan/orbitavintage).
+
+## Catalogo dei film
+
+Il repertorio completo, ordinato per anno e consultabile direttamente dal repository, è disponibile nel **[catalogo cronologico con tutti i link YouTube](docs/CATALOGO.md)**.
+
+## Correzioni e proposte
+
+Per ogni correzione, informazione aggiuntiva o proposta di film da pubblicare, è possibile **[aprire una Issue nel repository GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new)**. Quando possibile, indicare titolo, anno e un collegamento YouTube pubblico e funzionante.
+
+## Caratteristiche
+
+- catalogo responsive con schede **Novità**, **In evidenza** e **Il catalogo**;
+- ricerca per titolo e interpreti, filtri per decennio e genere;
+- ordinamento per inserimento, anno e titolo;
+- anteprime YouTube e player modale con collegamento di riserva;
+- link al video, al canale YouTube, a Wikipedia e IMDb;
+- caricamento progressivo dei risultati;
+- pagina editoriale dedicata a [Il pianeta proibito](src/il-pianeta-proibito.html), con dossier e gallery.
+
+## Tecnologie
+
+Il sito non richiede compilazione, package manager o framework:
+
+- HTML5 semantico;
+- [Tailwind CSS](https://tailwindcss.com/) tramite Play CDN;
+- JavaScript vanilla con moduli ES;
+- API oEmbed di YouTube per recuperare nome e link del canale.
+
+Ogni componente JavaScript è isolato in una classe nel proprio file sotto `src/js/`; `src/js/main.js` inizializza l'applicazione.
+
+## Struttura del progetto
+
+```text
+orbitavintage/
+├── src/
+│   ├── index.html
+│   ├── il-pianeta-proibito.html
+│   ├── assets/
+│   └── js/
+├── links/__toadd__/
+├── docs/
+│   ├── CATALOGO.md
+│   ├── UPDATE_WORKFLOW.md
+│   └── README.md
+├── log.md
+└── README.md
+```
+
+## Avvio locale
+
+I moduli ES devono essere serviti via HTTP, non aperti tramite `file://`.
+
+```bash
+cd src
+python -m http.server 8000
+```
+
+Aprire quindi `http://localhost:8000/`. Non esistono dipendenze da installare né una fase di build.
+
+## Aggiornamento del catalogo
+
+`src/js/FilmRepository.js` conserva l’ordine di inserimento. I nuovi record devono essere aggiunti **sempre in fondo** all’array `rows`.
+
+Per ogni nuovo lotto:
+
+1. verificare URL YouTube e duplicati;
+2. ricavare titolo, anno, generi, interpreti e ID video;
+3. aggiungere i record in fondo a `rows`;
+4. aggiornare `newIds` con il solo lotto corrente;
+5. aggiornare eventualmente `featuredIds`;
+6. sincronizzare [`docs/CATALOGO.md`](docs/CATALOGO.md) e [`log.md`](log.md);
+7. verificare anteprima, player e link esterni.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+## Come è stato realizzato con RalfAI
+
+Orbita Vintage è stato sviluppato in modo conversazionale con **[RalfAI](https://github.com/marcoparenzan/RalfAI)**, un assistente autonomo per lo sviluppo front-end.
+
+Marco ha definito progressivamente contenuti, stile e flusso editoriale in linguaggio naturale. RalfAI ha esplorato le fonti, realizzato l'app statica, organizzato il codice in classi, costruito il catalogo e implementato ricerca, filtri, player, sezioni editoriali e documentazione.
+
+Il sito non dipende da RalfAI durante l’esecuzione: i file prodotti sono normali sorgenti web leggibili e modificabili manualmente.
+
+## Diritti e finalità
+
+Filmati, marchi, immagini e opere citate appartengono ai rispettivi titolari. Orbita Vintage è un’opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento.
+
+I video non sono ospitati nel repository: vengono incorporati o collegati da YouTube e possono essere modificati o rimossi dai rispettivi proprietari.
+
+## Autore
+
+Ideato e curato da **[Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/)**.
+
+- [Codice sorgente di Orbita Vintage](https://github.com/marcoparenzan/orbitavintage)
+- [Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)
+
+result: OK — written README.md (4234 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:38:11
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 3 agosto 2026
+
+#### Interfaccia e player
+
+- Aggiornato il profilo LinkedIn di Marco Parenzan a <https://www.linkedin.com/in/marcoparenzan/> in entrambe le pagine e nel README.
+- Completata una revisione responsive per smartphone: navigazioni più compatte, titoli fluidi, tab orizzontali scrollabili nella pagina editoriale, tab homepage leggibili su schermi stretti, dialog limitati all'altezza del viewport e footer adattivo.
+- Corretto il player YouTube per mitigare **Error 153**: endpoint embed standard, `referrerpolicy="strict-origin-when-cross-origin"`, parametri dinamici `origin` e `widget_referrer`.
+- Aggiunto nel dialog un collegamento di riserva **Apri su YouTube**.
+- Aggiunti nel footer i link a RalfAI e alle Issue GitHub.
+- Trasformate **Novità**, **In evidenza** e **Il catalogo** in tre schede, con il catalogo selezionato inizialmente.
+- Resa fissa in alto la navigazione della homepage.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento YouTube e inserito in fondo come novità corrente.
+- Rimossi Destination Moon, il precedente collegamento di Meteor e sette titoli segnalati come non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina editoriale dedicata a *Il pianeta proibito* con scheda tecnica, trama, cast e approfondimenti.
+- Aggiunta la scheda **I Krell** sulla civiltà di Altair IV.
+- Aggiunta la locandina storica locale.
+- Creata una gallery responsive con 10 immagini, lightbox, navigazione, zoom e controlli da tastiera.
+
+#### Documentazione e repository
+
+- Ampliato il README con descrizione, architettura, avvio locale, workflow, disclaimer, crediti e capitolo RalfAI.
+- Aggiunto il logo GitHub alla homepage.
+- Creati questo registro e `docs/UPDATE_WORKFLOW.md`.
+
+#### Funzioni editoriali
+
+- Stabilito che l'ordine fisico in `FilmRepository.js` rappresenta l'ordine di inserimento e che i nuovi record vanno aggiunti in fondo.
+- Introdotti i flag `isNew` e `featured`.
+- Aggiunti link ai canali YouTube tramite oEmbed e disclaimer sui diritti.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (2911 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 22:38:26
+
+args: relativePath=src/js/ResponsiveLayout.js, content=export class ResponsiveLayout {
+  constructor(page = document) { this.page = page; }
+
+  apply() {
+    this.improveNavigation();
+    this.improveTypography();
+    this.improveTabs();
+    this.improveDialogs();
+    this.improveFooter();
+  }
+
+  improveNavigation() {
+    this.page.querySelectorAll('header nav').forEach(nav => {
+      nav.classList.add('min-w-0', 'gap-3', 'py-3', 'sm:py-5');
+      const brand = nav.firstElementChild;
+      brand?.classList.add('min-w-0', 'shrink');
+      const brandText = brand?.lastChild;
+      if (brandText?.nodeType === Node.TEXT_NODE) {
+        const label = document.createElement('span');
+        label.className = 'truncate tracking-[.15em] sm:tracking-[.25em]';
+        label.textContent = brandText.textContent;
+        brandText.replaceWith(label);
+      }
+    });
+  }
+
+  improveTypography() {
+    this.page.querySelectorAll('h1').forEach(title => {
+      title.classList.remove('text-6xl');
+      title.classList.add('text-5xl', 'min-[380px]:text-6xl');
+    });
+    this.page.querySelectorAll('h2').forEach(title => title.classList.add('break-words'));
+  }
+
+  improveTabs() {
+    const detailTabs = this.page.querySelector('#detail-tabs');
+    if (detailTabs) {
+      detailTabs.classList.remove('inline-flex');
+      detailTabs.classList.add('flex', 'max-w-full', 'overflow-x-auto', 'overscroll-x-contain');
+      detailTabs.querySelectorAll('button').forEach(button => button.classList.add('shrink-0', 'whitespace-nowrap'));
+    }
+    const homeTabs = this.page.querySelector('#home-tabs');
+    homeTabs?.classList.add('w-full', 'overflow-hidden', 'tracking-normal', 'sm:tracking-widest');
+    homeTabs?.querySelectorAll('button').forEach(button => {
+      button.classList.remove('px-3');
+      button.classList.add('min-w-0', 'px-1', 'text-[9px]', 'leading-tight', 'sm:px-6', 'sm:text-[10px]');
+    });
+  }
+
+  improveDialogs() {
+    this.page.querySelectorAll('dialog').forEach(dialog => dialog.classList.add('max-h-[95dvh]'));
+    const player = this.page.querySelector('#player-dialog');
+    player?.classList.add('w-[calc(100%-1rem)]', 'sm:w-[min(100%-2rem,64rem)]');
+  }
+
+  improveFooter() {
+    this.page.querySelectorAll('footer .sm\\:flex-row').forEach(row => row.classList.add('flex-wrap', 'items-start', 'sm:items-center'));
+  }
+}
+result: OK — written src/js/ResponsiveLayout.js (2289 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:38:31
+
+args: relativePath=src/js/LinkedInProfile.js
+result: export class LinkedInProfile {
+  constructor(root = document) { this.root = root; }
+
+  update() {
+    this.root.querySelectorAll('a[href*="linkedin.com"][href*="marcoparenzan"]').forEach(link => {
+      link.href = 'https://www.linkedin.com/in/marcoparenzan/';
+      link.rel = 'noopener noreferrer';
+    });
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:38:31
+
+args: relativePath=src/js/ResponsiveLayout.js
+result: export class ResponsiveLayout {
+  constructor(page = document) { this.page = page; }
+
+  apply() {
+    this.improveNavigation();
+    this.improveTypography();
+    this.improveTabs();
+    this.improveDialogs();
+    this.improveFooter();
+  }
+
+  improveNavigation() {
+    this.page.querySelectorAll('header nav').forEach(nav => {
+      nav.classList.add('min-w-0', 'gap-3', 'py-3', 'sm:py-5');
+      const brand = nav.firstElementChild;
+      brand?.classList.add('min-w-0', 'shrink');
+      const brandText = brand?.lastChild;
+      if (brandText?.nodeType === Node.TEXT_NODE) {
+        const label = document.createElement('span');
+        label.className = 'truncate tracking-[.15em] sm:tracking-[.25em]';
+        label.textContent = brandText.textContent;
+        brandText.replaceWith(label);
+      }
+    });
+  }
+
+  improveTypography() {
+    this.page.querySelectorAll('h1').forEach(title => {
+      title.classList.remove('text-6xl');
+      title.classList.add('text-5xl', 'min-[380px]:text-6xl');
+    });
+    this.page.querySelectorAll('h2').forEach(title => title.classList.add('break-words'));
+  }
+
+  improveTabs() {
+    const detailTabs = this.page.querySelector('#detail-tabs');
+    if (detailTabs) {
+      detailTabs.classList.remove('inline-flex');
+      detailTabs.classList.add('flex', 'max-w-full', 'overflow-x-auto', 'overscroll-x-contain');
+      detailTabs.querySelectorAll('button').forEach(button => button.classList.add('shrink-0', 'whitespace-nowrap'));
+    }
+    const homeTabs = this.page.querySelector('#home-tabs');
+    homeTabs?.classList.add('w-full', 'overflow-hidden', 'tracking-normal', 'sm:tracking-widest');
+    homeTabs?.querySelectorAll('button').forEach(button => {
+      button.classList.remove('px-3');
+      button.classList.add('min-w-0', 'px-1', 'text-[9px]', 'leading-tight', 'sm:px-6', 'sm:text-[10px]');
+    });
+  }
+
+  improveDialogs() {
+    this.page.querySelectorAll('dialog').forEach(dialog => dialog.classList.add('max-h-[95dvh]'));
+    const player = this.page.querySelector('#player-dialog');
+    player?.classList.add('w-[calc(100%-1rem)]', 'sm:w-[min(100%-2rem,64rem)]');
+  }
+
+  improveFooter() {
+    this.page.querySelectorAll('footer .sm\\:flex-row').forEach(row => row.classList.add('flex-wrap', 'items-start', 'sm:items-center'));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:38:31
+
+args: relativePath=src/js/main.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:38:31
+
+args: relativePath=src/js/favorite.js
+result: import { FavoriteFilmPage } from './FavoriteFilmPage.js';
+import { PosterArtwork } from './PosterArtwork.js';
+import { ForbiddenPlanetGallery } from './ForbiddenPlanetGallery.js';
+import { KrellCivilization } from './KrellCivilization.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new PosterArtwork(document.querySelector('[aria-label="Illustrazione astratta del pianeta Altair IV"]')).render();
+  new ForbiddenPlanetGallery(document.querySelector('main')).render();
+  const tabList = document.querySelector('#detail-tabs');
+  new KrellCivilization(tabList, tabList?.parentElement).render();
+  const page = new FavoriteFilmPage(tabList, document.querySelectorAll('[data-panel]'));
+  page.init();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 22:38:31
+
+args: relativePath=README.md
+result: # Orbita Vintage
+
+> Trasmissioni dal futuro passato.
+
+**Orbita Vintage** è una raccolta gratuita e indipendente di collegamenti a film e contenuti di fantascienza trovati su YouTube: B-movie, invasioni aliene, esplorazioni spaziali, robot, mostri e futuri impossibili.
+
+Il progetto è ideato e curato da [Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/) ed è disponibile nel repository [marcoparenzan/orbitavintage](https://github.com/marcoparenzan/orbitavintage).
+
+## Catalogo dei film
+
+Il repertorio completo, ordinato per anno e consultabile direttamente dal repository, è disponibile nel **[catalogo cronologico con tutti i link YouTube](docs/CATALOGO.md)**.
+
+## Correzioni e proposte
+
+Per ogni correzione, informazione aggiuntiva o proposta di film da pubblicare, è possibile **[aprire una Issue nel repository GitHub](https://github.com/marcoparenzan/orbitavintage/issues/new)**. Quando possibile, indicare titolo, anno e un collegamento YouTube pubblico e funzionante.
+
+## Caratteristiche
+
+- catalogo responsive con schede **Novità**, **In evidenza** e **Il catalogo**;
+- ricerca per titolo e interpreti, filtri per decennio e genere;
+- ordinamento per inserimento, anno e titolo;
+- anteprime YouTube e player modale con collegamento di riserva;
+- link al video, al canale YouTube, a Wikipedia e IMDb;
+- caricamento progressivo dei risultati;
+- pagina editoriale dedicata a [Il pianeta proibito](src/il-pianeta-proibito.html), con dossier e gallery.
+
+## Tecnologie
+
+Il sito non richiede compilazione, package manager o framework:
+
+- HTML5 semantico;
+- [Tailwind CSS](https://tailwindcss.com/) tramite Play CDN;
+- JavaScript vanilla con moduli ES;
+- API oEmbed di YouTube per recuperare nome e link del canale.
+
+Ogni componente JavaScript è isolato in una classe nel proprio file sotto `src/js/`; `src/js/main.js` inizializza l'applicazione.
+
+## Struttura del progetto
+
+```text
+orbitavintage/
+├── src/
+│   ├── index.html
+│   ├── il-pianeta-proibito.html
+│   ├── assets/
+│   └── js/
+├── links/__toadd__/
+├── docs/
+│   ├── CATALOGO.md
+│   ├── UPDATE_WORKFLOW.md
+│   └── README.md
+├── log.md
+└── README.md
+```
+
+## Avvio locale
+
+I moduli ES devono essere serviti via HTTP, non aperti tramite `file://`.
+
+```bash
+cd src
+python -m http.server 8000
+```
+
+Aprire quindi `http://localhost:8000/`. Non esistono dipendenze da installare né una fase di build.
+
+## Aggiornamento del catalogo
+
+`src/js/FilmRepository.js` conserva l’ordine di inserimento. I nuovi record devono essere aggiunti **sempre in fondo** all’array `rows`.
+
+Per ogni nuovo lotto:
+
+1. verificare URL YouTube e duplicati;
+2. ricavare titolo, anno, generi, interpreti e ID video;
+3. aggiungere i record in fondo a `rows`;
+4. aggiornare `newIds` con il solo lotto corrente;
+5. aggiornare eventualmente `featuredIds`;
+6. sincronizzare [`docs/CATALOGO.md`](docs/CATALOGO.md) e [`log.md`](log.md);
+7. verificare anteprima, player e link esterni.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+## Come è stato realizzato con RalfAI
+
+Orbita Vintage è stato sviluppato in modo conversazionale con **[RalfAI](https://github.com/marcoparenzan/RalfAI)**, un assistente autonomo per lo sviluppo front-end.
+
+Marco ha definito progressivamente contenuti, stile e flusso editoriale in linguaggio naturale. RalfAI ha esplorato le fonti, realizzato l'app statica, organizzato il codice in classi, costruito il catalogo e implementato ricerca, filtri, player, sezioni editoriali e documentazione.
+
+Il sito non dipende da RalfAI durante l’esecuzione: i file prodotti sono normali sorgenti web leggibili e modificabili manualmente.
+
+## Diritti e finalità
+
+Filmati, marchi, immagini e opere citate appartengono ai rispettivi titolari. Orbita Vintage è un’opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento.
+
+I video non sono ospitati nel repository: vengono incorporati o collegati da YouTube e possono essere modificati o rimossi dai rispettivi proprietari.
+
+## Autore
+
+Ideato e curato da **[Marco Parenzan](https://www.linkedin.com/in/marcoparenzan/)**.
+
+- [Codice sorgente di Orbita Vintage](https://github.com/marcoparenzan/orbitavintage)
+- [Creato con RalfAI](https://github.com/marcoparenzan/RalfAI)
+
+
+---
+
+### TOOL — StaticServer.Start — 22:38:38
+
+args: port=0
+result: http://127.0.0.1:61029
+
+---
+
+### AGENT — 22:38:45
+
+Aggiorno tutti i riferimenti LinkedIn con l’URL corretto `https://www.linkedin.com/in/marcoparenzan/`. Poi eseguo una revisione responsive delle due pagine, con particolare attenzione a navigazione fissa, tab, filtri, footer, dialog e gallery sui display piccoli, applicando direttamente le correzioni necessarie.
+La revisione mostra che la struttura a griglia è già adattiva, ma sui telefoni più stretti vanno migliorati alcuni punti: navigazione fissa, tab editoriali, titoli molto grandi, footer e comandi della lightbox. Applico una rifinitura mobile condivisa alle due pagine e centralizzo il nuovo collegamento LinkedIn, così non resteranno riferimenti al vecchio URL.
+Fatto.
+
+### LinkedIn
+
+Tutti i riferimenti a Marco Parenzan ora puntano a:
+
+**https://www.linkedin.com/in/marcoparenzan/**
+
+Ho aggiornato sia le pagine del sito sia il `README.md`.
+
+### Revisione mobile e responsive
+
+Ho verificato e migliorato:
+
+- navigazione fissa più compatta su smartphone;
+- logo e testi protetti dall’overflow;
+- titoli principali fluidi sui display più stretti;
+- tab della homepage leggibili anche sotto i 380 px;
+- tab di *Il pianeta proibito* scorrevoli orizzontalmente;
+- filtri già disposti verticalmente su mobile;
+- catalogo a una colonna su smartphone e progressivamente a 2–4 colonne;
+- dialog e player limitati all’altezza effettiva del viewport;
+- gallery e lightbox responsive;
+- footer adattivo e capace di andare a capo;
+- pulsanti e collegamenti con aree di interazione adeguate.
+
+Le modifiche sono registrate anche in `log.md`.
+
+**Anteprima:** http://127.0.0.1:61029/
+
+---
+

@@ -8,6 +8,8 @@ import { StickyHeader } from './StickyHeader.js';
 import { HomeTabs } from './HomeTabs.js';
 import { IssueInvitation } from './IssueInvitation.js';
 import { RalfAILink } from './RalfAILink.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   const films = new FilmRepository().getAll();
@@ -33,4 +35,6 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelector('#evidenza'),
     document.querySelector('#catalogo')
   ], 'catalogo').render();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
 });
