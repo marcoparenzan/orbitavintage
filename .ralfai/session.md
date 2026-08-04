@@ -17603,3 +17603,1496 @@ Ho aggiornato anche README, documentazione e `log.md`.
 
 ---
 
+### USER — 09:05:02
+
+Puoi aggiungere in testa marcoparenzan.it e anche il link in fondo alla pagina con Marco Parenzan puntare a www.marcoparenzan.it? Grazie
+
+---
+
+### TOOL — FileSystem.ListFiles — 09:05:05
+
+args: 
+result: [DIR]  .git
+[FILE] .git\COMMIT_EDITMSG
+[FILE] .git\config
+[FILE] .git\description
+[FILE] .git\FETCH_HEAD
+[FILE] .git\HEAD
+[DIR]  .git\hooks
+[FILE] .git\hooks\applypatch-msg.sample
+[FILE] .git\hooks\commit-msg.sample
+[FILE] .git\hooks\fsmonitor-watchman.sample
+[FILE] .git\hooks\post-update.sample
+[FILE] .git\hooks\pre-applypatch.sample
+[FILE] .git\hooks\pre-commit.sample
+[FILE] .git\hooks\pre-merge-commit.sample
+[FILE] .git\hooks\pre-push.sample
+[FILE] .git\hooks\pre-rebase.sample
+[FILE] .git\hooks\pre-receive.sample
+[FILE] .git\hooks\prepare-commit-msg.sample
+[FILE] .git\hooks\push-to-checkout.sample
+[FILE] .git\hooks\sendemail-validate.sample
+[FILE] .git\hooks\update.sample
+[FILE] .git\index
+[DIR]  .git\info
+[FILE] .git\info\exclude
+[DIR]  .git\logs
+[FILE] .git\logs\HEAD
+[DIR]  .git\logs\refs
+[DIR]  .git\logs\refs\heads
+[FILE] .git\logs\refs\heads\main
+[DIR]  .git\logs\refs\remotes
+[DIR]  .git\logs\refs\remotes\origin
+[FILE] .git\logs\refs\remotes\origin\HEAD
+[FILE] .git\logs\refs\remotes\origin\main
+[DIR]  .git\objects
+[DIR]  .git\objects\01
+[FILE] .git\objects\01\8fbe2d94cbf5c7e61d49fa352ebd5553e5ffcc
+[DIR]  .git\objects\03
+[FILE] .git\objects\03\3538c8de1b1559c3665ef20855b04dacf38f0f
+[FILE] .git\objects\03\b98db59437ec70096da2ec06da88c2eb15c1e3
+[DIR]  .git\objects\04
+[FILE] .git\objects\04\d3f1af1a3765bab2dd1db490ede503d7cfc7db
+[DIR]  .git\objects\05
+[FILE] .git\objects\05\861ec6b82fa4594842380868bcb5a53429a391
+[FILE] .git\objects\05\b2c9d19d6fe7195931303c384ef037097d90f5
+[DIR]  .git\objects\09
+[FILE] .git\objects\09\c251b627039b388dccf93cc8819939071127ca
+[DIR]  .git\objects\0c
+[FILE] .git\objects\0c\1717df412deb7be09079383e5448a47b4bb537
+[FILE] .git\objects\0c\8153fd7754d978b8b842bd2fafc924f1bed40a
+[FILE] .git\objects\0c\a7a8ff4a48c20ba0cdfd469d5843e292151d7e
+[DIR]  .git\objects\0d
+[FILE] .git\objects\0d\36f33ea084850a05c3f81bf516397245ea3779
+[FILE] .git\objects\0d\59d06d3255f5fcad51751fbb3123f7be6816a7
+[DIR]  .git\objects\0e
+[FILE] .git\objects\0e\255d60ee9a90dfffc71f8031201b2e85dde3f3
+[DIR]  .git\objects\13
+[FILE] .git\objects\13\1e6fa66eef3c65b3694dd357bcc525ffcaa827
+[DIR]  .git\objects\14
+[FILE] .git\objects\14\92bdf9dc669f42b11dc3034c343c9aa6e7df3f
+[DIR]  .git\objects\16
+[FILE] .git\objects\16\d4650986b792629d563e83ab2e8a5ba2af70ff
+[FILE] .git\objects\16\ef5c0d14506da3c499fd70c19dfff4f9174909
+[DIR]  .git\objects\18
+[FILE] .git\objects\18\12e35532d34f766d052323115f1d998434c291
+[DIR]  .git\objects\1a
+[FILE] .git\objects\1a\d5db200294227aa2fac9d9cfeeb35c4cb1b12c
+[DIR]  .git\objects\1d
+[FILE] .git\objects\1d\288d5cf5252c4cdd3982191eba16024d6a74b3
+[DIR]  .git\objects\1e
+[FILE] .git\objects\1e\d90f50807e28cd9948c7aa3b28a0300af3e77e
+[DIR]  .git\objects\20
+[FILE] .git\objects\20\29d0a18d46dbe66ed47ad7fd6a81b592973338
+[FILE] .git\objects\20\5c015361d9fbb95655e4ff02a0e052aa1e66b2
+[DIR]  .git\objects\23
+[FILE] .git\objects\23\00c84df3ac78ca0de1bc03c4a3bd33d05b773f
+[DIR]  .git\objects\25
+[FILE] .git\objects\25\43f8bcd4b73dff243ce5dd91df66ea526e9af4
+[DIR]  .git\objects\26
+[FILE] .git\objects\26\62c18ba0b2dd9400bb8c60523e66c38c68244a
+[DIR]  .git\objects\27
+[FILE] .git\objects\27\0982d69ec9fdb39e3b424fc45a38f4de7cd0c3
+[DIR]  .git\objects\2b
+[FILE] .git\objects\2b\815c204e7c2dd3b106ee379fd9ca928b5dacac
+[DIR]  .git\objects\2c
+[FILE] .git\objects\2c\b71f590e4e6185035f0c8b6b85301171588fb0
+[DIR]  .git\objects\2e
+[FILE] .git\objects\2e\2bc6f21ad51bd65fd195afff33f01683c21c73
+[FILE] .git\objects\2e\2fa5c90f81fb1416553f12f45e1af433b7a8ac
+[FILE] .git\objects\2e\5369d83a183f012eaae87b8b1ff343dee27da5
+[FILE] .git\objects\2e\b015390c8f42e0b550f7c15d1305e41df293cf
+[DIR]  .git\objects\32
+[FILE] .git\objects\32\b6dc61e53ea908b65ae951189f77d73c1e9b45
+[DIR]  .git\objects\33
+[FILE] .git\objects\33\54942211a126fd9f27d786f1e40f95e6a3ab19
+[FILE] .git\objects\33\e302f00bb7801f69a158132e6ce012d56c5555
+[DIR]  .git\objects\35
+[FILE] .git\objects\35\ba91c0690f2da02cf98f0006c321776d51061d
+[FILE] .git\objects\35\f50af5dbd2842fa7e3405f8adef125c4e5c17b
+[DIR]  .git\objects\36
+[FILE] .git\objects\36\b3f0e1c68d280654b9420b4b9b5d2f23c01b50
+[DIR]  .git\objects\37
+[FILE] .git\objects\37\3ce1e8110e9d59732038f2aaf53e025e68379a
+[DIR]  .git\objects\3a
+[FILE] .git\objects\3a\97f0db52bcccd2f0ce8ae61c66d7fe6f251549
+[FILE] .git\objects\3a\f544ceac764860aa6c594517bc87b2dc96b651
+[DIR]  .git\objects\3d
+[FILE] .git\objects\3d\bc9efe2bcfa3b40466454bfb37dbeb84fb881b
+[DIR]  .git\objects\40
+[FILE] .git\objects\40\0f252c52633116405890393f86eaf0178c51d4
+[FILE] .git\objects\40\4b28c2839ff53e806cb4283a61613f4234cf70
+[FILE] .git\objects\40\c1f9fa525cc7b41efcd024dd3b3cc42faaeae8
+[DIR]  .git\objects\41
+[FILE] .git\objects\41\563569fe473b8d699ea5f9b73c19345be65079
+[DIR]  .git\objects\42
+[FILE] .git\objects\42\cfe622d0d5a9a22be1108da025edfa8ba5e8ad
+[DIR]  .git\objects\43
+[FILE] .git\objects\43\983153c1cc7351cefdb3843eb8ddb1b6645990
+[FILE] .git\objects\43\c16c49afcf8332de02fd3335019c11a9270856
+[DIR]  .git\objects\46
+[FILE] .git\objects\46\49b074a7716a577fab1aa72a1d3dc56a089282
+[DIR]  .git\objects\49
+[FILE] .git\objects\49\6a9bab0fccb34130839f9b3de7f0108b61211c
+[FILE] .git\objects\49\fcdc23bb00075ca72300088152a0d79346b0ce
+[DIR]  .git\objects\4c
+[FILE] .git\objects\4c\898b18c48b7d8952c9fa797e336d04d4ba8283
+[DIR]  .git\objects\4d
+[FILE] .git\objects\4d\a0de782f88d12531f1d927b91921b09dd8313c
+[DIR]  .git\objects\4f
+[FILE] .git\objects\4f\29e9ff61c4f8849dffa9a0fb80e673999455dd
+[DIR]  .git\objects\51
+[FILE] .git\objects\51\126eb8a1802f39b2a4981de805102de18b8d3f
+[FILE] .git\objects\51\73951aade062e8512425ad5c5130f65bd6c7fa
+[DIR]  .git\objects\55
+[FILE] .git\objects\55\5cc0d51f420f469f2256ceea84e41f118338cc
+[DIR]  .git\objects\59
+[FILE] .git\objects\59\43648c4e3dc2d9b51dbfcf610113de614b819e
+[FILE] .git\objects\59\ad9ee28978d17a51773d39ff4b42cb79ea3076
+[FILE] .git\objects\59\c17f7136cb9be1d7b73181892a8f931fc30a7d
+[DIR]  .git\objects\5a
+[FILE] .git\objects\5a\60417fe9016048d62b6e547b42453c3fa0f069
+[DIR]  .git\objects\5b
+[FILE] .git\objects\5b\0e0011759ff77c971901b3c9e709b932aee805
+[FILE] .git\objects\5b\22c4f2c82d8768dfcdd28980a31d623a481adc
+[DIR]  .git\objects\5f
+[FILE] .git\objects\5f\7d5ebcedaf8c824409577cb71bb2beab670656
+[FILE] .git\objects\5f\a3fad0a41afab54cb5ec2ac0594b975c80776f
+[DIR]  .git\objects\60
+[FILE] .git\objects\60\4da7da6d9db1624e0c66d8cd41e5611aa3464f
+[DIR]  .git\objects\61
+[FILE] .git\objects\61\31a693e6896b3a864529350c2a156676bc2032
+[DIR]  .git\objects\63
+[FILE] .git\objects\63\8d835665b83f9306b28044ad354e73a6b26492
+[DIR]  .git\objects\65
+[FILE] .git\objects\65\2e0faa8a9389f8d9c5aabe23a7820c3ed21c60
+[DIR]  .git\objects\66
+[FILE] .git\objects\66\0de3fa693ebde5375c3dcd99f1b7396babba2a
+[FILE] .git\objects\66\7b3d4f068eb48fbd1c0bd639722fbb6976253b
+[DIR]  .git\objects\67
+[FILE] .git\objects\67\7d4f7a5511aabbdbe46eba84ee2e77b833341b
+[DIR]  .git\objects\68
+[FILE] .git\objects\68\c8072c2bf41f507222d62b7c01a0d6f04b5b1e
+[DIR]  .git\objects\6c
+[FILE] .git\objects\6c\320d17bd4d6fabaa2de9e19308a122025f1335
+[DIR]  .git\objects\6d
+[FILE] .git\objects\6d\026b3295f2b1b07a6d404cdf6be9427f182741
+[DIR]  .git\objects\71
+[FILE] .git\objects\71\463e7677e341e3c4fa246afa1b689a956cfad2
+[FILE] .git\objects\71\a51e4f5008ff1653f184d86d2d8aca9a1604bd
+[DIR]  .git\objects\73
+[FILE] .git\objects\73\d21e9a957f9fa3f889c059b4d00078705a6a1e
+[DIR]  .git\objects\74
+[FILE] .git\objects\74\1f529a6b2e1b208735d139f8d91e0785c2e891
+[DIR]  .git\objects\7a
+[FILE] .git\objects\7a\d7c7b6d20d2e8119e027ef0aca0f452ee52ebd
+[FILE] .git\objects\7a\eefd854f0a886adf186291d4fdf0b9874a2f90
+[DIR]  .git\objects\7c
+[FILE] .git\objects\7c\ce10ec82cee4bd8a1c40f10718a5b6709900af
+[DIR]  .git\objects\7e
+[FILE] .git\objects\7e\1d7ad980367a59ce1753cef7b379d14288c8fa
+[FILE] .git\objects\7e\f8844b5cfca09e6edf32f1534b6298c08bdb7a
+[DIR]  .git\objects\81
+[FILE] .git\objects\81\926aa4d8eb6e417362205a8592dda4621642bf
+[DIR]  .git\objects\82
+[FILE] .git\objects\82\4c239fd79bd293026519cd38f835d22075a904
+[DIR]  .git\objects\83
+[FILE] .git\objects\83\6ac70542546554e0d7fbdcad40418ac1e3465f
+[FILE] .git\objects\83\75dc7b267986bc9efb68fada44cd4913f47f7f
+[DIR]  .git\objects\86
+[FILE] .git\objects\86\4598bc92873737675c1cc226a1ad1109772227
+[DIR]  .git\objects\87
+[FILE] .git\objects\87\1d67da1950466be288ca73a8ce5e27ac5a28cf
+[DIR]  .git\objects\88
+[FILE] .git\objects\88\2621bdfd4a74b56d43ecd749caf402dd2e7f23
+[DIR]  .git\objects\89
+[FILE] .git\objects\89\ecbafb06b47bba156374c4bc314f889520ff53
+[DIR]  .git\objects\8a
+[FILE] .git\objects\8a\0bcdadad3741b1af6fb4e40a4bdb6291937b3d
+[DIR]  .git\objects\8b
+[FILE] .git\objects\8b\0a2f1edc33cd11a960fcec66b2a6f25e2031f0
+[FILE] .git\objects\8b\5de22ae0502d9b7a807fb0062e058a9f2f2b6b
+[DIR]  .git\objects\91
+[FILE] .git\objects\91\d33bc97238c1978ba21120495197c319f16b7e
+[DIR]  .git\objects\93
+[FILE] .git\objects\93\597259596c1a73ed043bf64e440ceae917506c
+[FILE] .git\objects\93\ca015d6034aa107e80b73d128d5973a2f83260
+[DIR]  .git\objects\94
+[FILE] .git\objects\94\cab20e665a1389cf23713ad57826d39d89be3e
+[DIR]  .git\objects\95
+[FILE] .git\objects\95\670280e5609613afb4e25c221607f0f9742169
+[DIR]  .git\objects\96
+[FILE] .git\objects\96\47ce729b6e4c5043b8cc50c4f9fcff2a128e80
+[FILE] .git\objects\96\fb383a6b4fd266022f93d2f7a8d5cda9ec773c
+[DIR]  .git\objects\99
+[FILE] .git\objects\99\2fe932f04ca092b6bf282fb45bce5b20c84ca1
+[DIR]  .git\objects\a0
+[FILE] .git\objects\a0\820439896206c3bc9bc2e99dd0666b85d014c1
+[DIR]  .git\objects\a1
+[FILE] .git\objects\a1\89ee4dd8516d9ba6a16f448d198055b305fea9
+[FILE] .git\objects\a1\b8df99adb0285c86ba59fee480d457e6b60923
+[FILE] .git\objects\a1\baed72c817b07e487237d218cf25373917203a
+[DIR]  .git\objects\a2
+[FILE] .git\objects\a2\2bc1ac48c0b732619b6ce0468e6dd6120ad745
+[FILE] .git\objects\a2\e8102f109108dd56ce7518bd746935f28d8324
+[DIR]  .git\objects\a3
+[FILE] .git\objects\a3\ee2ea84d79590f0ab367ba0bbdaace37e56b3d
+[DIR]  .git\objects\a4
+[FILE] .git\objects\a4\a2ec8c3cf5ff502c77bbc66f6087b20c5e74c6
+[FILE] .git\objects\a4\a7fc48d32be6e1b6d1907dbc218b2994f64132
+[DIR]  .git\objects\a7
+[FILE] .git\objects\a7\5108d8d8eac0bc0493a3e2ea7ea17dd9bf1fd5
+[DIR]  .git\objects\a9
+[FILE] .git\objects\a9\07a1b0054d5e92a6b47fede68276c2258f299e
+[DIR]  .git\objects\aa
+[FILE] .git\objects\aa\4750cdb8e4607d3483cd69f3b6dd6a3b629141
+[FILE] .git\objects\aa\69041b68892c418a8df1a7e847338b6bb8db14
+[DIR]  .git\objects\ab
+[FILE] .git\objects\ab\b31b40bbe56fd84dae274daceb967fd4b1c0f0
+[DIR]  .git\objects\ac
+[FILE] .git\objects\ac\7a4a7975e351b5373dcb46f2ce59c927e809b3
+[DIR]  .git\objects\ad
+[FILE] .git\objects\ad\7e4035e0a9db6279aa4320c3b0e81bd0ce941e
+[DIR]  .git\objects\ae
+[FILE] .git\objects\ae\d80a876a39eba4b3b8a06e7349ff43ad143b46
+[DIR]  .git\objects\b0
+[FILE] .git\objects\b0\18d3a0e0e92b1836e586cb6d760864774e8c79
+[FILE] .git\objects\b0\3c3bd7178c482c650133c1f9db1e719a7a8b1f
+[FILE] .git\objects\b0\9d337f106bb6f0f6a0c3f98c221240711f019d
+[DIR]  .git\objects\b3
+[FILE] .git\objects\b3\41b8ecb6a91939e8adabf09e819102404e9873
+[FILE] .git\objects\b3\f77d2a64a6ce866ddc4d7bb99c53d6f0fb90c9
+[DIR]  .git\objects\b4
+[FILE] .git\objects\b4\fb3d7207f3df5e041e2faf232c1eec38da7dcf
+[DIR]  .git\objects\b5
+[FILE] .git\objects\b5\fc3e807cb967d7dfe798591da5c84ac3cdcac6
+[DIR]  .git\objects\ba
+[FILE] .git\objects\ba\02e914b05aeca9d0c30f4b449c2f9958a53dcd
+[DIR]  .git\objects\bb
+[FILE] .git\objects\bb\21417dd0270376548f0a5b3134634edefd822a
+[DIR]  .git\objects\bc
+[FILE] .git\objects\bc\162e142aa8e5a57b395aef3ac9aa5845d5072d
+[DIR]  .git\objects\bf
+[FILE] .git\objects\bf\bf33a0c7a8874e25dd980396966d0abc8108ef
+[DIR]  .git\objects\c0
+[FILE] .git\objects\c0\a451bedeb0f24b4b608d7649a56bbe6a83a9c0
+[DIR]  .git\objects\c1
+[FILE] .git\objects\c1\5034fb8e00a63297794b352f9bd9c47488b26f
+[DIR]  .git\objects\c3
+[FILE] .git\objects\c3\53d48f1d0ddbe039ed02b085b6a9c4858365ca
+[FILE] .git\objects\c3\91c1a453a4cd492cfc5db3a76beffb7fe271e1
+[DIR]  .git\objects\c7
+[FILE] .git\objects\c7\27d7331aa38dc1d7e902ee78a9c45ac68742f3
+[DIR]  .git\objects\c8
+[FILE] .git\objects\c8\4c3179aec233f7f6d72ab0dbe92a3524f92029
+[DIR]  .git\objects\ca
+[FILE] .git\objects\ca\53be77d95de897f2701879f08b97844f20d504
+[DIR]  .git\objects\cc
+[FILE] .git\objects\cc\1a0ef4f94f1c3d822c4ed716e1042a2f58cef1
+[DIR]  .git\objects\cd
+[FILE] .git\objects\cd\1ebc0ae2d7425888e27bd199e4ba9cdea5bf30
+[DIR]  .git\objects\ce
+[FILE] .git\objects\ce\6140333e79f0b1ca14aa065a3d3449da277b5b
+[DIR]  .git\objects\cf
+[FILE] .git\objects\cf\7ccf48731f19f174bccb0957ffa8fdd855b4dc
+[DIR]  .git\objects\d0
+[FILE] .git\objects\d0\20691f4861a57cfaf71bc02e1c74a5da4a3b3c
+[FILE] .git\objects\d0\8c0c6b8e54f26c178175122f5e9dbf9f14a949
+[DIR]  .git\objects\d3
+[FILE] .git\objects\d3\d8f6b45d096bbe6ab0417c37c8b60beeef67d2
+[DIR]  .git\objects\d4
+[FILE] .git\objects\d4\f8b9894b6e5207a86f5c7ba51adf1aa1ce8546
+[DIR]  .git\objects\d5
+[FILE] .git\objects\d5\260dc635e9977a335c39cbeaec78a64276dd47
+[FILE] .git\objects\d5\31fbc178938200f7498775388b381db49516c3
+[FILE] .git\objects\d5\4d63a941898a5cb73c1cd8f793eea6c08e4ffb
+[FILE] .git\objects\d5\7d6fdcca8db2012548c50f9c0a41ee040d3f34
+[DIR]  .git\objects\d7
+[FILE] .git\objects\d7\7be9c7cb06071b9c5fc9876da42e20a897c874
+[DIR]  .git\objects\d9
+[FILE] .git\objects\d9\c11a39b5e2f0fe17dd1a3480cabc1f966d4931
+[DIR]  .git\objects\da
+[FILE] .git\objects\da\48d75aae865367503d5395f8f3d7d38dd0a4e7
+[DIR]  .git\objects\de
+[FILE] .git\objects\de\510716e35e25b0e8ed67c9408d93cb030a5ddc
+[FILE] .git\objects\de\9eda44a5f2bfaea9f38353e5ca0eedd5f5f6a6
+[DIR]  .git\objects\df
+[FILE] .git\objects\df\ad3d083c8274a451b485c856c61b1fea6a67e7
+[DIR]  .git\objects\e3
+[FILE] .git\objects\e3\878480dc97e69c8466f37a0027e664602800de
+[DIR]  .git\objects\e4
+[FILE] .git\objects\e4\90cf4445bd8082a86ede1ba7a4d3f812ab0da9
+[DIR]  .git\objects\e5
+[FILE] .git\objects\e5\0b71a1661a47da9bf3e413012851be1402207c
+[FILE] .git\objects\e5\9115176e3c0155bca58a7fdc0883577c4df94d
+[DIR]  .git\objects\e9
+[FILE] .git\objects\e9\c00ca2ea8a47274455c38d12238904d10cff3e
+[DIR]  .git\objects\ec
+[FILE] .git\objects\ec\0544a9563f59de44fd0f4468d7cc92887576f3
+[DIR]  .git\objects\ed
+[FILE] .git\objects\ed\f32e38d95472e79b1ba044776004d7660df113
+[DIR]  .git\objects\ee
+[FILE] .git\objects\ee\b5a031c2cece1550cb1e345cffbd3338d7dfef
+[FILE] .git\objects\ee\d75be5aed03e129aa062877a25138765331b86
+[DIR]  .git\objects\f0
+[FILE] .git\objects\f0\8c970f29a839e8c6cf113d320a96179f92ff74
+[DIR]  .git\objects\f1
+[FILE] .git\objects\f1\13a5df36cc1b3546a9d394f98ee05e0aee0c3b
+[FILE] .git\objects\f1\a67a6b63da77d6103581338ae7b3cf28f42673
+[DIR]  .git\objects\f4
+[FILE] .git\objects\f4\b0eedc2b346ba91537d5d63f029df39eeb7e1d
+[DIR]  .git\objects\f7
+[FILE] .git\objects\f7\954178bc67f9c4f6bdfb9d4a1c088c822ec53b
+[FILE] .git\objects\f7\c5c15e87136128ce16d071eca443dcfbf3507c
+[DIR]  .git\objects\f8
+[FILE] .git\objects\f8\a5459dbb593506c1f0b6a9879df7a66915b90d
+[DIR]  .git\objects\fa
+[FILE] .git\objects\fa\a894e525940787ee99a2af523e20e015e58798
+[FILE] .git\objects\fa\f12cce2550ec20fbd48cbb0188cb4ae096bb52
+[DIR]  .git\objects\fd
+[FILE] .git\objects\fd\2b99779ca99672bc5f7209741a36811ccf61c2
+[DIR]  .git\objects\ff
+[FILE] .git\objects\ff\f705c6a17f0f746d8cb03f36b8a51cda05703b
+[DIR]  .git\objects\info
+[DIR]  .git\objects\pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.idx
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.rev
+[FILE] .git\ORIG_HEAD
+[FILE] .git\packed-refs
+[DIR]  .git\refs
+[DIR]  .git\refs\heads
+[FILE] .git\refs\heads\main
+[DIR]  .git\refs\remotes
+[DIR]  .git\refs\remotes\origin
+[FILE] .git\refs\remotes\origin\HEAD
+[FILE] .git\refs\remotes\origin\main
+[DIR]  .git\refs\tags
+[DIR]  .github
+[DIR]  .github\workflows
+[FILE] .github\workflows\azure-static-web-apps-polite-forest-01433bd03.yml
+[FILE] .gitignore
+[DIR]  .ralfai
+[FILE] .ralfai\config.yaml
+[FILE] .ralfai\session.md
+[DIR]  docs
+[FILE] docs\CANALI.md
+[FILE] docs\CATALOGO.md
+[FILE] docs\ORION.md
+[FILE] docs\README.md
+[FILE] docs\UPDATE_WORKFLOW.md
+[FILE] LICENSE
+[DIR]  links
+[DIR]  links\__toadd__
+[FILE] links\(1) THEY CAME FROM BEYOND SPACE 🎬 Exclusive Full Sci-Fi Movie Premiere 🎬 English HD 2022 - YouTube.url
+[FILE] links\(1063) Leonard Nimoy’s Classic Sci-Fi Debut! - Zombies of the Stratosphere (1952) FULL MOVIE HD - YouTube.url
+[FILE] links\(1063) Tobor the Great 1954 Sci-Fi (colorized) - YouTube.url
+[FILE] links\(13) ITV Retro - YouTube.url
+[FILE] links\(1699) Meteor - Film Fantascienza Di Sean Connery Doppiato In Italiano - YouTube.url
+[FILE] links\(1717) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(1953) Frankenstein Meets the Space Monster (1965) - The Most Outrageous B-Movie Concept Ever Attempted- - YouTube.url
+[FILE] links\(1953) NEW HD RESTORATION 🍕Flight to Mars (1951) 🍕SCI-FI CLASSIC 🍕CAMERON MITCHELL🍕 FULL MOVIE - YouTube.url
+[FILE] links\(1960) Space： Above and Beyond 1995 E01&E02 Pilot Full Episode - YouTube.url
+[FILE] links\(2173) Viaggio Al Centro Del Tempo (1967) - YouTube.url
+[FILE] links\(2598) SPACEWALKER- IL TEMPO DEI PRIMI - Dai Produttori di Apollo 13 - Film Completo in Italiano - YouTube.url
+[FILE] links\(2615) Space-Age Sci-Fi - The Phantom Planet (Adventure, 1961) by William Marshall - Colorized Movie - YouTube.url
+[FILE] links\(2628) Battle of the Worlds (1961 Sci-Fi) An armed meteor is sent to destroy Earth... in 4K - YouTube.url
+[FILE] links\(2628) First Spaceship on Venus (1960 Sci-Fi) You are there... on man's most incredible journey! 4K - YouTube.url
+[FILE] links\(2628) The Atomic Brain (Sci-Fi, 1963) The Ultimate Experiment in Terror! Colorized HD Quality - YouTube.url
+[FILE] links\(2628) The Shape of Things to Come (1936 Sci-Fi) Directed by William Cameron Menzies - YouTube.url
+[FILE] links\(2628) Vincent Price - The Last Man on Earth (1964) Horror Movie directed by Ubaldo Ragona - Colorized - YouTube.url
+[FILE] links\(2631) The Aztec Mummy Against the Humanoid Robot 1958 (Horror, Sci-Fi) Directed by Rafael Portillo - YouTube.url
+[FILE] links\(2645) Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\(2658) Le avventure dell'astronave Orion 01 Aggressione dal Cosmo - YouTube.url
+[FILE] links\(2658) The Cosmic Man (1959) John Carradine, Bruce Bennett, Angela Greene - Sci-Fi Movie - YouTube.url
+[FILE] links\(2658) Thunderbirds Ep.4 - Terror in New York City - Full Episode - HD Remastered - YouTube.url
+[FILE] links\(2671) Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\(2682) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2682) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2682) Fire and Chaos Consume the Earth - SOLAR IMPACT - Sci-Fi, Action - Full Movie - YouTube.url
+[FILE] links\(2682) FIRST SPACESHIP ON VENUS (1960) - Full Movie - Space Sci-Fi Classic - YouTube.url
+[FILE] links\(2682) PHANTOM FROM SPACE (1953) - Full Movie - Sci-fi Horror Classic - YouTube.url
+[FILE] links\(2704) Battle Beyond the Sun 1959 (Adventure, Sci-Fi) Roger Corman - Movie - YouTube.url
+[FILE] links\(2704) Battle In Outer Space (1959 Sci-Fi) Space Wages War on Earth! Directed by Ishiro Honda - YouTube.url
+[FILE] links\(2704) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2704) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(2704) Roger Corman - The Wasp Woman (1959) Susan Cabot - Horror, Sci-Fi - Full Movie, Subtitles - YouTube.url
+[FILE] links\(2704) War of the Satellites (Horror, 1958) Dick Miller, Susan Cabot, Richard Devon - Movie - YouTube.url
+[FILE] links\(2723) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(2738) KRONOS (1957) – The Giant Alien Machine That Eats Energy - Full Sci-Fi Movie - YouTube.url
+[FILE] links\(2738) Roger Corman - War of the Satellites 1958 (Thriller, Sci-Fi) Colorized Movie - YouTube.url
+[FILE] links\(2750) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2750) Creature from Galaxy 27 (1958) Alien Horror - Directed by Bernard L. Kowalski + Commentary - YouTube.url
+[FILE] links\(2750) Post World War II Sci-Fi - The Day The Earth Stood Still - Full Movie - YouTube.url
+[FILE] links\(2771) Earth vs the Flying Saucers 1956 Film in English, Hugh Marlowe, Joan Taylor, Donald Curtis - YouTube.url
+[FILE] links\(2771) HEINLEIN'S EARLY SCIENCE FICTION MOVIES - Destination Moon & Project Moon Base. - YouTube.url
+[FILE] links\(2771) ROCKETSHIP X-M 🎬 Exclusive Full Adventure Sci-Fi Movie Premiere 🎬 English HD 2025 - YouTube.url
+[FILE] links\(2771) Target Earth 1954 Film in English, Richard Denning, Kathleen Crowley, Virginia Grey - YouTube.url
+[FILE] links\(2771) THE BLOB 1958 starring Steve McQueen - YouTube.url
+[FILE] links\(3) Meteor - Film Catastrofico Doppiato In Italiano! - YouTube.url
+[FILE] links\(30) The Day the Sky Exploded (Sci-Fi, 1958) Paul Hubschmid, Madeleine Fischer - Movie, Subtitles - YouTube.url
+[FILE] links\(31) It Will Steal Your Body! The Brain from Planet Arous (1957, Sci-Fi) Directed by Nathan Juran - YouTube.url
+[FILE] links\(333) 🚀 Earth Star Voyager (1988) – Full Movie - Sci-Fi Adventure Classic 🌌 - YouTube.url
+[FILE] links\(39) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(433) A 1960s Space Masterpiece- THE PHANTOM PLANET (Full Classic Film) - YouTube.url
+[FILE] links\(507) Battle Beyond the Stars - 1980 - George Peppard - Classic Sci-Fi Movie - YouTube.url
+[FILE] links\(521) DESTINATION MOON - The First Great Space Adventure - Full Free Sci-Fi Movie - YouTube.url
+[FILE] links\(536) Saturn 3 - 1980 - Kirk Douglas - Full Movie - YouTube.url
+[FILE] links\(577) 1966 - Terence Young's Triple Cross - MASTER-CRIMINAL! SUPER-SPY! AND ALL TRUE! - YouTube.url
+[FILE] links\(577) BALLE SPAZIALI e l’accordo SEGRETO con GEORGE LUCAS - YouTube.url
+[FILE] links\(577) IL MOSTRO DELL'ASTRONAVE - Film Completo in Italiano - Horror - YouTube.url
+[FILE] links\(577) ITA - HD - Segnali dal futuro - Knowing - con Nicolas Cage - Fantascienza - YouTube.url
+[FILE] links\(581) La 'cosa' da un altro mondo - Horror - Fantascienza - HD - Film completo in italiano - YouTube.url
+[FILE] links\(581) Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario - Film di fantascienza - YouTube.url
+[FILE] links\(582) Capricorn One 1978 ITALIA ( Film Completo HD ) - YouTube.url
+[FILE] links\(582) I Conquistatori Della Luna (Fantascienza 1952) - YouTube.url
+[FILE] links\(582) L' Isola Sconosciuta (Fantascienza 1948) - YouTube.url
+[FILE] links\(582) Pattuglia Spaziale - Episodio 4 - I disertori - YouTube.url
+[FILE] links\(582) Peter Thomas und die Raumpatrouille - YouTube.url
+[FILE] links\(582) Una Missione negli Abissi Risveglia una Creatura Mostruosa - Film d'Avventura Completo in Italiano - YouTube.url
+[FILE] links\(706) I magnifici sette nello spazio - 1980 - Film completo in italiano - YouTube.url
+[FILE] links\(800) The Champions - TV Series (1968-1969) Ep. 26 - Full Circle (Enhanced and Upscaled to 1080p) - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Deadly Invasion🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Thing From Inner Space🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(867) BATMAN (1943) - 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(867) WAR OF THE SATELLITES (1958) - B&W 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚 🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(900) NEW 4K RESTORATION🍕 Gorgo (1961) FULL 4K SPECIAL EDITION - YouTube.url
+[FILE] links\(901) Spacecraft Heist Sparks A Spy’s Romantic Adventure - FREE MOVIE - YouTube.url
+[FILE] links\(901) Twilight Zone Cool Space Car - YouTube.url
+[FILE] links\(94) Atomic-Age Adventure- Missile to the Moon (1958) Directed by Richard E. Cunha - YouTube.url
+[FILE] links\(943) Earth vs. the Flying Saucers — From Beyond The Stars… They Attack! - The Best Classic Films #1080p - YouTube.url
+[FILE] links\13 Best Sci-Fi Films of the 1960s That Everyone Overlooked - YouTube.url
+[FILE] links\15 Greatest Sci-Fi Movies Ever Made In 1960s That Are Still Incredible Today - YouTube.url
+[FILE] links\15 Sci-Fi Movies From the '50s That Still Hold Up Today - YouTube.url
+[FILE] links\Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\Flash Gordon Conquers the Universe (1940) Sci-Fi, Adventure - 12 Chapters - TV Serial Marathon - YouTube.url
+[FILE] links\Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\Missile to the Moon 1958 - Sci-Fi, Drama - Richard Travis, Cathy Downs, K.T. Stevens - Subtitles - YouTube.url
+[FILE] log.md
+[FILE] README.md
+[DIR]  src
+[DIR]  src\assets
+[DIR]  src\assets\forbiddenplanet
+[FILE] src\assets\forbiddenplanet\5f09ba4e46d6141a95c9ebc1_Forbidden_Planet_Krell_lab_SMALL.jpeg
+[FILE] src\assets\forbiddenplanet\5f09ba4ece6fe3d7fe3d79aa_Forbidden_Planet_Krell_MachinebestC.png
+[FILE] src\assets\forbiddenplanet\image-w1280.webp
+[FILE] src\assets\forbiddenplanet\images (1).jpg
+[FILE] src\assets\forbiddenplanet\images (2).jpg
+[FILE] src\assets\forbiddenplanet\images (3).jpg
+[FILE] src\assets\forbiddenplanet\images.jpg
+[FILE] src\assets\forbiddenplanet\qd2e2HirVELvSKukcphg6n.jpg
+[FILE] src\assets\forbiddenplanet\s-l400.jpg
+[FILE] src\assets\forbiddenplanet\u148.jpg
+[FILE] src\assets\Forbiddenplanetposter.jpg
+[FILE] src\canali-youtube.html
+[FILE] src\il-pianeta-proibito.html
+[FILE] src\index.html
+[DIR]  src\js
+[FILE] src\js\Catalog.js
+[FILE] src\js\ChannelDirectory.js
+[FILE] src\js\channels.js
+[FILE] src\js\favorite.js
+[FILE] src\js\FavoriteFilmPage.js
+[FILE] src\js\FavoriteLink.js
+[FILE] src\js\FavoriteMenu.js
+[FILE] src\js\FilmCard.js
+[FILE] src\js\FilmRepository.js
+[FILE] src\js\FilmShelf.js
+[FILE] src\js\ForbiddenPlanetGallery.js
+[FILE] src\js\HomeTabs.js
+[FILE] src\js\IssueInvitation.js
+[FILE] src\js\KrellCivilization.js
+[FILE] src\js\LinkedInProfile.js
+[FILE] src\js\main.js
+[FILE] src\js\orion.js
+[FILE] src\js\OrionEpisodeRepository.js
+[FILE] src\js\OrionSeriesPage.js
+[FILE] src\js\PlayerModal.js
+[FILE] src\js\PosterArtwork.js
+[FILE] src\js\RalfAILink.js
+[FILE] src\js\ResponsiveLayout.js
+[FILE] src\js\StickyHeader.js
+[FILE] src\js\YouTubeChannel.js
+[FILE] src\preferiti.html
+[FILE] src\raumpatrouille-orion.html
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:07
+
+args: relativePath=src/index.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Archivio di cinema di fantascienza classico curato da Marco Parenzan.">
+  <title>Orbita Vintage — Cinema sci-fi d'epoca</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale"><a href="#" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="#catalogo" class="hidden border-b border-acid pb-1 font-mono text-xs uppercase tracking-widest sm:block">Esplora l'archivio ↓</a></nav>
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-16 lg:grid-cols-[1fr_.58fr] lg:px-8 lg:py-24"><div><p class="mb-5 font-mono text-xs uppercase tracking-[.35em] text-acid">Trasmissioni dal futuro passato</p><h1 class="max-w-4xl font-display text-6xl leading-[.88] tracking-tight sm:text-7xl lg:text-8xl">Orbita<br><em class="font-normal text-rust">Vintage.</em></h1></div><div class="flex flex-col justify-end border-l border-white/20 pl-6"><p class="max-w-md text-lg leading-relaxed text-paper/70">Una raccolta di link a video trovati su YouTube: B-movie, invasioni, esplorazioni spaziali e futuri impossibili.</p><div class="mt-8 flex gap-8 font-mono text-xs uppercase tracking-widest"><span><strong id="hero-count" class="block text-3xl font-normal text-paper">—</strong> titoli</span><span><strong class="block text-3xl font-normal text-paper">1936</strong> dal</span></div></div></div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <section id="novita" aria-labelledby="new-title" class="mb-20"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Appena intercettati</p><h2 id="new-title" class="mt-2 font-display text-4xl">Novità</h2></div><div id="new-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="evidenza" aria-labelledby="featured-title" class="mb-20 border-y border-white/15 py-14"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Scelti dal curatore</p><h2 id="featured-title" class="mt-2 font-display text-4xl">In evidenza</h2></div><div id="featured-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="catalogo" aria-labelledby="catalog-title">
+      <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Archivio 01</p><h2 id="catalog-title" class="mt-2 font-display text-4xl">Il catalogo</h2></div><p id="result-count" class="font-mono text-xs uppercase tracking-widest text-paper/55" aria-live="polite"></p></div>
+      <form id="filters" class="mb-10 grid gap-px overflow-hidden rounded-sm border border-white/15 bg-white/15 md:grid-cols-[1.6fr_1fr_1fr_1fr]" role="search">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Cerca</span><input id="search" type="search" placeholder="Titolo o protagonista…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/30 focus:text-acid"></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Decennio</span><select id="decade" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i periodi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Genere</span><select id="genre" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i generi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Ordina</span><select id="sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="added-desc">Aggiunti di recente</option><option value="year-asc">Anno: meno recenti</option><option value="year-desc">Anno: più recenti</option><option value="title-asc">Titolo: A–Z</option></select></label>
+      </form>
+      <div id="film-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div><div id="empty" class="hidden border-y border-white/15 py-20 text-center"><p class="font-display text-3xl">Nessun segnale ricevuto.</p><button id="reset" class="mt-5 font-mono text-xs uppercase tracking-widest text-acid">Azzera i filtri</button></div><div class="mt-14 text-center"><button id="load-more" class="border border-paper/50 px-8 py-4 font-mono text-xs uppercase tracking-[.2em] transition hover:border-acid hover:bg-acid hover:text-ink">Carica altre trasmissioni</button></div>
+    </section>
+  </main>
+
+  <footer class="mt-20 border-t border-white/15 px-5 py-10 lg:px-8"><div class="mx-auto max-w-7xl"><div class="mb-8 border-l-2 border-rust pl-5"><h2 class="font-mono text-xs uppercase tracking-[.25em] text-rust">Disclaimer</h2><p class="mt-3 max-w-4xl text-sm leading-relaxed text-paper/55">I filmati, i marchi e le opere citate appartengono ai rispettivi titolari dei diritti. Orbita Vintage è un'opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento. I video non sono ospitati su questo sito: vengono incorporati o collegati da YouTube e possono essere rimossi dai rispettivi proprietari.</p></div><div class="flex flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/45 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Ideato e curato da <a href="https://www.linkedin.com/n/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline decoration-paper/30 underline-offset-4 transition hover:text-acid">Marco Parenzan ↗</a></p><p>Video ospitati da YouTube</p></div></div></footer>
+
+  <dialog id="player-dialog" class="m-auto w-[min(100%-2rem,64rem)] bg-black p-0 text-paper backdrop:bg-black/85"><div class="border border-white/20 bg-ink"><div class="flex items-center justify-between border-b border-white/15 p-4"><div><p class="font-mono text-[10px] uppercase tracking-widest text-acid">Ora in proiezione</p><h2 id="player-title" class="mt-1 font-display text-xl"></h2></div><button id="close-player" class="grid size-10 place-items-center border border-white/20 text-xl hover:bg-white hover:text-black" aria-label="Chiudi player">×</button></div><div class="aspect-video"><iframe id="player-frame" class="size-full" title="Player YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div></dialog>
+  <script type="module" src="js/main.js"></script>
+</body></html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:07
+
+args: relativePath=src/js/LinkedInProfile.js
+result: export class LinkedInProfile {
+  constructor(root = document) { this.root = root; }
+
+  update() {
+    this.root.querySelectorAll('a[href*="linkedin.com"][href*="marcoparenzan"]').forEach(link => {
+      link.href = 'https://www.linkedin.com/in/marcoparenzan/';
+      link.rel = 'noopener noreferrer';
+    });
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:07
+
+args: relativePath=src/js/main.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:07
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:10
+
+args: relativePath=src/il-pianeta-proibito.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pagina speciale di Orbita Vintage dedicata a Il pianeta proibito, il film preferito di Marco Parenzan.">
+  <title>Il pianeta proibito — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html#catalogo" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">← Torna all'archivio</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative isolate overflow-hidden border-b border-white/15">
+      <div class="absolute inset-0 -z-20 bg-[radial-gradient(circle_at_72%_42%,rgba(226,91,57,.35),transparent_18%),radial-gradient(circle_at_73%_43%,rgba(215,255,63,.12),transparent_33%)]"></div>
+      <div class="absolute right-[8%] top-1/2 -z-10 size-[22rem] -translate-y-1/2 rounded-full border border-rust/40 shadow-[0_0_90px_rgba(226,91,57,.18)] sm:size-[34rem]"></div>
+      <div class="mx-auto grid min-h-[44rem] max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-[1.2fr_.8fr] lg:px-8">
+        <div>
+          <div class="mb-7 flex flex-wrap items-center gap-3 font-mono text-[10px] uppercase tracking-[.25em]"><span class="bg-rust px-3 py-2 text-white">Il preferito di Marco</span><span class="text-paper/50">Dossier speciale 01</span></div>
+          <p class="font-mono text-xs uppercase tracking-[.35em] text-acid">Forbidden Planet · 1956</p>
+          <h1 class="mt-5 max-w-4xl font-display text-6xl leading-[.9] tracking-tight sm:text-7xl lg:text-8xl">Il pianeta<br><em class="font-normal text-rust">proibito.</em></h1>
+          <p class="mt-8 max-w-2xl text-xl leading-relaxed text-paper/65">Un classico visionario: Shakespeare nello spazio, una civiltà scomparsa e i mostri che portiamo dentro di noi.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="https://it.wikipedia.org/wiki/Il_pianeta_proibito" target="_blank" rel="noopener noreferrer" class="bg-acid px-5 py-3 font-mono text-[10px] uppercase tracking-widest text-ink transition hover:bg-paper">Wikipedia ↗</a>
+            <a href="https://www.imdb.com/title/tt0049223/" target="_blank" rel="noopener noreferrer" class="border border-paper/40 px-5 py-3 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">IMDb ↗</a>
+          </div>
+        </div>
+        <div aria-label="Illustrazione astratta del pianeta Altair IV" class="relative mx-auto aspect-square w-full max-w-md">
+          <div class="absolute inset-[8%] rounded-full border border-rust/30 bg-[radial-gradient(circle_at_35%_30%,#e8e1d1_0%,#e25b39_8%,#3b1714_38%,#090b0d_72%)] shadow-[0_0_80px_rgba(226,91,57,.28)]"></div>
+          <div class="absolute left-0 right-0 top-1/2 h-px -rotate-12 bg-gradient-to-r from-transparent via-acid/70 to-transparent"></div>
+          <div class="absolute bottom-[8%] right-[5%] font-mono text-[9px] uppercase tracking-[.35em] text-paper/40">Altair IV · 16.7 ly</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+      <div class="grid gap-12 lg:grid-cols-[.65fr_1.35fr]">
+        <aside>
+          <p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Scheda di volo</p>
+          <dl class="mt-6 divide-y divide-white/10 border-y border-white/15 text-sm">
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Anno</dt><dd class="col-span-2">1956</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Regia</dt><dd class="col-span-2">Fred M. Wilcox</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Produzione</dt><dd class="col-span-2">Metro-Goldwyn-Mayer</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Durata</dt><dd class="col-span-2">98 minuti</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Musica</dt><dd class="col-span-2">Bebe e Louis Barron</dd></div>
+            <div class="grid grid-cols-3 gap-4 py-4"><dt class="text-paper/40">Ispirazione</dt><dd class="col-span-2"><em>La tempesta</em> di Shakespeare</dd></div>
+          </dl>
+        </aside>
+
+        <div>
+          <div id="detail-tabs" role="tablist" aria-label="Approfondimenti" class="mb-8 inline-flex border border-white/15 p-1 font-mono text-[10px] uppercase tracking-widest">
+            <button data-tab="trama" role="tab" aria-controls="trama" class="px-4 py-3">Trama</button>
+            <button data-tab="cast" role="tab" aria-controls="cast" class="px-4 py-3">Cast</button>
+            <button data-tab="eredita" role="tab" aria-controls="eredita" class="px-4 py-3">Perché è speciale</button>
+          </div>
+          <div id="trama" data-panel role="tabpanel" class="max-w-3xl">
+            <h2 class="font-display text-4xl">Altair IV non risponde.</h2>
+            <p class="mt-5 text-lg leading-relaxed text-paper/65">Nel XXIII secolo, l'incrociatore stellare C-57D raggiunge Altair IV per scoprire cosa sia accaduto a una spedizione scomparsa vent'anni prima. Sul pianeta restano il dottor Morbius, sua figlia Altaira e Robby il robot. Sotto la superficie dormono le meraviglie dei Krell — e una forza invisibile che nessuna tecnologia sembra poter fermare.</p>
+            <p class="mt-4 font-mono text-[10px] uppercase tracking-widest text-paper/35">Sinossi senza rivelare il finale</p>
+          </div>
+          <div id="cast" data-panel role="tabpanel" class="hidden">
+            <ul class="grid gap-px overflow-hidden bg-white/10 sm:grid-cols-2">
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Walter Pidgeon</strong><span class="text-sm text-paper/45">Dottor Edward Morbius</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Anne Francis</strong><span class="text-sm text-paper/45">Altaira Morbius</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Leslie Nielsen</strong><span class="text-sm text-paper/45">Comandante J. J. Adams</span></li>
+              <li class="bg-ink p-5"><strong class="block font-display text-2xl">Robby the Robot</strong><span class="text-sm text-paper/45">Robby</span></li>
+            </ul>
+          </div>
+          <div id="eredita" data-panel role="tabpanel" class="hidden max-w-3xl">
+            <h2 class="font-display text-4xl">Fantascienza adulta, prima di tutto.</h2>
+            <div class="mt-5 space-y-4 text-lg leading-relaxed text-paper/65"><p>È uno dei primi grandi film ambientati interamente su un altro pianeta, con una produzione a colori e in CinemaScope di ambizione rara per l'epoca.</p><p>La colonna sonora elettronica dei Barron, Robby e l'immenso apparato dei Krell hanno lasciato una traccia riconoscibile nella fantascienza televisiva e cinematografica successiva.</p><p>Ma al centro non c'è la tecnologia: c'è l'inconscio. È questo incontro fra meraviglia, mistero e fragilità umana a renderlo ancora moderno.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-white/15 bg-white/[.025]">
+      <div class="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-[1fr_auto] lg:items-center lg:px-8">
+        <div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Segnale non ancora acquisito</p><h2 class="mt-3 font-display text-4xl">Il film completo non è disponibile nell'archivio.</h2><p class="mt-4 max-w-3xl leading-relaxed text-paper/55">Marco possiede il DVD, ma non è stato ancora trovato un caricamento YouTube completo e funzionante. La pagina rimarrà qui in attesa di una fonte legittima: nessun player vuoto e nessun collegamento ingannevole.</p></div>
+        <a href="https://www.youtube.com/results?search_query=Forbidden+Planet+1956+official+trailer" target="_blank" rel="noopener noreferrer" class="border border-rust px-6 py-4 text-center font-mono text-[10px] uppercase tracking-widest text-rust transition hover:bg-rust hover:text-white">Cerca il trailer su YouTube ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="px-5 py-10 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/45 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Il film preferito di <a href="https://www.linkedin.com/n/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline decoration-paper/30 underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="index.html" class="hover:text-acid">Torna alla base ↑</a></div></footer>
+  <script type="module" src="js/favorite.js"></script>
+</body>
+</html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:10
+
+args: relativePath=src/canali-youtube.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elenco dei canali YouTube da cui provengono i film raccolti in Orbita Vintage.">
+  <title>Canali YouTube — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html#catalogo" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest transition hover:border-acid hover:text-acid">← Torna al catalogo</a>
+    </nav>
+    <div class="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-[1fr_.55fr] lg:px-8 lg:py-20">
+      <div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Rotte per nuove scoperte</p><h1 class="mt-4 font-display text-5xl leading-none sm:text-7xl">Canali<br><em class="font-normal text-acid">YouTube.</em></h1></div>
+      <div class="flex flex-col justify-end border-l border-white/15 pl-5"><p class="max-w-lg text-lg leading-relaxed text-paper/60">I canali dove sono stati trovati i film di Orbita Vintage: un punto di partenza per esplorare altri classici, restauri e rarità.</p><div class="mt-6 flex gap-8 font-mono text-[10px] uppercase tracking-widest"><span><strong id="channel-total" class="block text-3xl font-normal text-paper">—</strong> canali</span><span><strong id="film-total" class="block text-3xl font-normal text-paper">—</strong> video</span></div></div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <div id="channel-loading" class="border-y border-white/15 py-16 text-center"><span class="mx-auto mb-5 block size-10 animate-spin rounded-full border-2 border-white/20 border-t-acid"></span><p id="channel-status" class="font-mono text-[10px] uppercase tracking-widest text-paper/50" aria-live="polite">Preparazione dell'elenco…</p></div>
+    <section id="channel-controls" class="hidden" aria-labelledby="directory-title">
+      <div class="mb-8 flex flex-col justify-between gap-3 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Indice delle fonti</p><h2 id="directory-title" class="mt-2 font-display text-4xl">Esplora i canali</h2></div><p id="channel-result" class="font-mono text-[10px] uppercase tracking-widest text-paper/40" aria-live="polite"></p></div>
+      <form class="mb-9 grid gap-px border border-white/15 bg-white/15 sm:grid-cols-[1fr_auto]" role="search" onsubmit="return false">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[9px] uppercase tracking-widest text-paper/40">Cerca canale o film</span><input id="channel-search" type="search" placeholder="Cult Cinema Classics, Kronos…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/25 focus:text-acid"></label>
+        <label class="min-w-52 bg-ink p-4"><span class="mb-2 block font-mono text-[9px] uppercase tracking-widest text-paper/40">Ordina</span><select id="channel-sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="name">Nome A–Z</option><option value="films">Più film nel catalogo</option></select></label>
+      </form>
+      <div id="channel-grid" class="grid items-stretch gap-4 md:grid-cols-2 xl:grid-cols-3"></div>
+      <div id="channel-empty" class="hidden border-y border-white/15 py-16 text-center font-display text-3xl">Nessun canale trovato.</div>
+    </section>
+    <aside class="mt-14 border-l-2 border-rust pl-5 text-sm leading-relaxed text-paper/45"><strong class="text-paper/70">Nota:</strong> nomi e collegamenti vengono recuperati da YouTube al caricamento della pagina. Se YouTube limita oEmbed, il video rimane elencato con un collegamento diretto da cui è possibile raggiungere il canale.</aside>
+  </main>
+
+  <footer class="mt-16 border-t border-white/15 px-5 py-9 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/40 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Curato da <a href="https://www.linkedin.com/in/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="https://github.com/marcoparenzan/orbitavintage/issues/new" target="_blank" rel="noopener noreferrer" class="hover:text-acid">Proponi un film ↗</a></div></footer>
+  <script type="module" src="js/channels.js"></script>
+</body>
+</html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:10
+
+args: relativePath=src/preferiti.html
+result: <!doctype html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="I film e le serie preferite di Marco Parenzan su Orbita Vintage."><title>I preferiti di Marco — Orbita Vintage</title><script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script></head><body class="min-h-screen bg-ink text-paper antialiased"><header class="border-b border-white/15"><nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8"><a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.2em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="index.html" class="font-mono text-[10px] uppercase tracking-widest text-paper/60 hover:text-acid">← Home</a></nav><div class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Dossier personali</p><h1 class="mt-4 font-display text-5xl sm:text-7xl">I preferiti<br><em class="font-normal text-acid">di Marco.</em></h1><p class="mt-7 max-w-2xl text-lg leading-relaxed text-paper/60">Film e serie che occupano un posto speciale nell'orbita personale del curatore.</p></div></header><main class="mx-auto grid max-w-7xl gap-5 px-5 py-14 md:grid-cols-2 lg:px-8"><a href="il-pianeta-proibito.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Film · 1956</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Il pianeta proibito</h2><p class="mt-4 leading-relaxed text-paper/50">Shakespeare nello spazio, Robby, i Krell e i mostri dell'inconscio.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Apri il dossier →</span></a><a href="raumpatrouille-orion.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Serie TV · 1966</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Pattuglia Spaziale</h2><p class="mt-4 leading-relaxed text-paper/50">Le sette missioni dell'astronave Orion e dell'equipaggio di Cliff McLane.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Scopri le puntate →</span></a></main><footer class="mt-10 border-t border-white/15 px-5 py-9 text-center font-mono text-[10px] uppercase tracking-widest text-paper/35">Orbita Vintage © 2026</footer></body></html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:10
+
+args: relativePath=src/raumpatrouille-orion.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pattuglia Spaziale — Raumpatrouille Orion, serie televisiva di fantascienza del 1966 tra i preferiti di Marco Parenzan.">
+  <title>Pattuglia Spaziale — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8"><a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="index.html" class="border-b border-white/30 pb-1 font-mono text-[10px] uppercase tracking-widest hover:border-acid hover:text-acid">← Torna alla base</a></nav>
+    <div class="relative isolate overflow-hidden"><div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_75%_35%,rgba(215,255,63,.13),transparent_25%),linear-gradient(135deg,transparent_55%,rgba(226,91,57,.08))]"></div><div class="mx-auto grid min-h-[38rem] max-w-7xl items-center gap-12 px-5 py-16 lg:grid-cols-[1.2fr_.8fr] lg:px-8"><div><div class="mb-6 flex flex-wrap gap-3 font-mono text-[9px] uppercase tracking-[.25em]"><span class="bg-rust px-3 py-2 text-white">I preferiti di Marco</span><span class="border border-white/20 px-3 py-2 text-paper/50">Dossier speciale 02</span></div><p class="font-mono text-xs uppercase tracking-[.35em] text-acid">Raumpatrouille Orion · 1966</p><h1 class="mt-5 font-display text-5xl leading-[.9] sm:text-7xl lg:text-8xl">Pattuglia<br><em class="font-normal text-rust">Spaziale.</em></h1><p class="mt-7 max-w-2xl text-xl leading-relaxed text-paper/65">Sette avventure in bianco e nero, un futuro analogico e l'incrociatore Orion in lotta contro i Frogs.</p><div class="mt-8 flex flex-wrap gap-3"><a href="https://www.youtube.com/@zorzimNZ/videos" target="_blank" rel="noopener noreferrer" class="bg-acid px-5 py-3 font-mono text-[10px] uppercase tracking-widest text-ink hover:bg-paper">Canale zorzimNZ ↗</a><a href="https://www.youtube.com/playlist?list=PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb" target="_blank" rel="noopener noreferrer" class="border border-paper/35 px-5 py-3 font-mono text-[10px] uppercase tracking-widest hover:border-acid hover:text-acid">Playlist italiana ↗</a></div></div><div class="mx-auto w-full max-w-md border border-white/15 bg-white/[.025] p-7"><p class="font-mono text-[9px] uppercase tracking-[.3em] text-paper/35">Scheda missione</p><dl class="mt-5 divide-y divide-white/10 text-sm"><div class="flex justify-between py-3"><dt class="text-paper/40">Produzione</dt><dd>Germania Ovest</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Anno</dt><dd>1966</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Puntate</dt><dd id="episode-total">—</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Comandante</dt><dd>Cliff McLane</dd></div><div class="flex justify-between py-3"><dt class="text-paper/40">Astronave</dt><dd>Orion VII</dd></div></dl></div></div></div>
+  </header>
+
+  <main>
+    <section class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="grid gap-10 lg:grid-cols-[.7fr_1.3fr]"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">La serie</p><h2 class="mt-3 font-display text-4xl">Il futuro visto dal 1966.</h2></div><div class="space-y-4 text-lg leading-relaxed text-paper/60"><p>Il comandante Cliff Allister McLane e l'equipaggio dell'Orion vengono assegnati al servizio di pattuglia dopo un atterraggio non autorizzato. Sorvegliati dall'agente Tamara Jagellovsk, affrontano presto una minaccia extraterrestre capace di mettere in pericolo la Terra.</p><p>La serie è ricordata per il design ingegnoso, gli effetti artigianali e la celebre discoteca sottomarina. Le sette puntate formano una stagione breve ma completa.</p></div></div></section>
+
+    <section class="border-y border-white/15 bg-white/[.02]"><div class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Sette missioni</p><h2 class="mt-2 font-display text-4xl">Tutte le puntate</h2></div><p class="max-w-lg text-xs leading-relaxed text-paper/40">YouTube non espone l'elenco del canale senza consenso. La puntata 4 è verificata direttamente; gli altri pulsanti aprono una ricerca mirata nel canale.</p></div><div id="episode-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div></div></section>
+
+    <section class="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div class="border-l-2 border-acid pl-5"><h2 class="font-display text-3xl">Due fonti italiane</h2><p class="mt-3 max-w-3xl leading-relaxed text-paper/55">Il catalogo conserva l'episodio 1 pubblicato da SirLampa e la relativa playlist. Il canale zorzimNZ ospita invece la raccolta “Pattuglia Spaziale”; questa pagina collega entrambe le fonti per rendere più semplice ritrovare le puntate.</p></div></section>
+  </main>
+
+  <footer class="border-t border-white/15 px-5 py-9 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/40 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Un preferito di <a href="https://www.linkedin.com/in/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p><a href="canali-youtube.html" class="hover:text-acid">Esplora i canali ↗</a></div></footer>
+  <script type="module" src="js/orion.js"></script>
+</body>
+</html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:16
+
+args: relativePath=src/js/favorite.js
+result: import { FavoriteFilmPage } from './FavoriteFilmPage.js';
+import { PosterArtwork } from './PosterArtwork.js';
+import { ForbiddenPlanetGallery } from './ForbiddenPlanetGallery.js';
+import { KrellCivilization } from './KrellCivilization.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new PosterArtwork(document.querySelector('[aria-label="Illustrazione astratta del pianeta Altair IV"]')).render();
+  new ForbiddenPlanetGallery(document.querySelector('main')).render();
+  const tabList = document.querySelector('#detail-tabs');
+  new KrellCivilization(tabList, tabList?.parentElement).render();
+  const page = new FavoriteFilmPage(tabList, document.querySelectorAll('[data-panel]'));
+  page.init();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:16
+
+args: relativePath=src/js/channels.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { ChannelDirectory } from './ChannelDirectory.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  new ChannelDirectory(films, {
+    total: document.querySelector('#channel-total'),
+    filmTotal: document.querySelector('#film-total'),
+    status: document.querySelector('#channel-status'),
+    loading: document.querySelector('#channel-loading'),
+    controls: document.querySelector('#channel-controls'),
+    search: document.querySelector('#channel-search'),
+    sort: document.querySelector('#channel-sort'),
+    grid: document.querySelector('#channel-grid'),
+    result: document.querySelector('#channel-result'),
+    empty: document.querySelector('#channel-empty')
+  }).init();
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:16
+
+args: relativePath=src/js/orion.js
+result: import { OrionEpisodeRepository } from './OrionEpisodeRepository.js';
+import { OrionSeriesPage } from './OrionSeriesPage.js';
+import { LinkedInProfile } from './LinkedInProfile.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const episodes = new OrionEpisodeRepository().getAll();
+  new OrionSeriesPage(episodes, document.querySelector('#episode-grid')).render();
+  document.querySelector('#episode-total').textContent = episodes.length;
+  document.querySelectorAll('a[href*="PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb"]').forEach(link => {
+    link.href = 'https://www.youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW';
+    link.textContent = 'Playlist completa ↗';
+  });
+  const note = [...document.querySelectorAll('p')].find(paragraph => paragraph.textContent.includes('La puntata 4 è verificata'));
+  if (note) note.textContent = 'Tutte le sette puntate sono state verificate nel feed pubblico del canale zorzimNZ.';
+  new LinkedInProfile().update();
+  new ResponsiveLayout().apply();
+});
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:16
+
+args: relativePath=src/js/ResponsiveLayout.js
+result: export class ResponsiveLayout {
+  constructor(page = document) { this.page = page; }
+
+  apply() {
+    this.improveNavigation();
+    this.improveTypography();
+    this.improveTabs();
+    this.improveDialogs();
+    this.improveFooter();
+  }
+
+  improveNavigation() {
+    this.page.querySelectorAll('header nav').forEach(nav => {
+      nav.classList.add('min-w-0', 'gap-3', 'py-3', 'sm:py-5');
+      const brand = nav.firstElementChild;
+      brand?.classList.add('min-w-0', 'shrink');
+      const brandText = brand?.lastChild;
+      if (brandText?.nodeType === Node.TEXT_NODE) {
+        const label = document.createElement('span');
+        label.className = 'truncate tracking-[.15em] sm:tracking-[.25em]';
+        label.textContent = brandText.textContent;
+        brandText.replaceWith(label);
+      }
+    });
+  }
+
+  improveTypography() {
+    this.page.querySelectorAll('h1').forEach(title => {
+      title.classList.remove('text-6xl');
+      title.classList.add('text-5xl', 'min-[380px]:text-6xl');
+    });
+    this.page.querySelectorAll('h2').forEach(title => title.classList.add('break-words'));
+  }
+
+  improveTabs() {
+    const detailTabs = this.page.querySelector('#detail-tabs');
+    if (detailTabs) {
+      detailTabs.classList.remove('inline-flex');
+      detailTabs.classList.add('flex', 'max-w-full', 'overflow-x-auto', 'overscroll-x-contain');
+      detailTabs.querySelectorAll('button').forEach(button => button.classList.add('shrink-0', 'whitespace-nowrap'));
+    }
+    const homeTabs = this.page.querySelector('#home-tabs');
+    homeTabs?.classList.add('w-full', 'overflow-hidden', 'tracking-normal', 'sm:tracking-widest');
+    homeTabs?.querySelectorAll('button').forEach(button => {
+      button.classList.remove('px-3');
+      button.classList.add('min-w-0', 'px-1', 'text-[9px]', 'leading-tight', 'sm:px-6', 'sm:text-[10px]');
+    });
+  }
+
+  improveDialogs() {
+    this.page.querySelectorAll('dialog').forEach(dialog => dialog.classList.add('max-h-[95dvh]'));
+    const player = this.page.querySelector('#player-dialog');
+    player?.classList.add('w-[calc(100%-1rem)]', 'sm:w-[min(100%-2rem,64rem)]');
+  }
+
+  improveFooter() {
+    this.page.querySelectorAll('footer .sm\\:flex-row').forEach(row => row.classList.add('flex-wrap', 'items-start', 'sm:items-center'));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:05:20
+
+args: relativePath=src/js/FavoriteLink.js
+result: import { FavoriteMenu } from './FavoriteMenu.js';
+
+export class FavoriteLink {
+  constructor(navigation) { this.navigation = navigation; }
+
+  render() {
+    const archiveLink = this.navigation.querySelector('a[href="#catalogo"]');
+    const links = document.createElement('div');
+    links.className = 'flex min-w-0 items-center gap-3 sm:gap-5';
+    links.innerHTML = `
+      <a href="preferiti.html" class="shrink-0 border-b border-rust pb-1 font-mono text-[9px] uppercase tracking-wider text-rust transition hover:text-paper lg:hidden"><span class="sm:hidden">Preferiti</span><span class="hidden sm:inline">I preferiti di Marco</span></a>
+      <a href="canali-youtube.html" class="shrink-0 border-b border-white/30 pb-1 font-mono text-[9px] uppercase tracking-wider transition hover:border-acid hover:text-acid sm:text-[10px] sm:tracking-widest"><span class="sm:hidden">Canali</span><span class="hidden sm:inline">Canali YouTube</span></a>
+      <a href="https://github.com/marcoparenzan/orbitavintage" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente di Orbita Vintage su GitHub" title="Orbita Vintage su GitHub" class="grid size-10 shrink-0 place-items-center rounded-full border border-white/20 text-paper/70 transition hover:border-acid hover:text-acid"><svg viewBox="0 0 24 24" class="size-5 fill-current" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.71 5.38-5.29 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg></a>`;
+    new FavoriteMenu(links).render();
+    if (archiveLink) { archiveLink.classList.remove('hidden'); archiveLink.classList.add('hidden', 'xl:block'); links.insertBefore(archiveLink, links.lastElementChild); }
+    this.navigation.append(links);
+  }
+}
+
+---
+
+### TOOL — FileSystem.WriteFile — 09:05:47
+
+args: relativePath=src/js/MarcoParenzanLink.js, content=export class MarcoParenzanLink {
+  constructor(root = document) {
+    this.root = root;
+    this.url = 'https://www.marcoparenzan.it';
+  }
+
+  render() {
+    this.addToHeaders();
+    this.updateFooterCredits();
+  }
+
+  addToHeaders() {
+    this.root.querySelectorAll('header nav').forEach(nav => {
+      if (nav.querySelector('[data-marco-site]')) return;
+
+      const link = document.createElement('a');
+      link.href = this.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.dataset.marcoSite = '';
+      link.className = 'shrink-0 font-mono text-[9px] uppercase tracking-wider text-paper/55 transition hover:text-acid sm:text-[10px] sm:tracking-widest';
+      link.innerHTML = '<span class="sm:hidden">MP.it</span><span class="hidden sm:inline">marcoparenzan.it ↗</span>';
+
+      const controls = nav.lastElementChild;
+      if (controls?.tagName === 'DIV') {
+        controls.prepend(link);
+        return;
+      }
+
+      const trailingLink = controls?.tagName === 'A' ? controls : null;
+      const group = document.createElement('div');
+      group.className = 'flex shrink-0 items-center gap-3 sm:gap-5';
+      nav.append(group);
+      group.append(link);
+      if (trailingLink) group.append(trailingLink);
+    });
+  }
+
+  updateFooterCredits() {
+    this.root.querySelectorAll('footer a').forEach(link => {
+      if (!link.textContent.toLowerCase().includes('marco parenzan')) return;
+      link.href = this.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    });
+  }
+}
+
+result: OK — written src/js/MarcoParenzanLink.js (1540 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 09:05:47
+
+args: relativePath=src/js/main.js, content=import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new MarcoParenzanLink().render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+  new ResponsiveLayout().apply();
+});
+
+result: OK — written src/js/main.js (2357 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 09:05:47
+
+args: relativePath=src/js/favorite.js, content=import { FavoriteFilmPage } from './FavoriteFilmPage.js';
+import { PosterArtwork } from './PosterArtwork.js';
+import { ForbiddenPlanetGallery } from './ForbiddenPlanetGallery.js';
+import { KrellCivilization } from './KrellCivilization.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new PosterArtwork(document.querySelector('[aria-label="Illustrazione astratta del pianeta Altair IV"]')).render();
+  new ForbiddenPlanetGallery(document.querySelector('main')).render();
+  const tabList = document.querySelector('#detail-tabs');
+  new KrellCivilization(tabList, tabList?.parentElement).render();
+  const page = new FavoriteFilmPage(tabList, document.querySelectorAll('[data-panel]'));
+  page.init();
+  new MarcoParenzanLink().render();
+  new ResponsiveLayout().apply();
+});
+
+result: OK — written src/js/favorite.js (904 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 09:05:47
+
+args: relativePath=src/js/channels.js, content=import { FilmRepository } from './FilmRepository.js';
+import { ChannelDirectory } from './ChannelDirectory.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  new ChannelDirectory(films, {
+    total: document.querySelector('#channel-total'),
+    filmTotal: document.querySelector('#film-total'),
+    status: document.querySelector('#channel-status'),
+    loading: document.querySelector('#channel-loading'),
+    controls: document.querySelector('#channel-controls'),
+    search: document.querySelector('#channel-search'),
+    sort: document.querySelector('#channel-sort'),
+    grid: document.querySelector('#channel-grid'),
+    result: document.querySelector('#channel-result'),
+    empty: document.querySelector('#channel-empty')
+  }).init();
+  new MarcoParenzanLink().render();
+  new ResponsiveLayout().apply();
+});
+
+result: OK — written src/js/channels.js (993 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 09:05:47
+
+args: relativePath=src/js/orion.js, content=import { OrionEpisodeRepository } from './OrionEpisodeRepository.js';
+import { OrionSeriesPage } from './OrionSeriesPage.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const episodes = new OrionEpisodeRepository().getAll();
+  new OrionSeriesPage(episodes, document.querySelector('#episode-grid')).render();
+  document.querySelector('#episode-total').textContent = episodes.length;
+  document.querySelectorAll('a[href*="PL4Rv2Fmq8w82GMIVxxH1lKg61FUyhfvHb"]').forEach(link => {
+    link.href = 'https://www.youtube.com/playlist?list=PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW';
+    link.textContent = 'Playlist completa ↗';
+  });
+  const note = [...document.querySelectorAll('p')].find(paragraph => paragraph.textContent.includes('La puntata 4 è verificata'));
+  if (note) note.textContent = 'Tutte le sette puntate sono state verificate nel feed pubblico del canale zorzimNZ.';
+  new MarcoParenzanLink().render();
+  new ResponsiveLayout().apply();
+});
+
+result: OK — written src/js/orion.js (1076 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 09:05:47
+
+args: relativePath=src/js/favorites.js, content=import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new MarcoParenzanLink().render();
+  new ResponsiveLayout().apply();
+});
+
+result: OK — written src/js/favorites.js (247 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 09:05:59
+
+args: relativePath=src/preferiti.html, content=<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="I film e le serie preferite di Marco Parenzan su Orbita Vintage.">
+  <title>I preferiti di Marco — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.2em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html" class="font-mono text-[10px] uppercase tracking-widest text-paper/60 hover:text-acid">← Home</a>
+    </nav>
+    <div class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+      <p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Dossier personali</p>
+      <h1 class="mt-4 font-display text-5xl sm:text-7xl">I preferiti<br><em class="font-normal text-acid">di Marco.</em></h1>
+      <p class="mt-7 max-w-2xl text-lg leading-relaxed text-paper/60">Film e serie che occupano un posto speciale nell'orbita personale del curatore.</p>
+    </div>
+  </header>
+  <main class="mx-auto grid max-w-7xl gap-5 px-5 py-14 md:grid-cols-2 lg:px-8">
+    <a href="il-pianeta-proibito.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Film · 1956</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Il pianeta proibito</h2><p class="mt-4 leading-relaxed text-paper/50">Shakespeare nello spazio, Robby, i Krell e i mostri dell'inconscio.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Apri il dossier →</span></a>
+    <a href="raumpatrouille-orion.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Serie TV · 1966</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Pattuglia Spaziale</h2><p class="mt-4 leading-relaxed text-paper/50">Le sette missioni dell'astronave Orion e dell'equipaggio di Cliff McLane.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Scopri le puntate →</span></a>
+  </main>
+  <footer class="mt-10 border-t border-white/15 px-5 py-9">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-widest text-paper/35 sm:flex-row">
+      <p>Orbita Vintage © 2026</p>
+      <p>Curato da <a href="https://www.marcoparenzan.it" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p>
+    </div>
+  </footer>
+  <script type="module" src="js/favorites.js"></script>
+</body>
+</html>
+
+result: OK — written src/preferiti.html (3257 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 09:06:07
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (2555 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:06:11
+
+args: relativePath=src/js/MarcoParenzanLink.js
+result: export class MarcoParenzanLink {
+  constructor(root = document) {
+    this.root = root;
+    this.url = 'https://www.marcoparenzan.it';
+  }
+
+  render() {
+    this.addToHeaders();
+    this.updateFooterCredits();
+  }
+
+  addToHeaders() {
+    this.root.querySelectorAll('header nav').forEach(nav => {
+      if (nav.querySelector('[data-marco-site]')) return;
+
+      const link = document.createElement('a');
+      link.href = this.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.dataset.marcoSite = '';
+      link.className = 'shrink-0 font-mono text-[9px] uppercase tracking-wider text-paper/55 transition hover:text-acid sm:text-[10px] sm:tracking-widest';
+      link.innerHTML = '<span class="sm:hidden">MP.it</span><span class="hidden sm:inline">marcoparenzan.it ↗</span>';
+
+      const controls = nav.lastElementChild;
+      if (controls?.tagName === 'DIV') {
+        controls.prepend(link);
+        return;
+      }
+
+      const trailingLink = controls?.tagName === 'A' ? controls : null;
+      const group = document.createElement('div');
+      group.className = 'flex shrink-0 items-center gap-3 sm:gap-5';
+      nav.append(group);
+      group.append(link);
+      if (trailingLink) group.append(trailingLink);
+    });
+  }
+
+  updateFooterCredits() {
+    this.root.querySelectorAll('footer a').forEach(link => {
+      if (!link.textContent.toLowerCase().includes('marco parenzan')) return;
+      link.href = this.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    });
+  }
+}
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:06:11
+
+args: relativePath=src/js/main.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new MarcoParenzanLink().render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+  new ResponsiveLayout().apply();
+});
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:06:11
+
+args: relativePath=src/js/favorites.js
+result: import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new MarcoParenzanLink().render();
+  new ResponsiveLayout().apply();
+});
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 09:06:11
+
+args: relativePath=src/preferiti.html
+result: <!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="I film e le serie preferite di Marco Parenzan su Orbita Vintage.">
+  <title>I preferiti di Marco — Orbita Vintage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a href="index.html" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.2em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a>
+      <a href="index.html" class="font-mono text-[10px] uppercase tracking-widest text-paper/60 hover:text-acid">← Home</a>
+    </nav>
+    <div class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+      <p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Dossier personali</p>
+      <h1 class="mt-4 font-display text-5xl sm:text-7xl">I preferiti<br><em class="font-normal text-acid">di Marco.</em></h1>
+      <p class="mt-7 max-w-2xl text-lg leading-relaxed text-paper/60">Film e serie che occupano un posto speciale nell'orbita personale del curatore.</p>
+    </div>
+  </header>
+  <main class="mx-auto grid max-w-7xl gap-5 px-5 py-14 md:grid-cols-2 lg:px-8">
+    <a href="il-pianeta-proibito.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Film · 1956</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Il pianeta proibito</h2><p class="mt-4 leading-relaxed text-paper/50">Shakespeare nello spazio, Robby, i Krell e i mostri dell'inconscio.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Apri il dossier →</span></a>
+    <a href="raumpatrouille-orion.html" class="group border border-white/15 bg-white/[.025] p-7 transition hover:border-acid"><p class="font-mono text-[9px] uppercase tracking-widest text-rust">Serie TV · 1966</p><h2 class="mt-3 font-display text-4xl group-hover:text-acid">Pattuglia Spaziale</h2><p class="mt-4 leading-relaxed text-paper/50">Le sette missioni dell'astronave Orion e dell'equipaggio di Cliff McLane.</p><span class="mt-8 block font-mono text-[10px] uppercase tracking-widest text-acid">Scopri le puntate →</span></a>
+  </main>
+  <footer class="mt-10 border-t border-white/15 px-5 py-9">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-widest text-paper/35 sm:flex-row">
+      <p>Orbita Vintage © 2026</p>
+      <p>Curato da <a href="https://www.marcoparenzan.it" target="_blank" rel="noopener noreferrer" class="text-paper underline underline-offset-4 hover:text-acid">Marco Parenzan ↗</a></p>
+    </div>
+  </footer>
+  <script type="module" src="js/favorites.js"></script>
+</body>
+</html>
+
+
+---
+
+### TOOL — StaticServer.Start — 09:06:15
+
+args: port=0
+result: http://127.0.0.1:63215
+
+---
+
+### AGENT — 09:06:18
+
+Aggiorno l’intestazione della homepage inserendo **marcoparenzan.it** come collegamento e modifico il credito nel footer affinché “Marco Parenzan” punti a `https://www.marcoparenzan.it`. Verifico anche le altre pagine per mantenere coerenti intestazione e crediti, poi registro la modifica nel log.
+Fatto.
+
+- Aggiunto **marcoparenzan.it** nell’intestazione delle pagine, con link a:
+  **https://www.marcoparenzan.it**
+- Su mobile viene mostrata la versione compatta **MP.it**.
+- I link **Marco Parenzan** nei footer ora puntano al sito personale anziché a LinkedIn.
+- Aggiornata anche la pagina “I preferiti di Marco”.
+- Modifica registrata in `log.md`.
+
+**Anteprima:** http://127.0.0.1:63215/
+
+---
+

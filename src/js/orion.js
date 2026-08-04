@@ -1,6 +1,6 @@
 ﻿import { OrionEpisodeRepository } from './OrionEpisodeRepository.js';
 import { OrionSeriesPage } from './OrionSeriesPage.js';
-import { LinkedInProfile } from './LinkedInProfile.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
 import { ResponsiveLayout } from './ResponsiveLayout.js';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -13,6 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   const note = [...document.querySelectorAll('p')].find(paragraph => paragraph.textContent.includes('La puntata 4 è verificata'));
   if (note) note.textContent = 'Tutte le sette puntate sono state verificate nel feed pubblico del canale zorzimNZ.';
-  new LinkedInProfile().update();
+  new MarcoParenzanLink().render();
   new ResponsiveLayout().apply();
 });

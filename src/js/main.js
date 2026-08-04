@@ -8,7 +8,7 @@ import { StickyHeader } from './StickyHeader.js';
 import { HomeTabs } from './HomeTabs.js';
 import { IssueInvitation } from './IssueInvitation.js';
 import { RalfAILink } from './RalfAILink.js';
-import { LinkedInProfile } from './LinkedInProfile.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
 import { ResponsiveLayout } from './ResponsiveLayout.js';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const navigation = header.querySelector('nav');
   document.querySelector('#hero-count').textContent = films.length;
   new FavoriteLink(navigation).render();
+  new MarcoParenzanLink().render();
   new StickyHeader(header, navigation).render();
   new IssueInvitation(document.querySelector('footer')).render();
   new RalfAILink(document.querySelector('footer')).render();
@@ -35,6 +36,5 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelector('#evidenza'),
     document.querySelector('#catalogo')
   ], 'catalogo').render();
-  new LinkedInProfile().update();
   new ResponsiveLayout().apply();
 });

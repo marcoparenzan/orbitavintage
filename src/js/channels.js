@@ -1,6 +1,6 @@
 ﻿import { FilmRepository } from './FilmRepository.js';
 import { ChannelDirectory } from './ChannelDirectory.js';
-import { LinkedInProfile } from './LinkedInProfile.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
 import { ResponsiveLayout } from './ResponsiveLayout.js';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -17,6 +17,6 @@ document.addEventListener('DOMContentLoaded', () => {
     result: document.querySelector('#channel-result'),
     empty: document.querySelector('#channel-empty')
   }).init();
-  new LinkedInProfile().update();
+  new MarcoParenzanLink().render();
   new ResponsiveLayout().apply();
 });

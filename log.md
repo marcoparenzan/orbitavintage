@@ -4,6 +4,14 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
 ### 3 agosto 2026
 
 #### Interfaccia e pagine editoriali

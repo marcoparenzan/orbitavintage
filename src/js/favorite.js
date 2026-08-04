@@ -2,7 +2,7 @@
 import { PosterArtwork } from './PosterArtwork.js';
 import { ForbiddenPlanetGallery } from './ForbiddenPlanetGallery.js';
 import { KrellCivilization } from './KrellCivilization.js';
-import { LinkedInProfile } from './LinkedInProfile.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
 import { ResponsiveLayout } from './ResponsiveLayout.js';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -12,6 +12,6 @@ document.addEventListener('DOMContentLoaded', () => {
   new KrellCivilization(tabList, tabList?.parentElement).render();
   const page = new FavoriteFilmPage(tabList, document.querySelectorAll('[data-panel]'));
   page.init();
-  new LinkedInProfile().update();
+  new MarcoParenzanLink().render();
   new ResponsiveLayout().apply();
 });
