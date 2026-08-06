@@ -11,11 +11,9 @@
       ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
       ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
       ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
-      ['Project Moon Base',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','9GJe_PBHJm8'],
       ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
       ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
       ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
-      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','I3gI3eIiEPw'],
       ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
       ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
       ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
@@ -44,9 +42,16 @@
       ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
       ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
       ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
-      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg']
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','UJBAO42VPak']
     ];
-    const newIds = new Set(['vQNqyjvd1Jg']);
+    const newIds = new Set(['G2TyAvCx_8s','fhyMqb8ahlM','8Hy6iFOwBes','UJBAO42VPak']);
     const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
     return rows.map(([title,year,genres,cast,videoId], index) => ({
       id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,

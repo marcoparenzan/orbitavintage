@@ -19096,3 +19096,3059 @@ Fatto.
 
 ---
 
+### USER — 01:38:34
+
+puoi aggiungere questi film?
+https:/www.youtube.com/watch?v=GaTrckJ0jBU
+http://www.youtube.com/watch?v=i0PH4O6RcA8
+https://www.youtube.comwatch?v=8P63B6SpWZo
+https://www.youtube.com/watch?v=UEJmIqs5OY
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:38:38
+
+args: relativePath=PROMPTS.md
+result: ERROR: file not found — PROMPTS.md
+
+---
+
+### TOOL — FileSystem.WriteFile — 01:38:41
+
+args: relativePath=PROMPTS.md, content=# Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+result: OK — written PROMPTS.md (436 chars)
+
+---
+
+### TOOL — FileSystem.ListFiles — 01:38:43
+
+args: 
+result: [DIR]  .git
+[FILE] .git\COMMIT_EDITMSG
+[FILE] .git\config
+[FILE] .git\description
+[FILE] .git\FETCH_HEAD
+[FILE] .git\HEAD
+[DIR]  .git\hooks
+[FILE] .git\hooks\applypatch-msg.sample
+[FILE] .git\hooks\commit-msg.sample
+[FILE] .git\hooks\fsmonitor-watchman.sample
+[FILE] .git\hooks\post-update.sample
+[FILE] .git\hooks\pre-applypatch.sample
+[FILE] .git\hooks\pre-commit.sample
+[FILE] .git\hooks\pre-merge-commit.sample
+[FILE] .git\hooks\pre-push.sample
+[FILE] .git\hooks\pre-rebase.sample
+[FILE] .git\hooks\pre-receive.sample
+[FILE] .git\hooks\prepare-commit-msg.sample
+[FILE] .git\hooks\push-to-checkout.sample
+[FILE] .git\hooks\sendemail-validate.sample
+[FILE] .git\hooks\update.sample
+[FILE] .git\index
+[DIR]  .git\info
+[FILE] .git\info\exclude
+[DIR]  .git\logs
+[FILE] .git\logs\HEAD
+[DIR]  .git\logs\refs
+[DIR]  .git\logs\refs\heads
+[FILE] .git\logs\refs\heads\main
+[DIR]  .git\logs\refs\remotes
+[DIR]  .git\logs\refs\remotes\origin
+[FILE] .git\logs\refs\remotes\origin\HEAD
+[FILE] .git\logs\refs\remotes\origin\main
+[DIR]  .git\objects
+[DIR]  .git\objects\01
+[FILE] .git\objects\01\8fbe2d94cbf5c7e61d49fa352ebd5553e5ffcc
+[DIR]  .git\objects\03
+[FILE] .git\objects\03\3538c8de1b1559c3665ef20855b04dacf38f0f
+[FILE] .git\objects\03\b98db59437ec70096da2ec06da88c2eb15c1e3
+[DIR]  .git\objects\04
+[FILE] .git\objects\04\d3f1af1a3765bab2dd1db490ede503d7cfc7db
+[DIR]  .git\objects\05
+[FILE] .git\objects\05\861ec6b82fa4594842380868bcb5a53429a391
+[FILE] .git\objects\05\b2c9d19d6fe7195931303c384ef037097d90f5
+[DIR]  .git\objects\09
+[FILE] .git\objects\09\c251b627039b388dccf93cc8819939071127ca
+[DIR]  .git\objects\0c
+[FILE] .git\objects\0c\1717df412deb7be09079383e5448a47b4bb537
+[FILE] .git\objects\0c\8153fd7754d978b8b842bd2fafc924f1bed40a
+[FILE] .git\objects\0c\a7a8ff4a48c20ba0cdfd469d5843e292151d7e
+[DIR]  .git\objects\0d
+[FILE] .git\objects\0d\36f33ea084850a05c3f81bf516397245ea3779
+[FILE] .git\objects\0d\59d06d3255f5fcad51751fbb3123f7be6816a7
+[DIR]  .git\objects\0e
+[FILE] .git\objects\0e\255d60ee9a90dfffc71f8031201b2e85dde3f3
+[DIR]  .git\objects\13
+[FILE] .git\objects\13\1e6fa66eef3c65b3694dd357bcc525ffcaa827
+[DIR]  .git\objects\14
+[FILE] .git\objects\14\92bdf9dc669f42b11dc3034c343c9aa6e7df3f
+[DIR]  .git\objects\16
+[FILE] .git\objects\16\d4650986b792629d563e83ab2e8a5ba2af70ff
+[FILE] .git\objects\16\ef5c0d14506da3c499fd70c19dfff4f9174909
+[DIR]  .git\objects\18
+[FILE] .git\objects\18\12e35532d34f766d052323115f1d998434c291
+[DIR]  .git\objects\1a
+[FILE] .git\objects\1a\d5db200294227aa2fac9d9cfeeb35c4cb1b12c
+[DIR]  .git\objects\1d
+[FILE] .git\objects\1d\288d5cf5252c4cdd3982191eba16024d6a74b3
+[DIR]  .git\objects\1e
+[FILE] .git\objects\1e\d90f50807e28cd9948c7aa3b28a0300af3e77e
+[DIR]  .git\objects\20
+[FILE] .git\objects\20\29d0a18d46dbe66ed47ad7fd6a81b592973338
+[FILE] .git\objects\20\5c015361d9fbb95655e4ff02a0e052aa1e66b2
+[DIR]  .git\objects\23
+[FILE] .git\objects\23\00c84df3ac78ca0de1bc03c4a3bd33d05b773f
+[DIR]  .git\objects\25
+[FILE] .git\objects\25\43f8bcd4b73dff243ce5dd91df66ea526e9af4
+[DIR]  .git\objects\26
+[FILE] .git\objects\26\62c18ba0b2dd9400bb8c60523e66c38c68244a
+[DIR]  .git\objects\27
+[FILE] .git\objects\27\0982d69ec9fdb39e3b424fc45a38f4de7cd0c3
+[DIR]  .git\objects\2b
+[FILE] .git\objects\2b\815c204e7c2dd3b106ee379fd9ca928b5dacac
+[DIR]  .git\objects\2c
+[FILE] .git\objects\2c\b71f590e4e6185035f0c8b6b85301171588fb0
+[DIR]  .git\objects\2e
+[FILE] .git\objects\2e\2bc6f21ad51bd65fd195afff33f01683c21c73
+[FILE] .git\objects\2e\2fa5c90f81fb1416553f12f45e1af433b7a8ac
+[FILE] .git\objects\2e\5369d83a183f012eaae87b8b1ff343dee27da5
+[FILE] .git\objects\2e\b015390c8f42e0b550f7c15d1305e41df293cf
+[DIR]  .git\objects\32
+[FILE] .git\objects\32\b6dc61e53ea908b65ae951189f77d73c1e9b45
+[FILE] .git\objects\32\dfd43a6e8b1cd0f36547449bd75b8702ea6645
+[DIR]  .git\objects\33
+[FILE] .git\objects\33\54942211a126fd9f27d786f1e40f95e6a3ab19
+[FILE] .git\objects\33\e302f00bb7801f69a158132e6ce012d56c5555
+[DIR]  .git\objects\35
+[FILE] .git\objects\35\ba91c0690f2da02cf98f0006c321776d51061d
+[FILE] .git\objects\35\f50af5dbd2842fa7e3405f8adef125c4e5c17b
+[DIR]  .git\objects\36
+[FILE] .git\objects\36\b3f0e1c68d280654b9420b4b9b5d2f23c01b50
+[DIR]  .git\objects\37
+[FILE] .git\objects\37\3ce1e8110e9d59732038f2aaf53e025e68379a
+[DIR]  .git\objects\3a
+[FILE] .git\objects\3a\97f0db52bcccd2f0ce8ae61c66d7fe6f251549
+[FILE] .git\objects\3a\f544ceac764860aa6c594517bc87b2dc96b651
+[DIR]  .git\objects\3d
+[FILE] .git\objects\3d\bc9efe2bcfa3b40466454bfb37dbeb84fb881b
+[DIR]  .git\objects\3f
+[FILE] .git\objects\3f\d277fc11de096ecae99d736c811411b3692952
+[DIR]  .git\objects\40
+[FILE] .git\objects\40\0f252c52633116405890393f86eaf0178c51d4
+[FILE] .git\objects\40\4b28c2839ff53e806cb4283a61613f4234cf70
+[FILE] .git\objects\40\c1f9fa525cc7b41efcd024dd3b3cc42faaeae8
+[DIR]  .git\objects\41
+[FILE] .git\objects\41\563569fe473b8d699ea5f9b73c19345be65079
+[DIR]  .git\objects\42
+[FILE] .git\objects\42\cfe622d0d5a9a22be1108da025edfa8ba5e8ad
+[DIR]  .git\objects\43
+[FILE] .git\objects\43\983153c1cc7351cefdb3843eb8ddb1b6645990
+[FILE] .git\objects\43\c16c49afcf8332de02fd3335019c11a9270856
+[DIR]  .git\objects\46
+[FILE] .git\objects\46\49b074a7716a577fab1aa72a1d3dc56a089282
+[DIR]  .git\objects\49
+[FILE] .git\objects\49\6a9bab0fccb34130839f9b3de7f0108b61211c
+[FILE] .git\objects\49\fcdc23bb00075ca72300088152a0d79346b0ce
+[DIR]  .git\objects\4c
+[FILE] .git\objects\4c\898b18c48b7d8952c9fa797e336d04d4ba8283
+[DIR]  .git\objects\4d
+[FILE] .git\objects\4d\73a440eb3f2ac9760ec0ba67bd10fb3c53546d
+[FILE] .git\objects\4d\a0de782f88d12531f1d927b91921b09dd8313c
+[DIR]  .git\objects\4f
+[FILE] .git\objects\4f\29e9ff61c4f8849dffa9a0fb80e673999455dd
+[DIR]  .git\objects\51
+[FILE] .git\objects\51\126eb8a1802f39b2a4981de805102de18b8d3f
+[FILE] .git\objects\51\73951aade062e8512425ad5c5130f65bd6c7fa
+[DIR]  .git\objects\55
+[FILE] .git\objects\55\5cc0d51f420f469f2256ceea84e41f118338cc
+[DIR]  .git\objects\58
+[FILE] .git\objects\58\745d4a3e6a1ffdb525f1d36b7d7963b30757fb
+[DIR]  .git\objects\59
+[FILE] .git\objects\59\43648c4e3dc2d9b51dbfcf610113de614b819e
+[FILE] .git\objects\59\ad9ee28978d17a51773d39ff4b42cb79ea3076
+[FILE] .git\objects\59\c17f7136cb9be1d7b73181892a8f931fc30a7d
+[DIR]  .git\objects\5a
+[FILE] .git\objects\5a\60417fe9016048d62b6e547b42453c3fa0f069
+[DIR]  .git\objects\5b
+[FILE] .git\objects\5b\0e0011759ff77c971901b3c9e709b932aee805
+[FILE] .git\objects\5b\22c4f2c82d8768dfcdd28980a31d623a481adc
+[DIR]  .git\objects\5f
+[FILE] .git\objects\5f\7d5ebcedaf8c824409577cb71bb2beab670656
+[FILE] .git\objects\5f\a3fad0a41afab54cb5ec2ac0594b975c80776f
+[DIR]  .git\objects\60
+[FILE] .git\objects\60\4da7da6d9db1624e0c66d8cd41e5611aa3464f
+[DIR]  .git\objects\61
+[FILE] .git\objects\61\31a693e6896b3a864529350c2a156676bc2032
+[DIR]  .git\objects\63
+[FILE] .git\objects\63\8d835665b83f9306b28044ad354e73a6b26492
+[DIR]  .git\objects\65
+[FILE] .git\objects\65\2e0faa8a9389f8d9c5aabe23a7820c3ed21c60
+[DIR]  .git\objects\66
+[FILE] .git\objects\66\0de3fa693ebde5375c3dcd99f1b7396babba2a
+[FILE] .git\objects\66\7b3d4f068eb48fbd1c0bd639722fbb6976253b
+[DIR]  .git\objects\67
+[FILE] .git\objects\67\7d4f7a5511aabbdbe46eba84ee2e77b833341b
+[DIR]  .git\objects\68
+[FILE] .git\objects\68\c8072c2bf41f507222d62b7c01a0d6f04b5b1e
+[DIR]  .git\objects\6a
+[FILE] .git\objects\6a\739c3a625c7718ce3d2ed782e48a3a9330515c
+[DIR]  .git\objects\6c
+[FILE] .git\objects\6c\320d17bd4d6fabaa2de9e19308a122025f1335
+[DIR]  .git\objects\6d
+[FILE] .git\objects\6d\026b3295f2b1b07a6d404cdf6be9427f182741
+[FILE] .git\objects\6d\c2cc7b3f5d53456b85783f591ccb69bddfcfdd
+[DIR]  .git\objects\70
+[FILE] .git\objects\70\dbf34b6d6fd41e4d4e06d23ea9cbfba30f8dae
+[DIR]  .git\objects\71
+[FILE] .git\objects\71\463e7677e341e3c4fa246afa1b689a956cfad2
+[FILE] .git\objects\71\a51e4f5008ff1653f184d86d2d8aca9a1604bd
+[DIR]  .git\objects\73
+[FILE] .git\objects\73\d21e9a957f9fa3f889c059b4d00078705a6a1e
+[DIR]  .git\objects\74
+[FILE] .git\objects\74\1f529a6b2e1b208735d139f8d91e0785c2e891
+[DIR]  .git\objects\7a
+[FILE] .git\objects\7a\d7c7b6d20d2e8119e027ef0aca0f452ee52ebd
+[FILE] .git\objects\7a\eefd854f0a886adf186291d4fdf0b9874a2f90
+[DIR]  .git\objects\7c
+[FILE] .git\objects\7c\ce10ec82cee4bd8a1c40f10718a5b6709900af
+[DIR]  .git\objects\7e
+[FILE] .git\objects\7e\1d7ad980367a59ce1753cef7b379d14288c8fa
+[FILE] .git\objects\7e\f8844b5cfca09e6edf32f1534b6298c08bdb7a
+[DIR]  .git\objects\81
+[FILE] .git\objects\81\926aa4d8eb6e417362205a8592dda4621642bf
+[FILE] .git\objects\81\a42527bd58a4fef7a32dc0224edddb83881031
+[DIR]  .git\objects\82
+[FILE] .git\objects\82\4c239fd79bd293026519cd38f835d22075a904
+[DIR]  .git\objects\83
+[FILE] .git\objects\83\6ac70542546554e0d7fbdcad40418ac1e3465f
+[FILE] .git\objects\83\75dc7b267986bc9efb68fada44cd4913f47f7f
+[DIR]  .git\objects\86
+[FILE] .git\objects\86\4598bc92873737675c1cc226a1ad1109772227
+[DIR]  .git\objects\87
+[FILE] .git\objects\87\1d67da1950466be288ca73a8ce5e27ac5a28cf
+[DIR]  .git\objects\88
+[FILE] .git\objects\88\2621bdfd4a74b56d43ecd749caf402dd2e7f23
+[DIR]  .git\objects\89
+[FILE] .git\objects\89\ecbafb06b47bba156374c4bc314f889520ff53
+[DIR]  .git\objects\8a
+[FILE] .git\objects\8a\0bcdadad3741b1af6fb4e40a4bdb6291937b3d
+[DIR]  .git\objects\8b
+[FILE] .git\objects\8b\0a2f1edc33cd11a960fcec66b2a6f25e2031f0
+[FILE] .git\objects\8b\5de22ae0502d9b7a807fb0062e058a9f2f2b6b
+[DIR]  .git\objects\91
+[FILE] .git\objects\91\d33bc97238c1978ba21120495197c319f16b7e
+[DIR]  .git\objects\93
+[FILE] .git\objects\93\597259596c1a73ed043bf64e440ceae917506c
+[FILE] .git\objects\93\ca015d6034aa107e80b73d128d5973a2f83260
+[DIR]  .git\objects\94
+[FILE] .git\objects\94\cab20e665a1389cf23713ad57826d39d89be3e
+[DIR]  .git\objects\95
+[FILE] .git\objects\95\670280e5609613afb4e25c221607f0f9742169
+[DIR]  .git\objects\96
+[FILE] .git\objects\96\47ce729b6e4c5043b8cc50c4f9fcff2a128e80
+[FILE] .git\objects\96\fb383a6b4fd266022f93d2f7a8d5cda9ec773c
+[DIR]  .git\objects\99
+[FILE] .git\objects\99\2fe932f04ca092b6bf282fb45bce5b20c84ca1
+[DIR]  .git\objects\a0
+[FILE] .git\objects\a0\820439896206c3bc9bc2e99dd0666b85d014c1
+[DIR]  .git\objects\a1
+[FILE] .git\objects\a1\89ee4dd8516d9ba6a16f448d198055b305fea9
+[FILE] .git\objects\a1\b8df99adb0285c86ba59fee480d457e6b60923
+[FILE] .git\objects\a1\baed72c817b07e487237d218cf25373917203a
+[DIR]  .git\objects\a2
+[FILE] .git\objects\a2\2bc1ac48c0b732619b6ce0468e6dd6120ad745
+[FILE] .git\objects\a2\e8102f109108dd56ce7518bd746935f28d8324
+[DIR]  .git\objects\a3
+[FILE] .git\objects\a3\ee2ea84d79590f0ab367ba0bbdaace37e56b3d
+[DIR]  .git\objects\a4
+[FILE] .git\objects\a4\a2ec8c3cf5ff502c77bbc66f6087b20c5e74c6
+[FILE] .git\objects\a4\a7fc48d32be6e1b6d1907dbc218b2994f64132
+[DIR]  .git\objects\a7
+[FILE] .git\objects\a7\5108d8d8eac0bc0493a3e2ea7ea17dd9bf1fd5
+[DIR]  .git\objects\a8
+[FILE] .git\objects\a8\3d2156ff444a2fdfb5308b281361173d04a690
+[DIR]  .git\objects\a9
+[FILE] .git\objects\a9\07a1b0054d5e92a6b47fede68276c2258f299e
+[DIR]  .git\objects\aa
+[FILE] .git\objects\aa\4750cdb8e4607d3483cd69f3b6dd6a3b629141
+[FILE] .git\objects\aa\69041b68892c418a8df1a7e847338b6bb8db14
+[DIR]  .git\objects\ab
+[FILE] .git\objects\ab\b31b40bbe56fd84dae274daceb967fd4b1c0f0
+[DIR]  .git\objects\ac
+[FILE] .git\objects\ac\7a4a7975e351b5373dcb46f2ce59c927e809b3
+[DIR]  .git\objects\ad
+[FILE] .git\objects\ad\7e4035e0a9db6279aa4320c3b0e81bd0ce941e
+[DIR]  .git\objects\ae
+[FILE] .git\objects\ae\d80a876a39eba4b3b8a06e7349ff43ad143b46
+[DIR]  .git\objects\b0
+[FILE] .git\objects\b0\18d3a0e0e92b1836e586cb6d760864774e8c79
+[FILE] .git\objects\b0\3c3bd7178c482c650133c1f9db1e719a7a8b1f
+[FILE] .git\objects\b0\9d337f106bb6f0f6a0c3f98c221240711f019d
+[DIR]  .git\objects\b3
+[FILE] .git\objects\b3\41b8ecb6a91939e8adabf09e819102404e9873
+[FILE] .git\objects\b3\f77d2a64a6ce866ddc4d7bb99c53d6f0fb90c9
+[DIR]  .git\objects\b4
+[FILE] .git\objects\b4\fb3d7207f3df5e041e2faf232c1eec38da7dcf
+[DIR]  .git\objects\b5
+[FILE] .git\objects\b5\fc3e807cb967d7dfe798591da5c84ac3cdcac6
+[DIR]  .git\objects\ba
+[FILE] .git\objects\ba\02e914b05aeca9d0c30f4b449c2f9958a53dcd
+[DIR]  .git\objects\bb
+[FILE] .git\objects\bb\21417dd0270376548f0a5b3134634edefd822a
+[DIR]  .git\objects\bc
+[FILE] .git\objects\bc\162e142aa8e5a57b395aef3ac9aa5845d5072d
+[DIR]  .git\objects\be
+[FILE] .git\objects\be\93a354d8c97237a7866503c288b4128031168c
+[DIR]  .git\objects\bf
+[FILE] .git\objects\bf\bf33a0c7a8874e25dd980396966d0abc8108ef
+[DIR]  .git\objects\c0
+[FILE] .git\objects\c0\a451bedeb0f24b4b608d7649a56bbe6a83a9c0
+[DIR]  .git\objects\c1
+[FILE] .git\objects\c1\5034fb8e00a63297794b352f9bd9c47488b26f
+[DIR]  .git\objects\c3
+[FILE] .git\objects\c3\53d48f1d0ddbe039ed02b085b6a9c4858365ca
+[FILE] .git\objects\c3\91c1a453a4cd492cfc5db3a76beffb7fe271e1
+[DIR]  .git\objects\c7
+[FILE] .git\objects\c7\27d7331aa38dc1d7e902ee78a9c45ac68742f3
+[DIR]  .git\objects\c8
+[FILE] .git\objects\c8\4c3179aec233f7f6d72ab0dbe92a3524f92029
+[DIR]  .git\objects\ca
+[FILE] .git\objects\ca\53be77d95de897f2701879f08b97844f20d504
+[DIR]  .git\objects\cc
+[FILE] .git\objects\cc\1a0ef4f94f1c3d822c4ed716e1042a2f58cef1
+[DIR]  .git\objects\cd
+[FILE] .git\objects\cd\1ebc0ae2d7425888e27bd199e4ba9cdea5bf30
+[DIR]  .git\objects\ce
+[FILE] .git\objects\ce\6140333e79f0b1ca14aa065a3d3449da277b5b
+[DIR]  .git\objects\cf
+[FILE] .git\objects\cf\7ccf48731f19f174bccb0957ffa8fdd855b4dc
+[DIR]  .git\objects\d0
+[FILE] .git\objects\d0\20691f4861a57cfaf71bc02e1c74a5da4a3b3c
+[FILE] .git\objects\d0\8c0c6b8e54f26c178175122f5e9dbf9f14a949
+[DIR]  .git\objects\d1
+[FILE] .git\objects\d1\d69dc0583b9c37b85501e3a38091a84d8d3e4a
+[DIR]  .git\objects\d3
+[FILE] .git\objects\d3\d8f6b45d096bbe6ab0417c37c8b60beeef67d2
+[DIR]  .git\objects\d4
+[FILE] .git\objects\d4\f8b9894b6e5207a86f5c7ba51adf1aa1ce8546
+[DIR]  .git\objects\d5
+[FILE] .git\objects\d5\260dc635e9977a335c39cbeaec78a64276dd47
+[FILE] .git\objects\d5\31fbc178938200f7498775388b381db49516c3
+[FILE] .git\objects\d5\4d63a941898a5cb73c1cd8f793eea6c08e4ffb
+[FILE] .git\objects\d5\7d6fdcca8db2012548c50f9c0a41ee040d3f34
+[DIR]  .git\objects\d7
+[FILE] .git\objects\d7\7be9c7cb06071b9c5fc9876da42e20a897c874
+[DIR]  .git\objects\d9
+[FILE] .git\objects\d9\c11a39b5e2f0fe17dd1a3480cabc1f966d4931
+[DIR]  .git\objects\da
+[FILE] .git\objects\da\48d75aae865367503d5395f8f3d7d38dd0a4e7
+[DIR]  .git\objects\de
+[FILE] .git\objects\de\510716e35e25b0e8ed67c9408d93cb030a5ddc
+[FILE] .git\objects\de\9eda44a5f2bfaea9f38353e5ca0eedd5f5f6a6
+[DIR]  .git\objects\df
+[FILE] .git\objects\df\5252e7992f1801bb3b96f350be2c48a47b5f20
+[FILE] .git\objects\df\ad3d083c8274a451b485c856c61b1fea6a67e7
+[DIR]  .git\objects\e3
+[FILE] .git\objects\e3\878480dc97e69c8466f37a0027e664602800de
+[DIR]  .git\objects\e4
+[FILE] .git\objects\e4\90cf4445bd8082a86ede1ba7a4d3f812ab0da9
+[DIR]  .git\objects\e5
+[FILE] .git\objects\e5\0b71a1661a47da9bf3e413012851be1402207c
+[FILE] .git\objects\e5\9115176e3c0155bca58a7fdc0883577c4df94d
+[DIR]  .git\objects\e6
+[FILE] .git\objects\e6\71378a630ad2573f23c8548916909dc416eac6
+[DIR]  .git\objects\e9
+[FILE] .git\objects\e9\c00ca2ea8a47274455c38d12238904d10cff3e
+[DIR]  .git\objects\ec
+[FILE] .git\objects\ec\0544a9563f59de44fd0f4468d7cc92887576f3
+[DIR]  .git\objects\ed
+[FILE] .git\objects\ed\f32e38d95472e79b1ba044776004d7660df113
+[DIR]  .git\objects\ee
+[FILE] .git\objects\ee\b5a031c2cece1550cb1e345cffbd3338d7dfef
+[FILE] .git\objects\ee\d75be5aed03e129aa062877a25138765331b86
+[DIR]  .git\objects\f0
+[FILE] .git\objects\f0\8c970f29a839e8c6cf113d320a96179f92ff74
+[DIR]  .git\objects\f1
+[FILE] .git\objects\f1\13a5df36cc1b3546a9d394f98ee05e0aee0c3b
+[FILE] .git\objects\f1\a67a6b63da77d6103581338ae7b3cf28f42673
+[DIR]  .git\objects\f4
+[FILE] .git\objects\f4\7203161bea0d2f55e733c43edf08c9c5c7ee3d
+[FILE] .git\objects\f4\b0eedc2b346ba91537d5d63f029df39eeb7e1d
+[DIR]  .git\objects\f7
+[FILE] .git\objects\f7\954178bc67f9c4f6bdfb9d4a1c088c822ec53b
+[FILE] .git\objects\f7\c5c15e87136128ce16d071eca443dcfbf3507c
+[DIR]  .git\objects\f8
+[FILE] .git\objects\f8\a5459dbb593506c1f0b6a9879df7a66915b90d
+[DIR]  .git\objects\fa
+[FILE] .git\objects\fa\a894e525940787ee99a2af523e20e015e58798
+[FILE] .git\objects\fa\f12cce2550ec20fbd48cbb0188cb4ae096bb52
+[DIR]  .git\objects\fd
+[FILE] .git\objects\fd\2b99779ca99672bc5f7209741a36811ccf61c2
+[DIR]  .git\objects\ff
+[FILE] .git\objects\ff\f705c6a17f0f746d8cb03f36b8a51cda05703b
+[DIR]  .git\objects\info
+[DIR]  .git\objects\pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.idx
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.rev
+[FILE] .git\ORIG_HEAD
+[FILE] .git\packed-refs
+[DIR]  .git\refs
+[DIR]  .git\refs\heads
+[FILE] .git\refs\heads\main
+[DIR]  .git\refs\remotes
+[DIR]  .git\refs\remotes\origin
+[FILE] .git\refs\remotes\origin\HEAD
+[FILE] .git\refs\remotes\origin\main
+[DIR]  .git\refs\tags
+[DIR]  .github
+[DIR]  .github\workflows
+[FILE] .github\workflows\azure-static-web-apps-polite-forest-01433bd03.yml
+[FILE] .gitignore
+[DIR]  .ralfai
+[FILE] .ralfai\config.yaml
+[FILE] .ralfai\session.md
+[DIR]  docs
+[FILE] docs\CANALI.md
+[FILE] docs\CATALOGO.md
+[FILE] docs\ORION.md
+[FILE] docs\README.md
+[FILE] docs\UPDATE_WORKFLOW.md
+[FILE] LICENSE
+[DIR]  links
+[DIR]  links\__toadd__
+[FILE] links\(1) THEY CAME FROM BEYOND SPACE 🎬 Exclusive Full Sci-Fi Movie Premiere 🎬 English HD 2022 - YouTube.url
+[FILE] links\(1063) Leonard Nimoy’s Classic Sci-Fi Debut! - Zombies of the Stratosphere (1952) FULL MOVIE HD - YouTube.url
+[FILE] links\(1063) Tobor the Great 1954 Sci-Fi (colorized) - YouTube.url
+[FILE] links\(13) ITV Retro - YouTube.url
+[FILE] links\(1699) Meteor - Film Fantascienza Di Sean Connery Doppiato In Italiano - YouTube.url
+[FILE] links\(1717) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(1953) Frankenstein Meets the Space Monster (1965) - The Most Outrageous B-Movie Concept Ever Attempted- - YouTube.url
+[FILE] links\(1953) NEW HD RESTORATION 🍕Flight to Mars (1951) 🍕SCI-FI CLASSIC 🍕CAMERON MITCHELL🍕 FULL MOVIE - YouTube.url
+[FILE] links\(1960) Space： Above and Beyond 1995 E01&E02 Pilot Full Episode - YouTube.url
+[FILE] links\(2173) Viaggio Al Centro Del Tempo (1967) - YouTube.url
+[FILE] links\(2598) SPACEWALKER- IL TEMPO DEI PRIMI - Dai Produttori di Apollo 13 - Film Completo in Italiano - YouTube.url
+[FILE] links\(2615) Space-Age Sci-Fi - The Phantom Planet (Adventure, 1961) by William Marshall - Colorized Movie - YouTube.url
+[FILE] links\(2628) Battle of the Worlds (1961 Sci-Fi) An armed meteor is sent to destroy Earth... in 4K - YouTube.url
+[FILE] links\(2628) First Spaceship on Venus (1960 Sci-Fi) You are there... on man's most incredible journey! 4K - YouTube.url
+[FILE] links\(2628) The Atomic Brain (Sci-Fi, 1963) The Ultimate Experiment in Terror! Colorized HD Quality - YouTube.url
+[FILE] links\(2628) The Shape of Things to Come (1936 Sci-Fi) Directed by William Cameron Menzies - YouTube.url
+[FILE] links\(2628) Vincent Price - The Last Man on Earth (1964) Horror Movie directed by Ubaldo Ragona - Colorized - YouTube.url
+[FILE] links\(2631) The Aztec Mummy Against the Humanoid Robot 1958 (Horror, Sci-Fi) Directed by Rafael Portillo - YouTube.url
+[FILE] links\(2645) Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\(2658) Le avventure dell'astronave Orion 01 Aggressione dal Cosmo - YouTube.url
+[FILE] links\(2658) The Cosmic Man (1959) John Carradine, Bruce Bennett, Angela Greene - Sci-Fi Movie - YouTube.url
+[FILE] links\(2658) Thunderbirds Ep.4 - Terror in New York City - Full Episode - HD Remastered - YouTube.url
+[FILE] links\(2671) Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\(2682) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2682) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2682) Fire and Chaos Consume the Earth - SOLAR IMPACT - Sci-Fi, Action - Full Movie - YouTube.url
+[FILE] links\(2682) FIRST SPACESHIP ON VENUS (1960) - Full Movie - Space Sci-Fi Classic - YouTube.url
+[FILE] links\(2682) PHANTOM FROM SPACE (1953) - Full Movie - Sci-fi Horror Classic - YouTube.url
+[FILE] links\(2704) Battle Beyond the Sun 1959 (Adventure, Sci-Fi) Roger Corman - Movie - YouTube.url
+[FILE] links\(2704) Battle In Outer Space (1959 Sci-Fi) Space Wages War on Earth! Directed by Ishiro Honda - YouTube.url
+[FILE] links\(2704) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2704) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(2704) Roger Corman - The Wasp Woman (1959) Susan Cabot - Horror, Sci-Fi - Full Movie, Subtitles - YouTube.url
+[FILE] links\(2704) War of the Satellites (Horror, 1958) Dick Miller, Susan Cabot, Richard Devon - Movie - YouTube.url
+[FILE] links\(2723) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(2738) KRONOS (1957) – The Giant Alien Machine That Eats Energy - Full Sci-Fi Movie - YouTube.url
+[FILE] links\(2738) Roger Corman - War of the Satellites 1958 (Thriller, Sci-Fi) Colorized Movie - YouTube.url
+[FILE] links\(2750) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2750) Creature from Galaxy 27 (1958) Alien Horror - Directed by Bernard L. Kowalski + Commentary - YouTube.url
+[FILE] links\(2750) Post World War II Sci-Fi - The Day The Earth Stood Still - Full Movie - YouTube.url
+[FILE] links\(2771) Earth vs the Flying Saucers 1956 Film in English, Hugh Marlowe, Joan Taylor, Donald Curtis - YouTube.url
+[FILE] links\(2771) HEINLEIN'S EARLY SCIENCE FICTION MOVIES - Destination Moon & Project Moon Base. - YouTube.url
+[FILE] links\(2771) ROCKETSHIP X-M 🎬 Exclusive Full Adventure Sci-Fi Movie Premiere 🎬 English HD 2025 - YouTube.url
+[FILE] links\(2771) Target Earth 1954 Film in English, Richard Denning, Kathleen Crowley, Virginia Grey - YouTube.url
+[FILE] links\(2771) THE BLOB 1958 starring Steve McQueen - YouTube.url
+[FILE] links\(3) Meteor - Film Catastrofico Doppiato In Italiano! - YouTube.url
+[FILE] links\(30) The Day the Sky Exploded (Sci-Fi, 1958) Paul Hubschmid, Madeleine Fischer - Movie, Subtitles - YouTube.url
+[FILE] links\(31) It Will Steal Your Body! The Brain from Planet Arous (1957, Sci-Fi) Directed by Nathan Juran - YouTube.url
+[FILE] links\(333) 🚀 Earth Star Voyager (1988) – Full Movie - Sci-Fi Adventure Classic 🌌 - YouTube.url
+[FILE] links\(39) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(433) A 1960s Space Masterpiece- THE PHANTOM PLANET (Full Classic Film) - YouTube.url
+[FILE] links\(507) Battle Beyond the Stars - 1980 - George Peppard - Classic Sci-Fi Movie - YouTube.url
+[FILE] links\(521) DESTINATION MOON - The First Great Space Adventure - Full Free Sci-Fi Movie - YouTube.url
+[FILE] links\(536) Saturn 3 - 1980 - Kirk Douglas - Full Movie - YouTube.url
+[FILE] links\(577) 1966 - Terence Young's Triple Cross - MASTER-CRIMINAL! SUPER-SPY! AND ALL TRUE! - YouTube.url
+[FILE] links\(577) BALLE SPAZIALI e l’accordo SEGRETO con GEORGE LUCAS - YouTube.url
+[FILE] links\(577) IL MOSTRO DELL'ASTRONAVE - Film Completo in Italiano - Horror - YouTube.url
+[FILE] links\(577) ITA - HD - Segnali dal futuro - Knowing - con Nicolas Cage - Fantascienza - YouTube.url
+[FILE] links\(581) La 'cosa' da un altro mondo - Horror - Fantascienza - HD - Film completo in italiano - YouTube.url
+[FILE] links\(581) Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario - Film di fantascienza - YouTube.url
+[FILE] links\(582) Capricorn One 1978 ITALIA ( Film Completo HD ) - YouTube.url
+[FILE] links\(582) I Conquistatori Della Luna (Fantascienza 1952) - YouTube.url
+[FILE] links\(582) L' Isola Sconosciuta (Fantascienza 1948) - YouTube.url
+[FILE] links\(582) Pattuglia Spaziale - Episodio 4 - I disertori - YouTube.url
+[FILE] links\(582) Peter Thomas und die Raumpatrouille - YouTube.url
+[FILE] links\(582) Una Missione negli Abissi Risveglia una Creatura Mostruosa - Film d'Avventura Completo in Italiano - YouTube.url
+[FILE] links\(706) I magnifici sette nello spazio - 1980 - Film completo in italiano - YouTube.url
+[FILE] links\(800) The Champions - TV Series (1968-1969) Ep. 26 - Full Circle (Enhanced and Upscaled to 1080p) - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Deadly Invasion🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Thing From Inner Space🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(867) BATMAN (1943) - 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(867) WAR OF THE SATELLITES (1958) - B&W 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚 🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(900) NEW 4K RESTORATION🍕 Gorgo (1961) FULL 4K SPECIAL EDITION - YouTube.url
+[FILE] links\(901) Spacecraft Heist Sparks A Spy’s Romantic Adventure - FREE MOVIE - YouTube.url
+[FILE] links\(901) Twilight Zone Cool Space Car - YouTube.url
+[FILE] links\(94) Atomic-Age Adventure- Missile to the Moon (1958) Directed by Richard E. Cunha - YouTube.url
+[FILE] links\(943) Earth vs. the Flying Saucers — From Beyond The Stars… They Attack! - The Best Classic Films #1080p - YouTube.url
+[FILE] links\13 Best Sci-Fi Films of the 1960s That Everyone Overlooked - YouTube.url
+[FILE] links\15 Greatest Sci-Fi Movies Ever Made In 1960s That Are Still Incredible Today - YouTube.url
+[FILE] links\15 Sci-Fi Movies From the '50s That Still Hold Up Today - YouTube.url
+[FILE] links\Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\Flash Gordon Conquers the Universe (1940) Sci-Fi, Adventure - 12 Chapters - TV Serial Marathon - YouTube.url
+[FILE] links\Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\Missile to the Moon 1958 - Sci-Fi, Drama - Richard Travis, Cathy Downs, K.T. Stevens - Subtitles - YouTube.url
+[FILE] log.md
+[FILE] PROMPTS.md
+[FILE] README.md
+[DIR]  src
+[DIR]  src\assets
+[DIR]  src\assets\forbiddenplanet
+[FILE] src\assets\forbiddenplanet\5f09ba4e46d6141a95c9ebc1_Forbidden_Planet_Krell_lab_SMALL.jpeg
+[FILE] src\assets\forbiddenplanet\5f09ba4ece6fe3d7fe3d79aa_Forbidden_Planet_Krell_MachinebestC.png
+[FILE] src\assets\forbiddenplanet\image-w1280.webp
+[FILE] src\assets\forbiddenplanet\images (1).jpg
+[FILE] src\assets\forbiddenplanet\images (2).jpg
+[FILE] src\assets\forbiddenplanet\images (3).jpg
+[FILE] src\assets\forbiddenplanet\images.jpg
+[FILE] src\assets\forbiddenplanet\qd2e2HirVELvSKukcphg6n.jpg
+[FILE] src\assets\forbiddenplanet\s-l400.jpg
+[FILE] src\assets\forbiddenplanet\u148.jpg
+[FILE] src\assets\Forbiddenplanetposter.jpg
+[FILE] src\canali-youtube.html
+[FILE] src\il-pianeta-proibito.html
+[FILE] src\index.html
+[DIR]  src\js
+[FILE] src\js\Catalog.js
+[FILE] src\js\ChannelDirectory.js
+[FILE] src\js\channels.js
+[FILE] src\js\favorite.js
+[FILE] src\js\FavoriteFilmPage.js
+[FILE] src\js\FavoriteLink.js
+[FILE] src\js\FavoriteMenu.js
+[FILE] src\js\favorites.js
+[FILE] src\js\FilmCard.js
+[FILE] src\js\FilmRepository.js
+[FILE] src\js\FilmShelf.js
+[FILE] src\js\ForbiddenPlanetGallery.js
+[FILE] src\js\HomeTabs.js
+[FILE] src\js\IssueInvitation.js
+[FILE] src\js\KrellCivilization.js
+[FILE] src\js\LinkedInProfile.js
+[FILE] src\js\main.js
+[FILE] src\js\MarcoParenzanLink.js
+[FILE] src\js\orion.js
+[FILE] src\js\OrionEpisodeRepository.js
+[FILE] src\js\OrionSeriesPage.js
+[FILE] src\js\PlayerModal.js
+[FILE] src\js\PosterArtwork.js
+[FILE] src\js\RalfAILink.js
+[FILE] src\js\ResponsiveLayout.js
+[FILE] src\js\StickyHeader.js
+[FILE] src\js\YouTubeChannel.js
+[FILE] src\preferiti.html
+[FILE] src\raumpatrouille-orion.html
+
+---
+
+### TOOL — Web.FetchUrl — 01:38:49
+
+args: url=https://www.youtube.com/watch?v=GaTrckJ0jBU
+result: <!DOCTYPE html><html style="font-size: 62.5%;font-family: Roboto, Arial, sans-serif;" lang="it-IT" darker-dark-theme darker-dark-theme-deprecate system-icons color-version="v2_0" typography typography-spacing><head><script data-id="_gd" nonce="8WnGVD53d4zX58fwHQwUxA">window.WIZ_global_data = {"AfY8Hf":true,"FL1an":true,"HiPsbb":0,"MUE6Ne":"youtube_web","MuJWjd":true,"UUFaWc":"%.@.null,1000,2]","cfb2h":"youtube.web-front-end-critical_20260802.05_p0","fPDxwd":[],"hsFLT":"%.@.null,10,3]","iCzhFc":false,"nQyAE":{},"oxN3nb":{"1":false,"0":false,"610401301":false,"899588437":false,"772657768":true,"513659523":false,"568333945":true,"1331761403":true,"651175828":false,"722764542":false,"748402145":false,"748402146":false,"748402147":true,"1602613185":false,"861377723":false,"861377724":false,"869336903":false,"882674507":false,"869336904":false,"869336905":false,"283953155":false,"919444824":false,"931468047":false,"928875398":false,"683749201":false},"u4g7r":"%.@.null,1,3]","xnI9P":true,"xwAfE":true,"yFnxrf":2486};</script><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta http-equiv="origin-trial" content="ApvK67ociHgr2egd6c2ZjrfPuRs8BHcvSggogIOPQNH7GJ3cVlyJ1NOq/COCdj0+zxskqHt9HgLLETc8qqD+vwsAAABteyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJQcml2YWN5U2FuZGJveEFkc0FQSXMiLCJleHBpcnkiOjE2OTUxNjc5OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="/><meta name="apple-itunes-app" content="app-id=544007664, app-argument=https://www.youtube.com/watch?v=GaTrckJ0jBU&amp;referring_app=com.apple.mobilesafari-smartbanner, affiliate-data=ct=smart_app_banner_polymer&amp;pt=9008"><script nonce="8WnGVD53d4zX58fwHQwUxA">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+window.ytcfg.set('EMERGENCY_BASE_URL', '\/error_204?t\x3djserror\x26level\x3dERROR\x26client.name\x3d1\x26client.version\x3d2.20260805.01.00');</script><script nonce="8WnGVD53d4zX58fwHQwUxA">(function(){window.yterr=window.yterr||true;window.unhandledErrorMessages={};window.unhandledErrorCount=0;
+window.onerror=function(msg,url,line,columnNumber,error){var err;if(error)err=error;else{err=new Error;err.stack="";err.message=msg;err.fileName=url;err.lineNumber=line;if(!isNaN(columnNumber))err["columnNumber"]=columnNumber}var message=String(err.message);if(!err.message||message in window.unhandledErrorMessages||window.unhandledErrorCount>=5)return;window.unhandledErrorCount+=1;window.unhandledErrorMessages[message]=true;var img=new Image;window.emergencyTimeoutImg=img;img.onload=img.onerror=function(){delete window.emergencyTimeoutImg};
+var combinedLineAndColumn=err.lineNumber;if(!isNaN(err["columnNumber"]))combinedLineAndColumn=combinedLineAndColumn+(":"+err["columnNumber"]);var stack=err.stack||"";var values={"msg":message,"type":err.name,"client.params":"unhandled window error","file":err.fileName,"line":combinedLineAndColumn,"stack":stack.substr(0,500)};var thirdPartyScript=!err.fileName||err.fileName==="<anonymous>"||stack.indexOf("extension://")>=0;var replaced=stack.replace(/https:\/\/www.youtube.com\//g,"");if(replaced.match(/https?:\/\/[^/]+\//))thirdPartyScript=
+true;else if(stack.indexOf("trapProp")>=0&&stack.indexOf("trapChain")>=0)thirdPartyScript=true;else if(message.indexOf("redefine non-configurable")>=0)thirdPartyScript=true;var baseUrl=window["ytcfg"].get("EMERGENCY_BASE_URL","https://www.youtube.com/error_204?t=jserror&level=ERROR");var unsupported=message.indexOf("window.customElements is undefined")>=0;if(thirdPartyScript||unsupported)baseUrl=baseUrl.replace("level=ERROR","level=WARNING");var parts=[baseUrl];var key;for(key in values){var value=
+values[key];if(value)parts.push(key+"="+encodeURIComponent(value))}img.src=parts.join("&")};
+(function(){function _getExtendedNativePrototype(tag){var p=this._nativePrototypes[tag];if(!p){p=Object.create(this.getNativePrototype(tag));var p$=Object.getOwnPropertyNames(window["Polymer"].Base);var i=0;var n=void 0;for(;i<p$.length&&(n=p$[i]);i++)if(!window["Polymer"].BaseDescriptors[n])try{p[n]=window["Polymer"].Base[n]}catch(e){throw new Error("Error while copying property: "+n+". Tag is "+tag);}try{Object.defineProperties(p,window["Polymer"].BaseDescriptors)}catch(e){throw new Error("Polymer define property failed for "+
+Object.keys(p));}this._nativePrototypes[tag]=p}return p}function handlePolymerError(msg){window.onerror(msg,window.location.href,0,0,new Error(Array.prototype.join.call(arguments,",")))}var origPolymer=window["Polymer"];var newPolymer=function(config){if(!origPolymer._ytIntercepted&&window["Polymer"].Base){origPolymer._ytIntercepted=true;window["Polymer"].Base._getExtendedNativePrototype=_getExtendedNativePrototype;window["Polymer"].Base._error=handlePolymerError;window["Polymer"].Base._warn=handlePolymerError}return origPolymer.apply(this,
+arguments)};var origDescriptor=Object.getOwnPropertyDescriptor(window,"Polymer");Object.defineProperty(window,"Polymer",{set:function(p){if(origDescriptor&&origDescriptor.set&&origDescriptor.get){origDescriptor.set(p);origPolymer=origDescriptor.get()}else origPolymer=p;if(typeof origPolymer==="function")Object.defineProperty(window,"Polymer",{value:origPolymer,configurable:true,enumerable:true,writable:true})},get:function(){return typeof origPolymer==="function"?newPolymer:origPolymer},configurable:true,
+enumerable:true})})();}).call(this);
+</script><script nonce="8WnGVD53d4zX58fwHQwUxA">window.Polymer=window.Polymer||{};window.Polymer.legacyOptimizations=true;window.Polymer.setPassiveTouchGestures=true;window.ShadyDOM={force:true,preferPerformance:true,noPatch:true};
+window.polymerSkipLoadingFontRoboto = true;window.ShadyCSS = {disableRuntime: true};</script><link rel="shortcut icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon.ico" type="image/x-icon"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_32x32.png" sizes="32x32"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_48x48.png" sizes="48x48"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_96x96.png" sizes="96x96"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_144x144.png" sizes="144x144"><script nonce="8WnGVD53d4zX58fwHQwUxA">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><script nonce="8WnGVD53d4zX58fwHQwUxA">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="8WnGVD53d4zX58fwHQwUxA">(function() {var img = new Image().src = "https://i.ytimg.com/generate_204";})();</script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js" nonce="8WnGVD53d4zX58fwHQwUxA"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js" nonce="8WnGVD53d4zX58fwHQwUxA"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/fetch-polyfill.vflset/fetch-polyfill.js" nonce="8WnGVD53d4zX58fwHQwUxA"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/intersection-observer.min.vflset/intersection-observer.min.js" nonce="8WnGVD53d4zX58fwHQwUxA"></script><script nonce="8WnGVD53d4zX58fwHQwUxA">if (window.ytcsi) {window.ytcsi.tick('lpcs', null, '');}</script><script nonce="8WnGVD53d4zX58fwHQwUxA">(function() {window.ytplayer={};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"h8lzat2EIr7D1LsP8dO4iQY","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apb_b":true,"ab_det_apm":true,"ab_det_el_h":true,"ab_det_sb_lo":true,"action_companion_center_align_description":true,"align_ask_youtube_input_on_focus":true,"allow_skip_networkless":true,"att_web_record_metrics":true,"attmusi":true,"attmusiw":true,"bg_st_hr":true,"browse_next_continuations_migration_playlist":true,"browse_reload_continuations_migration_home":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"channel_details_shelf_resize_observer":true,"check_user_lact_at_prompt_shown_time_on_web":true,"client_respect_autoplay_switch_button_renderer":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"cold_missing_history":true,"compress_gel":true,"config_age_report_killswitch":true,"course_hide_playlist_panel_shuffle_and_loop_buttons":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"defer_menus":true,"defer_overlays":true,"delay_sheet_open_killswitch":true,"delhi_modern_web_player_compact_video_actions_controls":true,"delhi_modern_web_player_disable_frosted_glass":true,"delhi_modern_web_player_icons":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"delhi_web_player_use_external_playlist_panel":true,"deprecate_pair_servlet_enabled":true,"desktop_add_to_playlist_renderer_dialog_popup":true,"desktop_delay_player_resizing":true,"desktop_enable_dmpanel_click_drag_scroll":true,"desktop_enable_dmpanel_scroll":true,"desktop_enable_dmpanel_wheel_scroll":true,"desktop_enable_entity_suggest":true,"desktop_enable_new_video_metadata":true,"desktop_enable_scrollable_suggestions_panel":true,"desktop_enable_single_suggestion_highlight":true,"desktop_enable_suggestions_panel_padding":true,"desktop_enable_visual_suggest":true,"desktop_keyboard_capture_keydown_killswitch":true,"desktop_mix_use_sampled_color_for_bottom_bar":true,"desktop_mix_use_sampled_color_for_bottom_bar_search":true,"desktop_mix_use_sampled_color_for_bottom_bar_watch_next":true,"desktop_shorts_v2_anchored_panel":true,"desktop_shorts_v2_persistent_anchored_panel":true,"desktop_show_ios_smart_banner":true,"desktop_sparkles_light_cta_button":true,"desktop_use_new_history_manager":true,"disable_child_node_auto_formatted_strings":true,"disable_features_for_supex":true,"disable_legacy_desktop_remote_queue":true,"disable_log_to_visitor_layer":true,"disable_mention_encoded_channel_handle_in_post":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"disable_super_chat_buy_button":true,"download_invalid_policy_error_handling":true,"embeds_desktop_enable_volume_slider":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ads_web_ep_buenos_aires_and_padding_fix":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_att_for_transcript_request_on_web_client":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_button_behavior_reuse":true,"enable_client_only_wiz_tooltips":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_command_handler_screen_manager":true,"enable_community_page_on_desktop":true,"enable_connect_icon_update_web":true,"enable_creator_details_shelf_m2":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_description_content_list_support":true,"enable_desktop_amsterdam_info_panels":true,"enable_desktop_search_bigger_thumbs":true,"enable_desktop_search_bigger_thumbs_square":true,"enable_desktop_vdc_components":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_force_imp_autoplay_on_desktop_search":true,"enable_full_length_inline_playback_desktop_search_shorts":true,"enable_gaia_reauthentication":true,"enable_gel_log_commands":true,"enable_grid_shelf_view_model_for_desktop_shorts_grid":true,"enable_handle_search_on_channel_switcher":true,"enable_handles_account_menu_switcher":true,"enable_handles_in_mention_suggest_posts":true,"enable_hlp_client_icon_pick":true,"enable_image_poll_post_creation":true,"enable_image_quiz_post_creation":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_inline_shorts_on_wn":true,"enable_interstitial_entity_check":true,"enable_ios_webview_radio_button_responsiveness":true,"enable_is_extended_monitoring":true,"enable_lcr_emoji_fountain":true,"enable_lockup_redesign":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_lwe_web_mute":true,"enable_m0_logging_fixes":true,"enable_main_app_watch_redux":true,"enable_masthead_quartile_ping_fix":true,"enable_memberships_and_purchases":true,"enable_mentions_in_reposts":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_microformat_data":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mixed_direction_formatted_strings":true,"enable_multi_image_post_creation":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_neon_buttons":true,"enable_network_request_logging_on_game_events":true,"enable_new_channel_creation_for_id4all":true,"enable_new_paid_product_placement":true,"enable_new_shield_moderator_badge":true,"enable_on_visibility_change_commands_for_panels":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_page_entry_point":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_player_resize_transition":true,"enable_polymer_resin":true,"enable_polymer_resin_migration":true,"enable_post_cct_links":true,"enable_post_scheduling":true,"enable_premium_voluntary_pause":true,"enable_programmed_playlist_color_sample":true,"enable_programmed_playlist_redesign":true,"enable_ptc_home_location_on_web":true,"enable_purchase_activity_in_paid_memberships":true,"enable_pv_screen_modern_text":true,"enable_quiz_creation":true,"enable_redirect_linking_for_desktop_web_client":true,"enable_reel_action_bar_view_model":true,"enable_reel_watch_sequence":true,"enable_rfa_external_links":true,"enable_rfa_rate_limits":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_search_page_stacking_context":true,"enable_seedless_shorts_url":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_server_stitched_dai":true,"enable_service_ajax_csn":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_audio_pivot_url":true,"enable_sfv_effect_pivot_url":true,"enable_shadydom_free_scoped_node_methods":true,"enable_shadydom_free_scoped_query_methods":true,"enable_shadydom_free_scoped_readonly_properties_batch_one":true,"enable_share_panel_navigation_logging_fix_on_web":true,"enable_short_dr_for_desktop_launchable":true,"enable_shorts_grid_on_desktop_serp":true,"enable_shorts_heart_icon_in_shorts_watch_page":true,"enable_shorts_new_carousel":true,"enable_shorts_poll_stickers_web":true,"enable_show_more_button_for_desktop_shorts_grid":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_structured_description_shorts_web_mweb":true,"enable_structured_text_list_group_parsing":true,"enable_tectonic_ad_ux_for_halftime":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_topsoil_wta_for_halftime_live_infra":true,"enable_unified_cancellation_for_premium":true,"enable_unified_cancellation_for_premium_immediate_refunds":true,"enable_variable_timeout_web":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_view_pronouns_on_main_app":true,"enable_web_animated_like_fix":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_ketchup_hero_animation":true,"enable_web_premium_varispeed":true,"enable_web_premium_varispeed_upsell":true,"enable_web_shorts_audio_track":true,"enable_web_shorts_mention_pivot":true,"enable_web_tiered_gel":true,"enable_web_watch_fullscreen_overflow_menu_fixes":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_yoodle":true,"enable_youchat_latex_rendering":true,"enable_your_playables_feed_entrypoint":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"enable_ytc_refunds_submit_form_signal_action":true,"enable_ytc_self_serve_refunds":true,"enable_zero_prefix_mention_suggestion_web":true,"endpoint_handler_logging_cleanup_killswitch":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"external_fullscreen":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"fix_alignment_search_desktop_text_image_ads_small_screens":true,"fix_masthead_player_on_imp":true,"fix_masthead_player_on_scroll":true,"global_spacebar_pause":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"handles_in_mention_suggest_posts":true,"hide_channel_creation_title_for_mweb":true,"hide_live_chat_button_when_collapsed":true,"high_ccv_client_side_caching_h5":true,"html5_log_trigger_events_with_debug_data":true,"html5_offline_playback_position_sync":true,"html5_recognize_predict_start_cue_point":true,"html5_server_stitched_dai_group":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"include_autoplay_count_in_playlists":true,"increase_masthead_ad_height_web":true,"is_part_of_any_user_engagement_experiment":true,"json_condensed_response":true,"kevlar_a11y_font_fix":true,"kevlar_autonav_popup_filtering":true,"kevlar_cache_cold_load_response":true,"kevlar_cache_on_ttl_player":true,"kevlar_cancel_scheduled_comment_jobs_on_navigate":true,"kevlar_channel_trailer_multi_attach":true,"kevlar_check_current_page_on_stop_old_player":true,"kevlar_clear_duplicate_pref_cookie":true,"kevlar_clear_non_displayable_url_params":true,"kevlar_client_enable_shorts_player_bootstrap":true,"kevlar_client_side_screens":true,"kevlar_command_handler":true,"kevlar_command_handler_formatted_string":true,"kevlar_command_url":true,"kevlar_continue_playback_without_player_response":true,"kevlar_decorate_endpoint_with_onesie_config":true,"kevlar_defer_app_js":true,"kevlar_disable_background_prefetch":true,"kevlar_droppable_prefetchable_requests":true,"kevlar_early_popup_close":true,"kevlar_enable_editable_playlists":true,"kevlar_enable_reorderable_playlists":true,"kevlar_enable_shorts_prefetch_in_sequence":true,"kevlar_exit_fullscreen_leaving_watch":true,"kevlar_filter_unknown_source":true,"kevlar_flexible_menu":true,"kevlar_gel_error_routing":true,"kevlar_help_use_locale":true,"kevlar_hide_pp_url_param":true,"kevlar_hide_time_continue_url_param":true,"kevlar_home_skeleton":true,"kevlar_js_fixes":true,"kevlar_keyboard_button_focus":true,"kevlar_lazy_list_resume_for_autofill":true,"kevlar_legacy_browsers":true,"kevlar_log_updated_time_for_smart_downloads":true,"kevlar_macro_markers_keyboard_shortcut":true,"kevlar_mealbar_above_player":true,"kevlar_miniplayer_expand_top":true,"kevlar_miniplayer_play_pause_on_scrim":true,"kevlar_mix_handle_first_endpoint_different":true,"kevlar_op_infra":true,"kevlar_op_warm_pages":true,"kevlar_passive_event_listeners":true,"kevlar_playback_associated_queue":true,"kevlar_player_check_ad_state_on_stop":true,"kevlar_player_new_bootstrap_adoption":true,"kevlar_player_playlist_use_local_index":true,"kevlar_player_watch_endpoint_navigation":true,"kevlar_playlist_drag_handles":true,"kevlar_playlist_use_x_close_button":true,"kevlar_prefetch":true,"kevlar_prevent_polymer_dynamic_font_load":true,"kevlar_service_command_check":true,"kevlar_shorts_seedless_retry_initial_load":true,"kevlar_show_playlist_dl_btn":true,"kevlar_system_icons":true,"kevlar_thumbnail_fluid":true,"kevlar_touch_feedback":true,"kevlar_trim_player_behavior":true,"kevlar_tuner_should_defer_detach":true,"kevlar_typography_spacing_update":true,"kevlar_typography_update":true,"kevlar_unified_errors_init":true,"kevlar_use_response_ttl_to_invalidate_cache":true,"kevlar_use_vimio_behavior":true,"kevlar_use_wil_icons":true,"kevlar_vimio_use_shared_monitor":true,"kevlar_voice_search_use_yt_endpoint":true,"kevlar_watch_cinematics":true,"kevlar_watch_color_update":true,"kevlar_watch_flexy_comments_manager":true,"kevlar_watch_flexy_gestures_manager":true,"kevlar_watch_flexy_playlist_manager":true,"kevlar_watch_flexy_theater_manager":true,"kevlar_watch_focus_on_engagement_panels":true,"kevlar_watch_hide_comments_while_panel_open":true,"kevlar_watch_js_panel_height":true,"kevlar_watch_metadata_refresh":true,"kevlar_watch_metadata_refresh_no_old_secondary_data":true,"kevlar_watch_no_top_margin":true,"kevlar_watch_reduced_top_margin":true,"kevlar_woffle_fallback_image":true,"kevlar_woffle_log_thumbnail_failure_ve":true,"kevlar_ytb_live_badges":true,"killswitch_toggle_button_behavior_resolve_command":true,"limit_ytcsi_debug_array_size":true,"live_chat_cow_visibility_set_up":true,"live_chat_disable_send_button_in_slow_mode":true,"live_chat_enable_close_for_ticker_item":true,"live_chat_enable_fast_first_poll":true,"live_chat_enable_rta_manager":true,"live_chat_fix_remove_items_by_author_leak":true,"live_chat_gifts_on_classic_web":true,"live_chat_gifts_on_classic_web_for_viewers":true,"live_chat_message_renderer_fix":true,"live_chat_prune_all_participants_char_map":true,"live_chat_relocate_web_banner_update":true,"live_chat_require_space_for_autocomplete_emoji":true,"live_chat_web_debounce_context_menu_requests":true,"live_chat_web_fix_high_speed_autoscroll":true,"live_chat_web_use_emoji_manager_singleton":true,"log_click_with_layer_from_element_in_command_handler":true,"log_gel_compression_latency":true,"log_heartbeat_with_lifecycles":true,"maw_enable_network_machine":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"modernize_structured_description_playlist_lockups_v2":true,"music_on_main_open_playlist_recommended_videos_in_miniplayer":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_heart_new_double_tap":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_to_native_upsell_cold_load_fix":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"network_status_banner_display_none":true,"networkless_logging":true,"offline_error_handling":true,"optimal_reading_width_comments_ep":true,"owl_pl_await":true,"pageid_as_header_web":true,"par_at_ep":true,"pdg_enable_flow_logging_for_super_chat":true,"pdg_enable_flow_logging_for_super_stickers":true,"player_bootstrap_method":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_volume_controls_use_player_props":true,"player_doubletap_to_seek":true,"player_enable_playback_playlist_change":true,"polymer2_not_shady_build":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"problem_walkthrough_sd":true,"qoe_send_and_write":true,"record_app_crashed_web":true,"reels_web_use_pbs_first_shorts":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"rich_grid_enable_dynamic_offset":true,"roscas":true,"scf_enable_input_glow":true,"searchbox_reporting":true,"serve_pdp_at_canonical_url":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"service_worker_static_routing_exclude_embed":true,"service_worker_static_routing_registration":true,"shell_load_gcf":true,"shorts_desktop_watch_while_sdp":true,"shorts_enable_reel_carousel":true,"shorts_in_playlists_web":true,"shorts_overlay_reshuffle":true,"should_clear_video_data_on_player_cued_unstarted":true,"should_use_yt_voice_endpoint_in_kaios":true,"skip_ls_gel_retry":true,"small_avatars_for_comments":true,"small_avatars_for_comments_ep":true,"smarter_ve_dedupping":true,"sponsorships_enable_redirect_to_membership_tab_desktop":true,"sponsorships_free_creator_gifting":true,"start_client_gcf":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"transport_use_scheduler":true,"use_ads_engagement_panel_desktop_footer_cta":true,"use_better_post_dismissals":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_not_now_dl_upsell_dismiss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_white_filled_heart_icon_in_shorts_watch_page":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"warm_op_csn_cleanup":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_amsterdam_post_mvp_playlists":true,"web_animated_actions":true,"web_animated_actions_v2":true,"web_api_url":true,"web_atagconfig_pointerdown":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_badge_shape_defrag":true,"web_button_icon_size_experiment":true,"web_button_mainstage_padding":true,"web_button_or_anchor_list_item":true,"web_button_rework":true,"web_button_rework_with_live":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_chat_prevent_chat_header_overflow":true,"web_comment_continuation_insert_bugfix":true,"web_comment_panel_easy_expand":true,"web_comment_threading_scroll_on_collapse":true,"web_csi_action_sampling_enabled":true,"web_csi_debug_sample_enabled":true,"web_dedupe_ve_grafting":true,"web_delay_scroll_to_top_during_transition":true,"web_delhi_colorful_sd":true,"web_delhi_comment_threads":true,"web_disable_chip_view_model_mutation":true,"web_disable_ep_scrim":true,"web_downloads_page_header_buttons_right_aligned":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_adaptive_appl_signal":true,"web_enable_arrow_key_navigation_in_dropdown":true,"web_enable_ask_disclaimer_update":true,"web_enable_aspect_ratio_fix":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_creator_chatbot_client":true,"web_enable_deeper_metadata_highlight_styling":true,"web_enable_effect_pivot_panel":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_ghost_cards_for_chip_bar":true,"web_enable_invite_collaborators_link":true,"web_enable_keyboard_shortcut_for_timely_actions":true,"web_enable_merch_item_rounding_fix":true,"web_enable_network_machine":true,"web_enable_player_creator_endscreen_manager":true,"web_enable_playlist_panel_renderer_panel_interface":true,"web_enable_rich_item_on_focus_effect":true,"web_enable_rich_item_on_focus_effect_monet":true,"web_enable_rich_item_on_focus_effect_monet_additive":true,"web_enable_shopping_timely_shelf_client":true,"web_enable_shorts_remix_handoff_ep":true,"web_enable_shorts_sequence_refactor":true,"web_enable_thumbnail_overlay_alignment":true,"web_enable_timely_actions":true,"web_enable_utc_time_in_input_composer":true,"web_enable_varispeed_panel":true,"web_enable_voting_animation":true,"web_engagement_panel_renderer_behavior":true,"web_engagement_panel_show_description":true,"web_ensure_monotonic_history_timestamps":true,"web_ep_header_focus_a11y_fix":true,"web_ep_restyling":true,"web_ephemeral_companion_ads":true,"web_fix_fine_scrubbing_false_play":true,"web_fix_missing_action_buttons":true,"web_fix_rolling_numbers_zoom_safari":true,"web_fix_sticky_playlist_header":true,"web_fix_sticky_playlist_header_v2":true,"web_focus_first_element_sheet":true,"web_forward_command_on_pbj":true,"web_frosted_glass":true,"web_frosted_glass_disable_watch":true,"web_fullscreen_components":true,"web_fullscreen_shorts":true,"web_fullscreen_shorts_menu_item":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_generate_att_data_for_get_transcript_request":true,"web_get_updated_metadata_fantasy_panel_continuation_params":true,"web_get_updated_metadata_send_params":true,"web_header_eu_about_these_results":true,"web_hide_watch_info_empty":true,"web_hide_your_data_on_automotive":true,"web_home_reflow_options_tuning":true,"web_horizontal_overflow_menu":true,"web_horizontal_shelf_imp_thumbnail_border_rounding":true,"web_horizontal_shelf_resize_fix":true,"web_hover_effect_refactor":true,"web_image_dont_reload_same_src":true,"web_image_dont_reload_same_src_simulate_load":true,"web_imp_enable_csi_start_tick":true,"web_imp_enable_csi_timer":true,"web_imp_occlusion_tracking_enabled":true,"web_imp_stability_check_enabled":true,"web_imp_theater_bugfix":true,"web_infocards_teaser_show_logging_fix":true,"web_log_memory_total_kbytes":true,"web_log_player_watch_next_ticks":true,"web_log_reels_ticks":true,"web_manual_downloads_only_toast":true,"web_mix_long_byline_from_data":true,"web_modern_buttons":true,"web_modern_collections":true,"web_modern_dialogs":true,"web_modern_official_card_enable_shorts":true,"web_modern_official_card_for_events":true,"web_modern_official_card_for_music_artists":true,"web_modern_official_card_two_column_for_events":true,"web_modern_tabs":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_move_autoplay_video_under_chip":true,"web_no_skip_video_on_verification_checks":true,"web_non_navigating_atag":true,"web_now_playing_badge":true,"web_official_card_concise_lockup_metadata":true,"web_official_card_hide_playlist_tracks":true,"web_official_card_mixed_content_shelf":true,"web_official_card_music_artist_description":true,"web_official_card_rich_imagery":true,"web_open_ai_support_links_external_window":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_autonav_use_server_provided_state":true,"web_player_enable_featured_product_banner_exclusives_on_desktop":true,"web_player_enable_featured_product_banner_promotion_text_on_desktop":true,"web_player_enable_fullscreen_feature":true,"web_player_enable_premium_hbr_in_h5_api":true,"web_player_enable_premium_hbr_playback_cap":true,"web_player_entities_middleware":true,"web_player_log_click_before_generating_ve_conversion_params":true,"web_player_move_autonav_toggle":true,"web_player_pip_logging_fix":true,"web_player_quick_action_buttons_icon_only":true,"web_player_rtr_ctrls":true,"web_player_updated_entrypoint":true,"web_player_use_new_api_for_quality_pullback":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_reels_enable_audio_pivot_in_engagement_panel":true,"web_remove_broken_subscribe_endscreen":true,"web_remove_snackbar_actions":true,"web_responsive_current":true,"web_rich_shelf_show_more_button":true,"web_scroll_to_engagement_panel_bugfix":true,"web_search_hide_key_moments":true,"web_section_list_renderer_wrapped_contents":true,"web_service_params_response_processor":true,"web_settings_menu_surface_custom_playback":true,"web_settings_use_input_slider":true,"web_shorts_2_by_3_lockups_study":true,"web_shorts_audio_track_picker":true,"web_shorts_comment_stickers":true,"web_shorts_early_continuation":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_fade_overlay":true,"web_shorts_fallback_sticker":true,"web_shorts_fixed_number_of_previous_thumbnails":true,"web_shorts_panel_caching_bugfix":true,"web_shorts_prefetch_service_enabled":true,"web_shorts_scroll_top":true,"web_shorts_scrubber_bar":true,"web_shorts_shelf_on_search":true,"web_shorts_show_overlay_when_rendering_finished":true,"web_shorts_sound_metadata":true,"web_shorts_surveys":true,"web_shorts_wn_shelf_header_tuning":true,"web_skip_missing_vimio_observer":true,"web_sleep_timer":true,"web_speedmaster_spacebar_control":true,"web_streaming_watch":true,"web_structured_description_show_more":true,"web_supports_animations_api":true,"web_thumbnail_to_watch_transition":true,"web_timeline_view_section_list_renderer":true,"web_tokenize_button_icon_size":true,"web_tooltip_location_fix":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_use_cache_for_image_fallback":true,"web_video_companion_modern_transcript":true,"web_video_preview_transparent_loading":true,"web_video_preview_use_intersection_observer":true,"web_watch_add_viewport_meta_tag":true,"web_watch_cinematics_preferred_reduced_motion_default_disabled":true,"web_watch_close_eps_on_fullscreen":true,"web_watch_compact_comments":true,"web_watch_controls_state_signals":true,"web_watch_eligible_to_switch_to_grid":true,"web_watch_enable_fs_squeezeback_panels":true,"web_watch_enable_learning_journey":true,"web_watch_enable_single_column_grid_view":true,"web_watch_enable_tm_esc_key":true,"web_watch_ep_enable_property_observers":true,"web_watch_fill_description_more_text":true,"web_watch_fix_ambient_mode_cutoff":true,"web_watch_fullerscreen_deprecation_ui":true,"web_watch_get_updated_metadata_manager":true,"web_watch_hide_key_moments":true,"web_watch_item_section_renderer_related_chips_caching":true,"web_watch_metadata_visibility_logging":true,"web_watch_move_summary_to_sd":true,"web_watch_next_secondary_results_limit_results":true,"web_watch_next_secondary_results_stamper_cleanup":true,"web_watch_next_secondary_results_stamper_cleanup_round_2":true,"web_watch_no_dividers":true,"web_watch_panel_content_match_theme":true,"web_watch_playlist_after_panels":true,"web_watch_provide_undefined_comments":true,"web_watch_rounded_player_large":true,"web_watch_stop_collapsing_replay_chat":true,"web_watch_stop_scheduler_on_player_response":true,"web_watch_theater_chat":true,"web_watch_transscript_use_parent_max_height":true,"web_watch_typography_title_headline_xs":true,"web_watch_update_panel_fix":true,"web_watch_updated_metadata_server_initial_delay":true,"web_watch_use_secondary_max_width_percent":true,"web_watch_use_sidebar_width_percentage":true,"web_watch_video_details_hide_subtitle":true,"web_watch_video_details_single_line_title":true,"web_watch_video_details_transparent_background":true,"web_yt_searchbox":true,"webfe_mweb_watch_microdata":true,"webfe_preload_attc":true,"webfe_reporting_telemetry_module_enabled":true,"webfe_use_enf_mod":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wil_icon_render_when_idle":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"woffle_enable_download_status":true,"woffle_playlist_visitor_fix":true,"wp_lat_b":true,"wug_networking_gzip_request":true,"ww_squeezeback_killswitch":true,"youthere_supported":true,"yt_iron_overlay_click_tap_killswitch":true,"ytd_expander_use_resize_observer":true,"ytpopup_close_sibling_popups_killswitch":true,"H5_async_logging_delay_ms":30000.0,"annotation_module_vast_cards_load_logging_fraction":0.0,"app_shell_asset_log_fraction":0.01,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_letterbox_opacity":0.4,"cinematic_watch_effect_opacity":0.4,"dynamic_metadata_update_interaction_delay_period_sec":5.0,"kevlar_tuner_clamp_device_pixel_ratio":2.0,"kevlar_tuner_thumbnail_factor":1.0,"kevlar_unified_player_logging_threshold":1.0,"kevlar_watch_sidebar_width_percentage":0.275,"log_window_onerror_fraction":0.1,"polymer_property_access_logging_percent":0.0,"polymer_report_client_url_requested_rate":0.001,"polymer_report_missing_web_navigation_endpoint_rate":0.001,"prefetch_coordinator_error_logging_sampling_rate":1.0,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_flexible_menu_logging_rate_limit":1.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_shorts_error_logging_threshold":0.001,"web_system_health_fraction":0.01,"web_watch_big_player_wide_screen_aspect_ratio":2.0,"web_watch_responsive_secondary_minimum_visible_items":2.5,"web_watch_secondary_max_width_percent":0.275,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":200,"autoplay_pause_by_lact_sec":0,"autoplay_time":8000,"autoplay_time_for_fullscreen":3000,"autoplay_time_for_music_content":3000,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"cinematic_watch_transition_frame_rate":15,"client_streamz_web_flush_count":100,"client_streamz_web_flush_interval_seconds":60,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"delayed_cta_on_web_delay_milliseconds":1000,"desktop_fountain_emoji_size_px":20,"desktop_search_suggestion_tap_target":0,"desktop_suggestions_panel_row_height":44,"endemic_high_ccv_smearing_max_window_seconds":60,"exp_shorts_ads_mvp_filtering_hex_value_web":0,"external_fullscreen_button_click_threshold":2,"external_fullscreen_button_shown_threshold":10,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":300000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"initial_gel_batch_timeout":2000,"kevlar_lockup_hover_delay":32,"kevlar_mini_guide_width_threshold":791,"kevlar_persistent_guide_width_threshold":1312,"kevlar_time_caching_end_threshold":15,"kevlar_time_caching_start_threshold":15,"kevlar_tooltip_impression_cap":2,"kevlar_tuner_scheduler_soft_state_timer_ms":800,"kevlar_tuner_visibility_time_between_jobs_ms":100,"kevlar_watch_flexy_metadata_height":92,"kevlar_watch_max_player_width":1840,"kevlar_watch_page_columns_top_padding":12,"kevlar_watch_page_horizontal_margin":16,"kevlar_watch_secondary_max_width":560,"kevlar_watch_secondary_width":402,"kevlar_watch_sidebar_min_width":320,"kevlar_watch_two_column_width_threshold":1000,"live_chat_chunk_rendering":0,"live_chat_chunking_qps_threshold":-1,"live_chat_cold_load_smoothing_duration_sec":0,"live_chat_cold_load_smoothing_viewership_threshold":2000000,"max_body_size_to_compress":500000,"max_num_images_per_post_web_ui":10,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":11000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"pbj_navigate_limit":-1,"play_ping_interval_ms":10000,"prefetch_coordinator_command_timeout_ms":60000,"prefetch_coordinator_max_inflight_requests":1,"rich_grid_default_max_items_per_row":6,"rich_grid_dynamic_offset_anchor_width":1200,"rich_grid_dynamic_offset_lower_bound":-40,"rich_grid_dynamic_offset_offset_per_100":20,"rich_grid_max_item_width":700,"rich_grid_min_item_width":310,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"swatcheroo_provide_all_data_delay_ms":250,"theater_mode_cookie_max_age_seconds":-1,"translate_button_style_on_web":3,"user_engagement_experiments_rate_limit_ms":86400000,"user_mention_suggestions_edu_impression_cap":10,"visibility_time_between_jobs_ms":100,"web_ai_search_rollout_version":1,"web_browse_page_transition_delay_ms":100,"web_cold_open_animation_initial_delay":2000,"web_continuation_handler_margin":0,"web_emulated_idle_callback_delay":0,"web_flexible_menu_logging_update_threshold":1000,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":60000,"web_imp_hover_delay_ms":-1,"web_imp_open_delay_ms":50,"web_live_guide_horizontal_padding":12,"web_live_guide_width":250,"web_logging_max_batch":150,"web_max_tracing_events":50,"web_page_transition_enter_fast_ms":50,"web_page_transition_enter_ms":200,"web_page_transition_exit_ms":50,"web_page_transition_wait_ms":50,"web_page_transition_watch_enter_ms":50,"web_page_transition_watch_exit_ms":50,"web_page_transition_watch_next_delay_ms":100,"web_page_transition_watch_next_enter_fast_ms":50,"web_page_transition_watch_next_enter_ms":200,"web_page_transition_watch_next_exit_ms":50,"web_page_transition_watch_next_wait_ms":50,"web_page_transition_watch_wait_ms":50,"web_rich_grid_row_margin":40,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_shorts_early_continuation_number_prior_to_last_short":2,"web_shorts_number_of_thumbnails_shown":5,"web_tracing_session_replay":0,"web_watch_feed_narrow_threshold":300,"web_watch_hero_list_3_line_title_height_threshold":120,"web_watch_next_secondary_results_initial_items_count":9,"wil_icon_max_concurrent_fetches":9999,"wn_grid_max_item_width":0,"wn_grid_min_item_width":0,"yoodle_end_time_utc":0,"yoodle_start_time_utc":0,"ytcsi_debug_max_size":100,"ytidb_remake_db_retries":1,
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 01:38:50
+
+args: url=https://www.youtube.com/watch?v=i0PH4O6RcA8
+result: <!DOCTYPE html><html style="font-size: 62.5%;font-family: Roboto, Arial, sans-serif;" lang="it-IT" darker-dark-theme darker-dark-theme-deprecate system-icons color-version="v2_0" typography typography-spacing><head><script data-id="_gd" nonce="zT6Y3pn4PvyisFDflJqAKA">window.WIZ_global_data = {"AfY8Hf":true,"FL1an":true,"HiPsbb":0,"MUE6Ne":"youtube_web","MuJWjd":true,"UUFaWc":"%.@.null,1000,2]","cfb2h":"youtube.web-front-end-critical_20260802.05_p0","fPDxwd":[],"hsFLT":"%.@.null,10,3]","iCzhFc":false,"nQyAE":{},"oxN3nb":{"1":false,"0":false,"610401301":false,"899588437":false,"772657768":true,"513659523":false,"568333945":true,"1331761403":true,"651175828":false,"722764542":false,"748402145":false,"748402146":false,"748402147":true,"1602613185":false,"861377723":false,"861377724":false,"869336903":false,"882674507":false,"869336904":false,"869336905":false,"283953155":false,"919444824":false,"931468047":false,"928875398":false,"683749201":false},"u4g7r":"%.@.null,1,3]","xnI9P":true,"xwAfE":true,"yFnxrf":2486};</script><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta http-equiv="origin-trial" content="ApvK67ociHgr2egd6c2ZjrfPuRs8BHcvSggogIOPQNH7GJ3cVlyJ1NOq/COCdj0+zxskqHt9HgLLETc8qqD+vwsAAABteyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJQcml2YWN5U2FuZGJveEFkc0FQSXMiLCJleHBpcnkiOjE2OTUxNjc5OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="/><meta name="apple-itunes-app" content="app-id=544007664, app-argument=https://www.youtube.com/watch?v=i0PH4O6RcA8&amp;referring_app=com.apple.mobilesafari-smartbanner, affiliate-data=ct=smart_app_banner_polymer&amp;pt=9008"><script nonce="zT6Y3pn4PvyisFDflJqAKA">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+window.ytcfg.set('EMERGENCY_BASE_URL', '\/error_204?t\x3djserror\x26level\x3dERROR\x26client.name\x3d1\x26client.version\x3d2.20260805.01.00');</script><script nonce="zT6Y3pn4PvyisFDflJqAKA">(function(){window.yterr=window.yterr||true;window.unhandledErrorMessages={};window.unhandledErrorCount=0;
+window.onerror=function(msg,url,line,columnNumber,error){var err;if(error)err=error;else{err=new Error;err.stack="";err.message=msg;err.fileName=url;err.lineNumber=line;if(!isNaN(columnNumber))err["columnNumber"]=columnNumber}var message=String(err.message);if(!err.message||message in window.unhandledErrorMessages||window.unhandledErrorCount>=5)return;window.unhandledErrorCount+=1;window.unhandledErrorMessages[message]=true;var img=new Image;window.emergencyTimeoutImg=img;img.onload=img.onerror=function(){delete window.emergencyTimeoutImg};
+var combinedLineAndColumn=err.lineNumber;if(!isNaN(err["columnNumber"]))combinedLineAndColumn=combinedLineAndColumn+(":"+err["columnNumber"]);var stack=err.stack||"";var values={"msg":message,"type":err.name,"client.params":"unhandled window error","file":err.fileName,"line":combinedLineAndColumn,"stack":stack.substr(0,500)};var thirdPartyScript=!err.fileName||err.fileName==="<anonymous>"||stack.indexOf("extension://")>=0;var replaced=stack.replace(/https:\/\/www.youtube.com\//g,"");if(replaced.match(/https?:\/\/[^/]+\//))thirdPartyScript=
+true;else if(stack.indexOf("trapProp")>=0&&stack.indexOf("trapChain")>=0)thirdPartyScript=true;else if(message.indexOf("redefine non-configurable")>=0)thirdPartyScript=true;var baseUrl=window["ytcfg"].get("EMERGENCY_BASE_URL","https://www.youtube.com/error_204?t=jserror&level=ERROR");var unsupported=message.indexOf("window.customElements is undefined")>=0;if(thirdPartyScript||unsupported)baseUrl=baseUrl.replace("level=ERROR","level=WARNING");var parts=[baseUrl];var key;for(key in values){var value=
+values[key];if(value)parts.push(key+"="+encodeURIComponent(value))}img.src=parts.join("&")};
+(function(){function _getExtendedNativePrototype(tag){var p=this._nativePrototypes[tag];if(!p){p=Object.create(this.getNativePrototype(tag));var p$=Object.getOwnPropertyNames(window["Polymer"].Base);var i=0;var n=void 0;for(;i<p$.length&&(n=p$[i]);i++)if(!window["Polymer"].BaseDescriptors[n])try{p[n]=window["Polymer"].Base[n]}catch(e){throw new Error("Error while copying property: "+n+". Tag is "+tag);}try{Object.defineProperties(p,window["Polymer"].BaseDescriptors)}catch(e){throw new Error("Polymer define property failed for "+
+Object.keys(p));}this._nativePrototypes[tag]=p}return p}function handlePolymerError(msg){window.onerror(msg,window.location.href,0,0,new Error(Array.prototype.join.call(arguments,",")))}var origPolymer=window["Polymer"];var newPolymer=function(config){if(!origPolymer._ytIntercepted&&window["Polymer"].Base){origPolymer._ytIntercepted=true;window["Polymer"].Base._getExtendedNativePrototype=_getExtendedNativePrototype;window["Polymer"].Base._error=handlePolymerError;window["Polymer"].Base._warn=handlePolymerError}return origPolymer.apply(this,
+arguments)};var origDescriptor=Object.getOwnPropertyDescriptor(window,"Polymer");Object.defineProperty(window,"Polymer",{set:function(p){if(origDescriptor&&origDescriptor.set&&origDescriptor.get){origDescriptor.set(p);origPolymer=origDescriptor.get()}else origPolymer=p;if(typeof origPolymer==="function")Object.defineProperty(window,"Polymer",{value:origPolymer,configurable:true,enumerable:true,writable:true})},get:function(){return typeof origPolymer==="function"?newPolymer:origPolymer},configurable:true,
+enumerable:true})})();}).call(this);
+</script><script nonce="zT6Y3pn4PvyisFDflJqAKA">window.Polymer=window.Polymer||{};window.Polymer.legacyOptimizations=true;window.Polymer.setPassiveTouchGestures=true;window.ShadyDOM={force:true,preferPerformance:true,noPatch:true};
+window.polymerSkipLoadingFontRoboto = true;window.ShadyCSS = {disableRuntime: true};</script><link rel="shortcut icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon.ico" type="image/x-icon"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_32x32.png" sizes="32x32"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_48x48.png" sizes="48x48"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_96x96.png" sizes="96x96"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_144x144.png" sizes="144x144"><script nonce="zT6Y3pn4PvyisFDflJqAKA">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><script nonce="zT6Y3pn4PvyisFDflJqAKA">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="zT6Y3pn4PvyisFDflJqAKA">(function() {var img = new Image().src = "https://i.ytimg.com/generate_204";})();</script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js" nonce="zT6Y3pn4PvyisFDflJqAKA"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js" nonce="zT6Y3pn4PvyisFDflJqAKA"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/fetch-polyfill.vflset/fetch-polyfill.js" nonce="zT6Y3pn4PvyisFDflJqAKA"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/intersection-observer.min.vflset/intersection-observer.min.js" nonce="zT6Y3pn4PvyisFDflJqAKA"></script><script nonce="zT6Y3pn4PvyisFDflJqAKA">if (window.ytcsi) {window.ytcsi.tick('lpcs', null, '');}</script><script nonce="zT6Y3pn4PvyisFDflJqAKA">(function() {window.ytplayer={};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"iMlzarLJL9GH6dsP2o6U8QU","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apb_b":true,"ab_det_apm":true,"ab_det_el_h":true,"ab_det_sb_lo":true,"action_companion_center_align_description":true,"align_ask_youtube_input_on_focus":true,"allow_skip_networkless":true,"att_web_record_metrics":true,"attmusi":true,"attmusiw":true,"bg_st_hr":true,"browse_next_continuations_migration_playlist":true,"browse_reload_continuations_migration_home":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"channel_details_shelf_resize_observer":true,"check_user_lact_at_prompt_shown_time_on_web":true,"client_respect_autoplay_switch_button_renderer":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"cold_missing_history":true,"compress_gel":true,"config_age_report_killswitch":true,"course_hide_playlist_panel_shuffle_and_loop_buttons":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"defer_menus":true,"defer_overlays":true,"delay_sheet_open_killswitch":true,"delhi_modern_web_player_compact_video_actions_controls":true,"delhi_modern_web_player_disable_frosted_glass":true,"delhi_modern_web_player_icons":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"delhi_web_player_use_external_playlist_panel":true,"deprecate_pair_servlet_enabled":true,"desktop_add_to_playlist_renderer_dialog_popup":true,"desktop_delay_player_resizing":true,"desktop_enable_dmpanel_click_drag_scroll":true,"desktop_enable_dmpanel_scroll":true,"desktop_enable_dmpanel_wheel_scroll":true,"desktop_enable_entity_suggest":true,"desktop_enable_new_video_metadata":true,"desktop_enable_scrollable_suggestions_panel":true,"desktop_enable_single_suggestion_highlight":true,"desktop_enable_suggestions_panel_padding":true,"desktop_enable_visual_suggest":true,"desktop_keyboard_capture_keydown_killswitch":true,"desktop_mix_use_sampled_color_for_bottom_bar":true,"desktop_mix_use_sampled_color_for_bottom_bar_search":true,"desktop_mix_use_sampled_color_for_bottom_bar_watch_next":true,"desktop_shorts_v2_anchored_panel":true,"desktop_shorts_v2_persistent_anchored_panel":true,"desktop_show_ios_smart_banner":true,"desktop_sparkles_light_cta_button":true,"desktop_use_new_history_manager":true,"disable_child_node_auto_formatted_strings":true,"disable_features_for_supex":true,"disable_legacy_desktop_remote_queue":true,"disable_log_to_visitor_layer":true,"disable_mention_encoded_channel_handle_in_post":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"disable_super_chat_buy_button":true,"download_invalid_policy_error_handling":true,"embeds_desktop_enable_volume_slider":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ads_web_ep_buenos_aires_and_padding_fix":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_att_for_transcript_request_on_web_client":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_button_behavior_reuse":true,"enable_client_only_wiz_tooltips":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_command_handler_screen_manager":true,"enable_community_page_on_desktop":true,"enable_connect_icon_update_web":true,"enable_creator_details_shelf_m2":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_description_content_list_support":true,"enable_desktop_amsterdam_info_panels":true,"enable_desktop_search_bigger_thumbs":true,"enable_desktop_search_bigger_thumbs_square":true,"enable_desktop_vdc_components":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_force_imp_autoplay_on_desktop_search":true,"enable_full_length_inline_playback_desktop_search_shorts":true,"enable_gaia_reauthentication":true,"enable_gel_log_commands":true,"enable_grid_shelf_view_model_for_desktop_shorts_grid":true,"enable_handle_search_on_channel_switcher":true,"enable_handles_account_menu_switcher":true,"enable_handles_in_mention_suggest_posts":true,"enable_hlp_client_icon_pick":true,"enable_image_poll_post_creation":true,"enable_image_quiz_post_creation":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_inline_shorts_on_wn":true,"enable_interstitial_entity_check":true,"enable_ios_webview_radio_button_responsiveness":true,"enable_is_extended_monitoring":true,"enable_lcr_emoji_fountain":true,"enable_lockup_redesign":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_lwe_web_mute":true,"enable_m0_logging_fixes":true,"enable_main_app_watch_redux":true,"enable_masthead_quartile_ping_fix":true,"enable_memberships_and_purchases":true,"enable_mentions_in_reposts":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_microformat_data":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mixed_direction_formatted_strings":true,"enable_multi_image_post_creation":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_neon_buttons":true,"enable_network_request_logging_on_game_events":true,"enable_new_channel_creation_for_id4all":true,"enable_new_paid_product_placement":true,"enable_new_shield_moderator_badge":true,"enable_on_visibility_change_commands_for_panels":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_page_entry_point":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_player_resize_transition":true,"enable_polymer_resin":true,"enable_polymer_resin_migration":true,"enable_post_cct_links":true,"enable_post_scheduling":true,"enable_premium_voluntary_pause":true,"enable_programmed_playlist_color_sample":true,"enable_programmed_playlist_redesign":true,"enable_ptc_home_location_on_web":true,"enable_purchase_activity_in_paid_memberships":true,"enable_pv_screen_modern_text":true,"enable_quiz_creation":true,"enable_redirect_linking_for_desktop_web_client":true,"enable_reel_action_bar_view_model":true,"enable_reel_watch_sequence":true,"enable_rfa_external_links":true,"enable_rfa_rate_limits":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_search_page_stacking_context":true,"enable_seedless_shorts_url":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_server_stitched_dai":true,"enable_service_ajax_csn":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_audio_pivot_url":true,"enable_sfv_effect_pivot_url":true,"enable_shadydom_free_scoped_node_methods":true,"enable_shadydom_free_scoped_query_methods":true,"enable_shadydom_free_scoped_readonly_properties_batch_one":true,"enable_share_panel_navigation_logging_fix_on_web":true,"enable_short_dr_for_desktop_launchable":true,"enable_shorts_grid_on_desktop_serp":true,"enable_shorts_heart_icon_in_shorts_watch_page":true,"enable_shorts_new_carousel":true,"enable_shorts_poll_stickers_web":true,"enable_show_more_button_for_desktop_shorts_grid":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_structured_description_shorts_web_mweb":true,"enable_structured_text_list_group_parsing":true,"enable_tectonic_ad_ux_for_halftime":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_topsoil_wta_for_halftime_live_infra":true,"enable_unified_cancellation_for_premium":true,"enable_unified_cancellation_for_premium_immediate_refunds":true,"enable_variable_timeout_web":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_video_display_full_on_wn_web_expansion":true,"enable_view_pronouns_on_main_app":true,"enable_web_animated_like_fix":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_ketchup_hero_animation":true,"enable_web_premium_varispeed":true,"enable_web_premium_varispeed_upsell":true,"enable_web_shorts_audio_track":true,"enable_web_shorts_mention_pivot":true,"enable_web_tiered_gel":true,"enable_web_watch_fullscreen_overflow_menu_fixes":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_yoodle":true,"enable_youchat_latex_rendering":true,"enable_your_playables_feed_entrypoint":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"enable_ytc_refunds_submit_form_signal_action":true,"enable_ytc_self_serve_refunds":true,"enable_zero_prefix_mention_suggestion_web":true,"endpoint_handler_logging_cleanup_killswitch":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"external_fullscreen":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"fix_alignment_search_desktop_text_image_ads_small_screens":true,"fix_masthead_player_on_imp":true,"fix_masthead_player_on_scroll":true,"global_spacebar_pause":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"handles_in_mention_suggest_posts":true,"hide_channel_creation_title_for_mweb":true,"hide_live_chat_button_when_collapsed":true,"high_ccv_client_side_caching_h5":true,"html5_log_trigger_events_with_debug_data":true,"html5_offline_playback_position_sync":true,"html5_recognize_predict_start_cue_point":true,"html5_server_stitched_dai_group":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"include_autoplay_count_in_playlists":true,"increase_masthead_ad_height_web":true,"is_part_of_any_user_engagement_experiment":true,"json_condensed_response":true,"kevlar_a11y_font_fix":true,"kevlar_autonav_popup_filtering":true,"kevlar_cache_cold_load_response":true,"kevlar_cache_on_ttl_player":true,"kevlar_cancel_scheduled_comment_jobs_on_navigate":true,"kevlar_channel_trailer_multi_attach":true,"kevlar_check_current_page_on_stop_old_player":true,"kevlar_clear_duplicate_pref_cookie":true,"kevlar_clear_non_displayable_url_params":true,"kevlar_client_enable_shorts_player_bootstrap":true,"kevlar_client_side_screens":true,"kevlar_command_handler":true,"kevlar_command_handler_formatted_string":true,"kevlar_command_url":true,"kevlar_continue_playback_without_player_response":true,"kevlar_decorate_endpoint_with_onesie_config":true,"kevlar_defer_app_js":true,"kevlar_disable_background_prefetch":true,"kevlar_droppable_prefetchable_requests":true,"kevlar_early_popup_close":true,"kevlar_enable_editable_playlists":true,"kevlar_enable_reorderable_playlists":true,"kevlar_enable_shorts_prefetch_in_sequence":true,"kevlar_exit_fullscreen_leaving_watch":true,"kevlar_filter_unknown_source":true,"kevlar_flexible_menu":true,"kevlar_gel_error_routing":true,"kevlar_help_use_locale":true,"kevlar_hide_pp_url_param":true,"kevlar_hide_time_continue_url_param":true,"kevlar_home_skeleton":true,"kevlar_js_fixes":true,"kevlar_keyboard_button_focus":true,"kevlar_lazy_list_resume_for_autofill":true,"kevlar_legacy_browsers":true,"kevlar_log_updated_time_for_smart_downloads":true,"kevlar_macro_markers_keyboard_shortcut":true,"kevlar_mealbar_above_player":true,"kevlar_miniplayer_expand_top":true,"kevlar_miniplayer_play_pause_on_scrim":true,"kevlar_mix_handle_first_endpoint_different":true,"kevlar_op_infra":true,"kevlar_op_warm_pages":true,"kevlar_passive_event_listeners":true,"kevlar_playback_associated_queue":true,"kevlar_player_check_ad_state_on_stop":true,"kevlar_player_new_bootstrap_adoption":true,"kevlar_player_playlist_use_local_index":true,"kevlar_player_watch_endpoint_navigation":true,"kevlar_playlist_drag_handles":true,"kevlar_playlist_use_x_close_button":true,"kevlar_prefetch":true,"kevlar_prevent_polymer_dynamic_font_load":true,"kevlar_service_command_check":true,"kevlar_shorts_seedless_retry_initial_load":true,"kevlar_show_playlist_dl_btn":true,"kevlar_system_icons":true,"kevlar_thumbnail_fluid":true,"kevlar_touch_feedback":true,"kevlar_trim_player_behavior":true,"kevlar_tuner_should_defer_detach":true,"kevlar_typography_spacing_update":true,"kevlar_typography_update":true,"kevlar_unified_errors_init":true,"kevlar_use_response_ttl_to_invalidate_cache":true,"kevlar_use_vimio_behavior":true,"kevlar_use_wil_icons":true,"kevlar_vimio_use_shared_monitor":true,"kevlar_voice_search_use_yt_endpoint":true,"kevlar_watch_cinematics":true,"kevlar_watch_color_update":true,"kevlar_watch_flexy_comments_manager":true,"kevlar_watch_flexy_gestures_manager":true,"kevlar_watch_flexy_playlist_manager":true,"kevlar_watch_flexy_theater_manager":true,"kevlar_watch_focus_on_engagement_panels":true,"kevlar_watch_hide_comments_while_panel_open":true,"kevlar_watch_js_panel_height":true,"kevlar_watch_metadata_refresh":true,"kevlar_watch_metadata_refresh_no_old_secondary_data":true,"kevlar_watch_no_top_margin":true,"kevlar_watch_reduced_top_margin":true,"kevlar_woffle_fallback_image":true,"kevlar_woffle_log_thumbnail_failure_ve":true,"kevlar_ytb_live_badges":true,"killswitch_toggle_button_behavior_resolve_command":true,"limit_ytcsi_debug_array_size":true,"live_chat_cow_visibility_set_up":true,"live_chat_disable_send_button_in_slow_mode":true,"live_chat_enable_close_for_ticker_item":true,"live_chat_enable_fast_first_poll":true,"live_chat_enable_rta_manager":true,"live_chat_fix_remove_items_by_author_leak":true,"live_chat_gifts_on_classic_web":true,"live_chat_gifts_on_classic_web_for_viewers":true,"live_chat_message_renderer_fix":true,"live_chat_prune_all_participants_char_map":true,"live_chat_relocate_web_banner_update":true,"live_chat_require_space_for_autocomplete_emoji":true,"live_chat_web_debounce_context_menu_requests":true,"live_chat_web_fix_high_speed_autoscroll":true,"live_chat_web_use_emoji_manager_singleton":true,"log_click_with_layer_from_element_in_command_handler":true,"log_gel_compression_latency":true,"log_heartbeat_with_lifecycles":true,"maw_enable_network_machine":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"modernize_structured_description_playlist_lockups_v2":true,"music_on_main_open_playlist_recommended_videos_in_miniplayer":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_heart_new_double_tap":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_to_native_upsell_cold_load_fix":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"network_status_banner_display_none":true,"networkless_logging":true,"offline_error_handling":true,"optimal_reading_width_comments_ep":true,"owl_pl_await":true,"pageid_as_header_web":true,"par_at_ep":true,"pdg_enable_flow_logging_for_super_chat":true,"pdg_enable_flow_logging_for_super_stickers":true,"player_bootstrap_method":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_volume_controls_use_player_props":true,"player_doubletap_to_seek":true,"player_enable_playback_playlist_change":true,"polymer2_not_shady_build":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"problem_walkthrough_sd":true,"qoe_send_and_write":true,"record_app_crashed_web":true,"reels_web_use_pbs_first_shorts":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"rich_grid_enable_dynamic_offset":true,"roscas":true,"scf_enable_input_glow":true,"searchbox_reporting":true,"serve_pdp_at_canonical_url":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"service_worker_static_routing_exclude_embed":true,"service_worker_static_routing_registration":true,"shell_load_gcf":true,"shorts_desktop_watch_while_sdp":true,"shorts_enable_reel_carousel":true,"shorts_in_playlists_web":true,"shorts_overlay_reshuffle":true,"should_clear_video_data_on_player_cued_unstarted":true,"should_use_yt_voice_endpoint_in_kaios":true,"skip_ls_gel_retry":true,"small_avatars_for_comments":true,"small_avatars_for_comments_ep":true,"smarter_ve_dedupping":true,"sponsorships_enable_redirect_to_membership_tab_desktop":true,"sponsorships_free_creator_gifting":true,"start_client_gcf":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"transport_use_scheduler":true,"use_ads_engagement_panel_desktop_footer_cta":true,"use_better_post_dismissals":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_not_now_dl_upsell_dismiss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_skip_survey_text_for_survey_skip_button_on_web_main":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_white_filled_heart_icon_in_shorts_watch_page":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"warm_op_csn_cleanup":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_amsterdam_post_mvp_playlists":true,"web_animated_actions":true,"web_animated_actions_v2":true,"web_api_url":true,"web_atagconfig_pointerdown":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_badge_shape_defrag":true,"web_button_icon_size_experiment":true,"web_button_mainstage_padding":true,"web_button_or_anchor_list_item":true,"web_button_rework":true,"web_button_rework_with_live":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_chat_prevent_chat_header_overflow":true,"web_comment_continuation_insert_bugfix":true,"web_comment_panel_easy_expand":true,"web_comment_threading_scroll_on_collapse":true,"web_csi_action_sampling_enabled":true,"web_csi_debug_sample_enabled":true,"web_dedupe_ve_grafting":true,"web_delay_scroll_to_top_during_transition":true,"web_delhi_colorful_sd":true,"web_delhi_comment_threads":true,"web_disable_chip_view_model_mutation":true,"web_disable_ep_scrim":true,"web_downloads_page_header_buttons_right_aligned":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_adaptive_appl_signal":true,"web_enable_arrow_key_navigation_in_dropdown":true,"web_enable_ask_disclaimer_update":true,"web_enable_aspect_ratio_fix":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_creator_chatbot_client":true,"web_enable_deeper_metadata_highlight_styling":true,"web_enable_effect_pivot_panel":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_ghost_cards_for_chip_bar":true,"web_enable_invite_collaborators_link":true,"web_enable_keyboard_shortcut_for_timely_actions":true,"web_enable_merch_item_rounding_fix":true,"web_enable_network_machine":true,"web_enable_player_creator_endscreen_manager":true,"web_enable_playlist_panel_renderer_panel_interface":true,"web_enable_rich_item_on_focus_effect":true,"web_enable_rich_item_on_focus_effect_monet":true,"web_enable_rich_item_on_focus_effect_monet_additive":true,"web_enable_shopping_timely_shelf_client":true,"web_enable_shorts_remix_handoff_ep":true,"web_enable_shorts_sequence_refactor":true,"web_enable_thumbnail_overlay_alignment":true,"web_enable_timely_actions":true,"web_enable_utc_time_in_input_composer":true,"web_enable_varispeed_panel":true,"web_enable_voting_animation":true,"web_engagement_panel_renderer_behavior":true,"web_engagement_panel_show_description":true,"web_ensure_monotonic_history_timestamps":true,"web_ep_header_focus_a11y_fix":true,"web_ep_restyling":true,"web_ephemeral_companion_ads":true,"web_fix_fine_scrubbing_false_play":true,"web_fix_missing_action_buttons":true,"web_fix_rolling_numbers_zoom_safari":true,"web_fix_sticky_playlist_header":true,"web_fix_sticky_playlist_header_v2":true,"web_focus_first_element_sheet":true,"web_forward_command_on_pbj":true,"web_frosted_glass":true,"web_frosted_glass_disable_watch":true,"web_fullscreen_components":true,"web_fullscreen_shorts":true,"web_fullscreen_shorts_menu_item":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_generate_att_data_for_get_transcript_request":true,"web_get_updated_metadata_fantasy_panel_continuation_params":true,"web_get_updated_metadata_send_params":true,"web_header_eu_about_these_results":true,"web_hide_watch_info_empty":true,"web_hide_your_data_on_automotive":true,"web_home_reflow_options_tuning":true,"web_horizontal_overflow_menu":true,"web_horizontal_shelf_imp_thumbnail_border_rounding":true,"web_horizontal_shelf_resize_fix":true,"web_hover_effect_refactor":true,"web_image_dont_reload_same_src":true,"web_image_dont_reload_same_src_simulate_load":true,"web_imp_enable_csi_start_tick":true,"web_imp_enable_csi_timer":true,"web_imp_occlusion_tracking_enabled":true,"web_imp_stability_check_enabled":true,"web_imp_theater_bugfix":true,"web_infocards_teaser_show_logging_fix":true,"web_log_memory_total_kbytes":true,"web_log_player_watch_next_ticks":true,"web_log_reels_ticks":true,"web_manual_downloads_only_toast":true,"web_mix_long_byline_from_data":true,"web_modern_buttons":true,"web_modern_collections":true,"web_modern_dialogs":true,"web_modern_official_card_enable_shorts":true,"web_modern_official_card_for_events":true,"web_modern_official_card_for_music_artists":true,"web_modern_official_card_two_column_for_events":true,"web_modern_tabs":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_move_autoplay_video_under_chip":true,"web_no_skip_video_on_verification_checks":true,"web_non_navigating_atag":true,"web_now_playing_badge":true,"web_official_card_concise_lockup_metadata":true,"web_official_card_hide_playlist_tracks":true,"web_official_card_mixed_content_shelf":true,"web_official_card_music_artist_description":true,"web_official_card_rich_imagery":true,"web_open_ai_support_links_external_window":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_autonav_use_server_provided_state":true,"web_player_enable_featured_product_banner_exclusives_on_desktop":true,"web_player_enable_featured_product_banner_promotion_text_on_desktop":true,"web_player_enable_fullscreen_feature":true,"web_player_enable_premium_hbr_in_h5_api":true,"web_player_enable_premium_hbr_playback_cap":true,"web_player_entities_middleware":true,"web_player_log_click_before_generating_ve_conversion_params":true,"web_player_move_autonav_toggle":true,"web_player_pip_logging_fix":true,"web_player_quick_action_buttons_icon_only":true,"web_player_rtr_ctrls":true,"web_player_updated_entrypoint":true,"web_player_use_new_api_for_quality_pullback":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_reels_enable_audio_pivot_in_engagement_panel":true,"web_remove_broken_subscribe_endscreen":true,"web_remove_snackbar_actions":true,"web_responsive_current":true,"web_rich_shelf_show_more_button":true,"web_scroll_to_engagement_panel_bugfix":true,"web_search_hide_key_moments":true,"web_section_list_renderer_wrapped_contents":true,"web_service_params_response_processor":true,"web_settings_menu_surface_custom_playback":true,"web_settings_use_input_slider":true,"web_shorts_2_by_3_lockups_study":true,"web_shorts_audio_track_picker":true,"web_shorts_comment_stickers":true,"web_shorts_early_continuation":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_fade_overlay":true,"web_shorts_fallback_sticker":true,"web_shorts_fixed_number_of_previous_thumbnails":true,"web_shorts_panel_caching_bugfix":true,"web_shorts_prefetch_service_enabled":true,"web_shorts_scroll_top":true,"web_shorts_scrubber_bar":true,"web_shorts_shelf_on_search":true,"web_shorts_show_overlay_when_rendering_finished":true,"web_shorts_sound_metadata":true,"web_shorts_surveys":true,"web_shorts_wn_shelf_header_tuning":true,"web_skip_missing_vimio_observer":true,"web_sleep_timer":true,"web_speedmaster_spacebar_control":true,"web_streaming_watch":true,"web_structured_description_show_more":true,"web_supports_animations_api":true,"web_thumbnail_to_watch_transition":true,"web_timeline_view_section_list_renderer":true,"web_tokenize_button_icon_size":true,"web_tooltip_location_fix":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_use_cache_for_image_fallback":true,"web_video_companion_modern_transcript":true,"web_video_preview_transparent_loading":true,"web_video_preview_use_intersection_observer":true,"web_watch_add_viewport_meta_tag":true,"web_watch_cinematics_preferred_reduced_motion_default_disabled":true,"web_watch_close_eps_on_fullscreen":true,"web_watch_compact_comments":true,"web_watch_controls_state_signals":true,"web_watch_eligible_to_switch_to_grid":true,"web_watch_enable_fs_squeezeback_panels":true,"web_watch_enable_learning_journey":true,"web_watch_enable_single_column_grid_view":true,"web_watch_enable_tm_esc_key":true,"web_watch_ep_enable_property_observers":true,"web_watch_fill_description_more_text":true,"web_watch_fix_ambient_mode_cutoff":true,"web_watch_fullerscreen_deprecation_ui":true,"web_watch_get_updated_metadata_manager":true,"web_watch_hide_key_moments":true,"web_watch_item_section_renderer_related_chips_caching":true,"web_watch_metadata_visibility_logging":true,"web_watch_move_summary_to_sd":true,"web_watch_next_secondary_results_limit_results":true,"web_watch_next_secondary_results_stamper_cleanup":true,"web_watch_next_secondary_results_stamper_cleanup_round_2":true,"web_watch_no_dividers":true,"web_watch_panel_content_match_theme":true,"web_watch_playlist_after_panels":true,"web_watch_provide_undefined_comments":true,"web_watch_rounded_player_large":true,"web_watch_stop_collapsing_replay_chat":true,"web_watch_stop_scheduler_on_player_response":true,"web_watch_theater_chat":true,"web_watch_transscript_use_parent_max_height":true,"web_watch_typography_title_headline_xs":true,"web_watch_update_panel_fix":true,"web_watch_updated_metadata_server_initial_delay":true,"web_watch_use_secondary_max_width_percent":true,"web_watch_use_sidebar_width_percentage":true,"web_watch_video_details_hide_subtitle":true,"web_watch_video_details_single_line_title":true,"web_watch_video_details_transparent_background":true,"web_yt_searchbox":true,"webfe_mweb_watch_microdata":true,"webfe_preload_attc":true,"webfe_reporting_telemetry_module_enabled":true,"webfe_use_enf_mod":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wil_icon_render_when_idle":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"woffle_enable_download_status":true,"woffle_playlist_visitor_fix":true,"wp_lat_b":true,"wug_networking_gzip_request":true,"ww_squeezeback_killswitch":true,"youthere_supported":true,"yt_iron_overlay_click_tap_killswitch":true,"ytd_expander_use_resize_observer":true,"ytpopup_close_sibling_popups_killswitch":true,"H5_async_logging_delay_ms":30000.0,"annotation_module_vast_cards_load_logging_fraction":0.0,"app_shell_asset_log_fraction":0.01,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_letterbox_opacity":0.4,"cinematic_watch_effect_opacity":0.4,"dynamic_metadata_update_interaction_delay_period_sec":5.0,"kevlar_tuner_clamp_device_pixel_ratio":2.0,"kevlar_tuner_thumbnail_factor":1.0,"kevlar_unified_player_logging_threshold":1.0,"kevlar_watch_sidebar_width_percentage":0.275,"log_window_onerror_fraction":0.1,"polymer_property_access_logging_percent":0.0,"polymer_report_client_url_requested_rate":0.001,"polymer_report_missing_web_navigation_endpoint_rate":0.001,"prefetch_coordinator_error_logging_sampling_rate":1.0,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_flexible_menu_logging_rate_limit":1.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_shorts_error_logging_threshold":0.001,"web_system_health_fraction":0.01,"web_watch_big_player_wide_screen_aspect_ratio":2.0,"web_watch_responsive_secondary_minimum_visible_items":2.5,"web_watch_secondary_max_width_percent":0.275,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":200,"autoplay_pause_by_lact_sec":0,"autoplay_time":8000,"autoplay_time_for_fullscreen":3000,"autoplay_time_for_music_content":3000,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"cinematic_watch_transition_frame_rate":15,"client_streamz_web_flush_count":100,"client_streamz_web_flush_interval_seconds":60,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"delayed_cta_on_web_delay_milliseconds":1000,"desktop_fountain_emoji_size_px":20,"desktop_search_suggestion_tap_target":0,"desktop_suggestions_panel_row_height":44,"endemic_high_ccv_smearing_max_window_seconds":60,"exp_shorts_ads_mvp_filtering_hex_value_web":0,"external_fullscreen_button_click_threshold":2,"external_fullscreen_button_shown_threshold":10,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":300000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"initial_gel_batch_timeout":2000,"kevlar_lockup_hover_delay":32,"kevlar_mini_guide_width_threshold":791,"kevlar_persistent_guide_width_threshold":1312,"kevlar_time_caching_end_threshold":15,"kevlar_time_caching_start_threshold":15,"kevlar_tooltip_impression_cap":2,"kevlar_tuner_scheduler_soft_state_timer_ms":800,"kevlar_tuner_visibility_time_between_jobs_ms":100,"kevlar_watch_flexy_metadata_height":92,"kevlar_watch_max_player_width":1840,"kevlar_watch_page_columns_top_padding":12,"kevlar_watch_page_horizontal_margin":16,"kevlar_watch_secondary_max_width":560,"kevlar_watch_secondary_width":402,"kevlar_watch_sidebar_min_width":320,"kevlar_watch_two_column_width_threshold":1000,"live_chat_chunk_rendering":0,"live_chat_chunking_qps_threshold":-1,"live_chat_cold_load_smoothing_duration_sec":0,"live_chat_cold_load_smoothing_viewership_threshold":2000000,"max_body_size_to_compress":500000,"max_num_images_per_post_web_ui":10,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":11000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"pbj_navigate_limit":-1,"play_ping_interval_ms":10000,"prefetch_coordinator_command_timeout_ms":60000,"prefetch_coordinator_max_inflight_requests":1,"rich_grid_default_max_items_per_row":6,"rich_grid_dynamic_offset_anchor_width":1200,"rich_grid_dynamic_offset_lower_bound":-40,"rich_grid_dynamic_offset_offset_per_100":20,"rich_grid_max_item_width":700,"rich_grid_min_item_width":310,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"swatcheroo_provide_all_data_delay_ms":250,"theater_mode_cookie_max_age_seconds":-1,"translate_button_style_on_web":3,"user_engagement_experiments_rate_limit_ms":86400000,"user_mention_suggestions_edu_impression_cap":10,"visibility_time_between_jobs_ms":100,"web_ai_search_rollout_version":1,"web_browse_page_transition_delay_ms":100,"web_cold_open_animation_initial_delay":2000,"web_continuation_handler_margin":0,"web_emulated_idle_callback_delay":0,"web_flexible_menu_logging_update_threshold":1000,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":60000,"web_imp_hover_delay_ms":-1,"web_imp_open_delay_ms":50,"web_live_guide_horizontal_padding":12,"web_live_guide_width":250,"web_logging_max_batch":150,"web_max_tracing_events":50,"web_page_transition_enter_fast_ms":50,"web_page_transition_enter_ms":200,"web_page_transition_exit_ms":50,"web_page_transition_wait_ms":50,"web_page_transition_watch_enter_ms":50,"web_page_transition_watch_exit_ms":50,"web_page_transition_watch_next_delay_ms":100,"web_page_transition_watch_next_enter_fast_ms":50,"web_page_transition_watch_next_enter_ms":200,"web_page_transition_watch_next_exit_ms":50,"web_page_transition_watch_next_wait_ms":50,"web_page_transition_watch_wait_ms":50,"web_rich_grid_row_margin":40,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_shorts_early_continuation_number_prior_to_last_short":2,"web_shorts_number_of_thumbnails_shown":5,"web_tracing_session_replay":0,"web_watch_feed_narrow_threshold":300,"web_watch_hero_list_3_line_title_height_threshold":120,"web_watch_next_secondary_results_initial_items_count":9,"wil_icon_max_concurrent_fetches":9999,"wn_grid_max_item_width":0,"wn_grid_min_ite
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 01:38:51
+
+args: url=https://www.youtube.com/watch?v=8P63B6SpWZo
+result: <!DOCTYPE html><html style="font-size: 62.5%;font-family: Roboto, Arial, sans-serif;" lang="it-IT" darker-dark-theme darker-dark-theme-deprecate system-icons color-version="v2_0" typography typography-spacing><head><script data-id="_gd" nonce="Qf0JlT47RvHYpl20LlCbdQ">window.WIZ_global_data = {"AfY8Hf":true,"FL1an":true,"HiPsbb":0,"MUE6Ne":"youtube_web","MuJWjd":true,"UUFaWc":"%.@.null,1000,2]","cfb2h":"youtube.web-front-end-critical_20260802.05_p0","fPDxwd":[],"hsFLT":"%.@.null,10,3]","iCzhFc":false,"nQyAE":{},"oxN3nb":{"1":false,"0":false,"610401301":false,"899588437":false,"772657768":true,"513659523":false,"568333945":true,"1331761403":true,"651175828":false,"722764542":false,"748402145":false,"748402146":false,"748402147":true,"1602613185":false,"861377723":false,"861377724":false,"869336903":false,"882674507":false,"869336904":false,"869336905":false,"283953155":false,"919444824":false,"931468047":false,"928875398":false,"683749201":false},"u4g7r":"%.@.null,1,3]","xnI9P":true,"xwAfE":true,"yFnxrf":2486};</script><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta http-equiv="origin-trial" content="ApvK67ociHgr2egd6c2ZjrfPuRs8BHcvSggogIOPQNH7GJ3cVlyJ1NOq/COCdj0+zxskqHt9HgLLETc8qqD+vwsAAABteyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJQcml2YWN5U2FuZGJveEFkc0FQSXMiLCJleHBpcnkiOjE2OTUxNjc5OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="/><meta name="apple-itunes-app" content="app-id=544007664, app-argument=https://www.youtube.com/watch?v=8P63B6SpWZo&amp;referring_app=com.apple.mobilesafari-smartbanner, affiliate-data=ct=smart_app_banner_polymer&amp;pt=9008"><script nonce="Qf0JlT47RvHYpl20LlCbdQ">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+window.ytcfg.set('EMERGENCY_BASE_URL', '\/error_204?t\x3djserror\x26level\x3dERROR\x26client.name\x3d1\x26client.version\x3d2.20260805.01.00');</script><script nonce="Qf0JlT47RvHYpl20LlCbdQ">(function(){window.yterr=window.yterr||true;window.unhandledErrorMessages={};window.unhandledErrorCount=0;
+window.onerror=function(msg,url,line,columnNumber,error){var err;if(error)err=error;else{err=new Error;err.stack="";err.message=msg;err.fileName=url;err.lineNumber=line;if(!isNaN(columnNumber))err["columnNumber"]=columnNumber}var message=String(err.message);if(!err.message||message in window.unhandledErrorMessages||window.unhandledErrorCount>=5)return;window.unhandledErrorCount+=1;window.unhandledErrorMessages[message]=true;var img=new Image;window.emergencyTimeoutImg=img;img.onload=img.onerror=function(){delete window.emergencyTimeoutImg};
+var combinedLineAndColumn=err.lineNumber;if(!isNaN(err["columnNumber"]))combinedLineAndColumn=combinedLineAndColumn+(":"+err["columnNumber"]);var stack=err.stack||"";var values={"msg":message,"type":err.name,"client.params":"unhandled window error","file":err.fileName,"line":combinedLineAndColumn,"stack":stack.substr(0,500)};var thirdPartyScript=!err.fileName||err.fileName==="<anonymous>"||stack.indexOf("extension://")>=0;var replaced=stack.replace(/https:\/\/www.youtube.com\//g,"");if(replaced.match(/https?:\/\/[^/]+\//))thirdPartyScript=
+true;else if(stack.indexOf("trapProp")>=0&&stack.indexOf("trapChain")>=0)thirdPartyScript=true;else if(message.indexOf("redefine non-configurable")>=0)thirdPartyScript=true;var baseUrl=window["ytcfg"].get("EMERGENCY_BASE_URL","https://www.youtube.com/error_204?t=jserror&level=ERROR");var unsupported=message.indexOf("window.customElements is undefined")>=0;if(thirdPartyScript||unsupported)baseUrl=baseUrl.replace("level=ERROR","level=WARNING");var parts=[baseUrl];var key;for(key in values){var value=
+values[key];if(value)parts.push(key+"="+encodeURIComponent(value))}img.src=parts.join("&")};
+(function(){function _getExtendedNativePrototype(tag){var p=this._nativePrototypes[tag];if(!p){p=Object.create(this.getNativePrototype(tag));var p$=Object.getOwnPropertyNames(window["Polymer"].Base);var i=0;var n=void 0;for(;i<p$.length&&(n=p$[i]);i++)if(!window["Polymer"].BaseDescriptors[n])try{p[n]=window["Polymer"].Base[n]}catch(e){throw new Error("Error while copying property: "+n+". Tag is "+tag);}try{Object.defineProperties(p,window["Polymer"].BaseDescriptors)}catch(e){throw new Error("Polymer define property failed for "+
+Object.keys(p));}this._nativePrototypes[tag]=p}return p}function handlePolymerError(msg){window.onerror(msg,window.location.href,0,0,new Error(Array.prototype.join.call(arguments,",")))}var origPolymer=window["Polymer"];var newPolymer=function(config){if(!origPolymer._ytIntercepted&&window["Polymer"].Base){origPolymer._ytIntercepted=true;window["Polymer"].Base._getExtendedNativePrototype=_getExtendedNativePrototype;window["Polymer"].Base._error=handlePolymerError;window["Polymer"].Base._warn=handlePolymerError}return origPolymer.apply(this,
+arguments)};var origDescriptor=Object.getOwnPropertyDescriptor(window,"Polymer");Object.defineProperty(window,"Polymer",{set:function(p){if(origDescriptor&&origDescriptor.set&&origDescriptor.get){origDescriptor.set(p);origPolymer=origDescriptor.get()}else origPolymer=p;if(typeof origPolymer==="function")Object.defineProperty(window,"Polymer",{value:origPolymer,configurable:true,enumerable:true,writable:true})},get:function(){return typeof origPolymer==="function"?newPolymer:origPolymer},configurable:true,
+enumerable:true})})();}).call(this);
+</script><script nonce="Qf0JlT47RvHYpl20LlCbdQ">window.Polymer=window.Polymer||{};window.Polymer.legacyOptimizations=true;window.Polymer.setPassiveTouchGestures=true;window.ShadyDOM={force:true,preferPerformance:true,noPatch:true};
+window.polymerSkipLoadingFontRoboto = true;window.ShadyCSS = {disableRuntime: true};</script><link rel="shortcut icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon.ico" type="image/x-icon"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_32x32.png" sizes="32x32"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_48x48.png" sizes="48x48"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_96x96.png" sizes="96x96"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_144x144.png" sizes="144x144"><script nonce="Qf0JlT47RvHYpl20LlCbdQ">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><script nonce="Qf0JlT47RvHYpl20LlCbdQ">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="Qf0JlT47RvHYpl20LlCbdQ">(function() {var img = new Image().src = "https://i.ytimg.com/generate_204";})();</script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js" nonce="Qf0JlT47RvHYpl20LlCbdQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js" nonce="Qf0JlT47RvHYpl20LlCbdQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/fetch-polyfill.vflset/fetch-polyfill.js" nonce="Qf0JlT47RvHYpl20LlCbdQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/intersection-observer.min.vflset/intersection-observer.min.js" nonce="Qf0JlT47RvHYpl20LlCbdQ"></script><script nonce="Qf0JlT47RvHYpl20LlCbdQ">if (window.ytcsi) {window.ytcsi.tick('lpcs', null, '');}</script><script nonce="Qf0JlT47RvHYpl20LlCbdQ">(function() {window.ytplayer={};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"iclzaoeRJvvk1LsPirSZ4AY","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apb_b":true,"ab_det_apm":true,"ab_det_el_h":true,"ab_det_sb_lo":true,"action_companion_center_align_description":true,"align_ask_youtube_input_on_focus":true,"allow_skip_networkless":true,"att_web_record_metrics":true,"attmusi":true,"attmusiw":true,"bg_st_hr":true,"browse_next_continuations_migration_playlist":true,"browse_reload_continuations_migration_home":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"channel_details_shelf_resize_observer":true,"check_user_lact_at_prompt_shown_time_on_web":true,"client_respect_autoplay_switch_button_renderer":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"cold_missing_history":true,"compress_gel":true,"config_age_report_killswitch":true,"course_hide_playlist_panel_shuffle_and_loop_buttons":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"defer_menus":true,"defer_overlays":true,"delay_sheet_open_killswitch":true,"delhi_modern_web_player_compact_video_actions_controls":true,"delhi_modern_web_player_disable_frosted_glass":true,"delhi_modern_web_player_icons":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"delhi_web_player_use_external_playlist_panel":true,"deprecate_pair_servlet_enabled":true,"desktop_add_to_playlist_renderer_dialog_popup":true,"desktop_delay_player_resizing":true,"desktop_enable_dmpanel_click_drag_scroll":true,"desktop_enable_dmpanel_scroll":true,"desktop_enable_dmpanel_wheel_scroll":true,"desktop_enable_entity_suggest":true,"desktop_enable_new_video_metadata":true,"desktop_enable_scrollable_suggestions_panel":true,"desktop_enable_single_suggestion_highlight":true,"desktop_enable_suggestions_panel_padding":true,"desktop_enable_visual_suggest":true,"desktop_keyboard_capture_keydown_killswitch":true,"desktop_mix_use_sampled_color_for_bottom_bar":true,"desktop_mix_use_sampled_color_for_bottom_bar_search":true,"desktop_mix_use_sampled_color_for_bottom_bar_watch_next":true,"desktop_shorts_v2_anchored_panel":true,"desktop_shorts_v2_persistent_anchored_panel":true,"desktop_show_ios_smart_banner":true,"desktop_sparkles_light_cta_button":true,"desktop_use_new_history_manager":true,"disable_child_node_auto_formatted_strings":true,"disable_features_for_supex":true,"disable_legacy_desktop_remote_queue":true,"disable_log_to_visitor_layer":true,"disable_mention_encoded_channel_handle_in_post":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"disable_super_chat_buy_button":true,"download_invalid_policy_error_handling":true,"embeds_desktop_enable_volume_slider":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ads_web_ep_buenos_aires_and_padding_fix":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_att_for_transcript_request_on_web_client":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_button_behavior_reuse":true,"enable_client_only_wiz_tooltips":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_command_handler_screen_manager":true,"enable_community_page_on_desktop":true,"enable_connect_icon_update_web":true,"enable_creator_details_shelf_m2":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_description_content_list_support":true,"enable_desktop_amsterdam_info_panels":true,"enable_desktop_search_bigger_thumbs":true,"enable_desktop_search_bigger_thumbs_square":true,"enable_desktop_vdc_components":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_force_imp_autoplay_on_desktop_search":true,"enable_full_length_inline_playback_desktop_search_shorts":true,"enable_gaia_reauthentication":true,"enable_gel_log_commands":true,"enable_grid_shelf_view_model_for_desktop_shorts_grid":true,"enable_handle_search_on_channel_switcher":true,"enable_handles_account_menu_switcher":true,"enable_handles_in_mention_suggest_posts":true,"enable_hlp_client_icon_pick":true,"enable_image_poll_post_creation":true,"enable_image_quiz_post_creation":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_inline_shorts_on_wn":true,"enable_interstitial_entity_check":true,"enable_ios_webview_radio_button_responsiveness":true,"enable_is_extended_monitoring":true,"enable_lcr_emoji_fountain":true,"enable_lockup_redesign":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_lwe_web_mute":true,"enable_m0_logging_fixes":true,"enable_main_app_watch_redux":true,"enable_masthead_quartile_ping_fix":true,"enable_memberships_and_purchases":true,"enable_mentions_in_reposts":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_microformat_data":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mixed_direction_formatted_strings":true,"enable_multi_image_post_creation":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_neon_buttons":true,"enable_network_request_logging_on_game_events":true,"enable_new_channel_creation_for_id4all":true,"enable_new_paid_product_placement":true,"enable_new_shield_moderator_badge":true,"enable_on_visibility_change_commands_for_panels":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_page_entry_point":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_player_resize_transition":true,"enable_polymer_resin":true,"enable_polymer_resin_migration":true,"enable_post_cct_links":true,"enable_post_scheduling":true,"enable_premium_voluntary_pause":true,"enable_programmed_playlist_color_sample":true,"enable_programmed_playlist_redesign":true,"enable_ptc_home_location_on_web":true,"enable_purchase_activity_in_paid_memberships":true,"enable_pv_screen_modern_text":true,"enable_quiz_creation":true,"enable_redirect_linking_for_desktop_web_client":true,"enable_reel_action_bar_view_model":true,"enable_reel_watch_sequence":true,"enable_rfa_external_links":true,"enable_rfa_rate_limits":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_search_page_stacking_context":true,"enable_seedless_shorts_url":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_server_stitched_dai":true,"enable_service_ajax_csn":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_audio_pivot_url":true,"enable_sfv_effect_pivot_url":true,"enable_shadydom_free_scoped_node_methods":true,"enable_shadydom_free_scoped_query_methods":true,"enable_shadydom_free_scoped_readonly_properties_batch_one":true,"enable_share_panel_navigation_logging_fix_on_web":true,"enable_short_dr_for_desktop_launchable":true,"enable_shorts_grid_on_desktop_serp":true,"enable_shorts_heart_icon_in_shorts_watch_page":true,"enable_shorts_new_carousel":true,"enable_shorts_poll_stickers_web":true,"enable_show_more_button_for_desktop_shorts_grid":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_structured_description_shorts_web_mweb":true,"enable_structured_text_list_group_parsing":true,"enable_tectonic_ad_ux_for_halftime":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_topsoil_wta_for_halftime_live_infra":true,"enable_unified_cancellation_for_premium":true,"enable_unified_cancellation_for_premium_immediate_refunds":true,"enable_variable_timeout_web":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_view_pronouns_on_main_app":true,"enable_web_animated_like_fix":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_ketchup_hero_animation":true,"enable_web_premium_varispeed":true,"enable_web_premium_varispeed_upsell":true,"enable_web_shorts_audio_track":true,"enable_web_shorts_mention_pivot":true,"enable_web_tiered_gel":true,"enable_web_watch_fullscreen_overflow_menu_fixes":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_yoodle":true,"enable_youchat_latex_rendering":true,"enable_your_playables_feed_entrypoint":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"enable_ytc_refunds_submit_form_signal_action":true,"enable_ytc_self_serve_refunds":true,"enable_zero_prefix_mention_suggestion_web":true,"endpoint_handler_logging_cleanup_killswitch":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"external_fullscreen":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"fix_alignment_search_desktop_text_image_ads_small_screens":true,"fix_masthead_player_on_imp":true,"fix_masthead_player_on_scroll":true,"global_spacebar_pause":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"handles_in_mention_suggest_posts":true,"hide_channel_creation_title_for_mweb":true,"hide_live_chat_button_when_collapsed":true,"high_ccv_client_side_caching_h5":true,"html5_log_trigger_events_with_debug_data":true,"html5_offline_playback_position_sync":true,"html5_recognize_predict_start_cue_point":true,"html5_server_stitched_dai_group":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"include_autoplay_count_in_playlists":true,"increase_masthead_ad_height_web":true,"is_part_of_any_user_engagement_experiment":true,"json_condensed_response":true,"kevlar_a11y_font_fix":true,"kevlar_autonav_popup_filtering":true,"kevlar_cache_cold_load_response":true,"kevlar_cache_on_ttl_player":true,"kevlar_cancel_scheduled_comment_jobs_on_navigate":true,"kevlar_channel_trailer_multi_attach":true,"kevlar_check_current_page_on_stop_old_player":true,"kevlar_clear_duplicate_pref_cookie":true,"kevlar_clear_non_displayable_url_params":true,"kevlar_client_enable_shorts_player_bootstrap":true,"kevlar_client_side_screens":true,"kevlar_command_handler":true,"kevlar_command_handler_formatted_string":true,"kevlar_command_url":true,"kevlar_continue_playback_without_player_response":true,"kevlar_decorate_endpoint_with_onesie_config":true,"kevlar_defer_app_js":true,"kevlar_disable_background_prefetch":true,"kevlar_droppable_prefetchable_requests":true,"kevlar_early_popup_close":true,"kevlar_enable_editable_playlists":true,"kevlar_enable_reorderable_playlists":true,"kevlar_enable_shorts_prefetch_in_sequence":true,"kevlar_exit_fullscreen_leaving_watch":true,"kevlar_filter_unknown_source":true,"kevlar_flexible_menu":true,"kevlar_gel_error_routing":true,"kevlar_help_use_locale":true,"kevlar_hide_pp_url_param":true,"kevlar_hide_time_continue_url_param":true,"kevlar_home_skeleton":true,"kevlar_js_fixes":true,"kevlar_keyboard_button_focus":true,"kevlar_lazy_list_resume_for_autofill":true,"kevlar_legacy_browsers":true,"kevlar_log_updated_time_for_smart_downloads":true,"kevlar_macro_markers_keyboard_shortcut":true,"kevlar_mealbar_above_player":true,"kevlar_miniplayer_expand_top":true,"kevlar_miniplayer_play_pause_on_scrim":true,"kevlar_mix_handle_first_endpoint_different":true,"kevlar_op_infra":true,"kevlar_op_warm_pages":true,"kevlar_passive_event_listeners":true,"kevlar_playback_associated_queue":true,"kevlar_player_check_ad_state_on_stop":true,"kevlar_player_new_bootstrap_adoption":true,"kevlar_player_playlist_use_local_index":true,"kevlar_player_watch_endpoint_navigation":true,"kevlar_playlist_drag_handles":true,"kevlar_playlist_use_x_close_button":true,"kevlar_prefetch":true,"kevlar_prevent_polymer_dynamic_font_load":true,"kevlar_service_command_check":true,"kevlar_shorts_seedless_retry_initial_load":true,"kevlar_show_playlist_dl_btn":true,"kevlar_system_icons":true,"kevlar_thumbnail_fluid":true,"kevlar_touch_feedback":true,"kevlar_trim_player_behavior":true,"kevlar_tuner_should_defer_detach":true,"kevlar_typography_spacing_update":true,"kevlar_typography_update":true,"kevlar_unified_errors_init":true,"kevlar_use_response_ttl_to_invalidate_cache":true,"kevlar_use_vimio_behavior":true,"kevlar_use_wil_icons":true,"kevlar_vimio_use_shared_monitor":true,"kevlar_voice_search_use_yt_endpoint":true,"kevlar_watch_cinematics":true,"kevlar_watch_color_update":true,"kevlar_watch_flexy_comments_manager":true,"kevlar_watch_flexy_gestures_manager":true,"kevlar_watch_flexy_playlist_manager":true,"kevlar_watch_flexy_theater_manager":true,"kevlar_watch_focus_on_engagement_panels":true,"kevlar_watch_hide_comments_while_panel_open":true,"kevlar_watch_js_panel_height":true,"kevlar_watch_metadata_refresh":true,"kevlar_watch_metadata_refresh_no_old_secondary_data":true,"kevlar_watch_no_top_margin":true,"kevlar_watch_reduced_top_margin":true,"kevlar_woffle_fallback_image":true,"kevlar_woffle_log_thumbnail_failure_ve":true,"kevlar_ytb_live_badges":true,"killswitch_toggle_button_behavior_resolve_command":true,"limit_ytcsi_debug_array_size":true,"live_chat_cow_visibility_set_up":true,"live_chat_disable_send_button_in_slow_mode":true,"live_chat_enable_close_for_ticker_item":true,"live_chat_enable_fast_first_poll":true,"live_chat_enable_rta_manager":true,"live_chat_fix_remove_items_by_author_leak":true,"live_chat_gifts_on_classic_web":true,"live_chat_gifts_on_classic_web_for_viewers":true,"live_chat_message_renderer_fix":true,"live_chat_prune_all_participants_char_map":true,"live_chat_relocate_web_banner_update":true,"live_chat_require_space_for_autocomplete_emoji":true,"live_chat_web_debounce_context_menu_requests":true,"live_chat_web_fix_high_speed_autoscroll":true,"live_chat_web_use_emoji_manager_singleton":true,"log_click_with_layer_from_element_in_command_handler":true,"log_gel_compression_latency":true,"log_heartbeat_with_lifecycles":true,"maw_enable_network_machine":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"modernize_structured_description_playlist_lockups_v2":true,"music_on_main_open_playlist_recommended_videos_in_miniplayer":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_heart_new_double_tap":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_to_native_upsell_cold_load_fix":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"network_status_banner_display_none":true,"networkless_logging":true,"offline_error_handling":true,"optimal_reading_width_comments_ep":true,"owl_pl_await":true,"pageid_as_header_web":true,"par_at_ep":true,"pdg_enable_flow_logging_for_super_chat":true,"pdg_enable_flow_logging_for_super_stickers":true,"player_bootstrap_method":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_volume_controls_use_player_props":true,"player_doubletap_to_seek":true,"player_enable_playback_playlist_change":true,"polymer2_not_shady_build":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"problem_walkthrough_sd":true,"qoe_send_and_write":true,"record_app_crashed_web":true,"reels_web_use_pbs_first_shorts":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"rich_grid_enable_dynamic_offset":true,"roscas":true,"scf_enable_input_glow":true,"searchbox_reporting":true,"serve_pdp_at_canonical_url":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"service_worker_static_routing_exclude_embed":true,"service_worker_static_routing_registration":true,"shell_load_gcf":true,"shorts_desktop_watch_while_sdp":true,"shorts_enable_reel_carousel":true,"shorts_in_playlists_web":true,"shorts_overlay_reshuffle":true,"should_clear_video_data_on_player_cued_unstarted":true,"should_use_yt_voice_endpoint_in_kaios":true,"skip_ls_gel_retry":true,"small_avatars_for_comments":true,"small_avatars_for_comments_ep":true,"smarter_ve_dedupping":true,"sponsorships_enable_redirect_to_membership_tab_desktop":true,"sponsorships_free_creator_gifting":true,"start_client_gcf":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"transport_use_scheduler":true,"use_ads_engagement_panel_desktop_footer_cta":true,"use_better_post_dismissals":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_not_now_dl_upsell_dismiss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_skip_survey_text_for_survey_skip_button_on_web_main":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_white_filled_heart_icon_in_shorts_watch_page":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"warm_op_csn_cleanup":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_amsterdam_post_mvp_playlists":true,"web_animated_actions":true,"web_animated_actions_v2":true,"web_api_url":true,"web_atagconfig_pointerdown":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_badge_shape_defrag":true,"web_button_icon_size_experiment":true,"web_button_mainstage_padding":true,"web_button_or_anchor_list_item":true,"web_button_rework":true,"web_button_rework_with_live":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_chat_prevent_chat_header_overflow":true,"web_comment_continuation_insert_bugfix":true,"web_comment_panel_easy_expand":true,"web_comment_threading_scroll_on_collapse":true,"web_csi_action_sampling_enabled":true,"web_csi_debug_sample_enabled":true,"web_dedupe_ve_grafting":true,"web_delay_scroll_to_top_during_transition":true,"web_delhi_colorful_sd":true,"web_delhi_comment_threads":true,"web_disable_chip_view_model_mutation":true,"web_disable_ep_scrim":true,"web_downloads_page_header_buttons_right_aligned":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_adaptive_appl_signal":true,"web_enable_arrow_key_navigation_in_dropdown":true,"web_enable_ask_disclaimer_update":true,"web_enable_aspect_ratio_fix":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_creator_chatbot_client":true,"web_enable_deeper_metadata_highlight_styling":true,"web_enable_effect_pivot_panel":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_ghost_cards_for_chip_bar":true,"web_enable_invite_collaborators_link":true,"web_enable_keyboard_shortcut_for_timely_actions":true,"web_enable_merch_item_rounding_fix":true,"web_enable_network_machine":true,"web_enable_player_creator_endscreen_manager":true,"web_enable_playlist_panel_renderer_panel_interface":true,"web_enable_rich_item_on_focus_effect":true,"web_enable_rich_item_on_focus_effect_monet":true,"web_enable_rich_item_on_focus_effect_monet_additive":true,"web_enable_shopping_timely_shelf_client":true,"web_enable_shorts_remix_handoff_ep":true,"web_enable_shorts_sequence_refactor":true,"web_enable_thumbnail_overlay_alignment":true,"web_enable_timely_actions":true,"web_enable_utc_time_in_input_composer":true,"web_enable_varispeed_panel":true,"web_enable_voting_animation":true,"web_engagement_panel_renderer_behavior":true,"web_engagement_panel_show_description":true,"web_ensure_monotonic_history_timestamps":true,"web_ep_header_focus_a11y_fix":true,"web_ep_restyling":true,"web_ephemeral_companion_ads":true,"web_fix_fine_scrubbing_false_play":true,"web_fix_missing_action_buttons":true,"web_fix_rolling_numbers_zoom_safari":true,"web_fix_sticky_playlist_header":true,"web_fix_sticky_playlist_header_v2":true,"web_focus_first_element_sheet":true,"web_forward_command_on_pbj":true,"web_frosted_glass":true,"web_frosted_glass_disable_watch":true,"web_fullscreen_components":true,"web_fullscreen_shorts":true,"web_fullscreen_shorts_menu_item":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_generate_att_data_for_get_transcript_request":true,"web_get_updated_metadata_fantasy_panel_continuation_params":true,"web_get_updated_metadata_send_params":true,"web_header_eu_about_these_results":true,"web_hide_watch_info_empty":true,"web_hide_your_data_on_automotive":true,"web_home_reflow_options_tuning":true,"web_horizontal_overflow_menu":true,"web_horizontal_shelf_imp_thumbnail_border_rounding":true,"web_horizontal_shelf_resize_fix":true,"web_hover_effect_refactor":true,"web_image_dont_reload_same_src":true,"web_image_dont_reload_same_src_simulate_load":true,"web_imp_enable_csi_start_tick":true,"web_imp_enable_csi_timer":true,"web_imp_occlusion_tracking_enabled":true,"web_imp_stability_check_enabled":true,"web_imp_theater_bugfix":true,"web_infocards_teaser_show_logging_fix":true,"web_log_memory_total_kbytes":true,"web_log_player_watch_next_ticks":true,"web_log_reels_ticks":true,"web_manual_downloads_only_toast":true,"web_mix_long_byline_from_data":true,"web_modern_buttons":true,"web_modern_collections":true,"web_modern_dialogs":true,"web_modern_official_card_enable_shorts":true,"web_modern_official_card_for_events":true,"web_modern_official_card_for_music_artists":true,"web_modern_official_card_two_column_for_events":true,"web_modern_tabs":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_move_autoplay_video_under_chip":true,"web_no_skip_video_on_verification_checks":true,"web_non_navigating_atag":true,"web_now_playing_badge":true,"web_official_card_concise_lockup_metadata":true,"web_official_card_hide_playlist_tracks":true,"web_official_card_mixed_content_shelf":true,"web_official_card_music_artist_description":true,"web_official_card_rich_imagery":true,"web_open_ai_support_links_external_window":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_autonav_use_server_provided_state":true,"web_player_enable_featured_product_banner_exclusives_on_desktop":true,"web_player_enable_featured_product_banner_promotion_text_on_desktop":true,"web_player_enable_fullscreen_feature":true,"web_player_enable_premium_hbr_in_h5_api":true,"web_player_enable_premium_hbr_playback_cap":true,"web_player_entities_middleware":true,"web_player_log_click_before_generating_ve_conversion_params":true,"web_player_move_autonav_toggle":true,"web_player_pip_logging_fix":true,"web_player_quick_action_buttons_icon_only":true,"web_player_rtr_ctrls":true,"web_player_updated_entrypoint":true,"web_player_use_new_api_for_quality_pullback":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_reels_enable_audio_pivot_in_engagement_panel":true,"web_remove_broken_subscribe_endscreen":true,"web_remove_snackbar_actions":true,"web_responsive_current":true,"web_rich_shelf_show_more_button":true,"web_scroll_to_engagement_panel_bugfix":true,"web_search_hide_key_moments":true,"web_section_list_renderer_wrapped_contents":true,"web_service_params_response_processor":true,"web_settings_menu_surface_custom_playback":true,"web_settings_use_input_slider":true,"web_shorts_2_by_3_lockups_study":true,"web_shorts_audio_track_picker":true,"web_shorts_comment_stickers":true,"web_shorts_early_continuation":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_fade_overlay":true,"web_shorts_fallback_sticker":true,"web_shorts_fixed_number_of_previous_thumbnails":true,"web_shorts_panel_caching_bugfix":true,"web_shorts_prefetch_service_enabled":true,"web_shorts_scroll_top":true,"web_shorts_scrubber_bar":true,"web_shorts_shelf_on_search":true,"web_shorts_show_overlay_when_rendering_finished":true,"web_shorts_sound_metadata":true,"web_shorts_surveys":true,"web_shorts_wn_shelf_header_tuning":true,"web_skip_missing_vimio_observer":true,"web_sleep_timer":true,"web_speedmaster_spacebar_control":true,"web_streaming_watch":true,"web_structured_description_show_more":true,"web_supports_animations_api":true,"web_thumbnail_to_watch_transition":true,"web_timeline_view_section_list_renderer":true,"web_tokenize_button_icon_size":true,"web_tooltip_location_fix":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_use_cache_for_image_fallback":true,"web_video_companion_modern_transcript":true,"web_video_preview_transparent_loading":true,"web_video_preview_use_intersection_observer":true,"web_watch_add_viewport_meta_tag":true,"web_watch_cinematics_preferred_reduced_motion_default_disabled":true,"web_watch_close_eps_on_fullscreen":true,"web_watch_compact_comments":true,"web_watch_controls_state_signals":true,"web_watch_eligible_to_switch_to_grid":true,"web_watch_enable_fs_squeezeback_panels":true,"web_watch_enable_learning_journey":true,"web_watch_enable_single_column_grid_view":true,"web_watch_enable_tm_esc_key":true,"web_watch_ep_enable_property_observers":true,"web_watch_fill_description_more_text":true,"web_watch_fix_ambient_mode_cutoff":true,"web_watch_fullerscreen_deprecation_ui":true,"web_watch_get_updated_metadata_manager":true,"web_watch_hide_key_moments":true,"web_watch_item_section_renderer_related_chips_caching":true,"web_watch_metadata_visibility_logging":true,"web_watch_move_summary_to_sd":true,"web_watch_next_secondary_results_limit_results":true,"web_watch_next_secondary_results_stamper_cleanup":true,"web_watch_next_secondary_results_stamper_cleanup_round_2":true,"web_watch_no_dividers":true,"web_watch_panel_content_match_theme":true,"web_watch_playlist_after_panels":true,"web_watch_provide_undefined_comments":true,"web_watch_rounded_player_large":true,"web_watch_stop_collapsing_replay_chat":true,"web_watch_stop_scheduler_on_player_response":true,"web_watch_theater_chat":true,"web_watch_transscript_use_parent_max_height":true,"web_watch_typography_title_headline_xs":true,"web_watch_update_panel_fix":true,"web_watch_updated_metadata_server_initial_delay":true,"web_watch_use_secondary_max_width_percent":true,"web_watch_use_sidebar_width_percentage":true,"web_watch_video_details_hide_subtitle":true,"web_watch_video_details_single_line_title":true,"web_watch_video_details_transparent_background":true,"web_yt_searchbox":true,"webfe_mweb_watch_microdata":true,"webfe_preload_attc":true,"webfe_reporting_telemetry_module_enabled":true,"webfe_use_enf_mod":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wil_icon_render_when_idle":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"woffle_enable_download_status":true,"woffle_playlist_visitor_fix":true,"wp_lat_b":true,"wug_networking_gzip_request":true,"ww_squeezeback_killswitch":true,"youthere_supported":true,"yt_iron_overlay_click_tap_killswitch":true,"ytd_expander_use_resize_observer":true,"ytpopup_close_sibling_popups_killswitch":true,"H5_async_logging_delay_ms":30000.0,"annotation_module_vast_cards_load_logging_fraction":0.0,"app_shell_asset_log_fraction":0.01,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_letterbox_opacity":0.4,"cinematic_watch_effect_opacity":0.4,"dynamic_metadata_update_interaction_delay_period_sec":5.0,"kevlar_tuner_clamp_device_pixel_ratio":2.0,"kevlar_tuner_thumbnail_factor":1.0,"kevlar_unified_player_logging_threshold":1.0,"kevlar_watch_sidebar_width_percentage":0.275,"log_window_onerror_fraction":0.1,"polymer_property_access_logging_percent":0.0,"polymer_report_client_url_requested_rate":0.001,"polymer_report_missing_web_navigation_endpoint_rate":0.001,"prefetch_coordinator_error_logging_sampling_rate":1.0,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_flexible_menu_logging_rate_limit":1.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_shorts_error_logging_threshold":0.001,"web_system_health_fraction":0.01,"web_watch_big_player_wide_screen_aspect_ratio":2.0,"web_watch_responsive_secondary_minimum_visible_items":2.5,"web_watch_secondary_max_width_percent":0.275,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":200,"autoplay_pause_by_lact_sec":0,"autoplay_time":8000,"autoplay_time_for_fullscreen":3000,"autoplay_time_for_music_content":3000,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"cinematic_watch_transition_frame_rate":15,"client_streamz_web_flush_count":100,"client_streamz_web_flush_interval_seconds":60,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"delayed_cta_on_web_delay_milliseconds":1000,"desktop_fountain_emoji_size_px":20,"desktop_search_suggestion_tap_target":0,"desktop_suggestions_panel_row_height":44,"endemic_high_ccv_smearing_max_window_seconds":60,"exp_shorts_ads_mvp_filtering_hex_value_web":0,"external_fullscreen_button_click_threshold":2,"external_fullscreen_button_shown_threshold":10,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":300000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"initial_gel_batch_timeout":2000,"kevlar_lockup_hover_delay":32,"kevlar_mini_guide_width_threshold":791,"kevlar_persistent_guide_width_threshold":1312,"kevlar_time_caching_end_threshold":15,"kevlar_time_caching_start_threshold":15,"kevlar_tooltip_impression_cap":2,"kevlar_tuner_scheduler_soft_state_timer_ms":800,"kevlar_tuner_visibility_time_between_jobs_ms":100,"kevlar_watch_flexy_metadata_height":92,"kevlar_watch_max_player_width":1840,"kevlar_watch_page_columns_top_padding":12,"kevlar_watch_page_horizontal_margin":16,"kevlar_watch_secondary_max_width":560,"kevlar_watch_secondary_width":402,"kevlar_watch_sidebar_min_width":320,"kevlar_watch_two_column_width_threshold":1000,"live_chat_chunk_rendering":0,"live_chat_chunking_qps_threshold":-1,"live_chat_cold_load_smoothing_duration_sec":0,"live_chat_cold_load_smoothing_viewership_threshold":2000000,"max_body_size_to_compress":500000,"max_num_images_per_post_web_ui":10,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":11000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"pbj_navigate_limit":-1,"play_ping_interval_ms":10000,"prefetch_coordinator_command_timeout_ms":60000,"prefetch_coordinator_max_inflight_requests":1,"rich_grid_default_max_items_per_row":6,"rich_grid_dynamic_offset_anchor_width":1200,"rich_grid_dynamic_offset_lower_bound":-40,"rich_grid_dynamic_offset_offset_per_100":20,"rich_grid_max_item_width":700,"rich_grid_min_item_width":310,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"swatcheroo_provide_all_data_delay_ms":250,"theater_mode_cookie_max_age_seconds":-1,"translate_button_style_on_web":3,"user_engagement_experiments_rate_limit_ms":86400000,"user_mention_suggestions_edu_impression_cap":10,"visibility_time_between_jobs_ms":100,"web_ai_search_rollout_version":1,"web_browse_page_transition_delay_ms":100,"web_cold_open_animation_initial_delay":2000,"web_continuation_handler_margin":0,"web_emulated_idle_callback_delay":0,"web_flexible_menu_logging_update_threshold":1000,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":60000,"web_imp_hover_delay_ms":-1,"web_imp_open_delay_ms":50,"web_live_guide_horizontal_padding":12,"web_live_guide_width":250,"web_logging_max_batch":150,"web_max_tracing_events":50,"web_page_transition_enter_fast_ms":50,"web_page_transition_enter_ms":200,"web_page_transition_exit_ms":50,"web_page_transition_wait_ms":50,"web_page_transition_watch_enter_ms":50,"web_page_transition_watch_exit_ms":50,"web_page_transition_watch_next_delay_ms":100,"web_page_transition_watch_next_enter_fast_ms":50,"web_page_transition_watch_next_enter_ms":200,"web_page_transition_watch_next_exit_ms":50,"web_page_transition_watch_next_wait_ms":50,"web_page_transition_watch_wait_ms":50,"web_rich_grid_row_margin":40,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_shorts_early_continuation_number_prior_to_last_short":2,"web_shorts_number_of_thumbnails_shown":5,"web_tracing_session_replay":0,"web_watch_feed_narrow_threshold":300,"web_watch_hero_list_3_line_title_height_threshold":120,"web_watch_next_secondary_results_initial_items_count":9,"wil_icon_max_concurrent_fetches":9999,"wn_grid_max_item_width":0,"wn_grid_min_item_width":0,"yoodle_end_time_utc":0,"yoodle_start_time
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 01:38:51
+
+args: url=https://www.youtube.com/watch?v=UEJmIqs5OY
+result: <!DOCTYPE html><html style="font-size: 62.5%;font-family: Roboto, Arial, sans-serif;" lang="it-IT" darker-dark-theme darker-dark-theme-deprecate system-icons color-version="v2_0" typography typography-spacing><head><script data-id="_gd" nonce="jH_d7GjBvm60b6VCdMoesg">window.WIZ_global_data = {"AfY8Hf":true,"FL1an":true,"HiPsbb":0,"MUE6Ne":"youtube_web","MuJWjd":true,"UUFaWc":"%.@.null,1000,2]","cfb2h":"youtube.web-front-end-critical_20260802.05_p0","fPDxwd":[],"hsFLT":"%.@.null,10,3]","iCzhFc":false,"nQyAE":{},"oxN3nb":{"1":false,"0":false,"610401301":false,"899588437":false,"772657768":true,"513659523":false,"568333945":true,"1331761403":true,"651175828":false,"722764542":false,"748402145":false,"748402146":false,"748402147":true,"1602613185":false,"861377723":false,"861377724":false,"869336903":false,"882674507":false,"869336904":false,"869336905":false,"283953155":false,"919444824":false,"931468047":false,"928875398":false,"683749201":false},"u4g7r":"%.@.null,1,3]","xnI9P":true,"xwAfE":true,"yFnxrf":2486};</script><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta http-equiv="origin-trial" content="ApvK67ociHgr2egd6c2ZjrfPuRs8BHcvSggogIOPQNH7GJ3cVlyJ1NOq/COCdj0+zxskqHt9HgLLETc8qqD+vwsAAABteyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJQcml2YWN5U2FuZGJveEFkc0FQSXMiLCJleHBpcnkiOjE2OTUxNjc5OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="/><meta name="apple-itunes-app" content="app-id=544007664, app-argument=https://www.youtube.com/watch?v=UEJmIqs5OY&amp;referring_app=com.apple.mobilesafari-smartbanner, affiliate-data=ct=smart_app_banner_polymer&amp;pt=9008"><script nonce="jH_d7GjBvm60b6VCdMoesg">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+window.ytcfg.set('EMERGENCY_BASE_URL', '\/error_204?t\x3djserror\x26level\x3dERROR\x26client.name\x3d1\x26client.version\x3d2.20260805.01.00');</script><script nonce="jH_d7GjBvm60b6VCdMoesg">(function(){window.yterr=window.yterr||true;window.unhandledErrorMessages={};window.unhandledErrorCount=0;
+window.onerror=function(msg,url,line,columnNumber,error){var err;if(error)err=error;else{err=new Error;err.stack="";err.message=msg;err.fileName=url;err.lineNumber=line;if(!isNaN(columnNumber))err["columnNumber"]=columnNumber}var message=String(err.message);if(!err.message||message in window.unhandledErrorMessages||window.unhandledErrorCount>=5)return;window.unhandledErrorCount+=1;window.unhandledErrorMessages[message]=true;var img=new Image;window.emergencyTimeoutImg=img;img.onload=img.onerror=function(){delete window.emergencyTimeoutImg};
+var combinedLineAndColumn=err.lineNumber;if(!isNaN(err["columnNumber"]))combinedLineAndColumn=combinedLineAndColumn+(":"+err["columnNumber"]);var stack=err.stack||"";var values={"msg":message,"type":err.name,"client.params":"unhandled window error","file":err.fileName,"line":combinedLineAndColumn,"stack":stack.substr(0,500)};var thirdPartyScript=!err.fileName||err.fileName==="<anonymous>"||stack.indexOf("extension://")>=0;var replaced=stack.replace(/https:\/\/www.youtube.com\//g,"");if(replaced.match(/https?:\/\/[^/]+\//))thirdPartyScript=
+true;else if(stack.indexOf("trapProp")>=0&&stack.indexOf("trapChain")>=0)thirdPartyScript=true;else if(message.indexOf("redefine non-configurable")>=0)thirdPartyScript=true;var baseUrl=window["ytcfg"].get("EMERGENCY_BASE_URL","https://www.youtube.com/error_204?t=jserror&level=ERROR");var unsupported=message.indexOf("window.customElements is undefined")>=0;if(thirdPartyScript||unsupported)baseUrl=baseUrl.replace("level=ERROR","level=WARNING");var parts=[baseUrl];var key;for(key in values){var value=
+values[key];if(value)parts.push(key+"="+encodeURIComponent(value))}img.src=parts.join("&")};
+(function(){function _getExtendedNativePrototype(tag){var p=this._nativePrototypes[tag];if(!p){p=Object.create(this.getNativePrototype(tag));var p$=Object.getOwnPropertyNames(window["Polymer"].Base);var i=0;var n=void 0;for(;i<p$.length&&(n=p$[i]);i++)if(!window["Polymer"].BaseDescriptors[n])try{p[n]=window["Polymer"].Base[n]}catch(e){throw new Error("Error while copying property: "+n+". Tag is "+tag);}try{Object.defineProperties(p,window["Polymer"].BaseDescriptors)}catch(e){throw new Error("Polymer define property failed for "+
+Object.keys(p));}this._nativePrototypes[tag]=p}return p}function handlePolymerError(msg){window.onerror(msg,window.location.href,0,0,new Error(Array.prototype.join.call(arguments,",")))}var origPolymer=window["Polymer"];var newPolymer=function(config){if(!origPolymer._ytIntercepted&&window["Polymer"].Base){origPolymer._ytIntercepted=true;window["Polymer"].Base._getExtendedNativePrototype=_getExtendedNativePrototype;window["Polymer"].Base._error=handlePolymerError;window["Polymer"].Base._warn=handlePolymerError}return origPolymer.apply(this,
+arguments)};var origDescriptor=Object.getOwnPropertyDescriptor(window,"Polymer");Object.defineProperty(window,"Polymer",{set:function(p){if(origDescriptor&&origDescriptor.set&&origDescriptor.get){origDescriptor.set(p);origPolymer=origDescriptor.get()}else origPolymer=p;if(typeof origPolymer==="function")Object.defineProperty(window,"Polymer",{value:origPolymer,configurable:true,enumerable:true,writable:true})},get:function(){return typeof origPolymer==="function"?newPolymer:origPolymer},configurable:true,
+enumerable:true})})();}).call(this);
+</script><script nonce="jH_d7GjBvm60b6VCdMoesg">window.Polymer=window.Polymer||{};window.Polymer.legacyOptimizations=true;window.Polymer.setPassiveTouchGestures=true;window.ShadyDOM={force:true,preferPerformance:true,noPatch:true};
+window.polymerSkipLoadingFontRoboto = true;window.ShadyCSS = {disableRuntime: true};</script><link rel="shortcut icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon.ico" type="image/x-icon"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_32x32.png" sizes="32x32"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_48x48.png" sizes="48x48"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_96x96.png" sizes="96x96"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_144x144.png" sizes="144x144"><script nonce="jH_d7GjBvm60b6VCdMoesg">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><script nonce="jH_d7GjBvm60b6VCdMoesg">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="jH_d7GjBvm60b6VCdMoesg">(function() {var img = new Image().src = "https://i.ytimg.com/generate_204";})();</script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js" nonce="jH_d7GjBvm60b6VCdMoesg"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js" nonce="jH_d7GjBvm60b6VCdMoesg"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/fetch-polyfill.vflset/fetch-polyfill.js" nonce="jH_d7GjBvm60b6VCdMoesg"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/intersection-observer.min.vflset/intersection-observer.min.js" nonce="jH_d7GjBvm60b6VCdMoesg"></script><script nonce="jH_d7GjBvm60b6VCdMoesg">if (window.ytcsi) {window.ytcsi.tick('lpcs', null, '');}</script><script nonce="jH_d7GjBvm60b6VCdMoesg">(function() {window.ytplayer={};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"islzaoeUH7uM1LsP3PvU-Q0","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apb_b":true,"ab_det_apm":true,"ab_det_el_h":true,"ab_det_sb_lo":true,"action_companion_center_align_description":true,"align_ask_youtube_input_on_focus":true,"allow_skip_networkless":true,"att_web_record_metrics":true,"attmusi":true,"attmusiw":true,"bg_st_hr":true,"browse_next_continuations_migration_playlist":true,"browse_reload_continuations_migration_home":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"channel_details_shelf_resize_observer":true,"check_user_lact_at_prompt_shown_time_on_web":true,"client_respect_autoplay_switch_button_renderer":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"cold_missing_history":true,"compress_gel":true,"config_age_report_killswitch":true,"course_hide_playlist_panel_shuffle_and_loop_buttons":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"defer_menus":true,"defer_overlays":true,"delay_sheet_open_killswitch":true,"delhi_modern_web_player_compact_video_actions_controls":true,"delhi_modern_web_player_disable_frosted_glass":true,"delhi_modern_web_player_icons":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"delhi_web_player_use_external_playlist_panel":true,"deprecate_pair_servlet_enabled":true,"desktop_add_to_playlist_renderer_dialog_popup":true,"desktop_delay_player_resizing":true,"desktop_enable_dmpanel_click_drag_scroll":true,"desktop_enable_dmpanel_scroll":true,"desktop_enable_dmpanel_wheel_scroll":true,"desktop_enable_entity_suggest":true,"desktop_enable_new_video_metadata":true,"desktop_enable_scrollable_suggestions_panel":true,"desktop_enable_single_suggestion_highlight":true,"desktop_enable_suggestions_panel_padding":true,"desktop_enable_visual_suggest":true,"desktop_keyboard_capture_keydown_killswitch":true,"desktop_mix_use_sampled_color_for_bottom_bar":true,"desktop_mix_use_sampled_color_for_bottom_bar_search":true,"desktop_mix_use_sampled_color_for_bottom_bar_watch_next":true,"desktop_shorts_v2_anchored_panel":true,"desktop_shorts_v2_persistent_anchored_panel":true,"desktop_show_ios_smart_banner":true,"desktop_sparkles_light_cta_button":true,"desktop_use_new_history_manager":true,"disable_child_node_auto_formatted_strings":true,"disable_features_for_supex":true,"disable_legacy_desktop_remote_queue":true,"disable_log_to_visitor_layer":true,"disable_mention_encoded_channel_handle_in_post":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"disable_super_chat_buy_button":true,"download_invalid_policy_error_handling":true,"embeds_desktop_enable_volume_slider":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ads_web_ep_buenos_aires_and_padding_fix":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_att_for_transcript_request_on_web_client":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_button_behavior_reuse":true,"enable_client_only_wiz_tooltips":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_command_handler_screen_manager":true,"enable_community_page_on_desktop":true,"enable_connect_icon_update_web":true,"enable_creator_details_shelf_m2":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_description_content_list_support":true,"enable_desktop_amsterdam_info_panels":true,"enable_desktop_search_bigger_thumbs":true,"enable_desktop_search_bigger_thumbs_square":true,"enable_desktop_vdc_components":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_force_imp_autoplay_on_desktop_search":true,"enable_full_length_inline_playback_desktop_search_shorts":true,"enable_gaia_reauthentication":true,"enable_gel_log_commands":true,"enable_grid_shelf_view_model_for_desktop_shorts_grid":true,"enable_handle_search_on_channel_switcher":true,"enable_handles_account_menu_switcher":true,"enable_handles_in_mention_suggest_posts":true,"enable_hlp_client_icon_pick":true,"enable_image_poll_post_creation":true,"enable_image_quiz_post_creation":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_inline_shorts_on_wn":true,"enable_interstitial_entity_check":true,"enable_ios_webview_radio_button_responsiveness":true,"enable_is_extended_monitoring":true,"enable_lcr_emoji_fountain":true,"enable_lockup_redesign":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_lwe_web_mute":true,"enable_m0_logging_fixes":true,"enable_main_app_watch_redux":true,"enable_masthead_quartile_ping_fix":true,"enable_memberships_and_purchases":true,"enable_mentions_in_reposts":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_microformat_data":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mixed_direction_formatted_strings":true,"enable_multi_image_post_creation":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_neon_buttons":true,"enable_network_request_logging_on_game_events":true,"enable_new_channel_creation_for_id4all":true,"enable_new_paid_product_placement":true,"enable_new_shield_moderator_badge":true,"enable_on_visibility_change_commands_for_panels":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_page_entry_point":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_player_resize_transition":true,"enable_polymer_resin":true,"enable_polymer_resin_migration":true,"enable_post_cct_links":true,"enable_post_scheduling":true,"enable_premium_voluntary_pause":true,"enable_programmed_playlist_color_sample":true,"enable_programmed_playlist_redesign":true,"enable_ptc_home_location_on_web":true,"enable_purchase_activity_in_paid_memberships":true,"enable_pv_screen_modern_text":true,"enable_quiz_creation":true,"enable_redirect_linking_for_desktop_web_client":true,"enable_reel_action_bar_view_model":true,"enable_reel_watch_sequence":true,"enable_rfa_external_links":true,"enable_rfa_rate_limits":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_search_page_stacking_context":true,"enable_seedless_shorts_url":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_server_stitched_dai":true,"enable_service_ajax_csn":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_audio_pivot_url":true,"enable_sfv_effect_pivot_url":true,"enable_shadydom_free_scoped_node_methods":true,"enable_shadydom_free_scoped_query_methods":true,"enable_shadydom_free_scoped_readonly_properties_batch_one":true,"enable_share_panel_navigation_logging_fix_on_web":true,"enable_short_dr_for_desktop_launchable":true,"enable_shorts_grid_on_desktop_serp":true,"enable_shorts_heart_icon_in_shorts_watch_page":true,"enable_shorts_new_carousel":true,"enable_shorts_poll_stickers_web":true,"enable_show_more_button_for_desktop_shorts_grid":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_structured_description_shorts_web_mweb":true,"enable_structured_text_list_group_parsing":true,"enable_tectonic_ad_ux_for_halftime":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_topsoil_wta_for_halftime_live_infra":true,"enable_unified_cancellation_for_premium":true,"enable_unified_cancellation_for_premium_immediate_refunds":true,"enable_variable_timeout_web":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_view_pronouns_on_main_app":true,"enable_web_animated_like_fix":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_ketchup_hero_animation":true,"enable_web_premium_varispeed":true,"enable_web_premium_varispeed_upsell":true,"enable_web_shorts_audio_track":true,"enable_web_shorts_mention_pivot":true,"enable_web_tiered_gel":true,"enable_web_watch_fullscreen_overflow_menu_fixes":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_yoodle":true,"enable_youchat_latex_rendering":true,"enable_your_playables_feed_entrypoint":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"enable_ytc_refunds_submit_form_signal_action":true,"enable_ytc_self_serve_refunds":true,"enable_zero_prefix_mention_suggestion_web":true,"endpoint_handler_logging_cleanup_killswitch":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"external_fullscreen":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"fix_alignment_search_desktop_text_image_ads_small_screens":true,"fix_masthead_player_on_imp":true,"fix_masthead_player_on_scroll":true,"global_spacebar_pause":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"handles_in_mention_suggest_posts":true,"hide_channel_creation_title_for_mweb":true,"hide_live_chat_button_when_collapsed":true,"high_ccv_client_side_caching_h5":true,"html5_log_trigger_events_with_debug_data":true,"html5_offline_playback_position_sync":true,"html5_recognize_predict_start_cue_point":true,"html5_server_stitched_dai_group":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"include_autoplay_count_in_playlists":true,"increase_masthead_ad_height_web":true,"is_part_of_any_user_engagement_experiment":true,"json_condensed_response":true,"kevlar_a11y_font_fix":true,"kevlar_autonav_popup_filtering":true,"kevlar_cache_cold_load_response":true,"kevlar_cache_on_ttl_player":true,"kevlar_cancel_scheduled_comment_jobs_on_navigate":true,"kevlar_channel_trailer_multi_attach":true,"kevlar_check_current_page_on_stop_old_player":true,"kevlar_clear_duplicate_pref_cookie":true,"kevlar_clear_non_displayable_url_params":true,"kevlar_client_enable_shorts_player_bootstrap":true,"kevlar_client_side_screens":true,"kevlar_command_handler":true,"kevlar_command_handler_formatted_string":true,"kevlar_command_url":true,"kevlar_continue_playback_without_player_response":true,"kevlar_decorate_endpoint_with_onesie_config":true,"kevlar_defer_app_js":true,"kevlar_disable_background_prefetch":true,"kevlar_droppable_prefetchable_requests":true,"kevlar_early_popup_close":true,"kevlar_enable_editable_playlists":true,"kevlar_enable_reorderable_playlists":true,"kevlar_enable_shorts_prefetch_in_sequence":true,"kevlar_exit_fullscreen_leaving_watch":true,"kevlar_filter_unknown_source":true,"kevlar_flexible_menu":true,"kevlar_gel_error_routing":true,"kevlar_help_use_locale":true,"kevlar_hide_pp_url_param":true,"kevlar_hide_time_continue_url_param":true,"kevlar_home_skeleton":true,"kevlar_js_fixes":true,"kevlar_keyboard_button_focus":true,"kevlar_lazy_list_resume_for_autofill":true,"kevlar_legacy_browsers":true,"kevlar_log_updated_time_for_smart_downloads":true,"kevlar_macro_markers_keyboard_shortcut":true,"kevlar_mealbar_above_player":true,"kevlar_miniplayer_expand_top":true,"kevlar_miniplayer_play_pause_on_scrim":true,"kevlar_mix_handle_first_endpoint_different":true,"kevlar_op_infra":true,"kevlar_op_warm_pages":true,"kevlar_passive_event_listeners":true,"kevlar_playback_associated_queue":true,"kevlar_player_check_ad_state_on_stop":true,"kevlar_player_new_bootstrap_adoption":true,"kevlar_player_playlist_use_local_index":true,"kevlar_player_watch_endpoint_navigation":true,"kevlar_playlist_drag_handles":true,"kevlar_playlist_use_x_close_button":true,"kevlar_prefetch":true,"kevlar_prevent_polymer_dynamic_font_load":true,"kevlar_service_command_check":true,"kevlar_shorts_seedless_retry_initial_load":true,"kevlar_show_playlist_dl_btn":true,"kevlar_system_icons":true,"kevlar_thumbnail_fluid":true,"kevlar_touch_feedback":true,"kevlar_trim_player_behavior":true,"kevlar_tuner_should_defer_detach":true,"kevlar_typography_spacing_update":true,"kevlar_typography_update":true,"kevlar_unified_errors_init":true,"kevlar_use_response_ttl_to_invalidate_cache":true,"kevlar_use_vimio_behavior":true,"kevlar_use_wil_icons":true,"kevlar_vimio_use_shared_monitor":true,"kevlar_voice_search_use_yt_endpoint":true,"kevlar_watch_cinematics":true,"kevlar_watch_color_update":true,"kevlar_watch_flexy_comments_manager":true,"kevlar_watch_flexy_gestures_manager":true,"kevlar_watch_flexy_playlist_manager":true,"kevlar_watch_flexy_theater_manager":true,"kevlar_watch_focus_on_engagement_panels":true,"kevlar_watch_hide_comments_while_panel_open":true,"kevlar_watch_js_panel_height":true,"kevlar_watch_metadata_refresh":true,"kevlar_watch_metadata_refresh_no_old_secondary_data":true,"kevlar_watch_no_top_margin":true,"kevlar_watch_reduced_top_margin":true,"kevlar_woffle_fallback_image":true,"kevlar_woffle_log_thumbnail_failure_ve":true,"kevlar_ytb_live_badges":true,"killswitch_toggle_button_behavior_resolve_command":true,"limit_ytcsi_debug_array_size":true,"live_chat_cow_visibility_set_up":true,"live_chat_disable_send_button_in_slow_mode":true,"live_chat_enable_close_for_ticker_item":true,"live_chat_enable_fast_first_poll":true,"live_chat_enable_rta_manager":true,"live_chat_fix_remove_items_by_author_leak":true,"live_chat_gifts_on_classic_web":true,"live_chat_gifts_on_classic_web_for_viewers":true,"live_chat_message_renderer_fix":true,"live_chat_prune_all_participants_char_map":true,"live_chat_relocate_web_banner_update":true,"live_chat_require_space_for_autocomplete_emoji":true,"live_chat_web_debounce_context_menu_requests":true,"live_chat_web_fix_high_speed_autoscroll":true,"live_chat_web_use_emoji_manager_singleton":true,"log_click_with_layer_from_element_in_command_handler":true,"log_gel_compression_latency":true,"log_heartbeat_with_lifecycles":true,"maw_enable_network_machine":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"modernize_structured_description_playlist_lockups_v2":true,"music_on_main_open_playlist_recommended_videos_in_miniplayer":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_heart_new_double_tap":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_to_native_upsell_cold_load_fix":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"network_status_banner_display_none":true,"networkless_logging":true,"offline_error_handling":true,"optimal_reading_width_comments_ep":true,"owl_pl_await":true,"pageid_as_header_web":true,"par_at_ep":true,"pdg_enable_flow_logging_for_super_chat":true,"pdg_enable_flow_logging_for_super_stickers":true,"player_bootstrap_method":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_volume_controls_use_player_props":true,"player_doubletap_to_seek":true,"player_enable_playback_playlist_change":true,"polymer2_not_shady_build":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"problem_walkthrough_sd":true,"qoe_send_and_write":true,"record_app_crashed_web":true,"reels_web_use_pbs_first_shorts":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"rich_grid_enable_dynamic_offset":true,"roscas":true,"scf_enable_input_glow":true,"searchbox_reporting":true,"serve_pdp_at_canonical_url":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"service_worker_static_routing_exclude_embed":true,"service_worker_static_routing_registration":true,"shell_load_gcf":true,"shorts_desktop_watch_while_sdp":true,"shorts_enable_reel_carousel":true,"shorts_in_playlists_web":true,"shorts_overlay_reshuffle":true,"should_clear_video_data_on_player_cued_unstarted":true,"should_use_yt_voice_endpoint_in_kaios":true,"skip_ls_gel_retry":true,"small_avatars_for_comments":true,"small_avatars_for_comments_ep":true,"smarter_ve_dedupping":true,"sponsorships_enable_redirect_to_membership_tab_desktop":true,"sponsorships_free_creator_gifting":true,"start_client_gcf":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"transport_use_scheduler":true,"use_ads_engagement_panel_desktop_footer_cta":true,"use_better_post_dismissals":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_not_now_dl_upsell_dismiss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_skip_survey_text_for_survey_skip_button_on_web_main":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_white_filled_heart_icon_in_shorts_watch_page":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"warm_op_csn_cleanup":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_amsterdam_post_mvp_playlists":true,"web_animated_actions":true,"web_animated_actions_v2":true,"web_api_url":true,"web_atagconfig_pointerdown":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_badge_shape_defrag":true,"web_button_icon_size_experiment":true,"web_button_mainstage_padding":true,"web_button_or_anchor_list_item":true,"web_button_rework":true,"web_button_rework_with_live":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_chat_prevent_chat_header_overflow":true,"web_comment_continuation_insert_bugfix":true,"web_comment_panel_easy_expand":true,"web_comment_threading_scroll_on_collapse":true,"web_csi_action_sampling_enabled":true,"web_csi_debug_sample_enabled":true,"web_dedupe_ve_grafting":true,"web_delay_scroll_to_top_during_transition":true,"web_delhi_colorful_sd":true,"web_delhi_comment_threads":true,"web_disable_chip_view_model_mutation":true,"web_disable_ep_scrim":true,"web_downloads_page_header_buttons_right_aligned":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_adaptive_appl_signal":true,"web_enable_arrow_key_navigation_in_dropdown":true,"web_enable_ask_disclaimer_update":true,"web_enable_aspect_ratio_fix":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_creator_chatbot_client":true,"web_enable_deeper_metadata_highlight_styling":true,"web_enable_effect_pivot_panel":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_ghost_cards_for_chip_bar":true,"web_enable_invite_collaborators_link":true,"web_enable_keyboard_shortcut_for_timely_actions":true,"web_enable_merch_item_rounding_fix":true,"web_enable_network_machine":true,"web_enable_no_endpoints_on_ad_metadata":true,"web_enable_player_creator_endscreen_manager":true,"web_enable_playlist_panel_renderer_panel_interface":true,"web_enable_rich_item_on_focus_effect":true,"web_enable_rich_item_on_focus_effect_monet":true,"web_enable_rich_item_on_focus_effect_monet_additive":true,"web_enable_shopping_timely_shelf_client":true,"web_enable_shorts_remix_handoff_ep":true,"web_enable_shorts_sequence_refactor":true,"web_enable_thumbnail_overlay_alignment":true,"web_enable_timely_actions":true,"web_enable_utc_time_in_input_composer":true,"web_enable_varispeed_panel":true,"web_enable_voting_animation":true,"web_engagement_panel_renderer_behavior":true,"web_engagement_panel_show_description":true,"web_ensure_monotonic_history_timestamps":true,"web_ep_header_focus_a11y_fix":true,"web_ep_restyling":true,"web_ephemeral_companion_ads":true,"web_fix_fine_scrubbing_false_play":true,"web_fix_missing_action_buttons":true,"web_fix_rolling_numbers_zoom_safari":true,"web_fix_sticky_playlist_header":true,"web_fix_sticky_playlist_header_v2":true,"web_focus_first_element_sheet":true,"web_forward_command_on_pbj":true,"web_frosted_glass":true,"web_frosted_glass_disable_watch":true,"web_fullscreen_components":true,"web_fullscreen_shorts":true,"web_fullscreen_shorts_menu_item":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_generate_att_data_for_get_transcript_request":true,"web_get_updated_metadata_fantasy_panel_continuation_params":true,"web_get_updated_metadata_send_params":true,"web_header_eu_about_these_results":true,"web_hide_watch_info_empty":true,"web_hide_your_data_on_automotive":true,"web_home_reflow_options_tuning":true,"web_horizontal_overflow_menu":true,"web_horizontal_shelf_imp_thumbnail_border_rounding":true,"web_horizontal_shelf_resize_fix":true,"web_hover_effect_refactor":true,"web_image_dont_reload_same_src":true,"web_image_dont_reload_same_src_simulate_load":true,"web_imp_enable_csi_start_tick":true,"web_imp_enable_csi_timer":true,"web_imp_occlusion_tracking_enabled":true,"web_imp_stability_check_enabled":true,"web_imp_theater_bugfix":true,"web_infocards_teaser_show_logging_fix":true,"web_log_memory_total_kbytes":true,"web_log_player_watch_next_ticks":true,"web_log_reels_ticks":true,"web_manual_downloads_only_toast":true,"web_mix_long_byline_from_data":true,"web_modern_buttons":true,"web_modern_collections":true,"web_modern_dialogs":true,"web_modern_official_card_enable_shorts":true,"web_modern_official_card_for_events":true,"web_modern_official_card_for_music_artists":true,"web_modern_official_card_two_column_for_events":true,"web_modern_tabs":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_move_autoplay_video_under_chip":true,"web_no_skip_video_on_verification_checks":true,"web_non_navigating_atag":true,"web_now_playing_badge":true,"web_official_card_concise_lockup_metadata":true,"web_official_card_hide_playlist_tracks":true,"web_official_card_mixed_content_shelf":true,"web_official_card_music_artist_description":true,"web_official_card_rich_imagery":true,"web_open_ai_support_links_external_window":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_autonav_use_server_provided_state":true,"web_player_enable_featured_product_banner_exclusives_on_desktop":true,"web_player_enable_featured_product_banner_promotion_text_on_desktop":true,"web_player_enable_fullscreen_feature":true,"web_player_enable_premium_hbr_in_h5_api":true,"web_player_enable_premium_hbr_playback_cap":true,"web_player_entities_middleware":true,"web_player_log_click_before_generating_ve_conversion_params":true,"web_player_move_autonav_toggle":true,"web_player_pip_logging_fix":true,"web_player_quick_action_buttons_icon_only":true,"web_player_rtr_ctrls":true,"web_player_updated_entrypoint":true,"web_player_use_new_api_for_quality_pullback":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_reels_enable_audio_pivot_in_engagement_panel":true,"web_remove_broken_subscribe_endscreen":true,"web_remove_snackbar_actions":true,"web_responsive_current":true,"web_rich_shelf_show_more_button":true,"web_scroll_to_engagement_panel_bugfix":true,"web_search_hide_key_moments":true,"web_section_list_renderer_wrapped_contents":true,"web_service_params_response_processor":true,"web_settings_menu_surface_custom_playback":true,"web_settings_use_input_slider":true,"web_shorts_2_by_3_lockups_study":true,"web_shorts_audio_track_picker":true,"web_shorts_comment_stickers":true,"web_shorts_early_continuation":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_fade_overlay":true,"web_shorts_fallback_sticker":true,"web_shorts_fixed_number_of_previous_thumbnails":true,"web_shorts_panel_caching_bugfix":true,"web_shorts_prefetch_service_enabled":true,"web_shorts_scroll_top":true,"web_shorts_scrubber_bar":true,"web_shorts_shelf_on_search":true,"web_shorts_show_overlay_when_rendering_finished":true,"web_shorts_sound_metadata":true,"web_shorts_surveys":true,"web_shorts_wn_shelf_header_tuning":true,"web_skip_missing_vimio_observer":true,"web_sleep_timer":true,"web_speedmaster_spacebar_control":true,"web_streaming_watch":true,"web_structured_description_show_more":true,"web_supports_animations_api":true,"web_thumbnail_to_watch_transition":true,"web_timeline_view_section_list_renderer":true,"web_tokenize_button_icon_size":true,"web_tooltip_location_fix":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_use_cache_for_image_fallback":true,"web_video_companion_modern_transcript":true,"web_video_preview_transparent_loading":true,"web_video_preview_use_intersection_observer":true,"web_watch_add_viewport_meta_tag":true,"web_watch_cinematics_preferred_reduced_motion_default_disabled":true,"web_watch_close_eps_on_fullscreen":true,"web_watch_compact_comments":true,"web_watch_controls_state_signals":true,"web_watch_eligible_to_switch_to_grid":true,"web_watch_enable_fs_squeezeback_panels":true,"web_watch_enable_learning_journey":true,"web_watch_enable_single_column_grid_view":true,"web_watch_enable_tm_esc_key":true,"web_watch_ep_enable_property_observers":true,"web_watch_fill_description_more_text":true,"web_watch_fix_ambient_mode_cutoff":true,"web_watch_fullerscreen_deprecation_ui":true,"web_watch_get_updated_metadata_manager":true,"web_watch_hide_key_moments":true,"web_watch_item_section_renderer_related_chips_caching":true,"web_watch_metadata_visibility_logging":true,"web_watch_move_summary_to_sd":true,"web_watch_next_secondary_results_limit_results":true,"web_watch_next_secondary_results_stamper_cleanup":true,"web_watch_next_secondary_results_stamper_cleanup_round_2":true,"web_watch_no_dividers":true,"web_watch_panel_content_match_theme":true,"web_watch_playlist_after_panels":true,"web_watch_provide_undefined_comments":true,"web_watch_rounded_player_large":true,"web_watch_stop_collapsing_replay_chat":true,"web_watch_stop_scheduler_on_player_response":true,"web_watch_theater_chat":true,"web_watch_transscript_use_parent_max_height":true,"web_watch_typography_title_headline_xs":true,"web_watch_update_panel_fix":true,"web_watch_updated_metadata_server_initial_delay":true,"web_watch_use_secondary_max_width_percent":true,"web_watch_use_sidebar_width_percentage":true,"web_watch_video_details_hide_subtitle":true,"web_watch_video_details_single_line_title":true,"web_watch_video_details_transparent_background":true,"web_yt_searchbox":true,"webfe_mweb_watch_microdata":true,"webfe_preload_attc":true,"webfe_reporting_telemetry_module_enabled":true,"webfe_use_enf_mod":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wil_icon_render_when_idle":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"woffle_enable_download_status":true,"woffle_playlist_visitor_fix":true,"wp_lat_b":true,"wug_networking_gzip_request":true,"ww_squeezeback_killswitch":true,"youthere_supported":true,"yt_iron_overlay_click_tap_killswitch":true,"ytd_expander_use_resize_observer":true,"ytpopup_close_sibling_popups_killswitch":true,"H5_async_logging_delay_ms":30000.0,"annotation_module_vast_cards_load_logging_fraction":0.0,"app_shell_asset_log_fraction":0.01,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_letterbox_opacity":0.4,"cinematic_watch_effect_opacity":0.4,"dynamic_metadata_update_interaction_delay_period_sec":5.0,"kevlar_tuner_clamp_device_pixel_ratio":2.0,"kevlar_tuner_thumbnail_factor":1.0,"kevlar_unified_player_logging_threshold":1.0,"kevlar_watch_sidebar_width_percentage":0.275,"log_window_onerror_fraction":0.1,"polymer_property_access_logging_percent":0.0,"polymer_report_client_url_requested_rate":0.001,"polymer_report_missing_web_navigation_endpoint_rate":0.001,"prefetch_coordinator_error_logging_sampling_rate":1.0,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_flexible_menu_logging_rate_limit":1.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_shorts_error_logging_threshold":0.001,"web_system_health_fraction":0.01,"web_watch_big_player_wide_screen_aspect_ratio":2.0,"web_watch_responsive_secondary_minimum_visible_items":2.5,"web_watch_secondary_max_width_percent":0.275,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":200,"autoplay_pause_by_lact_sec":0,"autoplay_time":8000,"autoplay_time_for_fullscreen":3000,"autoplay_time_for_music_content":3000,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"cinematic_watch_transition_frame_rate":15,"client_streamz_web_flush_count":100,"client_streamz_web_flush_interval_seconds":60,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"delayed_cta_on_web_delay_milliseconds":1000,"desktop_fountain_emoji_size_px":20,"desktop_search_suggestion_tap_target":0,"desktop_suggestions_panel_row_height":44,"endemic_high_ccv_smearing_max_window_seconds":60,"exp_shorts_ads_mvp_filtering_hex_value_web":0,"external_fullscreen_button_click_threshold":2,"external_fullscreen_button_shown_threshold":10,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":300000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"initial_gel_batch_timeout":2000,"kevlar_lockup_hover_delay":32,"kevlar_mini_guide_width_threshold":791,"kevlar_persistent_guide_width_threshold":1312,"kevlar_time_caching_end_threshold":15,"kevlar_time_caching_start_threshold":15,"kevlar_tooltip_impression_cap":2,"kevlar_tuner_scheduler_soft_state_timer_ms":800,"kevlar_tuner_visibility_time_between_jobs_ms":100,"kevlar_watch_flexy_metadata_height":92,"kevlar_watch_max_player_width":1840,"kevlar_watch_page_columns_top_padding":12,"kevlar_watch_page_horizontal_margin":16,"kevlar_watch_secondary_max_width":560,"kevlar_watch_secondary_width":402,"kevlar_watch_sidebar_min_width":320,"kevlar_watch_two_column_width_threshold":1000,"live_chat_chunk_rendering":0,"live_chat_chunking_qps_threshold":-1,"live_chat_cold_load_smoothing_duration_sec":0,"live_chat_cold_load_smoothing_viewership_threshold":2000000,"max_body_size_to_compress":500000,"max_num_images_per_post_web_ui":10,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":11000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"pbj_navigate_limit":-1,"play_ping_interval_ms":10000,"prefetch_coordinator_command_timeout_ms":60000,"prefetch_coordinator_max_inflight_requests":1,"rich_grid_default_max_items_per_row":6,"rich_grid_dynamic_offset_anchor_width":1200,"rich_grid_dynamic_offset_lower_bound":-40,"rich_grid_dynamic_offset_offset_per_100":20,"rich_grid_max_item_width":700,"rich_grid_min_item_width":310,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"swatcheroo_provide_all_data_delay_ms":250,"theater_mode_cookie_max_age_seconds":-1,"translate_button_style_on_web":3,"user_engagement_experiments_rate_limit_ms":86400000,"user_mention_suggestions_edu_impression_cap":10,"visibility_time_between_jobs_ms":100,"web_ai_search_rollout_version":1,"web_browse_page_transition_delay_ms":100,"web_cold_open_animation_initial_delay":2000,"web_continuation_handler_margin":0,"web_emulated_idle_callback_delay":0,"web_flexible_menu_logging_update_threshold":1000,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":60000,"web_imp_hover_delay_ms":-1,"web_imp_open_delay_ms":50,"web_live_guide_horizontal_padding":12,"web_live_guide_width":250,"web_logging_max_batch":150,"web_max_tracing_events":50,"web_page_transition_enter_fast_ms":50,"web_page_transition_enter_ms":200,"web_page_transition_exit_ms":50,"web_page_transition_wait_ms":50,"web_page_transition_watch_enter_ms":50,"web_page_transition_watch_exit_ms":50,"web_page_transition_watch_next_delay_ms":100,"web_page_transition_watch_next_enter_fast_ms":50,"web_page_transition_watch_next_enter_ms":200,"web_page_transition_watch_next_exit_ms":50,"web_page_transition_watch_next_wait_ms":50,"web_page_transition_watch_wait_ms":50,"web_rich_grid_row_margin":40,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_shorts_early_continuation_number_prior_to_last_short":2,"web_shorts_number_of_thumbnails_shown":5,"web_tracing_session_replay":0,"web_watch_feed_narrow_threshold":300,"web_watch_hero_list_3_line_title_height_threshold":120,"web_watch_next_secondary_results_initial_items_count":9,"wil_icon_max_concurrent_fetches":9999,"wn_grid_max_item_width":0,"wn_grid_min_item_width"
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:38:51
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Project Moon Base',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','9GJe_PBHJm8'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','I3gI3eIiEPw'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg']
+    ];
+    const newIds = new Set(['vQNqyjvd1Jg']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:38:51
+
+args: relativePath=docs/UPDATE_WORKFLOW.md
+result: # Procedura di aggiornamento del catalogo
+
+Questa checklist è la memoria operativa persistente di Orbita Vintage. Deve essere riletta ogni volta che Marco fornisce nuovi nomi o collegamenti da aggiungere.
+
+## Regole fondamentali
+
+1. **Non riordinare fisicamente `rows`.** La posizione in `src/js/FilmRepository.js` rappresenta l'ordine storico di inserimento.
+2. **Aggiungere sempre in fondo.** Anche se un film è più vecchio degli altri, il suo nuovo record va in coda.
+3. **Un solo lotto “Novità”.** Quando arriva un nuovo lotto, tutti i precedenti smettono di essere nuovi e `newIds` deve contenere soltanto gli ID appena aggiunti.
+4. **Non inventare disponibilità.** Un video privato, rimosso, non incorporabile o dubbio va segnalato e non presentato come funzionante.
+5. **Tenere sincronizzati sito e documentazione.** `FilmRepository.js`, `docs/CATALOGO.md` e `log.md` devono descrivere lo stesso catalogo.
+
+## Checklist per ogni nuovo titolo
+
+### 1. Interpretazione e verifica
+
+- Correggere refusi evidenti nei titoli e nei protocolli URL, per esempio `htps://` → `https://`.
+- Se viene fornito un URL, estrarre e verificare l'ID YouTube.
+- Provare YouTube oEmbed quando possibile per controllare titolo, disponibilità e canale.
+- Controllare che l'ID e il titolo non siano già presenti nel repository.
+- Controllare separatamente se il proprietario consente l'incorporamento: un link funzionante non garantisce che il player embedded sia autorizzato.
+- Se il collegamento non è verificabile automaticamente, dichiararlo senza sostenere che sia sicuramente funzionante.
+
+### 2. Raccolta dei metadati
+
+Per ogni film determinare:
+
+- titolo corretto;
+- anno dell'opera;
+- uno o più generi coerenti con quelli già usati;
+- protagonisti principali;
+- ID del video YouTube;
+- eventuale scelta manuale `featured`.
+
+I collegamenti YouTube, Wikipedia e IMDb vengono derivati dal repository. Verificare comunque che le ricerche generate siano sensate.
+
+### 3. Aggiornamento di `FilmRepository.js`
+
+- Aggiungere ogni nuovo record **alla fine** dell'array `rows`.
+- Non spostare i record esistenti per anno o titolo.
+- Sostituire `newIds` con l'insieme degli ID del nuovo lotto.
+- Lasciare invariato `featuredIds`, salvo richiesta di Marco o necessità dovuta a una rimozione.
+- Se un titolo viene rimosso, cancellarlo anche da `newIds` e `featuredIds`.
+
+Formato corrente del record:
+
+```js
+['Titolo', 1956, 'Genere, Altro genere', 'Interprete, Interprete', 'youtubeId']
+```
+
+### 4. Aggiornamento del catalogo Markdown
+
+Aggiornare `docs/CATALOGO.md`:
+
+- inserire il titolo nella sezione del decennio corretto;
+- mantenere l'ordinamento per anno all'interno del documento;
+- aggiungere il link YouTube completo;
+- aggiornare data e numero totale dei titoli;
+- aggiornare la nota sull'ultimo inserimento, se necessario.
+
+Il catalogo Markdown è cronologico per anno; il repository JavaScript resta invece ordinato per inserimento.
+
+### 5. Aggiornamento del log
+
+Aggiungere in cima alla cronologia di `log.md` data, titoli aggiunti/rimossi/sostituiti, URL corretti, variazioni ai film in evidenza e nuovo totale.
+
+### 6. Controllo tecnico
+
+- Rileggere i file modificati.
+- Controllare virgole, parentesi, import/export e ID duplicati.
+- Verificare che `newIds` contenga soltanto il lotto corrente.
+- Verificare che repository e catalogo Markdown siano sincronizzati.
+- Avviare il server statico e controllare homepage, schede, ricerca e player.
+- Controllare il player anche sul dominio pubblico: YouTube Error 153 può dipendere dall'assenza del referrer o dalle policy di hosting.
+- Non impostare sul sito `Referrer-Policy: no-referrer`; il player usa `strict-origin-when-cross-origin`.
+- Conservare sempre il fallback “Apri su YouTube”, perché il proprietario può disabilitare l'incorporamento.
+
+## Rimozione o sostituzione di un video
+
+Quando Marco segnala un video privato o non funzionante:
+
+- se non esiste un'alternativa, rimuovere il titolo dal repository e dal catalogo Markdown;
+- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**;
+- aggiornare `newIds` se la sostituzione deve essere presentata come novità;
+- aggiornare `featuredIds` se conteneva il vecchio ID;
+- registrare l'operazione in `log.md`.
+
+## File da controllare sempre
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `README.md`, solo quando cambiano struttura, funzioni o istruzioni
+- `docs/README.md`, solo quando cambia il flusso operativo
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:38:51
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **3 agosto 2026** · **42 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=zrL1z1uZ1cQ)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Project Moon Base](https://www.youtube.com/watch?v=9GJe_PBHJm8)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=I3gI3eIiEPw)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FEhUitAddYs)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni nuovo titolo viene aggiunto in fondo. **Meteor** è quindi l'ultimo inserimento corrente, anche se cronologicamente appartiene al 1979.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:38:51
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — Web.FetchUrl — 01:38:56
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=GaTrckJ0jBU&format=json
+result: {"title":"Voyage to the Planet of Pre-Historic Women (1968) [Full Movie] \ud83c\udfa5 | Peter Bogdanovich Cult Classic","author_name":"Historic Royal Theater","author_url":"https://www.youtube.com/@HistoricRoyalTheater","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/GaTrckJ0jBU/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/GaTrckJ0jBU?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Voyage to the Planet of Pre-Historic Women (1968) [Full Movie] \ud83c\udfa5 | Peter Bogdanovich Cult Classic\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 01:38:56
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=i0PH4O6RcA8&format=json
+result: {"title":"PROJECT MOONBASE (1953) | \ud83c\udfac Full Movie HD","author_name":"Historic Royal Theater","author_url":"https://www.youtube.com/@HistoricRoyalTheater","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/i0PH4O6RcA8/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/i0PH4O6RcA8?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022PROJECT MOONBASE (1953) | \ud83c\udfac Full Movie HD\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 01:38:56
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=8P63B6SpWZo&format=json
+result: {"title":"The Alpha Incident (1978) [Full Movie] \ud83c\udfa5 \u2014 Bill Rebane\u2019s Sci-Fi Thriller \u0026 Biological Drama","author_name":"Historic Royal Theater","author_url":"https://www.youtube.com/@HistoricRoyalTheater","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/8P63B6SpWZo/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/8P63B6SpWZo?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022The Alpha Incident (1978) [Full Movie] \ud83c\udfa5 \u2014 Bill Rebane\u2019s Sci-Fi Thriller \u0026amp; Biological Drama\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 01:38:56
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=UEJmIqs5OY&format=json
+result: ERROR fetching https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=UEJmIqs5OY&format=json: Response status code does not indicate success: 400 (Bad Request).
+
+---
+
+### TOOL — Web.FetchUrl — 01:39:01
+
+args: url=https://noembed.com/embed?url=https://www.youtube.com/watch?v=UEJmIqs5OY
+result: {"error":"400 Bad Request","url":"https://www.youtube.com/watch?v=UEJmIqs5OY"}
+
+---
+
+### TOOL — Web.FetchUrl — 01:39:01
+
+args: url=https://www.youtube.com/oembed?url=http://youtu.be/UEJmIqs5OY&format=json
+result: ERROR fetching https://www.youtube.com/oembed?url=http://youtu.be/UEJmIqs5OY&format=json: Response status code does not indicate success: 400 (Bad Request).
+
+---
+
+### TOOL — Web.FetchUrl — 01:39:01
+
+args: url=https://www.youtube.com/embed/UEJmIqs5OY
+result: <!DOCTYPE html><html lang="it" dir="ltr" data-cast-api-enabled="true"><head><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><script nonce="vCzgJEMUU0CWp7BrpkuZPw">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><style name="www-roboto" nonce="8h9QOASrazc8mGdWEmKD9A">@font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf)format('truetype');}@font-face{font-family:'Roboto';font-style:normal;font-weight:500;font-stretch:normal;src:url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf)format('truetype');}</style><script name="www-roboto" nonce="vCzgJEMUU0CWp7BrpkuZPw">if (document.fonts && document.fonts.load) {document.fonts.load("400 10pt Roboto", "I"); document.fonts.load("500 10pt Roboto", "I");}</script><link rel="stylesheet" href="/s/player/854a788e/www-player.css" name="www-player" nonce="8h9QOASrazc8mGdWEmKD9A"><link rel="stylesheet" href="/s/_/ytembeds/_/ss/k=ytembeds.base.HJ7_onVj1K4.L.X.O/am=AAAAgA/d=1/rs=AGKMywGFo4M25SbrZEg2JqtNm8-9suXS-A/m=root,base" name="embed-ui" nonce="8h9QOASrazc8mGdWEmKD9A"><style nonce="8h9QOASrazc8mGdWEmKD9A">html {overflow: hidden;}body {font: 12px Roboto, Arial, sans-serif; background-color: #000; color: #fff; height: 100%; width: 100%; overflow: hidden; position: absolute; margin: 0; padding: 0;}#player {width: 100%; height: 100%;}h1 {text-align: center; color: #fff;}h3 {margin-top: 6px; margin-bottom: 3px;}.player-unavailable {position: absolute; top: 0; left: 0; right: 0; bottom: 0; padding: 25px; font-size: 13px; background: url(/img/meh7.png) 50% 65% no-repeat;}.player-unavailable .message {text-align: left; margin: 0 -5px 15px; padding: 0 5px 14px; border-bottom: 1px solid #888; font-size: 19px; font-weight: normal;}.player-unavailable a {color: #167ac6; text-decoration: none;}</style><script nonce="vCzgJEMUU0CWp7BrpkuZPw">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="vCzgJEMUU0CWp7BrpkuZPw">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","EVENT_ID":"lMlzapX4Kb6w7_UP2ey86Q8","EXPERIMENT_FLAGS":{"ab_det_apb_b":true,"ab_det_apm":true,"ab_det_el_h":true,"action_companion_center_align_description":true,"allow_skip_networkless":true,"always_send_and_write":true,"att_web_record_metrics":true,"attmusi":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"config_age_report_killswitch":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"deprecate_pair_servlet_enabled":true,"desktop_sparkles_light_cta_button":true,"disable_child_node_auto_formatted_strings":true,"disable_log_to_visitor_layer":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"embeds_desktoff_nonmobile_eligible":true,"embeds_desktoff_nonmobile_enabled":true,"embeds_desktoff_save_user_volume":true,"embeds_desktop_enable_volume_slider":true,"embeds_enable_channel_subscribe_deprecation":true,"embeds_enable_delay_controls_hide":true,"embeds_enable_eid_enforcement_for_youtube":true,"embeds_enable_emc3ds_pfp":true,"embeds_muted_autoplay_sound_fix":true,"embeds_web_updated_shorts_definition_fix":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_m0_logging_fixes":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mini_guide_downloads_item":true,"enable_mixed_direction_formatted_strings":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_network_request_logging_on_game_events":true,"enable_new_paid_product_placement":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_ptc_home_location_on_web":true,"enable_pv_screen_modern_text":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_effect_pivot_url":true,"enable_shorts_new_carousel":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_shorts_audio_track":true,"enable_web_tiered_gel":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"hide_channel_creation_title_for_mweb":true,"high_ccv_client_side_caching_h5":true,"html5_log_trigger_events_with_debug_data":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"json_condensed_response":true,"kevlar_filter_unknown_source":true,"kevlar_gel_error_routing":true,"kevlar_trim_player_behavior":true,"kevlar_watch_cinematics":true,"limit_ytcsi_debug_array_size":true,"live_chat_enable_rta_manager":true,"log_click_with_layer_from_element_in_command_handler":true,"maw_enable_network_machine":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_delhi_player":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"networkless_logging":true,"no_client_ve_attach_unless_shown":true,"pageid_as_header_web":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_use_player_api_context":true,"player_controls_volume_controls_use_player_props":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"qoe_send_and_write":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"roscas":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"shell_load_gcf":true,"shorten_initial_gel_batch_timeout":true,"shorts_enable_reel_carousel":true,"should_use_yt_voice_endpoint_in_kaios":true,"smarter_ve_dedupping":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_api_url":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_button_or_anchor_list_item":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_comment_panel_easy_expand":true,"web_csi_action_sampling_enabled":true,"web_dedupe_ve_grafting":true,"web_disable_backdrop_filter":true,"web_disable_chip_view_model_mutation":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_ask_disclaimer_update":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_lazy_css":true,"web_enable_thumbnail_overlay_alignment":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_hide_your_data_on_automotive":true,"web_imp_enable_csi_start_tick":true,"web_imp_enable_csi_timer":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_non_navigating_atag":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_updated_entrypoint":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_remove_snackbar_actions":true,"web_section_list_renderer_wrapped_contents":true,"web_shorts_audio_track_picker":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_wn_shelf_header_tuning":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_watch_controls_state_signals":true,"webfe_mweb_watch_microdata":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"wug_networking_gzip_request":true,"H5_async_logging_delay_ms":30000.0,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_opacity":0.4,"log_window_onerror_fraction":0.1,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_system_health_fraction":0.01,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":500,"autoplay_pause_by_lact_sec":0,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"embeds_widget_poll_interval_ms":0,"endemic_high_ccv_smearing_max_window_seconds":60,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":60000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"html5_embeds_seek_on_video_frame_stall_delay_ms":1000,"initial_gel_batch_timeout":2000,"max_body_size_to_compress":500000,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":5000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"play_ping_interval_ms":10000,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"web_ai_search_rollout_version":1,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":10000,"web_logging_max_batch":100,"web_max_tracing_events":50,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_tracing_session_replay":0,"wil_icon_max_concurrent_fetches":9999,"ytcsi_debug_max_size":100,"ytidb_remake_db_retries":1,"ytidb_reopen_db_retries":0,"WebClientReleaseProcessCritical__youtube_embeds_client_version_override":"","WebClientReleaseProcessCritical__youtube_embeds_web_client_version_override":"","debug_forced_internalcountrycode":"","enable_web_media_service":"DISABLED","il_payload_scraping":"","live_chat_unicode_emoji_json_url":"https://www.gstatic.com/youtube/img/emojis/emojis-svg-9.json","mweb_deep_link_feature_tag_suffix":"51831615","mweb_enable_shorts_innertube_player_prefetch_trigger":"NONE","mweb_fp_dpad":"home,search,browse,channel,create_channel,experiments,settings,trending,oops,404,paid_memberships,sponsorship,premium,shorts","mweb_fp_dpad_linear_navigation":"","mweb_fp_dpad_linear_navigation_visitor":"","mweb_fp_dpad_visitor":"","mweb_preload_video_by_player_vars":"","place_pivot_triggering_container_alternate":"","place_pivot_triggering_counterfactual_container_alternate":"","service_worker_push_force_notification_prompt_tag":"1","service_worker_scope":"/","suggest_exp_str":"","web_client_version_override":"","endemic_high_ccv_smearing_allowed_video_ids":["OJlwIdoFz9A","ArKbAx1K-2U","m_dhMSvUCIc","C1DhpJ07ZuE","Nq2wYlWFucg","JC7f3EUDaqw","vr3XyVCR4T0","gCNeDWCI0vo","kBTudm4geMs","FxsfVX6B1Mk","ylYJSBUgaMA","VWhQ6xspnSc","RHUauMcYlX0","cb12KmMMDJA","WJxEj_hrpSg","euhY-tmg9x8","TlIVI2EW7R0","MINfvOX4BzI","yHmPWzkhcZ8","p3w1vO9Xv24","VlaCnp1fxI8","-OfA04BD4GA","1odY3IYsNno","wiTTrVqRVDw","Dfm2rB-nQ9Y","Qm1Ftz8lVnI","9itAxq_SGDM","yFI3wpXy4zA","Py5JYZXJvzo","b4tE5aKhtlg","5JDxjsAVaGk","eUmfGPazuEM","W8nThq62Vb4","VLjvS3uflXc","BfdLKvJBM_c","weLXdwVjSxs","2Ja-uPOkz7I","A9QBVFEYxOQ","k-ZFQkkHUfc","wuu0D20AZqI","_HviSyC7zSU","__xOz_Q3qR4","w2sB87jLE1I","8rTTEMdMh8Q","-k6mpgmxerU","97cknrJyLWg","2FItVyxLNNc","otnxfcsGE-Y","s9xL1DpBsfQ","wfAGBVgUrro","nXH6TxQ-si8","WiI1Xg_nEu8","3flasGVUrCA","eDY_He92lcU","a47ckXKZjxI","I6WRXeKZK64","T9J5DqP2DKw","Ktk_I0pUpG8","eQ2czGqOCPg","hLmU49hmZ4c","7f7MgaME7Sc","QB5BNdBFujE","AGhtMU_fi70","p2RaQURRAwA","mz__EMYpWPw","6jhLuSQVIxU","rC83v_uuIqo","6DaGdJR_eLg","cm43uXjfvZY","Y1JsPpm2bmQ","z097jPyKeeo","TYVZWUTjkx0","VHaAvenfTDk","tv9OU_5Q0pQ","6oKCvzm6Hmg","BEFUERhT0n0","uTN-eu0-OXE","hbaprhR7zTo","2CV0V-oMNFM","u8dSOKoNJp0","H8MqqwmFsxY","IskkmNPJdUk","X9H_EzpDGXQ"],"kevlar_command_handler_command_banlist":[],"mini_app_ids_without_game_ready":["UgkxHHtsak1SC8mRGHMZewc4HzeAY3yhPPmJ","Ugkx7OgzFqE6z_5Mtf4YsotGfQNII1DF_RBm"],"web_op_signal_type_banlist":[],"web_tracing_enabled_spans":["event","command"]},"GAPI_HINT_PARAMS":"m;/_/scs/abc-static/_/js/k\u003dgapi.gapi.en.54_HDveOtkQ.O/d\u003d1/rs\u003dAHpOoo9QufOdPYTRkbTJadTW6smsxlWLMw/m\u003d__features__","GAPI_HOST":"https://apis.google.com","GAPI_LOCALE":"it_IT","GL":"IT","HL":"it","HTML_DIR":"ltr","HTML_LANG":"it-IT","INNERTUBE_API_KEY":"AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8","INNERTUBE_API_VERSION":"v1","INNERTUBE_CLIENT_NAME":"WEB_EMBEDDED_PLAYER","INNERTUBE_CLIENT_VERSION":"2.20260805.01.00","INNERTUBE_CONTEXT":{"client":{"hl":"it","gl":"IT","remoteHost":"151.71.189.101","deviceMake":"","deviceModel":"","visitorData":"CgtGVVB5U2hSUV81OCiUk8_TBjIoCgJJVBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgHWLfAgrcAjIwLllUPUwyUzNHUWc0cnJFMHZhcU5BbjlRT0xLNHNyN3NtV3ZLczNMbkR5Y0dTQTJ1WkFWRWJqY3NXUHROVXc5dU12Rk1CMUowQVFkUGJCMkczQ0xpZEhRbmhvYWpoOGdPVmJRaWJUa1Qwd3FLQnNxaDgxa0U2ZnBwY3lzUklJWVF5TE5OM1Utd2hrWmlkQlJJQTFMQlRXb09YRjdjQmo4X1ZKVWFlMVlqcjlMdnMxODdPUGQtWDNET2UzbDZxVGtsaFlqWUJ4bmZwLWNtME1pdzlRb2VPZmJQT2lyQkd0LWc5RFA5c1l5aXNPV2tPcHdkU0Vhc29UMDBDc3pTc2pBNmR4VS1SZjdQMnRZQTJUckVIRVYzdnNZTkVzWERrQkNEdm1hZ195RUFXa1Jva0lkN3gxbFFJd3dnZXNfT3ZLUjlRbFYzaVhCc2NFOGx6bndNTGRCSnBHNzdBUQ%3D%3D","userAgent":"RalfAI/1.0,gzip(gfe)","clientName":"WEB_EMBEDDED_PLAYER","clientVersion":"2.20260805.01.00","osVersion":"","originalUrl":"https://www.youtube.com/embed/UEJmIqs5OY","platform":"DESKTOP","clientFormFactor":"UNKNOWN_FORM_FACTOR","configInfo":{"appInstallData":"CJSTz9MGEOOHuCIQ-MSAExCL988cELjkzhwQyfaAExC-hNEcEL2ZsAUQt_iAExDp-NEcEIbhgBMQ_YvSHBDa984cEObr0RwQypPSHBD299EcEL22rgUQpKnRHBAAEJ_PgBMQgc3OHBC129EcEMr7gBMQ4LfRHBDxtNAcEL6KsAUQndCwBRD2q7AFEJ2GuCIQzN-uBRCHrM4cEN68zhwQibDOHBCu1s8cEIOHuCIQvKTQHBCLh7giEPDe0RwQ_LLOHBDwnLAFELnw0RwQp5nSHBDBj9AcEIiQ0RwQmY2xBRCljtIcEM2IuCIQ9enRHBDrzdAcKmhDQU1TU1JWQy1acS1ETWVVRXBVQ25BNzVGWjRGNEJhbzFRX2NBN01MNUFiVEFnQ0xCdXF3NlFzeW9Ld0VBNUN1QV9zbXR1UUc1SVVYbk9ZRWlGeloxUVhkTE9WRzFhN3ZIdHNHSFFjPTAA"},"deviceExperimentId":"ChxOelkzTURZNU5qSXlPVFl6TXpJeU1qSXlOZz09EJSTz9MGGJSTz9MG","rolloutToken":"COCgpK-isuGhygEQ9KWEtdSKlgMY9KWEtdSKlgM%3D"},"user":{"lockedSafetyMode":false},"request":{"useSsl":true},"clickTracking":{"clickTrackingParams":"IhMIlZKEtdSKlgMVPti7CB1ZNi/9"},"thirdParty":{"embeddedPlayerContext":{"embeddedPlayerEncryptedContext":"ACmblBVM9Eh-X5zZsYqV32y5FDsFBJdpAWJTb3tTE34_4wuXO-EF7j6ROEnyR3ISz81LSd7ozWVEvcX-0yTeTSza7so","ancestorOriginsSupported":false}}},"INNERTUBE_CONTEXT_CLIENT_NAME":56,"INNERTUBE_CONTEXT_CLIENT_VERSION":"2.20260805.01.00","INNERTUBE_CONTEXT_GL":"IT","INNERTUBE_CONTEXT_HL":"it","LATEST_ECATCHER_SERVICE_TRACKING_PARAMS":{"client.name":"WEB_EMBEDDED_PLAYER","client.jsfeat":"es5"},"LOGGED_IN":false,"PAGE_BUILD_LABEL":"youtube.embeds.web_20260805_01_RC00","PAGE_CL":959481687,"SERVER_NAME":"WebFE","VISITOR_DATA":"CgtGVVB5U2hSUV81OCiUk8_TBjIoCgJJVBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgHWLfAgrcAjIwLllUPUwyUzNHUWc0cnJFMHZhcU5BbjlRT0xLNHNyN3NtV3ZLczNMbkR5Y0dTQTJ1WkFWRWJqY3NXUHROVXc5dU12Rk1CMUowQVFkUGJCMkczQ0xpZEhRbmhvYWpoOGdPVmJRaWJUa1Qwd3FLQnNxaDgxa0U2ZnBwY3lzUklJWVF5TE5OM1Utd2hrWmlkQlJJQTFMQlRXb09YRjdjQmo4X1ZKVWFlMVlqcjlMdnMxODdPUGQtWDNET2UzbDZxVGtsaFlqWUJ4bmZwLWNtME1pdzlRb2VPZmJQT2lyQkd0LWc5RFA5c1l5aXNPV2tPcHdkU0Vhc29UMDBDc3pTc2pBNmR4VS1SZjdQMnRZQTJUckVIRVYzdnNZTkVzWERrQkNEdm1hZ195RUFXa1Jva0lkN3gxbFFJd3dnZXNfT3ZLUjlRbFYzaVhCc2NFOGx6bndNTGRCSnBHNzdBUQ%3D%3D","WEB_PLAYER_CONTEXT_CONFIGS":{"WEB_PLAYER_CONTEXT_CONFIG_ID_EMBEDDED_PLAYER":{"rootElementId":"movie_player","jsUrl":"/s/player/854a788e/player_embed.vflset/it_IT/base.js","cssUrl":"/s/player/854a788e/www-player.css","contextId":"WEB_PLAYER_CONTEXT_CONFIG_ID_EMBEDDED_PLAYER","eventLabel":"embedded","contentRegion":"IT","hl":"it_IT","hostLanguage":"it","innertubeApiKey":"AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8","innertubeApiVersion":"v1","innertubeContextClientVersion":"2.20260805.01.00","device":{"brand":"","model":"","platform":"DESKTOP","interfaceName":"WEB_EMBEDDED_PLAYER","interfaceVersion":"2.20260805.01.00"},"serializedExperimentIds":"24004644,51063643,51098299,51222973,51340662,51349914,51353393,51366423,51372681,51389629,51490331,51493209,51502938,51505436,51530495,51534669,51565116,51583821,51605258,51609829,51622844,51635955,51638932,51645552,51648336,51672162,51681662,51683502,51729218,51737133,51742830,51778339,51798928,51803587,51833241,51842422,51857838,51887880,51892967,51895404,51895771,51900760,51901437,51902605,51902977,51910735,51927188,51929566,51936228,51939703,51939729,51945056,51954922,51956518,51957446,51959694,51959809,51959967,51968083,51971776,51973819,51983366,51984718,51984827,51985580,52002806,52012523,52013342,52013938,52016136,52020031,52022487,52023333,52026194,52027099,52027751,52027753,52035644,52043227,52046519,52047147,52047685,52047687,52047691,52056503,52063677,52064135,52065017,52065590,52069902,52075922,52079161,52079164,52092086,52104784,52105543,52114523,52117522","serializedExperimentFlags":"H5_async_logging_delay_ms\u003d30000.0\u0026a11y_h5_associate_survey_question\u003dtrue\u0026ab_det_apb_b\u003dtrue\u0026ab_det_apm\u003dtrue\u0026ab_det_el_h\u003dtrue\u0026action_companion_center_align_description\u003dtrue\u0026ad_pod_disable_companion_persist_ads_quality\u003dtrue\u0026allow_autohide_on_paused_videos\u003dtrue\u0026allow_drm_override\u003dtrue\u0026allow_live_autoplay\u003dtrue\u0026allow_poltergust_autoplay\u003dtrue\u0026allow_skip_networkless\u003dtrue\u0026allow_vp9_1080p_mq_enc\u003dtrue\u0026always_cache_redirect_endpoint\u003dtrue\u0026always_send_and_write\u003dtrue\u0026annotation_module_vast_cards_load_logging_fraction\u003d0.0\u0026assign_drm_family_by_format\u003dtrue\u0026att_web_record_metrics\u003dtrue\u0026attach_experiment_propagation_context_to_config\u003dtrue\u0026attmusi\u003dtrue\u0026autoplay_time\u003d10000\u0026autoplay_time_for_fullscreen\u003d-1\u0026autoplay_time_for_music_content\u003d-1\u0026bg_vm_reinit_threshold\u003d7200000\u0026block_tvhtml5_simply_embedded\u003dtrue\u0026blocked_packages_for_sps\u003d[]\u0026botguard_async_snapshot_timeout_ms\u003d3000\u0026bypass_license_check_for_inline_muted\u003dtrue\u0026captions_url_add_ei\u003dtrue\u0026check_navigator_accuracy_timeout_ms\u003d0\u0026check_playability_status_in_fillers\u003dtrue\u0026client_ui_enable_multi_track_audio_on_web_embedded_player\u003dtrue\u0026compression_disable_point\u003d10\u0026cow_optimize_idom_compat\u003dtrue\u0026csi_on_gel\u003dtrue\u0026custom_active_view_tos_timeout_ms\u003d3600000\u0026dash_manifest_version\u003d5\u0026debug_bandaid_hostname\u003d\u0026debug_bandaid_port\u003d0\u0026debug_sherlog_username\u003d\u0026dedupping_server_ve\u003dtrue\u0026delhi_fast_follow_autonav_toggle\u003dtrue\u0026delhi_modern_player_default_thumbnail_percentage\u003d0.0\u0026delhi_modern_player_faster_autohide_delay_ms\u003d2000\u0026delhi_modern_player_pause_thumbnail_percentage\u003d0.6\u0026delhi_modern_web_player_blending_mode\u003d\u0026delhi_modern_web_player_disable_frosted_glass\u003dtrue\u0026delhi_modern_web_player_horizontal_volume_controls\u003dtrue\u0026delhi_modern_web_player_lhs_volume_controls\u003dtrue\u0026delhi_modern_web_player_responsive_compact_controls_threshold\u003d0\u0026deprecate_captions_track_count_display\u003dtrue\u0026deprecate_delay_ping\u003dtrue\u0026deprecate_pair_servlet_enabled\u003dtrue\u0026desktop_sparkles_light_cta_button\u003dtrue\u0026disable_av1_setting\u003dtrue\u0026disable_child_node_auto_formatted_strings\u003dtrue\u0026disable_lifa_in_2k_4k\u003dtrue\u0026disable_log_to_visitor_layer\u003dtrue\u0026disable_pacf_logging_for_memory_limited_tv\u003dtrue\u0026disable_reduced_fullscreen_autoplay_countdown_for_minors\u003dtrue\u0026disable_reel_item_watch_format_filtering\u003dtrue\u0026disable_touch_events_on_skip_button\u003dtrue\u0026duration_before_pause_ad_break_ms_for_system_pause\u003d5000\u0026edge_encryption_fill_primary_key_version\u003dtrue\u0026embeds_desktoff_enable_ads_top_bar\u003dtrue\u0026embeds_desktop_enable_volume_slider\u003dtrue\u0026embeds_enable_channel_subscribe_deprecation\u003dtrue\u0026embeds_enable_embed_config_for_muted_autoplay\u003dtrue\u0026embeds_enable_innertube_store\u003dtrue\u0026embeds_enable_move_set_center_crop_to_public\u003dtrue\u0026embeds_enable_per_video_embed_config\u003dtrue\u0026embeds_web_lite_mode\u003d1\u0026enable_a11y_focus_fix_for_mac_panel_on_desktop\u003dtrue\u0026enable_abandon_ping_for_ssdai\u003dtrue\u0026enable_access_code_service_rpc\u003dtrue\u0026enable_aci_on_lr_feeds\u003dtrue\u0026enable_active_view_display_ad_renderer_web_home\u003dtrue\u0026enable_active_view_lr_shorts_video\u003dtrue\u0026enable_active_view_web_shorts_video\u003dtrue\u0026enable_ad_cpn_macro_substitution_for_click_pings\u003dtrue\u0026enable_ad_disclosure_banner_a11y_fix\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_image_web\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_image_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_no_button_web\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_no_button_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_text_image_no_button_web\u003dtrue\u0026enable_ai_disclosure_for_text_image_no_button_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_top_landscape_image_web\u003dtrue\u0026enable_ai_disclosure_for_top_landscape_image_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_billboard_buttoned_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_buttoned_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_carousel_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_full_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_full_web_innertube\u003dtrue\u0026enable_antiscraping_web_player_expired\u003dtrue\u0026enable_app_promo_endcap_eml_on_tablet\u003dtrue\u0026enable_attention_logging_measure_on_shown\u003dtrue\u0026enable_au_u16_verify_age_page\u003dtrue\u0026enable_automotive_form_factor_check\u003dtrue\u0026enable_av1_for_ytv_live\u003dtrue\u0026enable_batched_cross_device_pings_in_gel_fanout\u003dtrue\u0026enable_capability_format_filter_in_watch_server\u003dtrue\u0026enable_cast_for_web_unplugged\u003dtrue\u0026enable_centered_caption_for_tvfilm_video\u003dtrue\u0026enable_cipher_for_manifest_urls\u003dtrue\u0026enable_cleanup_masthead_autoplay_hack_fix\u003dtrue\u0026enable_client_page_id_header_for_first_party_pings\u003dtrue\u0026enable_client_sli_logging\u003dtrue\u0026enable_client_ve_spec\u003dtrue\u0026enable_cta_banner_on_unplugged_lr\u003dtrue\u0026enable_custom_playhead_parsing\u003dtrue\u0026enable_custom_scrubber_v2\u003dtrue\u0026enable_dai_sdf_h5_preroll\u003dtrue\u0026enable_datasync_id_header_in_web_vss_pings\u003dtrue\u0026enable_default_mono_cta_migration_web_client\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_android\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_ios\u003dtrue\u0026enable_endemic_high_ccv_smearing_h5\u003dtrue\u0026enable_entity_store_from_dependency_injection\u003dtrue\u0026enable_error_corrections_infocard_web_client\u003dtrue\u0026enable_error_corrections_infocards_icon_web\u003dtrue\u0026enable_get_reminder_button_on_web\u003dtrue\u0026enable_inline_muted_playback_on_web_search\u003dtrue\u0026enable_inline_muted_playback_on_web_search_for_vdc\u003dtrue\u0026enable_inline_muted_playback_on_web_search_for_vdcb\u003dtrue\u0026enable_ltc_param_fetch_from_innertube\u003dtrue\u0026enable_mixed_direction_formatted_strings\u003dtrue\u0026enable_modern_skip_button_on_web\u003dtrue\u0026enable_mweb_audio_track_picker\u003dtrue\u0026enable_mweb_keyboard_shortcuts\u003dtrue\u0026enable_new_paid_product_placement\u003dtrue\u0026enable_open_in_new_tab_icon_for_short_dr_for_desktop_search\u003dtrue\u0026enable_out_of_stock_text_all_surfaces\u003dtrue\u0026enable_paid_content_overlay_bugfix\u003dtrue\u0026enable_pause_ads_on_ytv_html5\u003dtrue\u0026enable_player_captions_persistence_state_machine\u003dtrue\u0026enable_po_decoration_of_forced_tracks\u003dtrue\u0026enable_policy_based_hqa_filter_in_watch_server\u003dtrue\u0026enable_progres_commands_lr_feeds\u003dtrue\u0026enable_progress_commands_el_dai\u003dtrue\u0026enable_progress_commands_lr_shorts\u003dtrue\u0026enable_publishing_region_param_in_sus\u003dtrue\u0026enable_pv_screen_modern_text\u003dtrue\u0026enable_rpr_token_on_ltl_lookup\u003dtrue\u0026enable_screen_manager_layer_separation\u003dtrue\u0026enable_sdf_companion_h5\u003dtrue\u0026enable_sdf_dai_h5_midroll\u003dtrue\u0026enable_sdf_h5_endemic_mid_post_roll\u003dtrue\u0026enable_sdf_on_h5_unplugged_vod_midroll\u003dtrue\u0026enable_sdf_shorts_player_bytes_h5\u003dtrue\u0026enable_server_driven_abr\u003dtrue\u0026enable_server_driven_abr_for_backgroundable\u003dtrue\u0026enable_server_driven_abr_url_generation\u003dtrue\u0026enable_server_driven_readahead\u003dtrue\u0026enable_skip_ad_guidance_prompt\u003dtrue\u0026enable_skip_to_next_messaging\u003dtrue\u0026enable_skippable_ads_for_unplugged_ad_pod\u003dtrue\u0026enable_smart_skip_player_controls_shown_on_web\u003dtrue\u0026enable_smart_skip_player_controls_shown_on_web_increased_triggering_sensitivity\u003dtrue\u0026enable_smart_skip_speedmaster_on_web\u003dtrue\u0026enable_smearing_expansion_dai\u003dtrue\u0026enable_split_screen_ad_baseline_experience_endemic_live_h5\u003dtrue\u0026enable_subfragmented_caption_filtering\u003dtrue\u0026enable_to_call_playready_backend_directly\u003dtrue\u0026enable_unified_action_endcap_on_web\u003dtrue\u0026enable_venom_notification_cache\u003dtrue\u0026enable_video_display_compact_button_group_for_desktop_search\u003dtrue\u0026enable_voice_boost_feature\u003dtrue\u0026enable_vp9_appletv5_on_server\u003dtrue\u0026enable_web_delhi_icons\u003dtrue\u0026enable_web_home_top_landscape_image_layout_level_click\u003dtrue\u0026enable_web_media_session_metadata_fix\u003dtrue\u0026enable_web_premium_varispeed_upsell\u003dtrue\u0026enable_web_shorts_audio_track\u003dtrue\u0026enable_web_tiered_gel\u003dtrue\u0026enable_wiz_queue_effect_and_on_init_initial_runs\u003dtrue\u0026enable_yt_ata_iframe_authuser\u003dtrue\u0026enable_ytv_csdai_vp9\u003dtrue\u0026endemic_high_ccv_smearing_allowed_video_ids\u003d[OJlwIdoFz9A, ArKbAx1K-2U, m_dhMSvUCIc, C1DhpJ07ZuE, Nq2wYlWFucg, JC7f3EUDaqw, vr3XyVCR4T0, gCNeDWCI0vo, kBTudm4geMs, FxsfVX6B1Mk, ylYJSBUgaMA, VWhQ6xspnSc, RHUauMcYlX0, cb12KmMMDJA, WJxEj_hrpSg, euhY-tmg9x8, TlIVI2EW7R0, MINfvOX4BzI, yHmPWzkhcZ8, p3w1vO9Xv24, VlaCnp1fxI8, -OfA04BD4GA, 1odY3IYsNno, wiTTrVqRVDw, Dfm2rB-nQ9Y, Qm1Ftz8lVnI, 9itAxq_SGDM, yFI3wpXy4zA, Py5JYZXJvzo, b4tE5aKhtlg, 5JDxjsAVaGk, eUmfGPazuEM, W8nThq62Vb4, VLjvS3uflXc, BfdLKvJBM_c, weLXdwVjSxs, 2Ja-uPOkz7I, A9QBVFEYxOQ, k-ZFQkkHUfc, wuu0D20AZqI, _HviSyC7zSU, __xOz_Q3qR4, w2sB87jLE1I, 8rTTEMdMh8Q, -k6mpgmxerU, 97cknrJyLWg, 2FItVyxLNNc, otnxfcsGE-Y, s9xL1DpBsfQ, wfAGBVgUrro, nXH6TxQ-si8, WiI1Xg_nEu8, 3flasGVUrCA, eDY_He92lcU, a47ckXKZjxI, I6WRXeKZK64, T9J5DqP2DKw, Ktk_I0pUpG8, eQ2czGqOCPg, hLmU49hmZ4c, 7f7MgaME7Sc, QB5BNdBFujE, AGhtMU_fi70, p2RaQURRAwA, mz__EMYpWPw, 6jhLuSQVIxU, rC83v_uuIqo, 6DaGdJR_eLg, cm43uXjfvZY, Y1JsPpm2bmQ, z097jPyKeeo, TYVZWUTjkx0, VHaAvenfTDk, tv9OU_5Q0pQ, 6oKCvzm6Hmg, BEFUERhT0n0, uTN-eu0-OXE, hbaprhR7zTo, 2CV0V-oMNFM, u8dSOKoNJp0, H8MqqwmFsxY, IskkmNPJdUk, X9H_EzpDGXQ]\u0026endemic_high_ccv_smearing_max_window_seconds\u003d60\u0026expand_mediatek_denylist_to_all_live_vp9_in_backend_experiment\u003d[]\u0026export_networkless_options\u003dtrue\u0026export_player_version_to_ytconfig\u003dtrue\u0026fill_ads_ustreamer_config\u003dtrue\u0026fill_live_request_config_in_ustreamer_config\u003dtrue\u0026fill_single_video_with_notify_to_lasr\u003dtrue\u0026filter_vb_without_non_vb_equivalents\u003dtrue\u0026filter_vp9_for_live_dai\u003dtrue\u0026fix_ad_miniplayer_controls_rendering\u003dtrue\u0026fix_ads_tracking_for_swf_config_deprecation_mweb\u003dtrue\u0026fix_h5_toggle_button_a11y\u003dtrue\u0026fix_survey_color_contrast_on_destop\u003dtrue\u0026fresca_polling_delay_override\u003d0\u0026gab_return_sabr_ssdai_config\u003dtrue\u0026gel_min_batch_size\u003d3\u0026gel_queue_timeout_max_ms\u003d60000\u0026gvi_channel_client_screen\u003dtrue\u0026h5_companion_enable_adcpn_macro_substitution_for_click_pings\u003dtrue\u0026h5_enable_ad_mbs\u003dtrue\u0026h5_fetch_ad_pings_initial_delay_ms\u003d0\u0026h5_fetch_ad_pings_max_retries\u003d0\u0026h5_inplayer_enable_adcpn_macro_substitution_for_click_pings\u003dtrue\u0026h5_reset_cache_and_filter_before_update_masthead\u003dtrue\u0026h5_zero_duration_cue_range_for_dibs\u003dtrue\u0026hfr_dropped_framerate_fallback_threshold\u003d0\u0026high_ccv_client_side_caching_h5\u003dtrue\u0026hls_use_new_codecs_string_api\u003dtrue\u0026html5_ad_timeout_ms\u003d0\u0026html5_adaptation_step_count\u003d0\u0026html5_ads_preroll_lock_timeout_delay_ms\u003d15000\u0026html5_allow_multiview_tile_preload\u003dtrue\u0026html5_allow_preloading_with_idle_only_network_for_sabr\u003dtrue\u0026html5_allow_video_keyframe_without_audio\u003dtrue\u0026html5_apply_constraints_in_client_for_sabr\u003dtrue\u0026html5_apply_min_failures\u003dtrue\u0026html5_apply_start_time_within_ads_for_ssdai_transitions\u003dtrue\u0026html5_atr_disable_force_fallback\u003dtrue\u0026html5_att_playback_timeout_ms\u003d30000\u0026html5_attach_num_random_bytes_to_bandaid\u003d0\u0026html5_attach_po_token_to_bandaid\u003dtrue\u0026html5_autonav_cap_idle_secs\u003d0\u0026html5_autonav_quality_cap\u003d720\u0026html5_autoplay_default_quality_cap\u003d0\u0026html5_auxiliary_estimate_weight\u003d0.0\u0026html5_av1_ordinal_cap\u003d0\u0026html5_bandaid_attach_content_po_token\u003dtrue\u0026html5_block_pip_safari_delay\u003d0\u0026html5_bypass_contention_secs\u003d0.0\u0026html5_byterate_soft_cap\u003d0\u0026html5_check_for_idle_network_interval_ms\u003d1000\u0026html5_chipset_soft_cap\u003d8192\u0026html5_clamp_invalid_seek_to_min_seekable_time\u003dtrue\u0026html5_consume_all_buffered_bytes_one_poll\u003dtrue\u0026html5_continuous_goodput_probe_interval_ms\u003d0\u0026html5_d6de4_cloud_project_number\u003d868618676952\u0026html5_debug_data_log_probability\u003d0.0\u0026html5_decode_to_texture_cap\u003dtrue\u0026html5_default_ad_gain\u003d0.5\u0026html5_default_av1_threshold\u003d0\u0026html5_default_quality_cap\u003d0\u0026html5_defer_fetch_att_ms\u003d0\u0026html5_delayed_retry_count\u003d1\u0026html5_delayed_retry_delay_ms\u003d5000\u0026html5_deprecate_adservice\u003dtrue\u0026html5_deprecate_manifestful_fallback\u003dtrue\u0026html5_deprecate_video_tag_pool\u003dtrue\u0026html5_desktop_vr180_allow_panning\u003dtrue\u0026html5_df_downgrade_thresh\u003d0.6\u0026html5_disable_bandwidth_cofactors_for_sabr_live\u003dtrue\u0026html5_disable_client_autonav_cap_for_onesie\u003dtrue\u0026html5_disable_loop_range_for_shorts_ads\u003dtrue\u0026html5_disable_non_contiguous\u003dtrue\u0026html5_disable_peak_shave_for_onesie\u003dtrue\u0026html5_disable_ustreamer_constraint_for_sabr\u003dtrue\u0026html5_disable_web_safari_dai\u003dtrue\u0026html5_displayed_frame_rate_downgrade_threshold\u003d45\u0026html5_drm_byterate_soft_cap\u003d0\u0026html5_drm_check_all_key_error_states\u003dtrue\u0026html5_drm_cpi_license_key\u003dtrue\u0026html5_drm_live_byterate_soft_cap\u003d0\u0026html5_early_media_for_sharper_shorts\u003dtrue\u0026html5_embeds_seek_on_video_frame_stall_delay_ms\u003d1000\u0026html5_enable_ac3\u003dtrue\u0026html5_enable_audio_track_stickiness\u003dtrue\u0026html5_enable_audio_track_stickiness_phase_two\u003dtrue\u0026html5_enable_caption_changes_for_mosaic\u003dtrue\u0026html5_enable_composite_embargo\u003dtrue\u0026html5_enable_d6de4\u003dtrue\u0026html5_enable_d6de4_cold_start_and_error\u003dtrue\u0026html5_enable_drc\u003dtrue\u0026html5_enable_drc_toggle_api\u003dtrue\u0026html5_enable_eac3\u003dtrue\u0026html5_enable_embedded_player_visibility_signals\u003dtrue\u0026html5_enable_encrypted_av1\u003dtrue\u0026html5_enable_oduc\u003dtrue\u0026html5_enable_sabr_format_selection\u003dtrue\u0026html5_enable_sabr_from_watch_server\u003dtrue\u0026html5_enable_sabr_host_fallback\u003dtrue\u0026html5_enable_sabr_on_play_store\u003dtrue\u0026html5_enable_sabr_on_yt_embeds\u003dtrue\u0026html5_enable_sabr_vod_streaming_xhr\u003dtrue\u0026html5_enable_server_driven_request_cancellation\u003dtrue\u0026html5_enable_sps_retry_backoff_metadata_requests\u003dtrue\u0026html5_enable_ssdai_transition_with_only_enter_cuerange\u003dtrue\u0026html5_enable_triggering_cuepoint_for_slot\u003dtrue\u0026html5_enable_tvos_dash\u003dtrue\u0026html5_enable_tvos_encrypted_vp9\u003dtrue\u0026html5_encourage_array_coalescing\u003dtrue\u0026html5_fill_default_mosaic_audio_track_id\u003dtrue\u0026html5_fixed_media_duration_for_request\u003d0\u0026html5_flush_index_on_updated_timestamp_offset\u003dtrue\u0026html5_force_sabr_from_watch_server_for_dfss\u003dtrue\u0026html5_forward_click_tracking_params_on_reload\u003dtrue\u0026html5_gapless_ad_autoplay_on_video_to_ad_only\u003dtrue\u0026html5_gapless_ended_transition_buffer_ms\u003d200\u0026html5_gapless_handoff_close_end_long_rebuffer_cfl\u003dtrue\u0026html5_gapless_handoff_close_end_long_rebuffer_delay_ms\u003d0\u0026html5_gapless_loop_seek_offset_in_milli\u003d0\u0026html5_gapless_slow_seek_cfl\u003dtrue\u0026html5_gapless_slow_seek_delay_ms\u003d0\u0026html5_gapless_slow_start_delay_ms\u003d0\u0026html5_generate_content_po_token\u003dtrue\u0026html5_generate_session_po_token\u003dtrue\u0026html5_gl_fps_threshold\u003d0\u0026html5_hard_cap_max_vertical_resolution_for_shorts\u003d0\u0026html5_hdcp_probing_stream_url\u003d\u0026html5_head_miss_secs\u003d0.0\u0026html5_hfr_quality_cap\u003d0\u0026html5_high_res_logging_percent\u003d10.0\u0026html5_high_res_seek_logging\u003dtrue\u0026html5_hopeless_secs\u003d0\u0026html5_huli_ssdai_use_playback_state\u003dtrue\u0026html5_idle_rate_limit_ms\u003d0\u0026html5_ignore_partial_segment_from_live_readahead\u003dtrue\u0026html5_ignore_sabrseek_during_adskip\u003dtrue\u0026html5_innertube_heartbeats_for_fairplay\u003dtrue\u0026html5_innertube_heartbeats_for_widevine\u003dtrue\u0026html5_jumbo_mobile_subsegment_readahead_target\u003d3.0\u0026html5_jumbo_ull_nonstreaming_mffa_ms\u003d4000\u0026html5_jumbo_ull_subsegment_readahead_target\u003d1.3\u0026html5_kabuki_drm_live_51_default_off\u003dtrue\u0026html5_license_constraint_delay\u003d5000\u0026html5_live_abr_head_miss_fraction\u003d0.0\u0026html5_live_abr_repredict_fraction\u003d0.0\u0026html5_live_chunk_readahead_proxima_override\u003d0\u0026html5_live_low_latency_bandwidth_window\u003d0.0\u0026html5_live_normal_latency_bandwidth_window\u003d0.0\u0026html5_live_quality_cap\u003d0\u0026html5_live_ultra_low_latency_bandwidth_window\u003d0.0\u0026html5_liveness_drift_chunk_override\u003d0\u0026html5_liveness_drift_proxima_override\u003d0\u0026html5_log_audio_abr\u003dtrue\u0026html5_log_experiment_id_from_player_response_to_ctmp\u003d\u0026html5_log_first_ssdai_requests_killswitch\u003dtrue\u0026html5_log_rebuffer_events\u003d5\u0026html5_log_sabr_malformed_config_proto_shared\u003dtrue\u0026html5_log_trigger_events_with_debug_data\u003dtrue\u0026html5_log_vss_extra_lr_cparams_freq\u003d\u0026html5_long_rebuffer_jiggle_cmt_delay_ms\u003d0\u0026html5_long_rebuffer_threshold_ms\u003d30000\u0026html5_manifestless_vp9_otf\u003dtrue\u0026html5_max_buffer_health_for_downgrade_prop\u003d0.0\u0026html5_max_buffer_health_for_downgrade_secs\u003d0.0\u0026html5_max_byterate\u003d0\u0026html5_max_discontinuity_rewrite_count\u003d0\u0026html5_max_drift_per_track_secs\u003d0.0\u0026html5_max_headm_for_streaming_xhr\u003d0\u0026html5_max_live_dvr_window_plus_margin_secs\u003d46800.0\u0026html5_max_quality_sel_upgrade\u003d0\u0026html5_max_redirect_response_length\u003d8192\u0026html5_max_selectable_quality_ordinal\u003d0\u0026html5_max_vertical_resolution\u003d0\u0026html5_maximum_readahead_seconds\u003d0.0\u0026html5_media_fullscreen\u003dtrue\u0026html5_media_time_weight_prop\u003d0.0\u0026html5_mfc_max_queue_length\u003d1\u0026html5_mfc_min_buffer_health\u003d0\u0026html5_mfc_secs_left_to_start_preload\u003d0\u0026html5_min_failures_to_delay_retry\u003d3\u0026html5_min_media_duration_for_append_prop\u003d0.0\u0026html5_min_media_duration_for_cabr_slice\u003d0.01\u0026html5_min_playback_advance_for_steady_state_secs\u003d0\u0026html5_min_quality_ordinal\u003d0\u0026html5_min_readbehind_cap_secs\u003d60\u0026html5_min_readbehind_secs\u003d0\u0026html5_min_seconds_between_format_selections\u003d0.0\u0026html5_min_selectable_quality_ordinal\u003d0\u0026html5_min_startup_buffered_media_duration_for_live_secs\u003d0.0\u0026html5_min_startup_buffered_media_duration_secs\u003d1.2\u0026html5_min_startup_duration_live_secs\u003d0.25\u0026html5_min_underrun_buffered_pre_steady_state_ms\u003d0\u0026html5_min_upgrade_health_secs\u003d0.0\u0026html5_minimum_readahead_seconds\u003d0.0\u0026html5_mock_content_binding_for_session_token\u003d\u0026html5_move_disable_airplay\u003dtrue\u0026html5_no_placeholder_rollbacks\u003dtrue\u0026html5_non_onesie_attach_po_token\u003dtrue\u0026html5_offline_download_timeout_retry_limit\u003d4\u0026html5_offline_failure_retry_limit\u003d2\u0026html5_offline_playback_position_sync\u003dtrue\u0026html5_offline_prevent_redownload_downloaded_video\u003dtrue\u0026html5_onesie_audio_only_playback\u003dtrue\u0026html5_onesie_chec
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — FileSystem.WriteFile — 01:39:18
+
+args: relativePath=src/js/FilmRepository.js, content=export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','I3gI3eIiEPw'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo']
+    ];
+    const newIds = new Set(['GaTrckJ0jBU','i0PH4O6RcA8','8P63B6SpWZo']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+result: OK — written src/js/FilmRepository.js (5467 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 01:39:31
+
+args: relativePath=docs/CATALOGO.md, content=# Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **5 agosto 2026** · **44 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=zrL1z1uZ1cQ)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=I3gI3eIiEPw)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FEhUitAddYs)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto comprende **Voyage to the Planet of Prehistoric Women**, il nuovo collegamento di **Project Moonbase** e **The Alpha Incident**.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+result: OK — written docs/CATALOGO.md (4641 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 01:39:41
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (3429 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:39:44
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','I3gI3eIiEPw'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo']
+    ];
+    const newIds = new Set(['GaTrckJ0jBU','i0PH4O6RcA8','8P63B6SpWZo']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:39:44
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **5 agosto 2026** · **44 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=zrL1z1uZ1cQ)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=I3gI3eIiEPw)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FEhUitAddYs)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto comprende **Voyage to the Planet of Prehistoric Women**, il nuovo collegamento di **Project Moonbase** e **The Alpha Incident**.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:39:44
+
+args: relativePath=src/js/main.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new MarcoParenzanLink().render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+  new ResponsiveLayout().apply();
+});
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:39:44
+
+args: relativePath=src/index.html
+result: <!doctype html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Archivio di cinema di fantascienza classico curato da Marco Parenzan.">
+  <title>Orbita Vintage — Cinema sci-fi d'epoca</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#090b0d',paper:'#e8e1d1',acid:'#d7ff3f',rust:'#e25b39'},fontFamily:{display:['Georgia','serif'],mono:['ui-monospace','monospace']}}}}</script>
+</head>
+<body class="min-h-screen bg-ink text-paper antialiased selection:bg-acid selection:text-ink">
+  <header class="border-b border-white/15">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale"><a href="#" class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em]"><span class="grid size-9 place-items-center rounded-full border border-acid text-acid">◎</span> Orbita Vintage</a><a href="#catalogo" class="hidden border-b border-acid pb-1 font-mono text-xs uppercase tracking-widest sm:block">Esplora l'archivio ↓</a></nav>
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-16 lg:grid-cols-[1fr_.58fr] lg:px-8 lg:py-24"><div><p class="mb-5 font-mono text-xs uppercase tracking-[.35em] text-acid">Trasmissioni dal futuro passato</p><h1 class="max-w-4xl font-display text-6xl leading-[.88] tracking-tight sm:text-7xl lg:text-8xl">Orbita<br><em class="font-normal text-rust">Vintage.</em></h1></div><div class="flex flex-col justify-end border-l border-white/20 pl-6"><p class="max-w-md text-lg leading-relaxed text-paper/70">Una raccolta di link a video trovati su YouTube: B-movie, invasioni, esplorazioni spaziali e futuri impossibili.</p><div class="mt-8 flex gap-8 font-mono text-xs uppercase tracking-widest"><span><strong id="hero-count" class="block text-3xl font-normal text-paper">—</strong> titoli</span><span><strong class="block text-3xl font-normal text-paper">1936</strong> dal</span></div></div></div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+    <section id="novita" aria-labelledby="new-title" class="mb-20"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-rust">Appena intercettati</p><h2 id="new-title" class="mt-2 font-display text-4xl">Novità</h2></div><div id="new-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="evidenza" aria-labelledby="featured-title" class="mb-20 border-y border-white/15 py-14"><div class="mb-8"><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Scelti dal curatore</p><h2 id="featured-title" class="mt-2 font-display text-4xl">In evidenza</h2></div><div id="featured-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"></div></section>
+    <section id="catalogo" aria-labelledby="catalog-title">
+      <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-acid">Archivio 01</p><h2 id="catalog-title" class="mt-2 font-display text-4xl">Il catalogo</h2></div><p id="result-count" class="font-mono text-xs uppercase tracking-widest text-paper/55" aria-live="polite"></p></div>
+      <form id="filters" class="mb-10 grid gap-px overflow-hidden rounded-sm border border-white/15 bg-white/15 md:grid-cols-[1.6fr_1fr_1fr_1fr]" role="search">
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Cerca</span><input id="search" type="search" placeholder="Titolo o protagonista…" class="w-full bg-transparent text-sm outline-none placeholder:text-paper/30 focus:text-acid"></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Decennio</span><select id="decade" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i periodi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Genere</span><select id="genre" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="">Tutti i generi</option></select></label>
+        <label class="bg-ink p-4"><span class="mb-2 block font-mono text-[10px] uppercase tracking-widest text-paper/45">Ordina</span><select id="sort" class="w-full bg-ink text-sm outline-none focus:text-acid"><option value="added-desc">Aggiunti di recente</option><option value="year-asc">Anno: meno recenti</option><option value="year-desc">Anno: più recenti</option><option value="title-asc">Titolo: A–Z</option></select></label>
+      </form>
+      <div id="film-grid" class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div><div id="empty" class="hidden border-y border-white/15 py-20 text-center"><p class="font-display text-3xl">Nessun segnale ricevuto.</p><button id="reset" class="mt-5 font-mono text-xs uppercase tracking-widest text-acid">Azzera i filtri</button></div><div class="mt-14 text-center"><button id="load-more" class="border border-paper/50 px-8 py-4 font-mono text-xs uppercase tracking-[.2em] transition hover:border-acid hover:bg-acid hover:text-ink">Carica altre trasmissioni</button></div>
+    </section>
+  </main>
+
+  <footer class="mt-20 border-t border-white/15 px-5 py-10 lg:px-8"><div class="mx-auto max-w-7xl"><div class="mb-8 border-l-2 border-rust pl-5"><h2 class="font-mono text-xs uppercase tracking-[.25em] text-rust">Disclaimer</h2><p class="mt-3 max-w-4xl text-sm leading-relaxed text-paper/55">I filmati, i marchi e le opere citate appartengono ai rispettivi titolari dei diritti. Orbita Vintage è un'opera gratuita realizzata da un fan, senza finalità commerciali e per puro intrattenimento. I video non sono ospitati su questo sito: vengono incorporati o collegati da YouTube e possono essere rimossi dai rispettivi proprietari.</p></div><div class="flex flex-col justify-between gap-4 font-mono text-[10px] uppercase tracking-[.2em] text-paper/45 sm:flex-row"><p>Orbita Vintage © 2026</p><p>Ideato e curato da <a href="https://www.linkedin.com/n/marcoparenzan/" target="_blank" rel="noopener noreferrer" class="text-paper underline decoration-paper/30 underline-offset-4 transition hover:text-acid">Marco Parenzan ↗</a></p><p>Video ospitati da YouTube</p></div></div></footer>
+
+  <dialog id="player-dialog" class="m-auto w-[min(100%-2rem,64rem)] bg-black p-0 text-paper backdrop:bg-black/85"><div class="border border-white/20 bg-ink"><div class="flex items-center justify-between border-b border-white/15 p-4"><div><p class="font-mono text-[10px] uppercase tracking-widest text-acid">Ora in proiezione</p><h2 id="player-title" class="mt-1 font-display text-xl"></h2></div><button id="close-player" class="grid size-10 place-items-center border border-white/20 text-xl hover:bg-white hover:text-black" aria-label="Chiudi player">×</button></div><div class="aspect-video"><iframe id="player-frame" class="size-full" title="Player YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div></dialog>
+  <script type="module" src="js/main.js"></script>
+</body></html>
+
+---
+
+### TOOL — StaticServer.Start — 01:39:48
+
+args: port=0
+result: http://127.0.0.1:52930
+
+---
+
+### AGENT — 01:39:52
+
+Correggo i tre URL malformati (`https:/`, `youtube.comwatch` e il protocollo HTTP), identifico i video e controllo che non siano già presenti. Poi aggiungo il nuovo lotto in fondo a `FilmRepository.js`, imposto soltanto questi titoli come “Novità” e sincronizzo catalogo Markdown e changelog.
+Tre video risultano pubblici e identificati. Uno è una nuova copia di **Project Moonbase**, già in catalogo: sostituisco il vecchio collegamento e, secondo la procedura, sposto il record aggiornato in fondo; gli altri due sono **Voyage to the Planet of Prehistoric Women** (1968) e **The Alpha Incident** (1978). Il quarto ID (`UEJmIqs5OY`) restituisce errore da oEmbed e non è identificabile come video pubblico, quindi non lo inserirò come funzionante.
+Fatto. Ho elaborato i quattro link:
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968)
+- Aggiornato il link di **Project Moonbase** (1953), già presente
+- Aggiunto **The Alpha Incident** (1978)
+- Non aggiunto `UEJmIqs5OY`: YouTube restituisce `400 Bad Request`, quindi il video non è identificabile né verificabile come pubblico
+
+I tre record verificati sono stati inseriti in fondo e sono ora le uniche **Novità**. Il catalogo passa da **42 a 44 film**.
+
+Aggiornati anche:
+
+- `docs/CATALOGO.md`
+- `log.md`
+- `PROMPTS.md`
+
+Anteprima: **http://127.0.0.1:52930/**
+
+---
+
+### USER — 01:48:16
+
+Aggiungi film
+https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s
+https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s
+https://www.youube.com/watch?v=fhyMqb8ahlM
+https://www.youtube.com/wath?v=8Hy6iFOwBes
+https://www.youtbe.com/watch?v=UJBAO42VPak
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:48:21
+
+args: relativePath=PROMPTS.md
+result: # Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 01:48:26
+
+args: relativePath=PROMPTS.md, content=# Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+result: OK — written PROMPTS.md (886 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:49:02
+
+args: relativePath=docs/UPDATE_WORKFLOW.md
+result: # Procedura di aggiornamento del catalogo
+
+Questa checklist è la memoria operativa persistente di Orbita Vintage. Deve essere riletta ogni volta che Marco fornisce nuovi nomi o collegamenti da aggiungere.
+
+## Regole fondamentali
+
+1. **Non riordinare fisicamente `rows`.** La posizione in `src/js/FilmRepository.js` rappresenta l'ordine storico di inserimento.
+2. **Aggiungere sempre in fondo.** Anche se un film è più vecchio degli altri, il suo nuovo record va in coda.
+3. **Un solo lotto “Novità”.** Quando arriva un nuovo lotto, tutti i precedenti smettono di essere nuovi e `newIds` deve contenere soltanto gli ID appena aggiunti.
+4. **Non inventare disponibilità.** Un video privato, rimosso, non incorporabile o dubbio va segnalato e non presentato come funzionante.
+5. **Tenere sincronizzati sito e documentazione.** `FilmRepository.js`, `docs/CATALOGO.md` e `log.md` devono descrivere lo stesso catalogo.
+
+## Checklist per ogni nuovo titolo
+
+### 1. Interpretazione e verifica
+
+- Correggere refusi evidenti nei titoli e nei protocolli URL, per esempio `htps://` → `https://`.
+- Se viene fornito un URL, estrarre e verificare l'ID YouTube.
+- Provare YouTube oEmbed quando possibile per controllare titolo, disponibilità e canale.
+- Controllare che l'ID e il titolo non siano già presenti nel repository.
+- Controllare separatamente se il proprietario consente l'incorporamento: un link funzionante non garantisce che il player embedded sia autorizzato.
+- Se il collegamento non è verificabile automaticamente, dichiararlo senza sostenere che sia sicuramente funzionante.
+
+### 2. Raccolta dei metadati
+
+Per ogni film determinare:
+
+- titolo corretto;
+- anno dell'opera;
+- uno o più generi coerenti con quelli già usati;
+- protagonisti principali;
+- ID del video YouTube;
+- eventuale scelta manuale `featured`.
+
+I collegamenti YouTube, Wikipedia e IMDb vengono derivati dal repository. Verificare comunque che le ricerche generate siano sensate.
+
+### 3. Aggiornamento di `FilmRepository.js`
+
+- Aggiungere ogni nuovo record **alla fine** dell'array `rows`.
+- Non spostare i record esistenti per anno o titolo.
+- Sostituire `newIds` con l'insieme degli ID del nuovo lotto.
+- Lasciare invariato `featuredIds`, salvo richiesta di Marco o necessità dovuta a una rimozione.
+- Se un titolo viene rimosso, cancellarlo anche da `newIds` e `featuredIds`.
+
+Formato corrente del record:
+
+```js
+['Titolo', 1956, 'Genere, Altro genere', 'Interprete, Interprete', 'youtubeId']
+```
+
+### 4. Aggiornamento del catalogo Markdown
+
+Aggiornare `docs/CATALOGO.md`:
+
+- inserire il titolo nella sezione del decennio corretto;
+- mantenere l'ordinamento per anno all'interno del documento;
+- aggiungere il link YouTube completo;
+- aggiornare data e numero totale dei titoli;
+- aggiornare la nota sull'ultimo inserimento, se necessario.
+
+Il catalogo Markdown è cronologico per anno; il repository JavaScript resta invece ordinato per inserimento.
+
+### 5. Aggiornamento del log
+
+Aggiungere in cima alla cronologia di `log.md` data, titoli aggiunti/rimossi/sostituiti, URL corretti, variazioni ai film in evidenza e nuovo totale.
+
+### 6. Controllo tecnico
+
+- Rileggere i file modificati.
+- Controllare virgole, parentesi, import/export e ID duplicati.
+- Verificare che `newIds` contenga soltanto il lotto corrente.
+- Verificare che repository e catalogo Markdown siano sincronizzati.
+- Avviare il server statico e controllare homepage, schede, ricerca e player.
+- Controllare il player anche sul dominio pubblico: YouTube Error 153 può dipendere dall'assenza del referrer o dalle policy di hosting.
+- Non impostare sul sito `Referrer-Policy: no-referrer`; il player usa `strict-origin-when-cross-origin`.
+- Conservare sempre il fallback “Apri su YouTube”, perché il proprietario può disabilitare l'incorporamento.
+
+## Rimozione o sostituzione di un video
+
+Quando Marco segnala un video privato o non funzionante:
+
+- se non esiste un'alternativa, rimuovere il titolo dal repository e dal catalogo Markdown;
+- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**;
+- aggiornare `newIds` se la sostituzione deve essere presentata come novità;
+- aggiornare `featuredIds` se conteneva il vecchio ID;
+- registrare l'operazione in `log.md`.
+
+## File da controllare sempre
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `README.md`, solo quando cambiano struttura, funzioni o istruzioni
+- `docs/README.md`, solo quando cambia il flusso operativo
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:49:02
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','I3gI3eIiEPw'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo']
+    ];
+    const newIds = new Set(['GaTrckJ0jBU','i0PH4O6RcA8','8P63B6SpWZo']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:49:02
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **5 agosto 2026** · **44 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=zrL1z1uZ1cQ)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=I3gI3eIiEPw)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FEhUitAddYs)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto comprende **Voyage to the Planet of Prehistoric Women**, il nuovo collegamento di **Project Moonbase** e **The Alpha Incident**.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:49:02
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — Web.FetchUrl — 01:49:08
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=G2TyAvCx_8s&format=json
+result: {"title":"NEW HD RESTORATION\ud83c\udf55 Kronos (1957) RADIOACTIVE SCI-FI CLASSIC\ud83c\udf55","author_name":"PizzaFlix","author_url":"https://www.youtube.com/@PizzaFLIX","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/G2TyAvCx_8s/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/G2TyAvCx_8s?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022NEW HD RESTORATION\ud83c\udf55 Kronos (1957) RADIOACTIVE SCI-FI CLASSIC\ud83c\udf55\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 01:49:08
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=iqYpk5zGUxk&format=json
+result: {"title":"NEW HD RESTORATION \ud83c\udf55Flight to Mars (1951) \ud83c\udf55SCI-FI CLASSIC \ud83c\udf55CAMERON MITCHELL\ud83c\udf55 FULL MOVIE","author_name":"PizzaFlix","author_url":"https://www.youtube.com/@PizzaFLIX","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/iqYpk5zGUxk/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/iqYpk5zGUxk?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022NEW HD RESTORATION \ud83c\udf55Flight to Mars (1951) \ud83c\udf55SCI-FI CLASSIC \ud83c\udf55CAMERON MITCHELL\ud83c\udf55 FULL MOVIE\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 01:49:08
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=fhyMqb8ahlM&format=json
+result: {"title":"Secret Agent X-9 (1945) LLOYD BRIDGES\ud83c\udf5513-CHAPTER CLIFFHANGER","author_name":"PizzaFlix","author_url":"https://www.youtube.com/@PizzaFLIX","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/fhyMqb8ahlM/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/fhyMqb8ahlM?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Secret Agent X-9 (1945) LLOYD BRIDGES\ud83c\udf5513-CHAPTER CLIFFHANGER\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 01:49:08
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=8Hy6iFOwBes&format=json
+result: {"title":"The Green Hornet (1940) 13-CHAPTER CLIFFHANGER","author_name":"PizzaFlix","author_url":"https://www.youtube.com/@PizzaFLIX","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/8Hy6iFOwBes/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/8Hy6iFOwBes?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022The Green Hornet (1940) 13-CHAPTER CLIFFHANGER\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 01:49:09
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=UJBAO42VPak&format=json
+result: {"title":"The Phantom (1943) TOM TYLER\ud83c\udf5515-CHAPTER CLIFFHANGER","author_name":"PizzaFlix","author_url":"https://www.youtube.com/@PizzaFLIX","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/UJBAO42VPak/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/UJBAO42VPak?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022The Phantom (1943) TOM TYLER\ud83c\udf5515-CHAPTER CLIFFHANGER\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — FileSystem.WriteFile — 01:49:28
+
+args: relativePath=src/js/FilmRepository.js, content=export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','UJBAO42VPak']
+    ];
+    const newIds = new Set(['G2TyAvCx_8s','fhyMqb8ahlM','8Hy6iFOwBes','UJBAO42VPak']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+result: OK — written src/js/FilmRepository.js (5757 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 01:49:42
+
+args: relativePath=docs/CATALOGO.md, content=# Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **5 agosto 2026** · **47 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=UJBAO42VPak)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=zrL1z1uZ1cQ)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FEhUitAddYs)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto comprende il nuovo collegamento di **Kronos**, **Secret Agent X-9**, **The Green Hornet** e **The Phantom**. Il link ricevuto per **Flight to Mars** era già presente e non è stato duplicato.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+result: OK — written docs/CATALOGO.md (4929 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 01:49:53
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (4340 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:49:58
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','UJBAO42VPak']
+    ];
+    const newIds = new Set(['G2TyAvCx_8s','fhyMqb8ahlM','8Hy6iFOwBes','UJBAO42VPak']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:49:58
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **5 agosto 2026** · **47 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=UJBAO42VPak)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=zrL1z1uZ1cQ)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FEhUitAddYs)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto comprende il nuovo collegamento di **Kronos**, **Secret Agent X-9**, **The Green Hornet** e **The Phantom**. Il link ricevuto per **Flight to Mars** era già presente e non è stato duplicato.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 01:49:58
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — StaticServer.Start — 01:50:01
+
+args: port=0
+result: http://127.0.0.1:52930
+
+---
+
+### AGENT — 01:50:06
+
+Normalizzo i domini e i percorsi errati (`youtbe`, `youube`, `watc`, `wath`) conservando gli ID video; ignoro i timestamp perché il catalogo collega i film dall’inizio. Verifico quindi titoli, disponibilità e duplicati via oEmbed, aggiungo in fondo solo i nuovi film e imposto questi come unico lotto “Novità”.
+Tutti e cinque gli ID sono pubblici e incorporabili. **Kronos** è una nuova copia di un film già presente, quindi sostituisco il vecchio video e sposto il record in fondo; **Flight to Mars** punta invece esattamente allo stesso ID già catalogato e non verrà duplicato. I tre nuovi contenuti sono i serial cinematografici **Secret Agent X-9** (1945), **The Green Hornet** (1940) e **The Phantom** (1943).
+Fatto. Ho corretto e verificato tutti i link.
+
+### Aggiunti
+
+- **Secret Agent X-9** (1945)
+- **The Green Hornet** (1940)
+- **The Phantom** (1943)
+
+### Aggiornati o già presenti
+
+- **Kronos** (1957): sostituito con la nuova copia restaurata e spostato in fondo al repository.
+- **Flight to Mars** (1951): era già presente con lo stesso ID, quindi non è stato duplicato.
+
+Kronos e i tre nuovi serial costituiscono ora l’unico lotto **Novità**. Il catalogo passa da **44 a 47 titoli**.
+
+Aggiornati anche `docs/CATALOGO.md`, `log.md` e `PROMPTS.md`.
+
+**Anteprima:** http://127.0.0.1:52930/
+
+---
+
+### USER — 07:54:57
+
+fai partire il web
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:55:00
+
+args: relativePath=PROMPTS.md
+result: # Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 07:55:05
+
+args: relativePath=PROMPTS.md, content=# Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+result: OK — written PROMPTS.md (1033 chars)
+
+---
+
+### TOOL — FileSystem.ListFiles — 07:55:07
+
+args: 
+result: [DIR]  .git
+[FILE] .git\COMMIT_EDITMSG
+[FILE] .git\config
+[FILE] .git\description
+[FILE] .git\FETCH_HEAD
+[FILE] .git\HEAD
+[DIR]  .git\hooks
+[FILE] .git\hooks\applypatch-msg.sample
+[FILE] .git\hooks\commit-msg.sample
+[FILE] .git\hooks\fsmonitor-watchman.sample
+[FILE] .git\hooks\post-update.sample
+[FILE] .git\hooks\pre-applypatch.sample
+[FILE] .git\hooks\pre-commit.sample
+[FILE] .git\hooks\pre-merge-commit.sample
+[FILE] .git\hooks\pre-push.sample
+[FILE] .git\hooks\pre-rebase.sample
+[FILE] .git\hooks\pre-receive.sample
+[FILE] .git\hooks\prepare-commit-msg.sample
+[FILE] .git\hooks\push-to-checkout.sample
+[FILE] .git\hooks\sendemail-validate.sample
+[FILE] .git\hooks\update.sample
+[FILE] .git\index
+[DIR]  .git\info
+[FILE] .git\info\exclude
+[DIR]  .git\logs
+[FILE] .git\logs\HEAD
+[DIR]  .git\logs\refs
+[DIR]  .git\logs\refs\heads
+[FILE] .git\logs\refs\heads\main
+[DIR]  .git\logs\refs\remotes
+[DIR]  .git\logs\refs\remotes\origin
+[FILE] .git\logs\refs\remotes\origin\HEAD
+[FILE] .git\logs\refs\remotes\origin\main
+[DIR]  .git\objects
+[DIR]  .git\objects\01
+[FILE] .git\objects\01\8fbe2d94cbf5c7e61d49fa352ebd5553e5ffcc
+[DIR]  .git\objects\03
+[FILE] .git\objects\03\3538c8de1b1559c3665ef20855b04dacf38f0f
+[FILE] .git\objects\03\b98db59437ec70096da2ec06da88c2eb15c1e3
+[DIR]  .git\objects\04
+[FILE] .git\objects\04\d3f1af1a3765bab2dd1db490ede503d7cfc7db
+[DIR]  .git\objects\05
+[FILE] .git\objects\05\861ec6b82fa4594842380868bcb5a53429a391
+[FILE] .git\objects\05\b2c9d19d6fe7195931303c384ef037097d90f5
+[DIR]  .git\objects\09
+[FILE] .git\objects\09\c251b627039b388dccf93cc8819939071127ca
+[DIR]  .git\objects\0c
+[FILE] .git\objects\0c\1717df412deb7be09079383e5448a47b4bb537
+[FILE] .git\objects\0c\8153fd7754d978b8b842bd2fafc924f1bed40a
+[FILE] .git\objects\0c\a7a8ff4a48c20ba0cdfd469d5843e292151d7e
+[DIR]  .git\objects\0d
+[FILE] .git\objects\0d\36f33ea084850a05c3f81bf516397245ea3779
+[FILE] .git\objects\0d\59d06d3255f5fcad51751fbb3123f7be6816a7
+[DIR]  .git\objects\0e
+[FILE] .git\objects\0e\255d60ee9a90dfffc71f8031201b2e85dde3f3
+[DIR]  .git\objects\13
+[FILE] .git\objects\13\1e6fa66eef3c65b3694dd357bcc525ffcaa827
+[DIR]  .git\objects\14
+[FILE] .git\objects\14\92bdf9dc669f42b11dc3034c343c9aa6e7df3f
+[DIR]  .git\objects\16
+[FILE] .git\objects\16\d4650986b792629d563e83ab2e8a5ba2af70ff
+[FILE] .git\objects\16\ef5c0d14506da3c499fd70c19dfff4f9174909
+[DIR]  .git\objects\18
+[FILE] .git\objects\18\12e35532d34f766d052323115f1d998434c291
+[DIR]  .git\objects\1a
+[FILE] .git\objects\1a\d5db200294227aa2fac9d9cfeeb35c4cb1b12c
+[DIR]  .git\objects\1d
+[FILE] .git\objects\1d\288d5cf5252c4cdd3982191eba16024d6a74b3
+[DIR]  .git\objects\1e
+[FILE] .git\objects\1e\d90f50807e28cd9948c7aa3b28a0300af3e77e
+[DIR]  .git\objects\20
+[FILE] .git\objects\20\29d0a18d46dbe66ed47ad7fd6a81b592973338
+[FILE] .git\objects\20\5c015361d9fbb95655e4ff02a0e052aa1e66b2
+[DIR]  .git\objects\23
+[FILE] .git\objects\23\00c84df3ac78ca0de1bc03c4a3bd33d05b773f
+[DIR]  .git\objects\24
+[FILE] .git\objects\24\1802103dc3c5f3eedc579d89af7ed0b796f8f7
+[DIR]  .git\objects\25
+[FILE] .git\objects\25\43f8bcd4b73dff243ce5dd91df66ea526e9af4
+[DIR]  .git\objects\26
+[FILE] .git\objects\26\62c18ba0b2dd9400bb8c60523e66c38c68244a
+[DIR]  .git\objects\27
+[FILE] .git\objects\27\0982d69ec9fdb39e3b424fc45a38f4de7cd0c3
+[FILE] .git\objects\27\0e7767e7af189b93792041c12630bb73dcba9d
+[DIR]  .git\objects\2b
+[FILE] .git\objects\2b\815c204e7c2dd3b106ee379fd9ca928b5dacac
+[DIR]  .git\objects\2c
+[FILE] .git\objects\2c\b71f590e4e6185035f0c8b6b85301171588fb0
+[DIR]  .git\objects\2e
+[FILE] .git\objects\2e\2bc6f21ad51bd65fd195afff33f01683c21c73
+[FILE] .git\objects\2e\2fa5c90f81fb1416553f12f45e1af433b7a8ac
+[FILE] .git\objects\2e\5369d83a183f012eaae87b8b1ff343dee27da5
+[FILE] .git\objects\2e\b015390c8f42e0b550f7c15d1305e41df293cf
+[DIR]  .git\objects\32
+[FILE] .git\objects\32\b6dc61e53ea908b65ae951189f77d73c1e9b45
+[FILE] .git\objects\32\dfd43a6e8b1cd0f36547449bd75b8702ea6645
+[DIR]  .git\objects\33
+[FILE] .git\objects\33\54942211a126fd9f27d786f1e40f95e6a3ab19
+[FILE] .git\objects\33\e302f00bb7801f69a158132e6ce012d56c5555
+[DIR]  .git\objects\35
+[FILE] .git\objects\35\ba91c0690f2da02cf98f0006c321776d51061d
+[FILE] .git\objects\35\f50af5dbd2842fa7e3405f8adef125c4e5c17b
+[DIR]  .git\objects\36
+[FILE] .git\objects\36\b3f0e1c68d280654b9420b4b9b5d2f23c01b50
+[DIR]  .git\objects\37
+[FILE] .git\objects\37\3ce1e8110e9d59732038f2aaf53e025e68379a
+[DIR]  .git\objects\3a
+[FILE] .git\objects\3a\97f0db52bcccd2f0ce8ae61c66d7fe6f251549
+[FILE] .git\objects\3a\f544ceac764860aa6c594517bc87b2dc96b651
+[DIR]  .git\objects\3d
+[FILE] .git\objects\3d\bc9efe2bcfa3b40466454bfb37dbeb84fb881b
+[DIR]  .git\objects\3f
+[FILE] .git\objects\3f\d277fc11de096ecae99d736c811411b3692952
+[DIR]  .git\objects\40
+[FILE] .git\objects\40\0f252c52633116405890393f86eaf0178c51d4
+[FILE] .git\objects\40\4b28c2839ff53e806cb4283a61613f4234cf70
+[FILE] .git\objects\40\c1f9fa525cc7b41efcd024dd3b3cc42faaeae8
+[DIR]  .git\objects\41
+[FILE] .git\objects\41\563569fe473b8d699ea5f9b73c19345be65079
+[DIR]  .git\objects\42
+[FILE] .git\objects\42\cfe622d0d5a9a22be1108da025edfa8ba5e8ad
+[DIR]  .git\objects\43
+[FILE] .git\objects\43\983153c1cc7351cefdb3843eb8ddb1b6645990
+[FILE] .git\objects\43\c16c49afcf8332de02fd3335019c11a9270856
+[DIR]  .git\objects\46
+[FILE] .git\objects\46\49b074a7716a577fab1aa72a1d3dc56a089282
+[DIR]  .git\objects\49
+[FILE] .git\objects\49\6a9bab0fccb34130839f9b3de7f0108b61211c
+[FILE] .git\objects\49\fcdc23bb00075ca72300088152a0d79346b0ce
+[DIR]  .git\objects\4c
+[FILE] .git\objects\4c\898b18c48b7d8952c9fa797e336d04d4ba8283
+[DIR]  .git\objects\4d
+[FILE] .git\objects\4d\73a440eb3f2ac9760ec0ba67bd10fb3c53546d
+[FILE] .git\objects\4d\a0de782f88d12531f1d927b91921b09dd8313c
+[DIR]  .git\objects\4f
+[FILE] .git\objects\4f\29e9ff61c4f8849dffa9a0fb80e673999455dd
+[DIR]  .git\objects\51
+[FILE] .git\objects\51\126eb8a1802f39b2a4981de805102de18b8d3f
+[FILE] .git\objects\51\73951aade062e8512425ad5c5130f65bd6c7fa
+[DIR]  .git\objects\55
+[FILE] .git\objects\55\5cc0d51f420f469f2256ceea84e41f118338cc
+[DIR]  .git\objects\58
+[FILE] .git\objects\58\745d4a3e6a1ffdb525f1d36b7d7963b30757fb
+[DIR]  .git\objects\59
+[FILE] .git\objects\59\43648c4e3dc2d9b51dbfcf610113de614b819e
+[FILE] .git\objects\59\ad9ee28978d17a51773d39ff4b42cb79ea3076
+[FILE] .git\objects\59\c17f7136cb9be1d7b73181892a8f931fc30a7d
+[DIR]  .git\objects\5a
+[FILE] .git\objects\5a\60417fe9016048d62b6e547b42453c3fa0f069
+[DIR]  .git\objects\5b
+[FILE] .git\objects\5b\0e0011759ff77c971901b3c9e709b932aee805
+[FILE] .git\objects\5b\22c4f2c82d8768dfcdd28980a31d623a481adc
+[DIR]  .git\objects\5e
+[FILE] .git\objects\5e\d19aba49f77e0275514b9e0ecac727af8bce22
+[DIR]  .git\objects\5f
+[FILE] .git\objects\5f\7d5ebcedaf8c824409577cb71bb2beab670656
+[FILE] .git\objects\5f\a3fad0a41afab54cb5ec2ac0594b975c80776f
+[DIR]  .git\objects\60
+[FILE] .git\objects\60\4da7da6d9db1624e0c66d8cd41e5611aa3464f
+[DIR]  .git\objects\61
+[FILE] .git\objects\61\31a693e6896b3a864529350c2a156676bc2032
+[DIR]  .git\objects\63
+[FILE] .git\objects\63\8d835665b83f9306b28044ad354e73a6b26492
+[DIR]  .git\objects\65
+[FILE] .git\objects\65\2e0faa8a9389f8d9c5aabe23a7820c3ed21c60
+[DIR]  .git\objects\66
+[FILE] .git\objects\66\0de3fa693ebde5375c3dcd99f1b7396babba2a
+[FILE] .git\objects\66\7b3d4f068eb48fbd1c0bd639722fbb6976253b
+[DIR]  .git\objects\67
+[FILE] .git\objects\67\7d4f7a5511aabbdbe46eba84ee2e77b833341b
+[DIR]  .git\objects\68
+[FILE] .git\objects\68\c8072c2bf41f507222d62b7c01a0d6f04b5b1e
+[DIR]  .git\objects\6a
+[FILE] .git\objects\6a\739c3a625c7718ce3d2ed782e48a3a9330515c
+[DIR]  .git\objects\6c
+[FILE] .git\objects\6c\320d17bd4d6fabaa2de9e19308a122025f1335
+[DIR]  .git\objects\6d
+[FILE] .git\objects\6d\026b3295f2b1b07a6d404cdf6be9427f182741
+[FILE] .git\objects\6d\c2cc7b3f5d53456b85783f591ccb69bddfcfdd
+[DIR]  .git\objects\70
+[FILE] .git\objects\70\dbf34b6d6fd41e4d4e06d23ea9cbfba30f8dae
+[DIR]  .git\objects\71
+[FILE] .git\objects\71\463e7677e341e3c4fa246afa1b689a956cfad2
+[FILE] .git\objects\71\a51e4f5008ff1653f184d86d2d8aca9a1604bd
+[DIR]  .git\objects\73
+[FILE] .git\objects\73\d21e9a957f9fa3f889c059b4d00078705a6a1e
+[DIR]  .git\objects\74
+[FILE] .git\objects\74\1f529a6b2e1b208735d139f8d91e0785c2e891
+[DIR]  .git\objects\7a
+[FILE] .git\objects\7a\d7c7b6d20d2e8119e027ef0aca0f452ee52ebd
+[FILE] .git\objects\7a\eefd854f0a886adf186291d4fdf0b9874a2f90
+[DIR]  .git\objects\7c
+[FILE] .git\objects\7c\ce10ec82cee4bd8a1c40f10718a5b6709900af
+[DIR]  .git\objects\7d
+[FILE] .git\objects\7d\ec4d917353c88a80d9afb4a6a9ca7173eb778c
+[DIR]  .git\objects\7e
+[FILE] .git\objects\7e\1d7ad980367a59ce1753cef7b379d14288c8fa
+[FILE] .git\objects\7e\f8844b5cfca09e6edf32f1534b6298c08bdb7a
+[DIR]  .git\objects\81
+[FILE] .git\objects\81\926aa4d8eb6e417362205a8592dda4621642bf
+[FILE] .git\objects\81\a42527bd58a4fef7a32dc0224edddb83881031
+[DIR]  .git\objects\82
+[FILE] .git\objects\82\4c239fd79bd293026519cd38f835d22075a904
+[DIR]  .git\objects\83
+[FILE] .git\objects\83\6ac70542546554e0d7fbdcad40418ac1e3465f
+[FILE] .git\objects\83\75dc7b267986bc9efb68fada44cd4913f47f7f
+[DIR]  .git\objects\86
+[FILE] .git\objects\86\4598bc92873737675c1cc226a1ad1109772227
+[DIR]  .git\objects\87
+[FILE] .git\objects\87\1d67da1950466be288ca73a8ce5e27ac5a28cf
+[DIR]  .git\objects\88
+[FILE] .git\objects\88\2621bdfd4a74b56d43ecd749caf402dd2e7f23
+[DIR]  .git\objects\89
+[FILE] .git\objects\89\ecbafb06b47bba156374c4bc314f889520ff53
+[DIR]  .git\objects\8a
+[FILE] .git\objects\8a\0bcdadad3741b1af6fb4e40a4bdb6291937b3d
+[DIR]  .git\objects\8b
+[FILE] .git\objects\8b\0a2f1edc33cd11a960fcec66b2a6f25e2031f0
+[FILE] .git\objects\8b\5de22ae0502d9b7a807fb0062e058a9f2f2b6b
+[DIR]  .git\objects\91
+[FILE] .git\objects\91\d33bc97238c1978ba21120495197c319f16b7e
+[DIR]  .git\objects\93
+[FILE] .git\objects\93\597259596c1a73ed043bf64e440ceae917506c
+[FILE] .git\objects\93\ca015d6034aa107e80b73d128d5973a2f83260
+[DIR]  .git\objects\94
+[FILE] .git\objects\94\cab20e665a1389cf23713ad57826d39d89be3e
+[DIR]  .git\objects\95
+[FILE] .git\objects\95\670280e5609613afb4e25c221607f0f9742169
+[DIR]  .git\objects\96
+[FILE] .git\objects\96\47ce729b6e4c5043b8cc50c4f9fcff2a128e80
+[FILE] .git\objects\96\fb383a6b4fd266022f93d2f7a8d5cda9ec773c
+[DIR]  .git\objects\99
+[FILE] .git\objects\99\2fe932f04ca092b6bf282fb45bce5b20c84ca1
+[DIR]  .git\objects\a0
+[FILE] .git\objects\a0\820439896206c3bc9bc2e99dd0666b85d014c1
+[DIR]  .git\objects\a1
+[FILE] .git\objects\a1\89ee4dd8516d9ba6a16f448d198055b305fea9
+[FILE] .git\objects\a1\b8df99adb0285c86ba59fee480d457e6b60923
+[FILE] .git\objects\a1\baed72c817b07e487237d218cf25373917203a
+[DIR]  .git\objects\a2
+[FILE] .git\objects\a2\2bc1ac48c0b732619b6ce0468e6dd6120ad745
+[FILE] .git\objects\a2\e8102f109108dd56ce7518bd746935f28d8324
+[DIR]  .git\objects\a3
+[FILE] .git\objects\a3\ee2ea84d79590f0ab367ba0bbdaace37e56b3d
+[DIR]  .git\objects\a4
+[FILE] .git\objects\a4\a2ec8c3cf5ff502c77bbc66f6087b20c5e74c6
+[FILE] .git\objects\a4\a7fc48d32be6e1b6d1907dbc218b2994f64132
+[DIR]  .git\objects\a7
+[FILE] .git\objects\a7\5108d8d8eac0bc0493a3e2ea7ea17dd9bf1fd5
+[DIR]  .git\objects\a8
+[FILE] .git\objects\a8\3d2156ff444a2fdfb5308b281361173d04a690
+[DIR]  .git\objects\a9
+[FILE] .git\objects\a9\07a1b0054d5e92a6b47fede68276c2258f299e
+[DIR]  .git\objects\aa
+[FILE] .git\objects\aa\4750cdb8e4607d3483cd69f3b6dd6a3b629141
+[FILE] .git\objects\aa\69041b68892c418a8df1a7e847338b6bb8db14
+[DIR]  .git\objects\ab
+[FILE] .git\objects\ab\b31b40bbe56fd84dae274daceb967fd4b1c0f0
+[DIR]  .git\objects\ac
+[FILE] .git\objects\ac\7a4a7975e351b5373dcb46f2ce59c927e809b3
+[DIR]  .git\objects\ad
+[FILE] .git\objects\ad\7e4035e0a9db6279aa4320c3b0e81bd0ce941e
+[DIR]  .git\objects\ae
+[FILE] .git\objects\ae\d80a876a39eba4b3b8a06e7349ff43ad143b46
+[DIR]  .git\objects\b0
+[FILE] .git\objects\b0\18d3a0e0e92b1836e586cb6d760864774e8c79
+[FILE] .git\objects\b0\3c3bd7178c482c650133c1f9db1e719a7a8b1f
+[FILE] .git\objects\b0\9d337f106bb6f0f6a0c3f98c221240711f019d
+[DIR]  .git\objects\b3
+[FILE] .git\objects\b3\41b8ecb6a91939e8adabf09e819102404e9873
+[FILE] .git\objects\b3\f77d2a64a6ce866ddc4d7bb99c53d6f0fb90c9
+[DIR]  .git\objects\b4
+[FILE] .git\objects\b4\fb3d7207f3df5e041e2faf232c1eec38da7dcf
+[DIR]  .git\objects\b5
+[FILE] .git\objects\b5\fc3e807cb967d7dfe798591da5c84ac3cdcac6
+[DIR]  .git\objects\ba
+[FILE] .git\objects\ba\02e914b05aeca9d0c30f4b449c2f9958a53dcd
+[DIR]  .git\objects\bb
+[FILE] .git\objects\bb\21417dd0270376548f0a5b3134634edefd822a
+[DIR]  .git\objects\bc
+[FILE] .git\objects\bc\162e142aa8e5a57b395aef3ac9aa5845d5072d
+[DIR]  .git\objects\be
+[FILE] .git\objects\be\93a354d8c97237a7866503c288b4128031168c
+[DIR]  .git\objects\bf
+[FILE] .git\objects\bf\bf33a0c7a8874e25dd980396966d0abc8108ef
+[DIR]  .git\objects\c0
+[FILE] .git\objects\c0\a451bedeb0f24b4b608d7649a56bbe6a83a9c0
+[DIR]  .git\objects\c1
+[FILE] .git\objects\c1\5034fb8e00a63297794b352f9bd9c47488b26f
+[DIR]  .git\objects\c3
+[FILE] .git\objects\c3\53d48f1d0ddbe039ed02b085b6a9c4858365ca
+[FILE] .git\objects\c3\91c1a453a4cd492cfc5db3a76beffb7fe271e1
+[DIR]  .git\objects\c7
+[FILE] .git\objects\c7\27d7331aa38dc1d7e902ee78a9c45ac68742f3
+[DIR]  .git\objects\c8
+[FILE] .git\objects\c8\4c3179aec233f7f6d72ab0dbe92a3524f92029
+[DIR]  .git\objects\ca
+[FILE] .git\objects\ca\53be77d95de897f2701879f08b97844f20d504
+[DIR]  .git\objects\cc
+[FILE] .git\objects\cc\1a0ef4f94f1c3d822c4ed716e1042a2f58cef1
+[FILE] .git\objects\cc\84f0ca05cb0efeae95d257c9d3ee6f7513f98f
+[DIR]  .git\objects\cd
+[FILE] .git\objects\cd\1ebc0ae2d7425888e27bd199e4ba9cdea5bf30
+[DIR]  .git\objects\ce
+[FILE] .git\objects\ce\6140333e79f0b1ca14aa065a3d3449da277b5b
+[DIR]  .git\objects\cf
+[FILE] .git\objects\cf\7ccf48731f19f174bccb0957ffa8fdd855b4dc
+[DIR]  .git\objects\d0
+[FILE] .git\objects\d0\20691f4861a57cfaf71bc02e1c74a5da4a3b3c
+[FILE] .git\objects\d0\8c0c6b8e54f26c178175122f5e9dbf9f14a949
+[DIR]  .git\objects\d1
+[FILE] .git\objects\d1\d69dc0583b9c37b85501e3a38091a84d8d3e4a
+[DIR]  .git\objects\d3
+[FILE] .git\objects\d3\d8f6b45d096bbe6ab0417c37c8b60beeef67d2
+[DIR]  .git\objects\d4
+[FILE] .git\objects\d4\f8b9894b6e5207a86f5c7ba51adf1aa1ce8546
+[DIR]  .git\objects\d5
+[FILE] .git\objects\d5\260dc635e9977a335c39cbeaec78a64276dd47
+[FILE] .git\objects\d5\31fbc178938200f7498775388b381db49516c3
+[FILE] .git\objects\d5\4d63a941898a5cb73c1cd8f793eea6c08e4ffb
+[FILE] .git\objects\d5\7d6fdcca8db2012548c50f9c0a41ee040d3f34
+[DIR]  .git\objects\d7
+[FILE] .git\objects\d7\7be9c7cb06071b9c5fc9876da42e20a897c874
+[DIR]  .git\objects\d9
+[FILE] .git\objects\d9\c11a39b5e2f0fe17dd1a3480cabc1f966d4931
+[DIR]  .git\objects\da
+[FILE] .git\objects\da\48d75aae865367503d5395f8f3d7d38dd0a4e7
+[DIR]  .git\objects\de
+[FILE] .git\objects\de\510716e35e25b0e8ed67c9408d93cb030a5ddc
+[FILE] .git\objects\de\9eda44a5f2bfaea9f38353e5ca0eedd5f5f6a6
+[DIR]  .git\objects\df
+[FILE] .git\objects\df\5252e7992f1801bb3b96f350be2c48a47b5f20
+[FILE] .git\objects\df\ad3d083c8274a451b485c856c61b1fea6a67e7
+[DIR]  .git\objects\e3
+[FILE] .git\objects\e3\878480dc97e69c8466f37a0027e664602800de
+[DIR]  .git\objects\e4
+[FILE] .git\objects\e4\90cf4445bd8082a86ede1ba7a4d3f812ab0da9
+[DIR]  .git\objects\e5
+[FILE] .git\objects\e5\0b71a1661a47da9bf3e413012851be1402207c
+[FILE] .git\objects\e5\9115176e3c0155bca58a7fdc0883577c4df94d
+[DIR]  .git\objects\e6
+[FILE] .git\objects\e6\71378a630ad2573f23c8548916909dc416eac6
+[DIR]  .git\objects\e9
+[FILE] .git\objects\e9\c00ca2ea8a47274455c38d12238904d10cff3e
+[DIR]  .git\objects\ec
+[FILE] .git\objects\ec\0544a9563f59de44fd0f4468d7cc92887576f3
+[DIR]  .git\objects\ed
+[FILE] .git\objects\ed\f32e38d95472e79b1ba044776004d7660df113
+[DIR]  .git\objects\ee
+[FILE] .git\objects\ee\b5a031c2cece1550cb1e345cffbd3338d7dfef
+[FILE] .git\objects\ee\d75be5aed03e129aa062877a25138765331b86
+[DIR]  .git\objects\f0
+[FILE] .git\objects\f0\8c970f29a839e8c6cf113d320a96179f92ff74
+[DIR]  .git\objects\f1
+[FILE] .git\objects\f1\13a5df36cc1b3546a9d394f98ee05e0aee0c3b
+[FILE] .git\objects\f1\a67a6b63da77d6103581338ae7b3cf28f42673
+[DIR]  .git\objects\f4
+[FILE] .git\objects\f4\7203161bea0d2f55e733c43edf08c9c5c7ee3d
+[FILE] .git\objects\f4\b0eedc2b346ba91537d5d63f029df39eeb7e1d
+[DIR]  .git\objects\f7
+[FILE] .git\objects\f7\954178bc67f9c4f6bdfb9d4a1c088c822ec53b
+[FILE] .git\objects\f7\c5c15e87136128ce16d071eca443dcfbf3507c
+[DIR]  .git\objects\f8
+[FILE] .git\objects\f8\a5459dbb593506c1f0b6a9879df7a66915b90d
+[DIR]  .git\objects\fa
+[FILE] .git\objects\fa\a894e525940787ee99a2af523e20e015e58798
+[FILE] .git\objects\fa\f12cce2550ec20fbd48cbb0188cb4ae096bb52
+[DIR]  .git\objects\fd
+[FILE] .git\objects\fd\2b99779ca99672bc5f7209741a36811ccf61c2
+[DIR]  .git\objects\ff
+[FILE] .git\objects\ff\f705c6a17f0f746d8cb03f36b8a51cda05703b
+[DIR]  .git\objects\info
+[DIR]  .git\objects\pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.idx
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.rev
+[FILE] .git\ORIG_HEAD
+[FILE] .git\packed-refs
+[DIR]  .git\refs
+[DIR]  .git\refs\heads
+[FILE] .git\refs\heads\main
+[DIR]  .git\refs\remotes
+[DIR]  .git\refs\remotes\origin
+[FILE] .git\refs\remotes\origin\HEAD
+[FILE] .git\refs\remotes\origin\main
+[DIR]  .git\refs\tags
+[DIR]  .github
+[DIR]  .github\workflows
+[FILE] .github\workflows\azure-static-web-apps-polite-forest-01433bd03.yml
+[FILE] .gitignore
+[DIR]  .ralfai
+[FILE] .ralfai\config.yaml
+[FILE] .ralfai\session.md
+[DIR]  docs
+[FILE] docs\CANALI.md
+[FILE] docs\CATALOGO.md
+[FILE] docs\ORION.md
+[FILE] docs\README.md
+[FILE] docs\UPDATE_WORKFLOW.md
+[FILE] LICENSE
+[DIR]  links
+[DIR]  links\__toadd__
+[FILE] links\(1) THEY CAME FROM BEYOND SPACE 🎬 Exclusive Full Sci-Fi Movie Premiere 🎬 English HD 2022 - YouTube.url
+[FILE] links\(1063) Leonard Nimoy’s Classic Sci-Fi Debut! - Zombies of the Stratosphere (1952) FULL MOVIE HD - YouTube.url
+[FILE] links\(1063) Tobor the Great 1954 Sci-Fi (colorized) - YouTube.url
+[FILE] links\(13) ITV Retro - YouTube.url
+[FILE] links\(1699) Meteor - Film Fantascienza Di Sean Connery Doppiato In Italiano - YouTube.url
+[FILE] links\(1717) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(1953) Frankenstein Meets the Space Monster (1965) - The Most Outrageous B-Movie Concept Ever Attempted- - YouTube.url
+[FILE] links\(1953) NEW HD RESTORATION 🍕Flight to Mars (1951) 🍕SCI-FI CLASSIC 🍕CAMERON MITCHELL🍕 FULL MOVIE - YouTube.url
+[FILE] links\(1960) Space： Above and Beyond 1995 E01&E02 Pilot Full Episode - YouTube.url
+[FILE] links\(2173) Viaggio Al Centro Del Tempo (1967) - YouTube.url
+[FILE] links\(2598) SPACEWALKER- IL TEMPO DEI PRIMI - Dai Produttori di Apollo 13 - Film Completo in Italiano - YouTube.url
+[FILE] links\(2615) Space-Age Sci-Fi - The Phantom Planet (Adventure, 1961) by William Marshall - Colorized Movie - YouTube.url
+[FILE] links\(2628) Battle of the Worlds (1961 Sci-Fi) An armed meteor is sent to destroy Earth... in 4K - YouTube.url
+[FILE] links\(2628) First Spaceship on Venus (1960 Sci-Fi) You are there... on man's most incredible journey! 4K - YouTube.url
+[FILE] links\(2628) The Atomic Brain (Sci-Fi, 1963) The Ultimate Experiment in Terror! Colorized HD Quality - YouTube.url
+[FILE] links\(2628) The Shape of Things to Come (1936 Sci-Fi) Directed by William Cameron Menzies - YouTube.url
+[FILE] links\(2628) Vincent Price - The Last Man on Earth (1964) Horror Movie directed by Ubaldo Ragona - Colorized - YouTube.url
+[FILE] links\(2631) The Aztec Mummy Against the Humanoid Robot 1958 (Horror, Sci-Fi) Directed by Rafael Portillo - YouTube.url
+[FILE] links\(2645) Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\(2658) Le avventure dell'astronave Orion 01 Aggressione dal Cosmo - YouTube.url
+[FILE] links\(2658) The Cosmic Man (1959) John Carradine, Bruce Bennett, Angela Greene - Sci-Fi Movie - YouTube.url
+[FILE] links\(2658) Thunderbirds Ep.4 - Terror in New York City - Full Episode - HD Remastered - YouTube.url
+[FILE] links\(2671) Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\(2682) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2682) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2682) Fire and Chaos Consume the Earth - SOLAR IMPACT - Sci-Fi, Action - Full Movie - YouTube.url
+[FILE] links\(2682) FIRST SPACESHIP ON VENUS (1960) - Full Movie - Space Sci-Fi Classic - YouTube.url
+[FILE] links\(2682) PHANTOM FROM SPACE (1953) - Full Movie - Sci-fi Horror Classic - YouTube.url
+[FILE] links\(2704) Battle Beyond the Sun 1959 (Adventure, Sci-Fi) Roger Corman - Movie - YouTube.url
+[FILE] links\(2704) Battle In Outer Space (1959 Sci-Fi) Space Wages War on Earth! Directed by Ishiro Honda - YouTube.url
+[FILE] links\(2704) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2704) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(2704) Roger Corman - The Wasp Woman (1959) Susan Cabot - Horror, Sci-Fi - Full Movie, Subtitles - YouTube.url
+[FILE] links\(2704) War of the Satellites (Horror, 1958) Dick Miller, Susan Cabot, Richard Devon - Movie - YouTube.url
+[FILE] links\(2723) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(2738) KRONOS (1957) – The Giant Alien Machine That Eats Energy - Full Sci-Fi Movie - YouTube.url
+[FILE] links\(2738) Roger Corman - War of the Satellites 1958 (Thriller, Sci-Fi) Colorized Movie - YouTube.url
+[FILE] links\(2750) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2750) Creature from Galaxy 27 (1958) Alien Horror - Directed by Bernard L. Kowalski + Commentary - YouTube.url
+[FILE] links\(2750) Post World War II Sci-Fi - The Day The Earth Stood Still - Full Movie - YouTube.url
+[FILE] links\(2771) Earth vs the Flying Saucers 1956 Film in English, Hugh Marlowe, Joan Taylor, Donald Curtis - YouTube.url
+[FILE] links\(2771) HEINLEIN'S EARLY SCIENCE FICTION MOVIES - Destination Moon & Project Moon Base. - YouTube.url
+[FILE] links\(2771) ROCKETSHIP X-M 🎬 Exclusive Full Adventure Sci-Fi Movie Premiere 🎬 English HD 2025 - YouTube.url
+[FILE] links\(2771) Target Earth 1954 Film in English, Richard Denning, Kathleen Crowley, Virginia Grey - YouTube.url
+[FILE] links\(2771) THE BLOB 1958 starring Steve McQueen - YouTube.url
+[FILE] links\(3) Meteor - Film Catastrofico Doppiato In Italiano! - YouTube.url
+[FILE] links\(30) The Day the Sky Exploded (Sci-Fi, 1958) Paul Hubschmid, Madeleine Fischer - Movie, Subtitles - YouTube.url
+[FILE] links\(31) It Will Steal Your Body! The Brain from Planet Arous (1957, Sci-Fi) Directed by Nathan Juran - YouTube.url
+[FILE] links\(333) 🚀 Earth Star Voyager (1988) – Full Movie - Sci-Fi Adventure Classic 🌌 - YouTube.url
+[FILE] links\(39) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(433) A 1960s Space Masterpiece- THE PHANTOM PLANET (Full Classic Film) - YouTube.url
+[FILE] links\(507) Battle Beyond the Stars - 1980 - George Peppard - Classic Sci-Fi Movie - YouTube.url
+[FILE] links\(521) DESTINATION MOON - The First Great Space Adventure - Full Free Sci-Fi Movie - YouTube.url
+[FILE] links\(536) Saturn 3 - 1980 - Kirk Douglas - Full Movie - YouTube.url
+[FILE] links\(577) 1966 - Terence Young's Triple Cross - MASTER-CRIMINAL! SUPER-SPY! AND ALL TRUE! - YouTube.url
+[FILE] links\(577) BALLE SPAZIALI e l’accordo SEGRETO con GEORGE LUCAS - YouTube.url
+[FILE] links\(577) IL MOSTRO DELL'ASTRONAVE - Film Completo in Italiano - Horror - YouTube.url
+[FILE] links\(577) ITA - HD - Segnali dal futuro - Knowing - con Nicolas Cage - Fantascienza - YouTube.url
+[FILE] links\(581) La 'cosa' da un altro mondo - Horror - Fantascienza - HD - Film completo in italiano - YouTube.url
+[FILE] links\(581) Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario - Film di fantascienza - YouTube.url
+[FILE] links\(582) Capricorn One 1978 ITALIA ( Film Completo HD ) - YouTube.url
+[FILE] links\(582) I Conquistatori Della Luna (Fantascienza 1952) - YouTube.url
+[FILE] links\(582) L' Isola Sconosciuta (Fantascienza 1948) - YouTube.url
+[FILE] links\(582) Pattuglia Spaziale - Episodio 4 - I disertori - YouTube.url
+[FILE] links\(582) Peter Thomas und die Raumpatrouille - YouTube.url
+[FILE] links\(582) Una Missione negli Abissi Risveglia una Creatura Mostruosa - Film d'Avventura Completo in Italiano - YouTube.url
+[FILE] links\(706) I magnifici sette nello spazio - 1980 - Film completo in italiano - YouTube.url
+[FILE] links\(800) The Champions - TV Series (1968-1969) Ep. 26 - Full Circle (Enhanced and Upscaled to 1080p) - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Deadly Invasion🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Thing From Inner Space🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(867) BATMAN (1943) - 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(867) WAR OF THE SATELLITES (1958) - B&W 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚 🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(900) NEW 4K RESTORATION🍕 Gorgo (1961) FULL 4K SPECIAL EDITION - YouTube.url
+[FILE] links\(901) Spacecraft Heist Sparks A Spy’s Romantic Adventure - FREE MOVIE - YouTube.url
+[FILE] links\(901) Twilight Zone Cool Space Car - YouTube.url
+[FILE] links\(94) Atomic-Age Adventure- Missile to the Moon (1958) Directed by Richard E. Cunha - YouTube.url
+[FILE] links\(943) Earth vs. the Flying Saucers — From Beyond The Stars… They Attack! - The Best Classic Films #1080p - YouTube.url
+[FILE] links\13 Best Sci-Fi Films of the 1960s That Everyone Overlooked - YouTube.url
+[FILE] links\15 Greatest Sci-Fi Movies Ever Made In 1960s That Are Still Incredible Today - YouTube.url
+[FILE] links\15 Sci-Fi Movies From the '50s That Still Hold Up Today - YouTube.url
+[FILE] links\Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\Flash Gordon Conquers the Universe (1940) Sci-Fi, Adventure - 12 Chapters - TV Serial Marathon - YouTube.url
+[FILE] links\Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\Missile to the Moon 1958 - Sci-Fi, Drama - Richard Travis, Cathy Downs, K.T. Stevens - Subtitles - YouTube.url
+[FILE] log.md
+[FILE] PROMPTS.md
+[FILE] README.md
+[DIR]  src
+[DIR]  src\assets
+[DIR]  src\assets\forbiddenplanet
+[FILE] src\assets\forbiddenplanet\5f09ba4e46d6141a95c9ebc1_Forbidden_Planet_Krell_lab_SMALL.jpeg
+[FILE] src\assets\forbiddenplanet\5f09ba4ece6fe3d7fe3d79aa_Forbidden_Planet_Krell_MachinebestC.png
+[FILE] src\assets\forbiddenplanet\image-w1280.webp
+[FILE] src\assets\forbiddenplanet\images (1).jpg
+[FILE] src\assets\forbiddenplanet\images (2).jpg
+[FILE] src\assets\forbiddenplanet\images (3).jpg
+[FILE] src\assets\forbiddenplanet\images.jpg
+[FILE] src\assets\forbiddenplanet\qd2e2HirVELvSKukcphg6n.jpg
+[FILE] src\assets\forbiddenplanet\s-l400.jpg
+[FILE] src\assets\forbiddenplanet\u148.jpg
+[FILE] src\assets\Forbiddenplanetposter.jpg
+[FILE] src\canali-youtube.html
+[FILE] src\il-pianeta-proibito.html
+[FILE] src\index.html
+[DIR]  src\js
+[FILE] src\js\Catalog.js
+[FILE] src\js\ChannelDirectory.js
+[FILE] src\js\channels.js
+[FILE] src\js\favorite.js
+[FILE] src\js\FavoriteFilmPage.js
+[FILE] src\js\FavoriteLink.js
+[FILE] src\js\FavoriteMenu.js
+[FILE] src\js\favorites.js
+[FILE] src\js\FilmCard.js
+[FILE] src\js\FilmRepository.js
+[FILE] src\js\FilmShelf.js
+[FILE] src\js\ForbiddenPlanetGallery.js
+[FILE] src\js\HomeTabs.js
+[FILE] src\js\IssueInvitation.js
+[FILE] src\js\KrellCivilization.js
+[FILE] src\js\LinkedInProfile.js
+[FILE] src\js\main.js
+[FILE] src\js\MarcoParenzanLink.js
+[FILE] src\js\orion.js
+[FILE] src\js\OrionEpisodeRepository.js
+[FILE] src\js\OrionSeriesPage.js
+[FILE] src\js\PlayerModal.js
+[FILE] src\js\PosterArtwork.js
+[FILE] src\js\RalfAILink.js
+[FILE] src\js\ResponsiveLayout.js
+[FILE] src\js\StickyHeader.js
+[FILE] src\js\YouTubeChannel.js
+[FILE] src\preferiti.html
+[FILE] src\raumpatrouille-orion.html
+
+---
+
+### TOOL — StaticServer.Start — 07:55:09
+
+args: port=0
+result: http://127.0.0.1:53390
+
+---
+
+### AGENT — 07:55:11
+
+Avvio il server statico dalla cartella `src/`; non sono necessarie modifiche al sito. Ti fornisco subito l’indirizzo locale dell’anteprima.
+Sito avviato:
+
+**http://127.0.0.1:53390/**
+
+---
+

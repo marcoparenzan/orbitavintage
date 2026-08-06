@@ -2,7 +2,7 @@
 
 Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
 
-Ultimo aggiornamento: **3 agosto 2026** · **42 titoli**.
+Ultimo aggiornamento: **5 agosto 2026** · **47 titoli**.
 
 ## Anni 1930
 
@@ -11,7 +11,10 @@ Ultimo aggiornamento: **3 agosto 2026** · **42 titoli**.
 ## Anni 1940
 
 - **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
 - **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=UJBAO42VPak)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
 - **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
 
 ## Anni 1950
@@ -20,11 +23,11 @@ Ultimo aggiornamento: **3 agosto 2026** · **42 titoli**.
 - **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
 - **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
 - **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
-- **1953 — [Project Moon Base](https://www.youtube.com/watch?v=9GJe_PBHJm8)**
 - **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
 - **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
 - **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
-- **1957 — [Kronos](https://www.youtube.com/watch?v=I3gI3eIiEPw)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
 - **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
 - **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
 - **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
@@ -47,11 +50,13 @@ Ultimo aggiornamento: **3 agosto 2026** · **42 titoli**.
 - **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
 - **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
 - **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
 - **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
 
 ## Anni 1970
 
 - **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
 - **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
 
 ## Anni 1980
@@ -74,7 +79,7 @@ Ultimo aggiornamento: **3 agosto 2026** · **42 titoli**.
 
 ## Nota sull'ordine di inserimento
 
-Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni nuovo titolo viene aggiunto in fondo. **Meteor** è quindi l'ultimo inserimento corrente, anche se cronologicamente appartiene al 1979.
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto comprende il nuovo collegamento di **Kronos**, **Secret Agent X-9**, **The Green Hornet** e **The Phantom**. Il link ricevuto per **Flight to Mars** era già presente e non è stato duplicato.
 
 ## Diritti
 

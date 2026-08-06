@@ -4,6 +4,31 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
 ### 4 agosto 2026
 
 #### Identità e collegamenti
