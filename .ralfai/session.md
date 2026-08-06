@@ -22152,3 +22152,8711 @@ Sito avviato:
 
 ---
 
+### USER — 17:36:39
+
+Nel file newfilms. ci sono nuovi film da aggiungere+
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:36:42
+
+args: relativePath=PROMPTS.md
+result: # Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 17:36:46
+
+args: relativePath=PROMPTS.md, content=# Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+4. **Richiesta:** "Nel file newfilms. ci sono nuovi film da aggiungere+"
+   **Intervento previsto:** individuare e leggere il file `newfilms`, verificare i link e i duplicati, aggiungere i film validi in fondo al repository come unico lotto Novità e sincronizzare catalogo e log.
+
+result: OK — written PROMPTS.md (1314 chars)
+
+---
+
+### TOOL — FileSystem.ListFiles — 17:36:48
+
+args: 
+result: [DIR]  .git
+[FILE] .git\COMMIT_EDITMSG
+[FILE] .git\config
+[FILE] .git\description
+[FILE] .git\FETCH_HEAD
+[FILE] .git\HEAD
+[DIR]  .git\hooks
+[FILE] .git\hooks\applypatch-msg.sample
+[FILE] .git\hooks\commit-msg.sample
+[FILE] .git\hooks\fsmonitor-watchman.sample
+[FILE] .git\hooks\post-update.sample
+[FILE] .git\hooks\pre-applypatch.sample
+[FILE] .git\hooks\pre-commit.sample
+[FILE] .git\hooks\pre-merge-commit.sample
+[FILE] .git\hooks\pre-push.sample
+[FILE] .git\hooks\pre-rebase.sample
+[FILE] .git\hooks\pre-receive.sample
+[FILE] .git\hooks\prepare-commit-msg.sample
+[FILE] .git\hooks\push-to-checkout.sample
+[FILE] .git\hooks\sendemail-validate.sample
+[FILE] .git\hooks\update.sample
+[FILE] .git\index
+[DIR]  .git\info
+[FILE] .git\info\exclude
+[DIR]  .git\logs
+[FILE] .git\logs\HEAD
+[DIR]  .git\logs\refs
+[DIR]  .git\logs\refs\heads
+[FILE] .git\logs\refs\heads\main
+[DIR]  .git\logs\refs\remotes
+[DIR]  .git\logs\refs\remotes\origin
+[FILE] .git\logs\refs\remotes\origin\HEAD
+[FILE] .git\logs\refs\remotes\origin\main
+[DIR]  .git\objects
+[DIR]  .git\objects\01
+[FILE] .git\objects\01\00c0d553d29e7408183c2f1b9c844aba81f687
+[FILE] .git\objects\01\8fbe2d94cbf5c7e61d49fa352ebd5553e5ffcc
+[DIR]  .git\objects\03
+[FILE] .git\objects\03\3538c8de1b1559c3665ef20855b04dacf38f0f
+[FILE] .git\objects\03\b98db59437ec70096da2ec06da88c2eb15c1e3
+[DIR]  .git\objects\04
+[FILE] .git\objects\04\d3f1af1a3765bab2dd1db490ede503d7cfc7db
+[DIR]  .git\objects\05
+[FILE] .git\objects\05\861ec6b82fa4594842380868bcb5a53429a391
+[FILE] .git\objects\05\b2c9d19d6fe7195931303c384ef037097d90f5
+[DIR]  .git\objects\09
+[FILE] .git\objects\09\c251b627039b388dccf93cc8819939071127ca
+[DIR]  .git\objects\0c
+[FILE] .git\objects\0c\1717df412deb7be09079383e5448a47b4bb537
+[FILE] .git\objects\0c\8153fd7754d978b8b842bd2fafc924f1bed40a
+[FILE] .git\objects\0c\a7a8ff4a48c20ba0cdfd469d5843e292151d7e
+[DIR]  .git\objects\0d
+[FILE] .git\objects\0d\36f33ea084850a05c3f81bf516397245ea3779
+[FILE] .git\objects\0d\59d06d3255f5fcad51751fbb3123f7be6816a7
+[DIR]  .git\objects\0e
+[FILE] .git\objects\0e\255d60ee9a90dfffc71f8031201b2e85dde3f3
+[DIR]  .git\objects\13
+[FILE] .git\objects\13\1e6fa66eef3c65b3694dd357bcc525ffcaa827
+[DIR]  .git\objects\14
+[FILE] .git\objects\14\92bdf9dc669f42b11dc3034c343c9aa6e7df3f
+[DIR]  .git\objects\16
+[FILE] .git\objects\16\d4650986b792629d563e83ab2e8a5ba2af70ff
+[FILE] .git\objects\16\ef5c0d14506da3c499fd70c19dfff4f9174909
+[DIR]  .git\objects\18
+[FILE] .git\objects\18\12e35532d34f766d052323115f1d998434c291
+[DIR]  .git\objects\1a
+[FILE] .git\objects\1a\d5db200294227aa2fac9d9cfeeb35c4cb1b12c
+[DIR]  .git\objects\1d
+[FILE] .git\objects\1d\288d5cf5252c4cdd3982191eba16024d6a74b3
+[DIR]  .git\objects\1e
+[FILE] .git\objects\1e\d90f50807e28cd9948c7aa3b28a0300af3e77e
+[DIR]  .git\objects\20
+[FILE] .git\objects\20\29d0a18d46dbe66ed47ad7fd6a81b592973338
+[FILE] .git\objects\20\5c015361d9fbb95655e4ff02a0e052aa1e66b2
+[DIR]  .git\objects\23
+[FILE] .git\objects\23\00c84df3ac78ca0de1bc03c4a3bd33d05b773f
+[DIR]  .git\objects\24
+[FILE] .git\objects\24\1802103dc3c5f3eedc579d89af7ed0b796f8f7
+[DIR]  .git\objects\25
+[FILE] .git\objects\25\43f8bcd4b73dff243ce5dd91df66ea526e9af4
+[DIR]  .git\objects\26
+[FILE] .git\objects\26\62c18ba0b2dd9400bb8c60523e66c38c68244a
+[DIR]  .git\objects\27
+[FILE] .git\objects\27\0982d69ec9fdb39e3b424fc45a38f4de7cd0c3
+[FILE] .git\objects\27\0e7767e7af189b93792041c12630bb73dcba9d
+[DIR]  .git\objects\2b
+[FILE] .git\objects\2b\815c204e7c2dd3b106ee379fd9ca928b5dacac
+[DIR]  .git\objects\2c
+[FILE] .git\objects\2c\b71f590e4e6185035f0c8b6b85301171588fb0
+[DIR]  .git\objects\2e
+[FILE] .git\objects\2e\2bc6f21ad51bd65fd195afff33f01683c21c73
+[FILE] .git\objects\2e\2fa5c90f81fb1416553f12f45e1af433b7a8ac
+[FILE] .git\objects\2e\5369d83a183f012eaae87b8b1ff343dee27da5
+[FILE] .git\objects\2e\b015390c8f42e0b550f7c15d1305e41df293cf
+[DIR]  .git\objects\32
+[FILE] .git\objects\32\b6dc61e53ea908b65ae951189f77d73c1e9b45
+[FILE] .git\objects\32\dfd43a6e8b1cd0f36547449bd75b8702ea6645
+[DIR]  .git\objects\33
+[FILE] .git\objects\33\54942211a126fd9f27d786f1e40f95e6a3ab19
+[FILE] .git\objects\33\e302f00bb7801f69a158132e6ce012d56c5555
+[DIR]  .git\objects\35
+[FILE] .git\objects\35\ba91c0690f2da02cf98f0006c321776d51061d
+[FILE] .git\objects\35\f50af5dbd2842fa7e3405f8adef125c4e5c17b
+[DIR]  .git\objects\36
+[FILE] .git\objects\36\b3f0e1c68d280654b9420b4b9b5d2f23c01b50
+[DIR]  .git\objects\37
+[FILE] .git\objects\37\3ce1e8110e9d59732038f2aaf53e025e68379a
+[DIR]  .git\objects\3a
+[FILE] .git\objects\3a\97f0db52bcccd2f0ce8ae61c66d7fe6f251549
+[FILE] .git\objects\3a\f544ceac764860aa6c594517bc87b2dc96b651
+[DIR]  .git\objects\3d
+[FILE] .git\objects\3d\bc9efe2bcfa3b40466454bfb37dbeb84fb881b
+[DIR]  .git\objects\3f
+[FILE] .git\objects\3f\d277fc11de096ecae99d736c811411b3692952
+[DIR]  .git\objects\40
+[FILE] .git\objects\40\0f252c52633116405890393f86eaf0178c51d4
+[FILE] .git\objects\40\4b28c2839ff53e806cb4283a61613f4234cf70
+[FILE] .git\objects\40\c1f9fa525cc7b41efcd024dd3b3cc42faaeae8
+[DIR]  .git\objects\41
+[FILE] .git\objects\41\563569fe473b8d699ea5f9b73c19345be65079
+[DIR]  .git\objects\42
+[FILE] .git\objects\42\cfe622d0d5a9a22be1108da025edfa8ba5e8ad
+[DIR]  .git\objects\43
+[FILE] .git\objects\43\983153c1cc7351cefdb3843eb8ddb1b6645990
+[FILE] .git\objects\43\c16c49afcf8332de02fd3335019c11a9270856
+[DIR]  .git\objects\46
+[FILE] .git\objects\46\49b074a7716a577fab1aa72a1d3dc56a089282
+[DIR]  .git\objects\49
+[FILE] .git\objects\49\6a9bab0fccb34130839f9b3de7f0108b61211c
+[FILE] .git\objects\49\fcdc23bb00075ca72300088152a0d79346b0ce
+[DIR]  .git\objects\4c
+[FILE] .git\objects\4c\898b18c48b7d8952c9fa797e336d04d4ba8283
+[DIR]  .git\objects\4d
+[FILE] .git\objects\4d\73a440eb3f2ac9760ec0ba67bd10fb3c53546d
+[FILE] .git\objects\4d\a0de782f88d12531f1d927b91921b09dd8313c
+[DIR]  .git\objects\4f
+[FILE] .git\objects\4f\29e9ff61c4f8849dffa9a0fb80e673999455dd
+[DIR]  .git\objects\51
+[FILE] .git\objects\51\126eb8a1802f39b2a4981de805102de18b8d3f
+[FILE] .git\objects\51\73951aade062e8512425ad5c5130f65bd6c7fa
+[DIR]  .git\objects\55
+[FILE] .git\objects\55\5cc0d51f420f469f2256ceea84e41f118338cc
+[DIR]  .git\objects\58
+[FILE] .git\objects\58\745d4a3e6a1ffdb525f1d36b7d7963b30757fb
+[DIR]  .git\objects\59
+[FILE] .git\objects\59\43648c4e3dc2d9b51dbfcf610113de614b819e
+[FILE] .git\objects\59\ad9ee28978d17a51773d39ff4b42cb79ea3076
+[FILE] .git\objects\59\c17f7136cb9be1d7b73181892a8f931fc30a7d
+[DIR]  .git\objects\5a
+[FILE] .git\objects\5a\60417fe9016048d62b6e547b42453c3fa0f069
+[DIR]  .git\objects\5b
+[FILE] .git\objects\5b\0e0011759ff77c971901b3c9e709b932aee805
+[FILE] .git\objects\5b\22c4f2c82d8768dfcdd28980a31d623a481adc
+[DIR]  .git\objects\5e
+[FILE] .git\objects\5e\d19aba49f77e0275514b9e0ecac727af8bce22
+[DIR]  .git\objects\5f
+[FILE] .git\objects\5f\7d5ebcedaf8c824409577cb71bb2beab670656
+[FILE] .git\objects\5f\a3fad0a41afab54cb5ec2ac0594b975c80776f
+[DIR]  .git\objects\60
+[FILE] .git\objects\60\4da7da6d9db1624e0c66d8cd41e5611aa3464f
+[DIR]  .git\objects\61
+[FILE] .git\objects\61\31a693e6896b3a864529350c2a156676bc2032
+[DIR]  .git\objects\63
+[FILE] .git\objects\63\8d835665b83f9306b28044ad354e73a6b26492
+[DIR]  .git\objects\65
+[FILE] .git\objects\65\2e0faa8a9389f8d9c5aabe23a7820c3ed21c60
+[DIR]  .git\objects\66
+[FILE] .git\objects\66\0de3fa693ebde5375c3dcd99f1b7396babba2a
+[FILE] .git\objects\66\7b3d4f068eb48fbd1c0bd639722fbb6976253b
+[DIR]  .git\objects\67
+[FILE] .git\objects\67\7d4f7a5511aabbdbe46eba84ee2e77b833341b
+[DIR]  .git\objects\68
+[FILE] .git\objects\68\c8072c2bf41f507222d62b7c01a0d6f04b5b1e
+[DIR]  .git\objects\6a
+[FILE] .git\objects\6a\739c3a625c7718ce3d2ed782e48a3a9330515c
+[DIR]  .git\objects\6c
+[FILE] .git\objects\6c\320d17bd4d6fabaa2de9e19308a122025f1335
+[DIR]  .git\objects\6d
+[FILE] .git\objects\6d\026b3295f2b1b07a6d404cdf6be9427f182741
+[FILE] .git\objects\6d\c2cc7b3f5d53456b85783f591ccb69bddfcfdd
+[DIR]  .git\objects\70
+[FILE] .git\objects\70\dbf34b6d6fd41e4d4e06d23ea9cbfba30f8dae
+[DIR]  .git\objects\71
+[FILE] .git\objects\71\463e7677e341e3c4fa246afa1b689a956cfad2
+[FILE] .git\objects\71\a51e4f5008ff1653f184d86d2d8aca9a1604bd
+[DIR]  .git\objects\73
+[FILE] .git\objects\73\400e1fad2f4f412d0443111778700f9294887d
+[FILE] .git\objects\73\d21e9a957f9fa3f889c059b4d00078705a6a1e
+[DIR]  .git\objects\74
+[FILE] .git\objects\74\1f529a6b2e1b208735d139f8d91e0785c2e891
+[DIR]  .git\objects\7a
+[FILE] .git\objects\7a\d7c7b6d20d2e8119e027ef0aca0f452ee52ebd
+[FILE] .git\objects\7a\eefd854f0a886adf186291d4fdf0b9874a2f90
+[DIR]  .git\objects\7c
+[FILE] .git\objects\7c\ce10ec82cee4bd8a1c40f10718a5b6709900af
+[DIR]  .git\objects\7d
+[FILE] .git\objects\7d\ec4d917353c88a80d9afb4a6a9ca7173eb778c
+[DIR]  .git\objects\7e
+[FILE] .git\objects\7e\1d7ad980367a59ce1753cef7b379d14288c8fa
+[FILE] .git\objects\7e\f8844b5cfca09e6edf32f1534b6298c08bdb7a
+[DIR]  .git\objects\81
+[FILE] .git\objects\81\926aa4d8eb6e417362205a8592dda4621642bf
+[FILE] .git\objects\81\a42527bd58a4fef7a32dc0224edddb83881031
+[DIR]  .git\objects\82
+[FILE] .git\objects\82\4c239fd79bd293026519cd38f835d22075a904
+[DIR]  .git\objects\83
+[FILE] .git\objects\83\6ac70542546554e0d7fbdcad40418ac1e3465f
+[FILE] .git\objects\83\75dc7b267986bc9efb68fada44cd4913f47f7f
+[DIR]  .git\objects\86
+[FILE] .git\objects\86\4598bc92873737675c1cc226a1ad1109772227
+[DIR]  .git\objects\87
+[FILE] .git\objects\87\1d67da1950466be288ca73a8ce5e27ac5a28cf
+[DIR]  .git\objects\88
+[FILE] .git\objects\88\2621bdfd4a74b56d43ecd749caf402dd2e7f23
+[DIR]  .git\objects\89
+[FILE] .git\objects\89\ecbafb06b47bba156374c4bc314f889520ff53
+[DIR]  .git\objects\8a
+[FILE] .git\objects\8a\0bcdadad3741b1af6fb4e40a4bdb6291937b3d
+[DIR]  .git\objects\8b
+[FILE] .git\objects\8b\0a2f1edc33cd11a960fcec66b2a6f25e2031f0
+[FILE] .git\objects\8b\5de22ae0502d9b7a807fb0062e058a9f2f2b6b
+[DIR]  .git\objects\8f
+[FILE] .git\objects\8f\53ca2a50afdab6ca3b3134cc257ca5f8c52ee4
+[DIR]  .git\objects\90
+[FILE] .git\objects\90\f96c64045db8e9eda3b4fd9e95d06ae5fb184a
+[DIR]  .git\objects\91
+[FILE] .git\objects\91\d33bc97238c1978ba21120495197c319f16b7e
+[DIR]  .git\objects\93
+[FILE] .git\objects\93\597259596c1a73ed043bf64e440ceae917506c
+[FILE] .git\objects\93\ca015d6034aa107e80b73d128d5973a2f83260
+[DIR]  .git\objects\94
+[FILE] .git\objects\94\cab20e665a1389cf23713ad57826d39d89be3e
+[DIR]  .git\objects\95
+[FILE] .git\objects\95\670280e5609613afb4e25c221607f0f9742169
+[DIR]  .git\objects\96
+[FILE] .git\objects\96\47ce729b6e4c5043b8cc50c4f9fcff2a128e80
+[FILE] .git\objects\96\fb383a6b4fd266022f93d2f7a8d5cda9ec773c
+[DIR]  .git\objects\99
+[FILE] .git\objects\99\2fe932f04ca092b6bf282fb45bce5b20c84ca1
+[DIR]  .git\objects\a0
+[FILE] .git\objects\a0\820439896206c3bc9bc2e99dd0666b85d014c1
+[DIR]  .git\objects\a1
+[FILE] .git\objects\a1\89ee4dd8516d9ba6a16f448d198055b305fea9
+[FILE] .git\objects\a1\b8df99adb0285c86ba59fee480d457e6b60923
+[FILE] .git\objects\a1\baed72c817b07e487237d218cf25373917203a
+[DIR]  .git\objects\a2
+[FILE] .git\objects\a2\2bc1ac48c0b732619b6ce0468e6dd6120ad745
+[FILE] .git\objects\a2\e8102f109108dd56ce7518bd746935f28d8324
+[DIR]  .git\objects\a3
+[FILE] .git\objects\a3\ee2ea84d79590f0ab367ba0bbdaace37e56b3d
+[DIR]  .git\objects\a4
+[FILE] .git\objects\a4\a2ec8c3cf5ff502c77bbc66f6087b20c5e74c6
+[FILE] .git\objects\a4\a7fc48d32be6e1b6d1907dbc218b2994f64132
+[DIR]  .git\objects\a7
+[FILE] .git\objects\a7\5108d8d8eac0bc0493a3e2ea7ea17dd9bf1fd5
+[DIR]  .git\objects\a8
+[FILE] .git\objects\a8\3d2156ff444a2fdfb5308b281361173d04a690
+[DIR]  .git\objects\a9
+[FILE] .git\objects\a9\07a1b0054d5e92a6b47fede68276c2258f299e
+[DIR]  .git\objects\aa
+[FILE] .git\objects\aa\4750cdb8e4607d3483cd69f3b6dd6a3b629141
+[FILE] .git\objects\aa\69041b68892c418a8df1a7e847338b6bb8db14
+[DIR]  .git\objects\ab
+[FILE] .git\objects\ab\b31b40bbe56fd84dae274daceb967fd4b1c0f0
+[DIR]  .git\objects\ac
+[FILE] .git\objects\ac\7a4a7975e351b5373dcb46f2ce59c927e809b3
+[DIR]  .git\objects\ad
+[FILE] .git\objects\ad\7e4035e0a9db6279aa4320c3b0e81bd0ce941e
+[DIR]  .git\objects\ae
+[FILE] .git\objects\ae\d80a876a39eba4b3b8a06e7349ff43ad143b46
+[DIR]  .git\objects\b0
+[FILE] .git\objects\b0\18d3a0e0e92b1836e586cb6d760864774e8c79
+[FILE] .git\objects\b0\3c3bd7178c482c650133c1f9db1e719a7a8b1f
+[FILE] .git\objects\b0\9d337f106bb6f0f6a0c3f98c221240711f019d
+[DIR]  .git\objects\b3
+[FILE] .git\objects\b3\41b8ecb6a91939e8adabf09e819102404e9873
+[FILE] .git\objects\b3\f77d2a64a6ce866ddc4d7bb99c53d6f0fb90c9
+[DIR]  .git\objects\b4
+[FILE] .git\objects\b4\fb3d7207f3df5e041e2faf232c1eec38da7dcf
+[DIR]  .git\objects\b5
+[FILE] .git\objects\b5\fc3e807cb967d7dfe798591da5c84ac3cdcac6
+[DIR]  .git\objects\ba
+[FILE] .git\objects\ba\02e914b05aeca9d0c30f4b449c2f9958a53dcd
+[DIR]  .git\objects\bb
+[FILE] .git\objects\bb\21417dd0270376548f0a5b3134634edefd822a
+[DIR]  .git\objects\bc
+[FILE] .git\objects\bc\162e142aa8e5a57b395aef3ac9aa5845d5072d
+[DIR]  .git\objects\be
+[FILE] .git\objects\be\93a354d8c97237a7866503c288b4128031168c
+[DIR]  .git\objects\bf
+[FILE] .git\objects\bf\bf33a0c7a8874e25dd980396966d0abc8108ef
+[DIR]  .git\objects\c0
+[FILE] .git\objects\c0\a451bedeb0f24b4b608d7649a56bbe6a83a9c0
+[DIR]  .git\objects\c1
+[FILE] .git\objects\c1\5034fb8e00a63297794b352f9bd9c47488b26f
+[DIR]  .git\objects\c3
+[FILE] .git\objects\c3\53d48f1d0ddbe039ed02b085b6a9c4858365ca
+[FILE] .git\objects\c3\91c1a453a4cd492cfc5db3a76beffb7fe271e1
+[DIR]  .git\objects\c4
+[FILE] .git\objects\c4\24c43dcf082d0c38bc9f4b329b18c0bd895f9d
+[DIR]  .git\objects\c7
+[FILE] .git\objects\c7\27d7331aa38dc1d7e902ee78a9c45ac68742f3
+[DIR]  .git\objects\c8
+[FILE] .git\objects\c8\4c3179aec233f7f6d72ab0dbe92a3524f92029
+[DIR]  .git\objects\ca
+[FILE] .git\objects\ca\53be77d95de897f2701879f08b97844f20d504
+[DIR]  .git\objects\cc
+[FILE] .git\objects\cc\1a0ef4f94f1c3d822c4ed716e1042a2f58cef1
+[FILE] .git\objects\cc\84f0ca05cb0efeae95d257c9d3ee6f7513f98f
+[DIR]  .git\objects\cd
+[FILE] .git\objects\cd\1ebc0ae2d7425888e27bd199e4ba9cdea5bf30
+[DIR]  .git\objects\ce
+[FILE] .git\objects\ce\6140333e79f0b1ca14aa065a3d3449da277b5b
+[DIR]  .git\objects\cf
+[FILE] .git\objects\cf\7ccf48731f19f174bccb0957ffa8fdd855b4dc
+[DIR]  .git\objects\d0
+[FILE] .git\objects\d0\20691f4861a57cfaf71bc02e1c74a5da4a3b3c
+[FILE] .git\objects\d0\8c0c6b8e54f26c178175122f5e9dbf9f14a949
+[DIR]  .git\objects\d1
+[FILE] .git\objects\d1\d69dc0583b9c37b85501e3a38091a84d8d3e4a
+[DIR]  .git\objects\d3
+[FILE] .git\objects\d3\d8f6b45d096bbe6ab0417c37c8b60beeef67d2
+[DIR]  .git\objects\d4
+[FILE] .git\objects\d4\f8b9894b6e5207a86f5c7ba51adf1aa1ce8546
+[DIR]  .git\objects\d5
+[FILE] .git\objects\d5\260dc635e9977a335c39cbeaec78a64276dd47
+[FILE] .git\objects\d5\31fbc178938200f7498775388b381db49516c3
+[FILE] .git\objects\d5\4d63a941898a5cb73c1cd8f793eea6c08e4ffb
+[FILE] .git\objects\d5\7d6fdcca8db2012548c50f9c0a41ee040d3f34
+[DIR]  .git\objects\d7
+[FILE] .git\objects\d7\7be9c7cb06071b9c5fc9876da42e20a897c874
+[DIR]  .git\objects\d8
+[FILE] .git\objects\d8\e2cbe004eed84920a5287e47b889077466d26d
+[DIR]  .git\objects\d9
+[FILE] .git\objects\d9\c11a39b5e2f0fe17dd1a3480cabc1f966d4931
+[DIR]  .git\objects\da
+[FILE] .git\objects\da\48d75aae865367503d5395f8f3d7d38dd0a4e7
+[DIR]  .git\objects\de
+[FILE] .git\objects\de\510716e35e25b0e8ed67c9408d93cb030a5ddc
+[FILE] .git\objects\de\9eda44a5f2bfaea9f38353e5ca0eedd5f5f6a6
+[DIR]  .git\objects\df
+[FILE] .git\objects\df\5252e7992f1801bb3b96f350be2c48a47b5f20
+[FILE] .git\objects\df\ad3d083c8274a451b485c856c61b1fea6a67e7
+[DIR]  .git\objects\e2
+[FILE] .git\objects\e2\21d445c92725d7fa4971112169abcc9e575c88
+[DIR]  .git\objects\e3
+[FILE] .git\objects\e3\878480dc97e69c8466f37a0027e664602800de
+[DIR]  .git\objects\e4
+[FILE] .git\objects\e4\90cf4445bd8082a86ede1ba7a4d3f812ab0da9
+[DIR]  .git\objects\e5
+[FILE] .git\objects\e5\0b71a1661a47da9bf3e413012851be1402207c
+[FILE] .git\objects\e5\9115176e3c0155bca58a7fdc0883577c4df94d
+[DIR]  .git\objects\e6
+[FILE] .git\objects\e6\71378a630ad2573f23c8548916909dc416eac6
+[DIR]  .git\objects\e9
+[FILE] .git\objects\e9\c00ca2ea8a47274455c38d12238904d10cff3e
+[DIR]  .git\objects\ec
+[FILE] .git\objects\ec\0544a9563f59de44fd0f4468d7cc92887576f3
+[DIR]  .git\objects\ed
+[FILE] .git\objects\ed\77059395fd70a801d48c47f9b975909d361234
+[FILE] .git\objects\ed\f32e38d95472e79b1ba044776004d7660df113
+[DIR]  .git\objects\ee
+[FILE] .git\objects\ee\b5a031c2cece1550cb1e345cffbd3338d7dfef
+[FILE] .git\objects\ee\d75be5aed03e129aa062877a25138765331b86
+[DIR]  .git\objects\f0
+[FILE] .git\objects\f0\8c970f29a839e8c6cf113d320a96179f92ff74
+[DIR]  .git\objects\f1
+[FILE] .git\objects\f1\13a5df36cc1b3546a9d394f98ee05e0aee0c3b
+[FILE] .git\objects\f1\a67a6b63da77d6103581338ae7b3cf28f42673
+[DIR]  .git\objects\f4
+[FILE] .git\objects\f4\7203161bea0d2f55e733c43edf08c9c5c7ee3d
+[FILE] .git\objects\f4\b0eedc2b346ba91537d5d63f029df39eeb7e1d
+[DIR]  .git\objects\f7
+[FILE] .git\objects\f7\954178bc67f9c4f6bdfb9d4a1c088c822ec53b
+[FILE] .git\objects\f7\c5c15e87136128ce16d071eca443dcfbf3507c
+[DIR]  .git\objects\f8
+[FILE] .git\objects\f8\a5459dbb593506c1f0b6a9879df7a66915b90d
+[DIR]  .git\objects\fa
+[FILE] .git\objects\fa\a894e525940787ee99a2af523e20e015e58798
+[FILE] .git\objects\fa\f12cce2550ec20fbd48cbb0188cb4ae096bb52
+[DIR]  .git\objects\fd
+[FILE] .git\objects\fd\2b99779ca99672bc5f7209741a36811ccf61c2
+[DIR]  .git\objects\ff
+[FILE] .git\objects\ff\f705c6a17f0f746d8cb03f36b8a51cda05703b
+[DIR]  .git\objects\info
+[DIR]  .git\objects\pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.idx
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.rev
+[FILE] .git\ORIG_HEAD
+[FILE] .git\packed-refs
+[DIR]  .git\refs
+[DIR]  .git\refs\heads
+[FILE] .git\refs\heads\main
+[DIR]  .git\refs\remotes
+[DIR]  .git\refs\remotes\origin
+[FILE] .git\refs\remotes\origin\HEAD
+[FILE] .git\refs\remotes\origin\main
+[DIR]  .git\refs\tags
+[DIR]  .github
+[DIR]  .github\workflows
+[FILE] .github\workflows\azure-static-web-apps-polite-forest-01433bd03.yml
+[FILE] .gitignore
+[DIR]  .ralfai
+[FILE] .ralfai\config.yaml
+[FILE] .ralfai\session.md
+[DIR]  docs
+[FILE] docs\CANALI.md
+[FILE] docs\CATALOGO.md
+[FILE] docs\ORION.md
+[FILE] docs\README.md
+[FILE] docs\UPDATE_WORKFLOW.md
+[FILE] LICENSE
+[DIR]  links
+[DIR]  links\__toadd__
+[FILE] links\(1) THEY CAME FROM BEYOND SPACE 🎬 Exclusive Full Sci-Fi Movie Premiere 🎬 English HD 2022 - YouTube.url
+[FILE] links\(1063) Leonard Nimoy’s Classic Sci-Fi Debut! - Zombies of the Stratosphere (1952) FULL MOVIE HD - YouTube.url
+[FILE] links\(1063) Tobor the Great 1954 Sci-Fi (colorized) - YouTube.url
+[FILE] links\(13) ITV Retro - YouTube.url
+[FILE] links\(1699) Meteor - Film Fantascienza Di Sean Connery Doppiato In Italiano - YouTube.url
+[FILE] links\(1717) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(1953) Frankenstein Meets the Space Monster (1965) - The Most Outrageous B-Movie Concept Ever Attempted- - YouTube.url
+[FILE] links\(1953) NEW HD RESTORATION 🍕Flight to Mars (1951) 🍕SCI-FI CLASSIC 🍕CAMERON MITCHELL🍕 FULL MOVIE - YouTube.url
+[FILE] links\(1960) Space： Above and Beyond 1995 E01&E02 Pilot Full Episode - YouTube.url
+[FILE] links\(2173) Viaggio Al Centro Del Tempo (1967) - YouTube.url
+[FILE] links\(2598) SPACEWALKER- IL TEMPO DEI PRIMI - Dai Produttori di Apollo 13 - Film Completo in Italiano - YouTube.url
+[FILE] links\(2615) Space-Age Sci-Fi - The Phantom Planet (Adventure, 1961) by William Marshall - Colorized Movie - YouTube.url
+[FILE] links\(2628) Battle of the Worlds (1961 Sci-Fi) An armed meteor is sent to destroy Earth... in 4K - YouTube.url
+[FILE] links\(2628) First Spaceship on Venus (1960 Sci-Fi) You are there... on man's most incredible journey! 4K - YouTube.url
+[FILE] links\(2628) The Atomic Brain (Sci-Fi, 1963) The Ultimate Experiment in Terror! Colorized HD Quality - YouTube.url
+[FILE] links\(2628) The Shape of Things to Come (1936 Sci-Fi) Directed by William Cameron Menzies - YouTube.url
+[FILE] links\(2628) Vincent Price - The Last Man on Earth (1964) Horror Movie directed by Ubaldo Ragona - Colorized - YouTube.url
+[FILE] links\(2631) The Aztec Mummy Against the Humanoid Robot 1958 (Horror, Sci-Fi) Directed by Rafael Portillo - YouTube.url
+[FILE] links\(2645) Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\(2658) Le avventure dell'astronave Orion 01 Aggressione dal Cosmo - YouTube.url
+[FILE] links\(2658) The Cosmic Man (1959) John Carradine, Bruce Bennett, Angela Greene - Sci-Fi Movie - YouTube.url
+[FILE] links\(2658) Thunderbirds Ep.4 - Terror in New York City - Full Episode - HD Remastered - YouTube.url
+[FILE] links\(2671) Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\(2682) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2682) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2682) Fire and Chaos Consume the Earth - SOLAR IMPACT - Sci-Fi, Action - Full Movie - YouTube.url
+[FILE] links\(2682) FIRST SPACESHIP ON VENUS (1960) - Full Movie - Space Sci-Fi Classic - YouTube.url
+[FILE] links\(2682) PHANTOM FROM SPACE (1953) - Full Movie - Sci-fi Horror Classic - YouTube.url
+[FILE] links\(2704) Battle Beyond the Sun 1959 (Adventure, Sci-Fi) Roger Corman - Movie - YouTube.url
+[FILE] links\(2704) Battle In Outer Space (1959 Sci-Fi) Space Wages War on Earth! Directed by Ishiro Honda - YouTube.url
+[FILE] links\(2704) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2704) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(2704) Roger Corman - The Wasp Woman (1959) Susan Cabot - Horror, Sci-Fi - Full Movie, Subtitles - YouTube.url
+[FILE] links\(2704) War of the Satellites (Horror, 1958) Dick Miller, Susan Cabot, Richard Devon - Movie - YouTube.url
+[FILE] links\(2723) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(2738) KRONOS (1957) – The Giant Alien Machine That Eats Energy - Full Sci-Fi Movie - YouTube.url
+[FILE] links\(2738) Roger Corman - War of the Satellites 1958 (Thriller, Sci-Fi) Colorized Movie - YouTube.url
+[FILE] links\(2750) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2750) Creature from Galaxy 27 (1958) Alien Horror - Directed by Bernard L. Kowalski + Commentary - YouTube.url
+[FILE] links\(2750) Post World War II Sci-Fi - The Day The Earth Stood Still - Full Movie - YouTube.url
+[FILE] links\(2771) Earth vs the Flying Saucers 1956 Film in English, Hugh Marlowe, Joan Taylor, Donald Curtis - YouTube.url
+[FILE] links\(2771) HEINLEIN'S EARLY SCIENCE FICTION MOVIES - Destination Moon & Project Moon Base. - YouTube.url
+[FILE] links\(2771) ROCKETSHIP X-M 🎬 Exclusive Full Adventure Sci-Fi Movie Premiere 🎬 English HD 2025 - YouTube.url
+[FILE] links\(2771) Target Earth 1954 Film in English, Richard Denning, Kathleen Crowley, Virginia Grey - YouTube.url
+[FILE] links\(2771) THE BLOB 1958 starring Steve McQueen - YouTube.url
+[FILE] links\(3) Meteor - Film Catastrofico Doppiato In Italiano! - YouTube.url
+[FILE] links\(30) The Day the Sky Exploded (Sci-Fi, 1958) Paul Hubschmid, Madeleine Fischer - Movie, Subtitles - YouTube.url
+[FILE] links\(31) It Will Steal Your Body! The Brain from Planet Arous (1957, Sci-Fi) Directed by Nathan Juran - YouTube.url
+[FILE] links\(333) 🚀 Earth Star Voyager (1988) – Full Movie - Sci-Fi Adventure Classic 🌌 - YouTube.url
+[FILE] links\(39) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(433) A 1960s Space Masterpiece- THE PHANTOM PLANET (Full Classic Film) - YouTube.url
+[FILE] links\(507) Battle Beyond the Stars - 1980 - George Peppard - Classic Sci-Fi Movie - YouTube.url
+[FILE] links\(521) DESTINATION MOON - The First Great Space Adventure - Full Free Sci-Fi Movie - YouTube.url
+[FILE] links\(536) Saturn 3 - 1980 - Kirk Douglas - Full Movie - YouTube.url
+[FILE] links\(577) 1966 - Terence Young's Triple Cross - MASTER-CRIMINAL! SUPER-SPY! AND ALL TRUE! - YouTube.url
+[FILE] links\(577) BALLE SPAZIALI e l’accordo SEGRETO con GEORGE LUCAS - YouTube.url
+[FILE] links\(577) IL MOSTRO DELL'ASTRONAVE - Film Completo in Italiano - Horror - YouTube.url
+[FILE] links\(577) ITA - HD - Segnali dal futuro - Knowing - con Nicolas Cage - Fantascienza - YouTube.url
+[FILE] links\(581) La 'cosa' da un altro mondo - Horror - Fantascienza - HD - Film completo in italiano - YouTube.url
+[FILE] links\(581) Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario - Film di fantascienza - YouTube.url
+[FILE] links\(582) Capricorn One 1978 ITALIA ( Film Completo HD ) - YouTube.url
+[FILE] links\(582) I Conquistatori Della Luna (Fantascienza 1952) - YouTube.url
+[FILE] links\(582) L' Isola Sconosciuta (Fantascienza 1948) - YouTube.url
+[FILE] links\(582) Pattuglia Spaziale - Episodio 4 - I disertori - YouTube.url
+[FILE] links\(582) Peter Thomas und die Raumpatrouille - YouTube.url
+[FILE] links\(582) Una Missione negli Abissi Risveglia una Creatura Mostruosa - Film d'Avventura Completo in Italiano - YouTube.url
+[FILE] links\(706) I magnifici sette nello spazio - 1980 - Film completo in italiano - YouTube.url
+[FILE] links\(800) The Champions - TV Series (1968-1969) Ep. 26 - Full Circle (Enhanced and Upscaled to 1080p) - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Deadly Invasion🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Thing From Inner Space🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(867) BATMAN (1943) - 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(867) WAR OF THE SATELLITES (1958) - B&W 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚 🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(900) NEW 4K RESTORATION🍕 Gorgo (1961) FULL 4K SPECIAL EDITION - YouTube.url
+[FILE] links\(901) Spacecraft Heist Sparks A Spy’s Romantic Adventure - FREE MOVIE - YouTube.url
+[FILE] links\(901) Twilight Zone Cool Space Car - YouTube.url
+[FILE] links\(94) Atomic-Age Adventure- Missile to the Moon (1958) Directed by Richard E. Cunha - YouTube.url
+[FILE] links\(943) Earth vs. the Flying Saucers — From Beyond The Stars… They Attack! - The Best Classic Films #1080p - YouTube.url
+[FILE] links\13 Best Sci-Fi Films of the 1960s That Everyone Overlooked - YouTube.url
+[FILE] links\15 Greatest Sci-Fi Movies Ever Made In 1960s That Are Still Incredible Today - YouTube.url
+[FILE] links\15 Sci-Fi Movies From the '50s That Still Hold Up Today - YouTube.url
+[FILE] links\Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\Flash Gordon Conquers the Universe (1940) Sci-Fi, Adventure - 12 Chapters - TV Serial Marathon - YouTube.url
+[FILE] links\Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\Missile to the Moon 1958 - Sci-Fi, Drama - Richard Travis, Cathy Downs, K.T. Stevens - Subtitles - YouTube.url
+[FILE] log.md
+[FILE] newfilms
+[FILE] PROMPTS.md
+[FILE] README.md
+[DIR]  src
+[DIR]  src\assets
+[DIR]  src\assets\forbiddenplanet
+[FILE] src\assets\forbiddenplanet\5f09ba4e46d6141a95c9ebc1_Forbidden_Planet_Krell_lab_SMALL.jpeg
+[FILE] src\assets\forbiddenplanet\5f09ba4ece6fe3d7fe3d79aa_Forbidden_Planet_Krell_MachinebestC.png
+[FILE] src\assets\forbiddenplanet\image-w1280.webp
+[FILE] src\assets\forbiddenplanet\images (1).jpg
+[FILE] src\assets\forbiddenplanet\images (2).jpg
+[FILE] src\assets\forbiddenplanet\images (3).jpg
+[FILE] src\assets\forbiddenplanet\images.jpg
+[FILE] src\assets\forbiddenplanet\qd2e2HirVELvSKukcphg6n.jpg
+[FILE] src\assets\forbiddenplanet\s-l400.jpg
+[FILE] src\assets\forbiddenplanet\u148.jpg
+[FILE] src\assets\Forbiddenplanetposter.jpg
+[FILE] src\canali-youtube.html
+[FILE] src\il-pianeta-proibito.html
+[FILE] src\index.html
+[DIR]  src\js
+[FILE] src\js\Catalog.js
+[FILE] src\js\ChannelDirectory.js
+[FILE] src\js\channels.js
+[FILE] src\js\favorite.js
+[FILE] src\js\FavoriteFilmPage.js
+[FILE] src\js\FavoriteLink.js
+[FILE] src\js\FavoriteMenu.js
+[FILE] src\js\favorites.js
+[FILE] src\js\FilmCard.js
+[FILE] src\js\FilmRepository.js
+[FILE] src\js\FilmShelf.js
+[FILE] src\js\ForbiddenPlanetGallery.js
+[FILE] src\js\HomeTabs.js
+[FILE] src\js\IssueInvitation.js
+[FILE] src\js\KrellCivilization.js
+[FILE] src\js\LinkedInProfile.js
+[FILE] src\js\main.js
+[FILE] src\js\MarcoParenzanLink.js
+[FILE] src\js\orion.js
+[FILE] src\js\OrionEpisodeRepository.js
+[FILE] src\js\OrionSeriesPage.js
+[FILE] src\js\PlayerModal.js
+[FILE] src\js\PosterArtwork.js
+[FILE] src\js\RalfAILink.js
+[FILE] src\js\ResponsiveLayout.js
+[FILE] src\js\StickyHeader.js
+[FILE] src\js\YouTubeChannel.js
+[FILE] src\preferiti.html
+[FILE] src\raumpatrouille-orion.html
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:36:51
+
+args: relativePath=newfilms
+result: https://www.youtube.com/watch?v=mewRC9y_mMM
+https://www.youtube.com/watch?v=UppWqgsKF_Q
+https://www.youtube.com/watch?v=3GumuFLYf3s
+https://www.youtube.com/watch?v=QSseP8A-S9s
+https://www.youtube.com/watch?v=xrXkJw6NiO8
+https://www.youtube.com/watch?v=FXKxEyh6A5k
+https://www.youtube.com/watch?v=3GumuFLYf3s
+https://www.youtube.com/watch?v=cKhZjQ1YtBU
+https://www.youtube.com/watch?v=ZFucCXherLg
+
+https://www.youtube.com/watch?v=9vGu55liVMM
+https://www.youtube.com/watch?v=jI1k35m-aG8
+https://www.youtube.com/watch?v=hZQJCdIaG28
+https://www.youtube.com/watch?v=giV-Kz9qe_o
+https://www.youtube.com/watch?v=rw-bMtsjVc8
+https://www.youtube.com/watch?v=yNtIc4zPbmE
+https://www.youtube.com/watch?v=UbRWcpLs9fw
+https://www.youtube.com/watch?v=PShoZWXyWKA
+https://www.youtube.com/watch?v=PShoZWXyWKA
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:36:51
+
+args: relativePath=docs/UPDATE_WORKFLOW.md
+result: # Procedura di aggiornamento del catalogo
+
+Questa checklist è la memoria operativa persistente di Orbita Vintage. Deve essere riletta ogni volta che Marco fornisce nuovi nomi o collegamenti da aggiungere.
+
+## Regole fondamentali
+
+1. **Non riordinare fisicamente `rows`.** La posizione in `src/js/FilmRepository.js` rappresenta l'ordine storico di inserimento.
+2. **Aggiungere sempre in fondo.** Anche se un film è più vecchio degli altri, il suo nuovo record va in coda.
+3. **Un solo lotto “Novità”.** Quando arriva un nuovo lotto, tutti i precedenti smettono di essere nuovi e `newIds` deve contenere soltanto gli ID appena aggiunti.
+4. **Non inventare disponibilità.** Un video privato, rimosso, non incorporabile o dubbio va segnalato e non presentato come funzionante.
+5. **Tenere sincronizzati sito e documentazione.** `FilmRepository.js`, `docs/CATALOGO.md` e `log.md` devono descrivere lo stesso catalogo.
+
+## Checklist per ogni nuovo titolo
+
+### 1. Interpretazione e verifica
+
+- Correggere refusi evidenti nei titoli e nei protocolli URL, per esempio `htps://` → `https://`.
+- Se viene fornito un URL, estrarre e verificare l'ID YouTube.
+- Provare YouTube oEmbed quando possibile per controllare titolo, disponibilità e canale.
+- Controllare che l'ID e il titolo non siano già presenti nel repository.
+- Controllare separatamente se il proprietario consente l'incorporamento: un link funzionante non garantisce che il player embedded sia autorizzato.
+- Se il collegamento non è verificabile automaticamente, dichiararlo senza sostenere che sia sicuramente funzionante.
+
+### 2. Raccolta dei metadati
+
+Per ogni film determinare:
+
+- titolo corretto;
+- anno dell'opera;
+- uno o più generi coerenti con quelli già usati;
+- protagonisti principali;
+- ID del video YouTube;
+- eventuale scelta manuale `featured`.
+
+I collegamenti YouTube, Wikipedia e IMDb vengono derivati dal repository. Verificare comunque che le ricerche generate siano sensate.
+
+### 3. Aggiornamento di `FilmRepository.js`
+
+- Aggiungere ogni nuovo record **alla fine** dell'array `rows`.
+- Non spostare i record esistenti per anno o titolo.
+- Sostituire `newIds` con l'insieme degli ID del nuovo lotto.
+- Lasciare invariato `featuredIds`, salvo richiesta di Marco o necessità dovuta a una rimozione.
+- Se un titolo viene rimosso, cancellarlo anche da `newIds` e `featuredIds`.
+
+Formato corrente del record:
+
+```js
+['Titolo', 1956, 'Genere, Altro genere', 'Interprete, Interprete', 'youtubeId']
+```
+
+### 4. Aggiornamento del catalogo Markdown
+
+Aggiornare `docs/CATALOGO.md`:
+
+- inserire il titolo nella sezione del decennio corretto;
+- mantenere l'ordinamento per anno all'interno del documento;
+- aggiungere il link YouTube completo;
+- aggiornare data e numero totale dei titoli;
+- aggiornare la nota sull'ultimo inserimento, se necessario.
+
+Il catalogo Markdown è cronologico per anno; il repository JavaScript resta invece ordinato per inserimento.
+
+### 5. Aggiornamento del log
+
+Aggiungere in cima alla cronologia di `log.md` data, titoli aggiunti/rimossi/sostituiti, URL corretti, variazioni ai film in evidenza e nuovo totale.
+
+### 6. Controllo tecnico
+
+- Rileggere i file modificati.
+- Controllare virgole, parentesi, import/export e ID duplicati.
+- Verificare che `newIds` contenga soltanto il lotto corrente.
+- Verificare che repository e catalogo Markdown siano sincronizzati.
+- Avviare il server statico e controllare homepage, schede, ricerca e player.
+- Controllare il player anche sul dominio pubblico: YouTube Error 153 può dipendere dall'assenza del referrer o dalle policy di hosting.
+- Non impostare sul sito `Referrer-Policy: no-referrer`; il player usa `strict-origin-when-cross-origin`.
+- Conservare sempre il fallback “Apri su YouTube”, perché il proprietario può disabilitare l'incorporamento.
+
+## Rimozione o sostituzione di un video
+
+Quando Marco segnala un video privato o non funzionante:
+
+- se non esiste un'alternativa, rimuovere il titolo dal repository e dal catalogo Markdown;
+- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**;
+- aggiornare `newIds` se la sostituzione deve essere presentata come novità;
+- aggiornare `featuredIds` se conteneva il vecchio ID;
+- registrare l'operazione in `log.md`.
+
+## File da controllare sempre
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `README.md`, solo quando cambiano struttura, funzioni o istruzioni
+- `docs/README.md`, solo quando cambia il flusso operativo
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:36:51
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','UJBAO42VPak']
+    ];
+    const newIds = new Set(['G2TyAvCx_8s','fhyMqb8ahlM','8Hy6iFOwBes','UJBAO42VPak']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:36:51
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **5 agosto 2026** · **47 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=UJBAO42VPak)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=zrL1z1uZ1cQ)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FEhUitAddYs)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto comprende il nuovo collegamento di **Kronos**, **Secret Agent X-9**, **The Green Hornet** e **The Phantom**. Il link ricevuto per **Flight to Mars** era già presente e non è stato duplicato.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:36:51
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=mewRC9y_mMM&format=json
+result: {"title":"THE PHANTOM Cliffhanger Marathon - ALL 15 Episodes! (1943) Adventure Serial | Tom Tyler","author_name":"The Sprocket Vault","author_url":"https://www.youtube.com/@TheSprocketVault","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/mewRC9y_mMM/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/mewRC9y_mMM?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022THE PHANTOM Cliffhanger Marathon - ALL 15 Episodes! (1943) Adventure Serial | Tom Tyler\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=UppWqgsKF_Q&format=json
+result: {"title":"Attack of the Monsters (1969) Is A Kaiju Classic","author_name":"Boomer Channel","author_url":"https://www.youtube.com/@BoomerChannel_YT","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/UppWqgsKF_Q/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/UppWqgsKF_Q?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Attack of the Monsters (1969) Is A Kaiju Classic\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=3GumuFLYf3s&format=json
+result: {"title":"SUPERARGO AND THE FACELESS GIANTS \ud83c\udfac Full Sci-Fi Movie \ud83c\udfac English HD","author_name":"WATCH NOW - SCI-FI \u0026 FANTASY","author_url":"https://www.youtube.com/@WatchScienceFictionNow","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/3GumuFLYf3s/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/3GumuFLYf3s?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022SUPERARGO AND THE FACELESS GIANTS \ud83c\udfac Full Sci-Fi Movie \ud83c\udfac English HD\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=QSseP8A-S9s&format=json
+result: {"title":"The Adventures of Captain Marvel","author_name":"AtomicAgePictures","author_url":"https://www.youtube.com/@AtomicAgePictures","type":"video","height":150,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/QSseP8A-S9s/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022150\u0022 src=\u0022https://www.youtube.com/embed/QSseP8A-S9s?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022The Adventures of Captain Marvel\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=xrXkJw6NiO8&format=json
+result: {"title":"ROCKETSHIP X-M \ud83c\udfac Full Adventure Sci-Fi Movie \ud83c\udfac English HD","author_name":"WATCH ADVENTURE MOVIES NOW","author_url":"https://www.youtube.com/@WATCHADVENTUREMOVIESNOW-t3l","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/xrXkJw6NiO8/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/xrXkJw6NiO8?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022ROCKETSHIP X-M \ud83c\udfac Full Adventure Sci-Fi Movie \ud83c\udfac English HD\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=FXKxEyh6A5k&format=json
+result: {"title":"Battle of the Worlds (1961) Claude Rains","author_name":"All Time Classic Movies","author_url":"https://www.youtube.com/@AllTimeClassicMovies","type":"video","height":150,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/FXKxEyh6A5k/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022150\u0022 src=\u0022https://www.youtube.com/embed/FXKxEyh6A5k?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Battle of the Worlds (1961) Claude Rains\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=cKhZjQ1YtBU&format=json
+result: {"title":"Beyond the Stars Lies an Unforgettable Adventure | Anthony Dexter | Full HD English Movie","author_name":"Aleda Music","author_url":"https://www.youtube.com/@AledaMusic","type":"video","height":150,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/cKhZjQ1YtBU/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022150\u0022 src=\u0022https://www.youtube.com/embed/cKhZjQ1YtBU?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Beyond the Stars Lies an Unforgettable Adventure | Anthony Dexter | Full HD English Movie\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ZFucCXherLg&format=json
+result: {"title":"THE CHANTAYS Pipeline Tv 1963","author_name":"SURFSTYLEY4","author_url":"https://www.youtube.com/@SURFSTYLEY4","type":"video","height":150,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/ZFucCXherLg/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022150\u0022 src=\u0022https://www.youtube.com/embed/ZFucCXherLg?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022THE CHANTAYS Pipeline Tv 1963\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:57
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=9vGu55liVMM&format=json
+result: {"title":"Cyborg 2087 (1966) | VINTAGE SCI-FI MOVIE | Michael Rennie - Karen Steele - Wendell Corey","author_name":"FILMIX","author_url":"https://www.youtube.com/@filmixmovies","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/9vGu55liVMM/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/9vGu55liVMM?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Cyborg 2087 (1966) | VINTAGE SCI-FI MOVIE | Michael Rennie - Karen Steele - Wendell Corey\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:58
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=jI1k35m-aG8&format=json
+result: {"title":"Buck Rogers 1939 Serial","author_name":"AtomicAgePictures","author_url":"https://www.youtube.com/@AtomicAgePictures","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/jI1k35m-aG8/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/jI1k35m-aG8?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Buck Rogers 1939 Serial\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:58
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=hZQJCdIaG28&format=json
+result: {"title":"Mission Mars (1968) | Full Sci-Fi Movie | Darren McGavin and Nick Adams Battle Martian Machines","author_name":"Gemini International Movies \u0026 TV","author_url":"https://www.youtube.com/@GeminiEntIntl","type":"video","height":150,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/hZQJCdIaG28/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022150\u0022 src=\u0022https://www.youtube.com/embed/hZQJCdIaG28?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Mission Mars (1968) | Full Sci-Fi Movie | Darren McGavin and Nick Adams Battle Martian Machines\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:58
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=giV-Kz9qe_o&format=json
+result: {"title":"Earth vs. the Flying Saucers (1956)","author_name":"Boomer Channel","author_url":"https://www.youtube.com/@BoomerChannel_YT","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/giV-Kz9qe_o/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/giV-Kz9qe_o?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Earth vs. the Flying Saucers (1956)\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:58
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=rw-bMtsjVc8&format=json
+result: {"title":"CAPTAIN VIDEO\ud83c\udf55Master of the Stratosphere (1951) 15-CHAPTER CLIFFHANGER","author_name":"PizzaFlix","author_url":"https://www.youtube.com/@PizzaFLIX","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/rw-bMtsjVc8/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/rw-bMtsjVc8?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022CAPTAIN VIDEO\ud83c\udf55Master of the Stratosphere (1951) 15-CHAPTER CLIFFHANGER\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:58
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=yNtIc4zPbmE&format=json
+result: {"title":"Batman Chapter 1: The Electrical Brain (1943) | Full Serial Episode","author_name":"WALT","author_url":"https://www.youtube.com/@WALTplusTV","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/yNtIc4zPbmE/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/yNtIc4zPbmE?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Batman Chapter 1: The Electrical Brain (1943) | Full Serial Episode\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:58
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=UbRWcpLs9fw&format=json
+result: {"title":"NEW HD RESTORATION\ud83c\udf55 Destination Moon (1950) George Pal Sci-Fi Classic, FULL HD MOVIE\ud83c\udf55","author_name":"PizzaFlix","author_url":"https://www.youtube.com/@PizzaFLIX","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/UbRWcpLs9fw/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/UbRWcpLs9fw?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022NEW HD RESTORATION\ud83c\udf55 Destination Moon (1950) George Pal Sci-Fi Classic, FULL HD MOVIE\ud83c\udf55\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:36:58
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=PShoZWXyWKA&format=json
+result: {"title":"WILLIAM POWELL - Classic Film MARATHON","author_name":"The Sprocket Vault","author_url":"https://www.youtube.com/@TheSprocketVault","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/PShoZWXyWKA/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/PShoZWXyWKA?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022WILLIAM POWELL - Classic Film MARATHON\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:37:05
+
+args: url=https://www.youtube.com/watch?v=cKhZjQ1YtBU
+result: <!DOCTYPE html><html style="font-size: 62.5%;font-family: Roboto, Arial, sans-serif;" lang="it-IT" darker-dark-theme darker-dark-theme-deprecate system-icons color-version="v2_0" typography typography-spacing><head><script data-id="_gd" nonce="3kJ5FfV0mGzkstVmsF8ObQ">window.WIZ_global_data = {"AfY8Hf":true,"FL1an":true,"HiPsbb":0,"MUE6Ne":"youtube_web","MuJWjd":true,"UUFaWc":"%.@.null,1000,2]","cfb2h":"youtube.web-front-end-critical_20260802.05_p0","fPDxwd":[],"hsFLT":"%.@.null,10,3]","iCzhFc":false,"nQyAE":{},"oxN3nb":{"1":false,"0":false,"610401301":false,"899588437":false,"772657768":true,"513659523":false,"568333945":true,"1331761403":true,"651175828":false,"722764542":false,"748402145":false,"748402146":false,"748402147":true,"1602613185":false,"861377723":false,"861377724":false,"869336903":false,"882674507":false,"869336904":false,"869336905":false,"283953155":false,"919444824":false,"931468047":false,"928875398":false,"683749201":false},"u4g7r":"%.@.null,1,3]","xnI9P":true,"xwAfE":true,"yFnxrf":2486};</script><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta http-equiv="origin-trial" content="ApvK67ociHgr2egd6c2ZjrfPuRs8BHcvSggogIOPQNH7GJ3cVlyJ1NOq/COCdj0+zxskqHt9HgLLETc8qqD+vwsAAABteyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJQcml2YWN5U2FuZGJveEFkc0FQSXMiLCJleHBpcnkiOjE2OTUxNjc5OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="/><meta name="apple-itunes-app" content="app-id=544007664, app-argument=https://www.youtube.com/watch?v=cKhZjQ1YtBU&amp;referring_app=com.apple.mobilesafari-smartbanner, affiliate-data=ct=smart_app_banner_polymer&amp;pt=9008"><script nonce="3kJ5FfV0mGzkstVmsF8ObQ">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+window.ytcfg.set('EMERGENCY_BASE_URL', '\/error_204?t\x3djserror\x26level\x3dERROR\x26client.name\x3d1\x26client.version\x3d2.20260805.01.00');</script><script nonce="3kJ5FfV0mGzkstVmsF8ObQ">(function(){window.yterr=window.yterr||true;window.unhandledErrorMessages={};window.unhandledErrorCount=0;
+window.onerror=function(msg,url,line,columnNumber,error){var err;if(error)err=error;else{err=new Error;err.stack="";err.message=msg;err.fileName=url;err.lineNumber=line;if(!isNaN(columnNumber))err["columnNumber"]=columnNumber}var message=String(err.message);if(!err.message||message in window.unhandledErrorMessages||window.unhandledErrorCount>=5)return;window.unhandledErrorCount+=1;window.unhandledErrorMessages[message]=true;var img=new Image;window.emergencyTimeoutImg=img;img.onload=img.onerror=function(){delete window.emergencyTimeoutImg};
+var combinedLineAndColumn=err.lineNumber;if(!isNaN(err["columnNumber"]))combinedLineAndColumn=combinedLineAndColumn+(":"+err["columnNumber"]);var stack=err.stack||"";var values={"msg":message,"type":err.name,"client.params":"unhandled window error","file":err.fileName,"line":combinedLineAndColumn,"stack":stack.substr(0,500)};var thirdPartyScript=!err.fileName||err.fileName==="<anonymous>"||stack.indexOf("extension://")>=0;var replaced=stack.replace(/https:\/\/www.youtube.com\//g,"");if(replaced.match(/https?:\/\/[^/]+\//))thirdPartyScript=
+true;else if(stack.indexOf("trapProp")>=0&&stack.indexOf("trapChain")>=0)thirdPartyScript=true;else if(message.indexOf("redefine non-configurable")>=0)thirdPartyScript=true;var baseUrl=window["ytcfg"].get("EMERGENCY_BASE_URL","https://www.youtube.com/error_204?t=jserror&level=ERROR");var unsupported=message.indexOf("window.customElements is undefined")>=0;if(thirdPartyScript||unsupported)baseUrl=baseUrl.replace("level=ERROR","level=WARNING");var parts=[baseUrl];var key;for(key in values){var value=
+values[key];if(value)parts.push(key+"="+encodeURIComponent(value))}img.src=parts.join("&")};
+(function(){function _getExtendedNativePrototype(tag){var p=this._nativePrototypes[tag];if(!p){p=Object.create(this.getNativePrototype(tag));var p$=Object.getOwnPropertyNames(window["Polymer"].Base);var i=0;var n=void 0;for(;i<p$.length&&(n=p$[i]);i++)if(!window["Polymer"].BaseDescriptors[n])try{p[n]=window["Polymer"].Base[n]}catch(e){throw new Error("Error while copying property: "+n+". Tag is "+tag);}try{Object.defineProperties(p,window["Polymer"].BaseDescriptors)}catch(e){throw new Error("Polymer define property failed for "+
+Object.keys(p));}this._nativePrototypes[tag]=p}return p}function handlePolymerError(msg){window.onerror(msg,window.location.href,0,0,new Error(Array.prototype.join.call(arguments,",")))}var origPolymer=window["Polymer"];var newPolymer=function(config){if(!origPolymer._ytIntercepted&&window["Polymer"].Base){origPolymer._ytIntercepted=true;window["Polymer"].Base._getExtendedNativePrototype=_getExtendedNativePrototype;window["Polymer"].Base._error=handlePolymerError;window["Polymer"].Base._warn=handlePolymerError}return origPolymer.apply(this,
+arguments)};var origDescriptor=Object.getOwnPropertyDescriptor(window,"Polymer");Object.defineProperty(window,"Polymer",{set:function(p){if(origDescriptor&&origDescriptor.set&&origDescriptor.get){origDescriptor.set(p);origPolymer=origDescriptor.get()}else origPolymer=p;if(typeof origPolymer==="function")Object.defineProperty(window,"Polymer",{value:origPolymer,configurable:true,enumerable:true,writable:true})},get:function(){return typeof origPolymer==="function"?newPolymer:origPolymer},configurable:true,
+enumerable:true})})();}).call(this);
+</script><script nonce="3kJ5FfV0mGzkstVmsF8ObQ">window.Polymer=window.Polymer||{};window.Polymer.legacyOptimizations=true;window.Polymer.setPassiveTouchGestures=true;window.ShadyDOM={force:true,preferPerformance:true,noPatch:true};
+window.polymerSkipLoadingFontRoboto = true;window.ShadyCSS = {disableRuntime: true};</script><link rel="shortcut icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon.ico" type="image/x-icon"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_32x32.png" sizes="32x32"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_48x48.png" sizes="48x48"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_96x96.png" sizes="96x96"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_144x144.png" sizes="144x144"><script nonce="3kJ5FfV0mGzkstVmsF8ObQ">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><script nonce="3kJ5FfV0mGzkstVmsF8ObQ">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="3kJ5FfV0mGzkstVmsF8ObQ">(function() {var img = new Image().src = "https://i.ytimg.com/generate_204";})();</script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js" nonce="3kJ5FfV0mGzkstVmsF8ObQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js" nonce="3kJ5FfV0mGzkstVmsF8ObQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/fetch-polyfill.vflset/fetch-polyfill.js" nonce="3kJ5FfV0mGzkstVmsF8ObQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/intersection-observer.min.vflset/intersection-observer.min.js" nonce="3kJ5FfV0mGzkstVmsF8ObQ"></script><script nonce="3kJ5FfV0mGzkstVmsF8ObQ">if (window.ytcsi) {window.ytcsi.tick('lpcs', null, '');}</script><script nonce="3kJ5FfV0mGzkstVmsF8ObQ">(function() {window.ytplayer={};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"IKp0atzqIJDW1LsPhqO1iAg","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apb_b":true,"ab_det_apm":true,"ab_det_el_h":true,"action_companion_center_align_description":true,"align_ask_youtube_input_on_focus":true,"allow_skip_networkless":true,"att_web_record_metrics":true,"attmusi":true,"attmusiw":true,"bg_st_hr":true,"browse_next_continuations_migration_playlist":true,"browse_reload_continuations_migration_home":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"channel_details_shelf_resize_observer":true,"check_user_lact_at_prompt_shown_time_on_web":true,"client_respect_autoplay_switch_button_renderer":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"cold_missing_history":true,"compress_gel":true,"config_age_report_killswitch":true,"course_hide_playlist_panel_shuffle_and_loop_buttons":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"defer_menus":true,"defer_overlays":true,"delay_sheet_open_killswitch":true,"delhi_modern_web_player_compact_video_actions_controls":true,"delhi_modern_web_player_disable_frosted_glass":true,"delhi_modern_web_player_icons":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"delhi_web_player_use_external_playlist_panel":true,"deprecate_pair_servlet_enabled":true,"desktop_add_to_playlist_renderer_dialog_popup":true,"desktop_delay_player_resizing":true,"desktop_enable_dmpanel_click_drag_scroll":true,"desktop_enable_dmpanel_scroll":true,"desktop_enable_dmpanel_wheel_scroll":true,"desktop_enable_entity_suggest":true,"desktop_enable_new_video_metadata":true,"desktop_enable_scrollable_suggestions_panel":true,"desktop_enable_single_suggestion_highlight":true,"desktop_enable_suggestions_panel_padding":true,"desktop_enable_visual_suggest":true,"desktop_keyboard_capture_keydown_killswitch":true,"desktop_mix_use_sampled_color_for_bottom_bar":true,"desktop_mix_use_sampled_color_for_bottom_bar_search":true,"desktop_mix_use_sampled_color_for_bottom_bar_watch_next":true,"desktop_shorts_v2_anchored_panel":true,"desktop_shorts_v2_persistent_anchored_panel":true,"desktop_show_ios_smart_banner":true,"desktop_sparkles_light_cta_button":true,"desktop_use_new_history_manager":true,"disable_child_node_auto_formatted_strings":true,"disable_features_for_supex":true,"disable_legacy_desktop_remote_queue":true,"disable_log_to_visitor_layer":true,"disable_mention_encoded_channel_handle_in_post":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"disable_super_chat_buy_button":true,"download_invalid_policy_error_handling":true,"embeds_desktop_enable_volume_slider":true,"embeds_enable_shorts":true,"embeds_enable_shorts_counterfactual":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ads_web_ep_buenos_aires_and_padding_fix":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_att_for_transcript_request_on_web_client":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_button_behavior_reuse":true,"enable_client_only_wiz_tooltips":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_command_handler_screen_manager":true,"enable_community_page_on_desktop":true,"enable_connect_icon_update_web":true,"enable_creator_details_shelf_m2":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_description_content_list_support":true,"enable_desktop_amsterdam_info_panels":true,"enable_desktop_search_bigger_thumbs":true,"enable_desktop_search_bigger_thumbs_square":true,"enable_desktop_vdc_components":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_force_imp_autoplay_on_desktop_search":true,"enable_full_length_inline_playback_desktop_search_shorts":true,"enable_gaia_reauthentication":true,"enable_gel_log_commands":true,"enable_grid_shelf_view_model_for_desktop_shorts_grid":true,"enable_handle_search_on_channel_switcher":true,"enable_handles_account_menu_switcher":true,"enable_handles_in_mention_suggest_posts":true,"enable_hlp_client_icon_pick":true,"enable_image_poll_post_creation":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_inline_shorts_on_wn":true,"enable_interstitial_entity_check":true,"enable_ios_webview_radio_button_responsiveness":true,"enable_lcr_emoji_fountain":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_lwe_web_mute":true,"enable_m0_logging_fixes":true,"enable_main_app_watch_redux":true,"enable_masthead_quartile_ping_fix":true,"enable_memberships_and_purchases":true,"enable_mentions_in_reposts":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_microformat_data":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mixed_direction_formatted_strings":true,"enable_multi_image_post_creation":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_neon_buttons":true,"enable_network_request_logging_on_game_events":true,"enable_new_channel_creation_for_id4all":true,"enable_new_paid_product_placement":true,"enable_new_shield_moderator_badge":true,"enable_on_visibility_change_commands_for_panels":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_page_entry_point":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_player_resize_transition":true,"enable_polymer_resin":true,"enable_polymer_resin_migration":true,"enable_post_cct_links":true,"enable_post_scheduling":true,"enable_premium_voluntary_pause":true,"enable_programmed_playlist_color_sample":true,"enable_programmed_playlist_redesign":true,"enable_ptc_home_location_on_web":true,"enable_purchase_activity_in_paid_memberships":true,"enable_pv_screen_modern_text":true,"enable_quiz_creation":true,"enable_redirect_linking_for_desktop_web_client":true,"enable_reel_action_bar_view_model":true,"enable_reel_watch_sequence":true,"enable_rfa_external_links":true,"enable_rfa_rate_limits":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_search_page_stacking_context":true,"enable_seedless_shorts_url":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_server_stitched_dai":true,"enable_service_ajax_csn":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_audio_pivot_url":true,"enable_sfv_effect_pivot_url":true,"enable_shadydom_free_scoped_node_methods":true,"enable_shadydom_free_scoped_query_methods":true,"enable_shadydom_free_scoped_readonly_properties_batch_one":true,"enable_share_panel_navigation_logging_fix_on_web":true,"enable_short_dr_for_desktop_launchable":true,"enable_shorts_grid_on_desktop_serp":true,"enable_shorts_heart_icon_in_shorts_watch_page":true,"enable_shorts_new_carousel":true,"enable_shorts_poll_stickers_web":true,"enable_show_more_button_for_desktop_shorts_grid":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_structured_description_shorts_web_mweb":true,"enable_structured_text_list_group_parsing":true,"enable_tectonic_ad_ux_for_halftime":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_topsoil_wta_for_halftime_live_infra":true,"enable_unified_cancellation_for_premium":true,"enable_unified_cancellation_for_premium_immediate_refunds":true,"enable_variable_timeout_web":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_video_display_full_on_wn_web_expansion":true,"enable_view_pronouns_on_main_app":true,"enable_web_animated_like_fix":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_ketchup_hero_animation":true,"enable_web_premium_varispeed":true,"enable_web_premium_varispeed_upsell":true,"enable_web_shorts_audio_track":true,"enable_web_shorts_mention_pivot":true,"enable_web_tiered_gel":true,"enable_web_watch_fullscreen_overflow_menu_fixes":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_yoodle":true,"enable_youchat_latex_rendering":true,"enable_your_playables_feed_entrypoint":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"enable_ytc_refunds_submit_form_signal_action":true,"enable_ytc_self_serve_refunds":true,"enable_zero_prefix_mention_suggestion_web":true,"endpoint_handler_logging_cleanup_killswitch":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"external_fullscreen":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"fix_alignment_search_desktop_text_image_ads_small_screens":true,"fix_masthead_player_on_imp":true,"fix_masthead_player_on_scroll":true,"global_spacebar_pause":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"handles_in_mention_suggest_posts":true,"hide_channel_creation_title_for_mweb":true,"hide_live_chat_button_when_collapsed":true,"high_ccv_client_side_caching_h5":true,"html5_hide_unavailable_subtitles_button":true,"html5_log_trigger_events_with_debug_data":true,"html5_offline_playback_position_sync":true,"html5_recognize_predict_start_cue_point":true,"html5_server_stitched_dai_group":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"include_autoplay_count_in_playlists":true,"increase_masthead_ad_height_web":true,"is_part_of_any_user_engagement_experiment":true,"json_condensed_response":true,"kevlar_a11y_font_fix":true,"kevlar_autonav_popup_filtering":true,"kevlar_cache_cold_load_response":true,"kevlar_cache_on_ttl_player":true,"kevlar_cancel_scheduled_comment_jobs_on_navigate":true,"kevlar_channel_trailer_multi_attach":true,"kevlar_check_current_page_on_stop_old_player":true,"kevlar_clear_duplicate_pref_cookie":true,"kevlar_clear_non_displayable_url_params":true,"kevlar_client_enable_shorts_player_bootstrap":true,"kevlar_client_side_screens":true,"kevlar_command_handler":true,"kevlar_command_handler_formatted_string":true,"kevlar_command_url":true,"kevlar_continue_playback_without_player_response":true,"kevlar_decorate_endpoint_with_onesie_config":true,"kevlar_defer_app_js":true,"kevlar_disable_background_prefetch":true,"kevlar_droppable_prefetchable_requests":true,"kevlar_early_popup_close":true,"kevlar_enable_editable_playlists":true,"kevlar_enable_reorderable_playlists":true,"kevlar_enable_shorts_prefetch_in_sequence":true,"kevlar_exit_fullscreen_leaving_watch":true,"kevlar_filter_unknown_source":true,"kevlar_flexible_menu":true,"kevlar_gel_error_routing":true,"kevlar_help_use_locale":true,"kevlar_hide_pp_url_param":true,"kevlar_hide_time_continue_url_param":true,"kevlar_home_skeleton":true,"kevlar_js_fixes":true,"kevlar_keyboard_button_focus":true,"kevlar_lazy_list_resume_for_autofill":true,"kevlar_legacy_browsers":true,"kevlar_log_updated_time_for_smart_downloads":true,"kevlar_macro_markers_keyboard_shortcut":true,"kevlar_mealbar_above_player":true,"kevlar_miniplayer_expand_top":true,"kevlar_miniplayer_play_pause_on_scrim":true,"kevlar_mix_handle_first_endpoint_different":true,"kevlar_op_infra":true,"kevlar_op_warm_pages":true,"kevlar_passive_event_listeners":true,"kevlar_playback_associated_queue":true,"kevlar_player_check_ad_state_on_stop":true,"kevlar_player_new_bootstrap_adoption":true,"kevlar_player_playlist_use_local_index":true,"kevlar_player_watch_endpoint_navigation":true,"kevlar_playlist_drag_handles":true,"kevlar_playlist_use_x_close_button":true,"kevlar_prefetch":true,"kevlar_prevent_polymer_dynamic_font_load":true,"kevlar_service_command_check":true,"kevlar_shorts_seedless_retry_initial_load":true,"kevlar_show_playlist_dl_btn":true,"kevlar_system_icons":true,"kevlar_thumbnail_fluid":true,"kevlar_touch_feedback":true,"kevlar_trim_player_behavior":true,"kevlar_tuner_should_defer_detach":true,"kevlar_typography_spacing_update":true,"kevlar_typography_update":true,"kevlar_unified_errors_init":true,"kevlar_use_response_ttl_to_invalidate_cache":true,"kevlar_use_vimio_behavior":true,"kevlar_use_wil_icons":true,"kevlar_vimio_use_shared_monitor":true,"kevlar_voice_search_use_yt_endpoint":true,"kevlar_watch_cinematics":true,"kevlar_watch_color_update":true,"kevlar_watch_flexy_comments_manager":true,"kevlar_watch_flexy_gestures_manager":true,"kevlar_watch_flexy_playlist_manager":true,"kevlar_watch_flexy_theater_manager":true,"kevlar_watch_focus_on_engagement_panels":true,"kevlar_watch_hide_comments_while_panel_open":true,"kevlar_watch_js_panel_height":true,"kevlar_watch_metadata_refresh":true,"kevlar_watch_metadata_refresh_no_old_secondary_data":true,"kevlar_watch_no_top_margin":true,"kevlar_watch_reduced_top_margin":true,"kevlar_woffle_fallback_image":true,"kevlar_woffle_log_thumbnail_failure_ve":true,"kevlar_ytb_live_badges":true,"killswitch_toggle_button_behavior_resolve_command":true,"limit_ytcsi_debug_array_size":true,"live_chat_cow_visibility_set_up":true,"live_chat_disable_send_button_in_slow_mode":true,"live_chat_enable_close_for_ticker_item":true,"live_chat_enable_fast_first_poll":true,"live_chat_enable_rta_manager":true,"live_chat_fix_remove_items_by_author_leak":true,"live_chat_gifts_on_classic_web":true,"live_chat_gifts_on_classic_web_for_viewers":true,"live_chat_message_renderer_fix":true,"live_chat_prune_all_participants_char_map":true,"live_chat_relocate_web_banner_update":true,"live_chat_require_space_for_autocomplete_emoji":true,"live_chat_web_debounce_context_menu_requests":true,"live_chat_web_fix_high_speed_autoscroll":true,"live_chat_web_use_emoji_manager_singleton":true,"log_click_with_layer_from_element_in_command_handler":true,"log_gel_compression_latency":true,"log_heartbeat_with_lifecycles":true,"maw_enable_network_machine":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"modernize_structured_description_playlist_lockups_v2":true,"music_on_main_open_playlist_recommended_videos_in_miniplayer":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_heart_new_double_tap":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_to_native_upsell_cold_load_fix":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"network_status_banner_display_none":true,"networkless_logging":true,"offline_error_handling":true,"optimal_reading_width_comments_ep":true,"owl_pl_await":true,"pageid_as_header_web":true,"par_at_ep":true,"pdg_enable_flow_logging_for_super_chat":true,"pdg_enable_flow_logging_for_super_stickers":true,"player_bootstrap_method":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_volume_controls_use_player_props":true,"player_doubletap_to_seek":true,"player_enable_playback_playlist_change":true,"polymer2_not_shady_build":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"problem_walkthrough_sd":true,"qoe_send_and_write":true,"record_app_crashed_web":true,"reels_web_use_pbs_first_shorts":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"rich_grid_enable_dynamic_offset":true,"roscas":true,"scf_enable_input_glow":true,"searchbox_reporting":true,"serve_pdp_at_canonical_url":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"service_worker_static_routing_exclude_embed":true,"service_worker_static_routing_registration":true,"shell_load_gcf":true,"shorts_desktop_watch_while_sdp":true,"shorts_enable_reel_carousel":true,"shorts_in_playlists_web":true,"shorts_overlay_reshuffle":true,"should_clear_video_data_on_player_cued_unstarted":true,"should_use_yt_voice_endpoint_in_kaios":true,"skip_ls_gel_retry":true,"small_avatars_for_comments":true,"small_avatars_for_comments_ep":true,"smarter_ve_dedupping":true,"sponsorships_enable_redirect_to_membership_tab_desktop":true,"sponsorships_free_creator_gifting":true,"start_client_gcf":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"transport_use_scheduler":true,"use_ads_engagement_panel_desktop_footer_cta":true,"use_better_post_dismissals":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_not_now_dl_upsell_dismiss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_skip_survey_text_for_survey_skip_button_on_web_main":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_white_filled_heart_icon_in_shorts_watch_page":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"warm_op_csn_cleanup":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_amsterdam_post_mvp_playlists":true,"web_animated_actions":true,"web_animated_actions_v2":true,"web_api_url":true,"web_atagconfig_pointerdown":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_badge_shape_defrag":true,"web_button_icon_size_experiment":true,"web_button_mainstage_padding":true,"web_button_or_anchor_list_item":true,"web_button_rework":true,"web_button_rework_with_live":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_chat_prevent_chat_header_overflow":true,"web_comment_continuation_insert_bugfix":true,"web_comment_panel_easy_expand":true,"web_comment_threading_scroll_on_collapse":true,"web_csi_action_sampling_enabled":true,"web_csi_debug_sample_enabled":true,"web_dedupe_ve_grafting":true,"web_delay_scroll_to_top_during_transition":true,"web_delhi_colorful_sd":true,"web_delhi_comment_threads":true,"web_disable_chip_view_model_mutation":true,"web_disable_ep_scrim":true,"web_downloads_page_header_buttons_right_aligned":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_adaptive_appl_signal":true,"web_enable_arrow_key_navigation_in_dropdown":true,"web_enable_ask_disclaimer_update":true,"web_enable_aspect_ratio_fix":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_creator_chatbot_client":true,"web_enable_deeper_metadata_highlight_styling":true,"web_enable_effect_pivot_panel":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_ghost_cards_for_chip_bar":true,"web_enable_invite_collaborators_link":true,"web_enable_keyboard_shortcut_for_timely_actions":true,"web_enable_merch_item_rounding_fix":true,"web_enable_network_machine":true,"web_enable_player_creator_endscreen_manager":true,"web_enable_playlist_panel_renderer_panel_interface":true,"web_enable_rich_item_on_focus_effect":true,"web_enable_rich_item_on_focus_effect_monet":true,"web_enable_rich_item_on_focus_effect_monet_additive":true,"web_enable_safety_mode_unlock_gaia_check":true,"web_enable_shopping_timely_shelf_client":true,"web_enable_shorts_remix_handoff_ep":true,"web_enable_shorts_sequence_refactor":true,"web_enable_thumbnail_overlay_alignment":true,"web_enable_timely_actions":true,"web_enable_utc_time_in_input_composer":true,"web_enable_varispeed_panel":true,"web_enable_voting_animation":true,"web_engagement_panel_renderer_behavior":true,"web_engagement_panel_show_description":true,"web_ep_header_focus_a11y_fix":true,"web_ep_restyling":true,"web_ephemeral_companion_ads":true,"web_fix_fine_scrubbing_false_play":true,"web_fix_missing_action_buttons":true,"web_fix_rolling_numbers_zoom_safari":true,"web_fix_sticky_playlist_header":true,"web_fix_sticky_playlist_header_v2":true,"web_fix_teaser_scroll_bug":true,"web_focus_first_element_sheet":true,"web_forward_command_on_pbj":true,"web_frosted_glass":true,"web_frosted_glass_disable_watch":true,"web_fullscreen_components":true,"web_fullscreen_shorts":true,"web_fullscreen_shorts_menu_item":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_generate_att_data_for_get_transcript_request":true,"web_get_updated_metadata_fantasy_panel_continuation_params":true,"web_get_updated_metadata_send_params":true,"web_header_eu_about_these_results":true,"web_hide_watch_info_empty":true,"web_hide_your_data_on_automotive":true,"web_home_reflow_options_tuning":true,"web_horizontal_shelf_imp_thumbnail_border_rounding":true,"web_horizontal_shelf_resize_fix":true,"web_hover_effect_refactor":true,"web_image_dont_reload_same_src":true,"web_image_dont_reload_same_src_simulate_load":true,"web_imp_enable_csi_start_tick":true,"web_imp_occlusion_tracking_enabled":true,"web_imp_stability_check_enabled":true,"web_imp_theater_bugfix":true,"web_infocards_teaser_show_logging_fix":true,"web_log_memory_total_kbytes":true,"web_log_player_watch_next_ticks":true,"web_log_reels_ticks":true,"web_manual_downloads_only_toast":true,"web_mix_long_byline_from_data":true,"web_modern_buttons":true,"web_modern_collections":true,"web_modern_dialogs":true,"web_modern_official_card_enable_shorts":true,"web_modern_official_card_for_events":true,"web_modern_official_card_for_music_artists":true,"web_modern_official_card_two_column_for_events":true,"web_modern_tabs":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_move_autoplay_video_under_chip":true,"web_no_skip_video_on_verification_checks":true,"web_non_navigating_atag":true,"web_now_playing_badge":true,"web_official_card_concise_lockup_metadata":true,"web_official_card_hide_playlist_tracks":true,"web_official_card_mixed_content_shelf":true,"web_official_card_music_artist_description":true,"web_official_card_rich_imagery":true,"web_open_ai_support_links_external_window":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_autonav_use_server_provided_state":true,"web_player_enable_featured_product_banner_exclusives_on_desktop":true,"web_player_enable_featured_product_banner_promotion_text_on_desktop":true,"web_player_enable_fullscreen_feature":true,"web_player_enable_premium_hbr_in_h5_api":true,"web_player_enable_premium_hbr_playback_cap":true,"web_player_entities_middleware":true,"web_player_log_click_before_generating_ve_conversion_params":true,"web_player_move_autonav_toggle":true,"web_player_pip_logging_fix":true,"web_player_quick_action_buttons_icon_only":true,"web_player_rtr_ctrls":true,"web_player_updated_entrypoint":true,"web_player_use_new_api_for_quality_pullback":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_reels_enable_audio_pivot_in_engagement_panel":true,"web_remove_broken_subscribe_endscreen":true,"web_remove_snackbar_actions":true,"web_responsive_current":true,"web_rich_shelf_show_more_button":true,"web_scroll_to_engagement_panel_bugfix":true,"web_search_hide_key_moments":true,"web_section_list_renderer_wrapped_contents":true,"web_service_params_response_processor":true,"web_settings_menu_surface_custom_playback":true,"web_settings_use_input_slider":true,"web_shorts_2_by_3_lockups_study":true,"web_shorts_audio_track_picker":true,"web_shorts_comment_stickers":true,"web_shorts_early_continuation":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_fade_overlay":true,"web_shorts_fallback_sticker":true,"web_shorts_fixed_number_of_previous_thumbnails":true,"web_shorts_keyboard_enable_mute_shortcut":true,"web_shorts_panel_caching_bugfix":true,"web_shorts_prefetch_service_enabled":true,"web_shorts_scroll_top":true,"web_shorts_scrubber_bar":true,"web_shorts_shelf_on_search":true,"web_shorts_show_overlay_when_rendering_finished":true,"web_shorts_sound_metadata":true,"web_shorts_surveys":true,"web_shorts_wn_shelf_header_tuning":true,"web_skip_missing_vimio_observer":true,"web_sleep_timer":true,"web_speedmaster_spacebar_control":true,"web_streaming_watch":true,"web_structured_description_show_more":true,"web_supports_animations_api":true,"web_thumbnail_to_watch_transition":true,"web_timeline_view_section_list_renderer":true,"web_tokenize_button_icon_size":true,"web_tooltip_location_fix":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_use_cache_for_image_fallback":true,"web_video_companion_modern_transcript":true,"web_video_preview_transparent_loading":true,"web_video_preview_use_intersection_observer":true,"web_watch_add_viewport_meta_tag":true,"web_watch_cinematics_preferred_reduced_motion_default_disabled":true,"web_watch_close_eps_on_fullscreen":true,"web_watch_compact_comments":true,"web_watch_controls_state_signals":true,"web_watch_disable_playlist_auto_miniplayer":true,"web_watch_eligible_to_switch_to_grid":true,"web_watch_enable_fs_squeezeback_panels":true,"web_watch_enable_learning_journey":true,"web_watch_enable_single_column_grid_view":true,"web_watch_enable_tm_esc_key":true,"web_watch_ep_enable_property_observers":true,"web_watch_fill_description_more_text":true,"web_watch_fix_ambient_mode_cutoff":true,"web_watch_fullerscreen_deprecation_ui":true,"web_watch_get_updated_metadata_manager":true,"web_watch_hero_list":true,"web_watch_hide_key_moments":true,"web_watch_item_section_renderer_related_chips_caching":true,"web_watch_metadata_visibility_logging":true,"web_watch_move_lockup_overflow_menu":true,"web_watch_move_summary_to_sd":true,"web_watch_next_secondary_results_limit_results":true,"web_watch_next_secondary_results_stamper_cleanup":true,"web_watch_next_secondary_results_stamper_cleanup_round_2":true,"web_watch_no_dividers":true,"web_watch_panel_content_match_theme":true,"web_watch_playlist_after_panels":true,"web_watch_provide_undefined_comments":true,"web_watch_rounded_player_large":true,"web_watch_stop_collapsing_replay_chat":true,"web_watch_stop_scheduler_on_player_response":true,"web_watch_theater_chat":true,"web_watch_transscript_use_parent_max_height":true,"web_watch_typography_title_headline_xs":true,"web_watch_update_panel_fix":true,"web_watch_updated_metadata_server_initial_delay":true,"web_watch_use_secondary_max_width_percent":true,"web_watch_use_sidebar_width_percentage":true,"web_watch_video_details_hide_subtitle":true,"web_watch_video_details_single_line_title":true,"web_watch_video_details_transparent_background":true,"web_yt_searchbox":true,"webfe_mweb_watch_microdata":true,"webfe_preload_attc":true,"webfe_reporting_telemetry_module_enabled":true,"webfe_use_enf_mod":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wil_icon_render_when_idle":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"woffle_enable_download_status":true,"woffle_playlist_visitor_fix":true,"wp_lat_b":true,"wug_networking_gzip_request":true,"ww_squeezeback_killswitch":true,"youthere_supported":true,"yt_iron_overlay_click_tap_killswitch":true,"ytd_expander_use_resize_observer":true,"ytpopup_close_sibling_popups_killswitch":true,"H5_async_logging_delay_ms":30000.0,"annotation_module_vast_cards_load_logging_fraction":0.0,"app_shell_asset_log_fraction":0.01,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_letterbox_opacity":0.4,"cinematic_watch_effect_opacity":0.4,"dynamic_metadata_update_interaction_delay_period_sec":5.0,"kevlar_tuner_clamp_device_pixel_ratio":2.0,"kevlar_tuner_thumbnail_factor":1.0,"kevlar_unified_player_logging_threshold":1.0,"kevlar_watch_sidebar_width_percentage":0.275,"log_window_onerror_fraction":0.1,"polymer_property_access_logging_percent":0.0,"polymer_report_client_url_requested_rate":0.001,"polymer_report_missing_web_navigation_endpoint_rate":0.001,"prefetch_coordinator_error_logging_sampling_rate":1.0,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_flexible_menu_logging_rate_limit":1.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_shorts_error_logging_threshold":0.001,"web_system_health_fraction":0.01,"web_watch_big_player_wide_screen_aspect_ratio":2.0,"web_watch_responsive_secondary_minimum_visible_items":2.5,"web_watch_secondary_max_width_percent":0.35,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":200,"autoplay_pause_by_lact_sec":0,"autoplay_time":8000,"autoplay_time_for_fullscreen":3000,"autoplay_time_for_music_content":3000,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"cinematic_watch_transition_frame_rate":15,"client_streamz_web_flush_count":100,"client_streamz_web_flush_interval_seconds":60,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"delayed_cta_on_web_delay_milliseconds":1000,"desktop_fountain_emoji_size_px":20,"desktop_search_suggestion_tap_target":0,"desktop_suggestions_panel_row_height":44,"endemic_high_ccv_smearing_max_window_seconds":60,"exp_shorts_ads_mvp_filtering_hex_value_web":0,"external_fullscreen_button_click_threshold":2,"external_fullscreen_button_shown_threshold":10,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":300000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"initial_gel_batch_timeout":2000,"kevlar_lockup_hover_delay":32,"kevlar_mini_guide_width_threshold":791,"kevlar_persistent_guide_width_threshold":1312,"kevlar_time_caching_end_threshold":15,"kevlar_time_caching_start_threshold":15,"kevlar_tooltip_impression_cap":2,"kevlar_tuner_scheduler_soft_state_timer_ms":800,"kevlar_tuner_visibility_time_between_jobs_ms":100,"kevlar_watch_flexy_metadata_height":48,"kevlar_watch_max_player_width":1840,"kevlar_watch_page_columns_top_padding":12,"kevlar_watch_page_horizontal_margin":16,"kevlar_watch_secondary_max_width":700,"kevlar_watch_secondary_width":402,"kevlar_watch_sidebar_min_width":320,"kevlar_watch_two_column_width_threshold":1000,"live_chat_chunk_rendering":0,"live_chat_chunking_qps_threshold":-1,"live_chat_cold_load_smoothing_duration_sec":0,"live_chat_cold_load_smoothing_viewership_threshold":2000000,"max_body_size_to_compress":500000,"max_num_images_per_post_web_ui":10,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":11000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"pbj_navigate_limit":-1,"play_ping_interval_ms":10000,"prefetch_coordinator_command_timeout_ms":60000,"prefetch_coordinator_max_inflight_requests":1,"rich_grid_default_max_items_per_row":6,"rich_grid_dynamic_offset_anchor_width":1200,"rich_grid_dynamic_offset_lower_bound":-40,"rich_grid_dynamic_offset_offset_per_100":20,"rich_grid_max_item_width":700,"rich_grid_min_item_width":310,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"swatcheroo_provide_all_data_delay_ms":250,"theater_mode_cookie_max_age_seconds":-1,"translate_button_style_on_web":3,"user_engagement_experiments_rate_limit_ms":86400000,"user_mention_suggestions_edu_impression_cap":10,"visibility_time_between_jobs_ms":100,"web_ai_search_rollout_version":1,"web_browse_page_transition_delay_ms":100,"web_cold_open_animation_initial_delay":2000,"web_continuation_handler_margin":0,"web_emulated_idle_callback_delay":0,"web_flexible_menu_logging_update_threshold":1000,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":60000,"web_imp_hover_delay_ms":-1,"web_imp_open_delay_ms":50,"web_live_guide_horizontal_padding":12,"web_live_guide_width":250,"web_logging_max_batch":150,"web_max_tracing_events":50,"web_page_transition_enter_fast_ms":50,"web_page_transition_enter_ms":200,"web_page_transition_exit_ms":50,"web_page_transition_wait_ms":50,"web_page_transition_watch_enter_ms":50,"web_page_transition_watch_exit_ms":50,"web_page_transition_watch_next_delay_ms":100,"web_page_transition_watch_next_enter_fast_ms":50,"web_page_transition_watch_next_enter_ms":200,"web_page_transition_watch_next_exit_ms":50,"web_page_transition_watch_next_wait_ms":50,"web_page_transition_watch_wait_ms":50,"web_rich_grid_row_margin":0,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_shorts_early_continuation_number_prior_to_last_short":2,"web_shorts_number_of_thumbnails_shown":5,"web_tracing_session_replay":0,"web_watch_feed_narrow_threshold":300,"web_watch_hero_list_3_line_title_height_threshold":120,"web_watch_next
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 17:37:06
+
+args: url=https://en.wikipedia.org/wiki/Superargo_and_the_Faceless_Giants
+result: <!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-feature-navigation-update-disabled vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Superargo and the Faceless Giants - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-feature-navigation-update-disabled vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"06f94a95-ef5c-42c0-af7f-35e57be69857","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Superargo_and_the_Faceless_Giants","wgTitle":"Superargo and the Faceless Giants","wgCurRevisionId":1341778711,"wgRevisionId":1341778711,"wgArticleId":47296668,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description is different from Wikidata","Template film date with 1 release date","Articles containing Italian-language text","Articles containing Spanish-language text","All stub articles","1968 films","1960s superhero films","1968 Italian films","1968 Italian-language films","1968 science fiction films","Film superheroes","Films directed by Paolo Bianchini","Films scored by Berto Pisano","Italian science fiction films","Italian sequel films","Italian superhero films","1960s Italian film stubs","Science fiction film stubs","1960s film stubs"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Superargo_and_the_Faceless_Giants","wgRelevantArticleId":47296668,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}}},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditForceShowCaptcha":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgMediaViewerMobileBeta":false,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":5000,"wgParsoidHtmlVersion":"2.8.0","parsermigration-parsoid":true,"wgPageAssessments":{"Film":{"class":"Stub","importance":""},"Film/Italian cinema":{"class":"Stub","importance":""},"Film/Spanish cinema":{"class":"Stub","importance":""},"Project-independent assessment":{"class":"Stub","importance":""},"Science Fiction":{"class":"Stub","importance":"Low"}},"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]},"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgULSLanguageSelectorV2Enabled":true,"wgWikibaseItemId":"Q20814783","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgPersonalDashboardMenuVisible":false};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.wikimediamessages.styles":"ready","ext.cite.parsoid.styles":"ready","ext.cite.styles":"ready","mediawiki.skinning.content.parsoid":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","jquery.makeCollapsible.styles":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready"};RLPAGEMODULES=["ext.cite.ux-enhancements","ext.scribunto.logs","site","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","ext.testKitchen","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.quicksurveys.init"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.parsoid.styles%7Cext.cite.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cjquery.makeCollapsible.styles%7Cmediawiki.skinning.content.parsoid%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.47.0-wmf.14">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/en/3/37/Superargo-Invincible-Giants-poster.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail_unscaled">
+<meta property="og:image:width" content="867">
+<meta property="og:image:height" content="1200">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Superargo and the Faceless Giants - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/Superargo_and_the_Faceless_Giants">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Superargo_and_the_Faceless_Giants rootpage-Superargo_and_the_Faceless_Giants skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"   >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin" aria-label="Move Main menu to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin" aria-label="Hide Main menu">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search cdx-button__icon"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"   >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Superargo+and+the+Faceless+Giants" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Superargo+and+the+Faceless+Giants" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out vector-user-links-dropdown--collapsible"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"   >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart cdx-button__icon"></span>
+
+<span>Donate</span></a>
+</li>
+<li id="pt-createaccount" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Superargo+and+the+Faceless+Giants" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span>Create account</span></a>
+</li>
+<li id="pt-login" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Superargo+and+the+Faceless+Giants" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn cdx-button__icon"></span>
+
+<span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin" aria-label="Move Contents to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin" aria-label="Hide Contents">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Plot"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Plot">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Plot</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Plot-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Cast"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Cast">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Cast</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Cast-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Release"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Release">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Release</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Release-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Reception"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Reception">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Reception</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Reception-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-See_also"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#See_also">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>See also</span>
+			</div>
+		</a>
+		
+		<ul id="toc-See_also-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-References"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#References">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>References</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-References-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle References subsection</span>
+			</button>
+		
+		<ul id="toc-References-sublist" class="vector-toc-list">
+			<li id="toc-Footnotes"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Footnotes">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">6.1</span>
+					<span>Footnotes</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Footnotes-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Sources"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Sources">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">6.2</span>
+					<span>Sources</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Sources-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"   >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><i>Superargo and the Faceless Giants</i></h1>
+							
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector"  aria-label="3 languages" aria-description="Go to an article in another language. Available in 3 languages"  >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-3" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">3 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-cy mw-list-item"><a href="https://cy.wikipedia.org/wiki/Superargo_-_L%27invincibile_Superman" title="Superargo - L&#039;invincibile Superman – Welsh" lang="cy" hreflang="cy" data-title="Superargo - L&#039;invincibile Superman" data-language-autonym="Cymraeg" data-language-local-name="Welsh" class="interlanguage-link-target"><span>Cymraeg</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Superargo_contre_les_robots" title="Superargo contre les robots – French" lang="fr" hreflang="fr" data-title="Superargo contre les robots" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-it mw-list-item"><a href="https://it.wikipedia.org/wiki/L%27invincibile_Superman" title="L&#039;invincibile Superman – Italian" lang="it" hreflang="it" data-title="L&#039;invincibile Superman" data-language-autonym="Italiano" data-language-local-name="Italian" class="interlanguage-link-target"><span>Italiano</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q20814783#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-nstab-main" class="selected mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Superargo_and_the_Faceless_Giants" title="View the content page [c]" accesskey="c" class=""><span>Article</span></a>
+</li>
+<li id="ca-talk" class="mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Talk:Superargo_and_the_Faceless_Giants" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t" class=""><span>Talk</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"    >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+			    
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view" class="selected mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/wiki/Superargo_and_the_Faceless_Giants" class=""><span>Read</span></a>
+</li>
+<li id="ca-edit" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span>Edit</span></a>
+</li>
+<li id="ca-history" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+			</nav>
+
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"   >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-verticalEllipsis mw-ui-icon-wikimedia-verticalEllipsis cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin" aria-label="Move Tools to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin" aria-label="Hide Tools">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet"  >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view-more" class="selected mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/wiki/Superargo_and_the_Faceless_Giants" class=""><span class="vector-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye cdx-button__icon"></span>
+
+<span>Read</span></a>
+</li>
+<li id="ca-edit-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span class="vector-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit cdx-button__icon"></span>
+
+<span>Edit</span></a>
+</li>
+<li id="ca-history-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span class="vector-icon mw-ui-icon-history mw-ui-icon-wikimedia-history cdx-button__icon"></span>
+
+<span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Superargo_and_the_Faceless_Giants" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Superargo_and_the_Faceless_Giants" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;oldid=1341778711" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Superargo_and_the_Faceless_Giants&amp;id=1341778711&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FSuperargo_and_the_Faceless_Giants"><span>Get shortened URL</span></a></li><li class="mw-list-item"><a href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;useparsoid=0"><span>Switch to legacy parser</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Superargo_and_the_Faceless_Giants&amp;action=show-download-screen" title="Download this page as a PDF file"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="/w/index.php?title=Superargo_and_the_Faceless_Giants&amp;printable=yes" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q20814783" title="Structured data on this page hosted by Wikidata [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin" aria-label="Move Appearance to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin" aria-label="Hide Appearance">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikipedia, the free encyclopedia</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-subjectpageheader">
+</div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.0.0-alpha17" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div class="shortdescription nomobile noexcerpt noprint searchaux" style="display:none" about="#mwt1" typeof="mw:Transclusion" id="mwAg" data-mw='{"parts":[{"template":{"target":{"wt":"Infobox film\n","href":"./Template:Infobox_film"},"params":{"name":{"wt":"Superargo and the Faceless Giants"},"image":{"wt":"Superargo-Invincible-Giants-poster.jpg"},"alt":{"wt":""},"caption":{"wt":""},"native_name":{"wt":"&lt;!-- {{Infobox name module|language|title}} or {{Infobox name module|title}} -->"},"director":{"wt":"[[Paolo Bianchini]]"},"producer":{"wt":""},"writer":{"wt":""},"screenplay":{"wt":"Julio Buchs{{sfn|Curti|2016|p=123}}"},"story":{"wt":"Julio Buchs{{sfn|Curti|2016|p=123}}"},"based_on":{"wt":"&lt;!-- {{Based on|title of the original work|writer of the original work}} -->"},"starring":{"wt":"{{plainlist|*[[Giovanni Cianfriglia]]\n*[[Guy Madison]]\n*Luisa Baratto}}"},"narrator":{"wt":""},"music":{"wt":"{{plainlist|*[[Berto Pisano]]{{sfn|Curti|2016|p=123}}}}"},"cinematography":{"wt":"{{plainlist|*Aldo Greci\n*Godofredo Pacheco}}{{sfn|Curti|2016|p=123}}"},"editing":{"wt":""},"production_companies":{"wt":"{{plainlist|*G. V. Cinematografica\n*Società Europea Cinematografica\n*Ízaro Films{{sfn|Curti|2016|p=123}}}}"},"distributor":{"wt":""},"released":{"wt":"{{Film date|df=y|1968|01||Italy}}"},"runtime":{"wt":"102 minutes{{sfn|Curti|2016|p=123}}"},"country":{"wt":"{{plainlist|*Italy\n*Spain{{sfn|Curti|2016|p=123}}}}"},"language":{"wt":""},"budget":{"wt":""},"gross":{"wt":""}},"i":0}}]}'>1968  film</div><span class="mw-empty-elt" about="#mwt1"><link rel="mw:PageProp/Category" href="./Category:Articles_with_short_description"/><link rel="mw:PageProp/Category" href="./Category:Short_description_is_different_from_Wikidata"/><style data-mw-deduplicate="TemplateStyles:r1358620234" typeof="mw:Extension/templatestyles" about="#mwt2" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Infobox/styles.css"},"body":{"extsrc":""}}'>@media(min-width:640px){.mw-parser-output .infobox{margin-left:1em;float:right;clear:right;width:22em}}.mw-parser-output .infobox-subbox{padding:0;border:none;margin:-3px;width:auto;min-width:100%;font-size:100%;clear:none;float:none;background-color:transparent;color:inherit}.mw-parser-output .infobox-3cols-child{margin:-3px}.mw-parser-output .infobox .navbar{font-size:100%}.mw-parser-output .infobox-hiddenrow,body.skin--responsive.skin--responsive .mw-parser-output .infobox .infobox-hiddenrow{display:none}@media screen{html.skin-theme-clientpref-night .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media(min-width:640px){body.skin--responsive .mw-parser-output .infobox-table{display:table!important}body.skin--responsive .mw-parser-output .infobox-table>caption{display:table-caption!important}body.skin--responsive .mw-parser-output .infobox-table>tbody{display:table-row-group}body.skin--responsive .mw-parser-output .infobox-table th,body.skin--responsive .mw-parser-output .infobox-table td{padding-left:inherit;padding-right:inherit}}</style></span><table class="infobox vevent" about="#mwt1" id="mwAw"><tbody><tr><th colspan="2" class="infobox-above summary" style="font-size: 125%; font-style: italic;">Superargo and the Faceless Giants</th></tr><tr><td colspan="2" class="infobox-image"><span class="mw-default-size" typeof="mw:File/Frameless"><a href="https://en.wikipedia.org/wiki/File:Superargo-Invincible-Giants-poster.jpg" class="mw-file-description"><img resource="https://en.wikipedia.org/wiki/File:Superargo-Invincible-Giants-poster.jpg" src="//upload.wikimedia.org/wikipedia/en/thumb/3/37/Superargo-Invincible-Giants-poster.jpg/250px-Superargo-Invincible-Giants-poster.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" data-file-width="268" data-file-height="371" data-file-type="bitmap" height="346" width="250" srcset="//upload.wikimedia.org/wikipedia/en/3/37/Superargo-Invincible-Giants-poster.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled 2x" class="mw-file-element mw-file-upright" style="--mw-file-upright: 1"/></a></span></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Directed by</th><td class="infobox-data"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Paolo_Bianchini" title="Paolo Bianchini">Paolo Bianchini</a></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Screenplay by</th><td class="infobox-data">Julio Buchs<sup about="#mwt3" class="mw-ref reference" id="cite_ref-FOOTNOTECurti2016123_1-0" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"group":"","name":"FOOTNOTECurti2016123"},"body":{"id":"mw-reference-text-cite_note-FOOTNOTECurti2016123-1"}}'><a href="#cite_note-FOOTNOTECurti2016123-1" id="mwBA"><span class="mw-reflink-text" id="mwBQ"><span class="cite-bracket" id="mwBg">[</span>1<span class="cite-bracket" id="mwBw">]</span></span></a></sup></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Story by</th><td class="infobox-data">Julio Buchs<sup about="#mwt5" class="mw-ref reference" id="cite_ref-FOOTNOTECurti2016123_1-1" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"group":"","name":"FOOTNOTECurti2016123"},"body":{"id":"mw-reference-text-cite_note-FOOTNOTECurti2016123-1"}}'><a href="#cite_note-FOOTNOTECurti2016123-1" id="mwCA"><span class="mw-reflink-text" id="mwCQ"><span class="cite-bracket" id="mwCg">[</span>1<span class="cite-bracket" id="mwCw">]</span></span></a></sup></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Starring</th><td class="infobox-data"><span class="mw-empty-elt"><style data-mw-deduplicate="TemplateStyles:r1126788409" typeof="mw:Extension/templatestyles" about="#mwt7" data-mw='{"name":"templatestyles","attrs":{"src":"Plainlist/styles.css"}}'>.mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0}</style></span><div class="plainlist ">
+<ul><li><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Giovanni_Cianfriglia" title="Giovanni Cianfriglia">Giovanni Cianfriglia</a></li>
+<li><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Guy_Madison" title="Guy Madison">Guy Madison</a></li>
+<li>Luisa Baratto</li></ul>
+</div></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Cinematography</th><td class="infobox-data"><span class="mw-empty-elt"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1126788409" about="#mwt8" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"Plainlist/styles.css"}}'/></span><div class="plainlist ">
+<ul><li>Aldo Greci</li>
+<li>Godofredo Pacheco</li></ul>
+</div><sup about="#mwt9" class="mw-ref reference" id="cite_ref-FOOTNOTECurti2016123_1-2" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"group":"","name":"FOOTNOTECurti2016123"},"body":{"id":"mw-reference-text-cite_note-FOOTNOTECurti2016123-1"}}'><a href="#cite_note-FOOTNOTECurti2016123-1" id="mwDA"><span class="mw-reflink-text" id="mwDQ"><span class="cite-bracket" id="mwDg">[</span>1<span class="cite-bracket" id="mwDw">]</span></span></a></sup></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Music by</th><td class="infobox-data"><span class="mw-empty-elt"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1126788409" about="#mwt11" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"Plainlist/styles.css"}}'/></span><div class="plainlist ">
+<ul><li><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Berto_Pisano" title="Berto Pisano">Berto Pisano</a><sup about="#mwt12" class="mw-ref reference" id="cite_ref-FOOTNOTECurti2016123_1-3" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"group":"","name":"FOOTNOTECurti2016123"},"body":{"id":"mw-reference-text-cite_note-FOOTNOTECurti2016123-1"}}'><a href="#cite_note-FOOTNOTECurti2016123-1" id="mwEA"><span class="mw-reflink-text" id="mwEQ"><span class="cite-bracket" id="mwEg">[</span>1<span class="cite-bracket" id="mwEw">]</span></span></a></sup></li></ul>
+</div></td></tr><tr><th scope="row" class="infobox-label" style="white-s
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 17:37:07
+
+args: url=https://en.wikipedia.org/wiki/Attack_of_the_Monsters
+result: <!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-feature-navigation-update-disabled vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Gamera vs. Guiron - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-feature-navigation-update-disabled vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"b7da6e58-0d88-41cd-8a2b-9038b2bd2751","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Gamera_vs._Guiron","wgTitle":"Gamera vs. Guiron","wgCurRevisionId":1359094971,"wgRevisionId":1359094971,"wgArticleId":1529272,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description matches Wikidata","Articles containing Japanese-language text","Template film date with 1 release date","Articles with Internet Archive links","IMDb title ID different from Wikidata","1969 films","Films about alien abduction","Daiei Film films","Films directed by Noriaki Yuasa","Gamera films","1969 Japanese-language films","Japanese kaiju films","Japanese sequel films","1960s space adventure films","Works set on fictional planets","Films produced by Masaichi Nagata","1960s monster movies","Films set in 1969","Films set on fictional planets","1969 Japanese films","1969 science fiction films","Monster movies about extraterrestrial life"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Gamera_vs._Guiron","wgRelevantArticleId":1529272,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"Attack_of_the_Monsters","wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}}},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditForceShowCaptcha":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgMediaViewerMobileBeta":false,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":10000,"wgInternalRedirectTargetUrl":"/wiki/Gamera_vs._Guiron","wgParsoidHtmlVersion":"2.8.0","parsermigration-parsoid":true,"wgPageAssessments":{"Film":{"class":"Start","importance":""},"Film/Japanese cinema":{"class":"Start","importance":""},"Japan":{"class":"Start","importance":"Low"},"Japan/Japanese cinema task force":{"class":"Start","importance":""},"Project-independent assessment":{"class":"Start","importance":""},"Science Fiction":{"class":"Start","importance":"Low"},"Tokusatsu":{"class":"Start","importance":"Low"}},"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]},"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgULSLanguageSelectorV2Enabled":true,"wgWikibaseItemId":"Q670070","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgPersonalDashboardMenuVisible":false};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.wikimediamessages.styles":"ready","ext.cite.parsoid.styles":"ready","ext.cite.styles":"ready","mediawiki.skinning.content.parsoid":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","jquery.makeCollapsible.styles":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready"};RLPAGEMODULES=["mediawiki.action.view.redirect","ext.cite.ux-enhancements","ext.scribunto.logs","site","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","ext.testKitchen","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.quicksurveys.init"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.parsoid.styles%7Cext.cite.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cjquery.makeCollapsible.styles%7Cmediawiki.skinning.content.parsoid%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.47.0-wmf.14">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/en/5/50/Gamera_vs_gurion_poster.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail_unscaled">
+<meta property="og:image:width" content="842">
+<meta property="og:image:height" content="1200">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Gamera vs. Guiron - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=Gamera_vs._Guiron&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/Gamera_vs._Guiron">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Gamera_vs_Guiron rootpage-Gamera_vs_Guiron skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"   >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin" aria-label="Move Main menu to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin" aria-label="Hide Main menu">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search cdx-button__icon"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"   >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Gamera+vs.+Guiron" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Gamera+vs.+Guiron" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out vector-user-links-dropdown--collapsible"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"   >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart cdx-button__icon"></span>
+
+<span>Donate</span></a>
+</li>
+<li id="pt-createaccount" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Gamera+vs.+Guiron" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span>Create account</span></a>
+</li>
+<li id="pt-login" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Gamera+vs.+Guiron" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn cdx-button__icon"></span>
+
+<span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin" aria-label="Move Contents to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin" aria-label="Hide Contents">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Plot"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Plot">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Plot</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Plot-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Cast"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Cast">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Cast</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Cast-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Release"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Release">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Release</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Release-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Reception"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Reception">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Reception</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Reception-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Legacy"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Legacy">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>Legacy</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Legacy-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-References"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#References">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>References</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-References-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle References subsection</span>
+			</button>
+		
+		<ul id="toc-References-sublist" class="vector-toc-list">
+			<li id="toc-Footnotes"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Footnotes">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">6.1</span>
+					<span>Footnotes</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Footnotes-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Sources"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Sources">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">6.2</span>
+					<span>Sources</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Sources-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"   >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><i>Gamera vs. Guiron</i></h1>
+							
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector"  aria-label="9 languages" aria-description="Go to an article in another language. Available in 9 languages"  >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-9" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">9 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-es mw-list-item"><a href="https://es.wikipedia.org/wiki/Gamera_vs._Guiron" title="Gamera vs. Guiron – Spanish" lang="es" hreflang="es" data-title="Gamera vs. Guiron" data-language-autonym="Español" data-language-local-name="Spanish" class="interlanguage-link-target"><span>Español</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Gamera_contre_Guiron" title="Gamera contre Guiron – French" lang="fr" hreflang="fr" data-title="Gamera contre Guiron" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-it mw-list-item"><a href="https://it.wikipedia.org/wiki/King_Kong_contro_Godzilla" title="King Kong contro Godzilla – Italian" lang="it" hreflang="it" data-title="King Kong contro Godzilla" data-language-autonym="Italiano" data-language-local-name="Italian" class="interlanguage-link-target"><span>Italiano</span></a></li><li class="interlanguage-link interwiki-ja mw-list-item"><a href="https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%A1%E3%83%A9%E5%AF%BE%E5%A4%A7%E6%82%AA%E7%8D%A3%E3%82%AE%E3%83%AD%E3%83%B3" title="ガメラ対大悪獣ギロン – Japanese" lang="ja" hreflang="ja" data-title="ガメラ対大悪獣ギロン" data-language-autonym="日本語" data-language-local-name="Japanese" class="interlanguage-link-target"><span>日本語</span></a></li><li class="interlanguage-link interwiki-ko mw-list-item"><a href="https://ko.wikipedia.org/wiki/%EA%B0%80%EB%A9%94%EB%9D%BC_5_-_%EA%B0%80%EB%A9%94%EB%9D%BC_%EB%8C%80_%EC%A7%80%EB%A1%A0" title="가메라 5 - 가메라 대 지론 – Korean" lang="ko" hreflang="ko" data-title="가메라 5 - 가메라 대 지론" data-language-autonym="한국어" data-language-local-name="Korean" class="interlanguage-link-target"><span>한국어</span></a></li><li class="interlanguage-link interwiki-nl mw-list-item"><a href="https://nl.wikipedia.org/wiki/Gamera_vs._Guiron" title="Gamera vs. Guiron – Dutch" lang="nl" hreflang="nl" data-title="Gamera vs. Guiron" data-language-autonym="Nederlands" data-language-local-name="Dutch" class="interlanguage-link-target"><span>Nederlands</span></a></li><li class="interlanguage-link interwiki-pl mw-list-item"><a href="https://pl.wikipedia.org/wiki/Gamera_kontra_Guiron" title="Gamera kontra Guiron – Polish" lang="pl" hreflang="pl" data-title="Gamera kontra Guiron" data-language-autonym="Polski" data-language-local-name="Polish" class="interlanguage-link-target"><span>Polski</span></a></li><li class="interlanguage-link interwiki-ru mw-list-item"><a href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BC%D0%B5%D1%80%D0%B0_%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2_%D0%93%D0%B8%D1%80%D0%BE%D0%BD%D0%B0" title="Гамера против Гирона – Russian" lang="ru" hreflang="ru" data-title="Гамера против Гирона" data-language-autonym="Русский" data-language-local-name="Russian" class="interlanguage-link-target"><span>Русский</span></a></li><li class="interlanguage-link interwiki-zh mw-list-item"><a href="https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%BE%8E%E6%8B%89%E5%B0%8D%E5%A4%A7%E6%83%A1%E7%8D%B8%E5%9F%BA%E9%BE%8D" title="卡美拉對大惡獸基龍 – Chinese" lang="zh" hreflang="zh" data-title="卡美拉對大惡獸基龍" data-language-autonym="中文" data-language-local-name="Chinese" class="interlanguage-link-target"><span>中文</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q670070#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-nstab-main" class="selected mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Gamera_vs._Guiron" title="View the content page [c]" accesskey="c" class=""><span>Article</span></a>
+</li>
+<li id="ca-talk" class="mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Talk:Gamera_vs._Guiron" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t" class=""><span>Talk</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"    >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+			    
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view" class="selected mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/wiki/Gamera_vs._Guiron" class=""><span>Read</span></a>
+</li>
+<li id="ca-edit" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Gamera_vs._Guiron&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span>Edit</span></a>
+</li>
+<li id="ca-history" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Gamera_vs._Guiron&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+			</nav>
+
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"   >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-verticalEllipsis mw-ui-icon-wikimedia-verticalEllipsis cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin" aria-label="Move Tools to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin" aria-label="Hide Tools">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet"  >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view-more" class="selected mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/wiki/Gamera_vs._Guiron" class=""><span class="vector-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye cdx-button__icon"></span>
+
+<span>Read</span></a>
+</li>
+<li id="ca-edit-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Gamera_vs._Guiron&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span class="vector-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit cdx-button__icon"></span>
+
+<span>Edit</span></a>
+</li>
+<li id="ca-history-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Gamera_vs._Guiron&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span class="vector-icon mw-ui-icon-history mw-ui-icon-wikimedia-history cdx-button__icon"></span>
+
+<span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Gamera_vs._Guiron" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Gamera_vs._Guiron" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Gamera_vs._Guiron&amp;oldid=1359094971" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Gamera_vs._Guiron&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Gamera_vs._Guiron&amp;id=1359094971&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FGamera_vs._Guiron"><span>Get shortened URL</span></a></li><li class="mw-list-item"><a href="/w/index.php?title=Gamera_vs._Guiron&amp;useparsoid=0"><span>Switch to legacy parser</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Gamera_vs._Guiron&amp;action=show-download-screen" title="Download this page as a PDF file"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="/w/index.php?title=Gamera_vs._Guiron&amp;printable=yes" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li class="wb-otherproject-link wb-otherproject-wikiquote mw-list-item"><a href="https://en.wikiquote.org/wiki/Gamera_vs._Guiron" hreflang="en"><span>Wikiquote</span></a></li><li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q670070" title="Structured data on this page hosted by Wikidata [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin" aria-label="Move Appearance to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin" aria-label="Hide Appearance">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikipedia, the free encyclopedia</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"><span class="mw-redirectedfrom">(Redirected from <a href="/w/index.php?title=Attack_of_the_Monsters&amp;redirect=no" class="mw-redirect" title="Attack of the Monsters">Attack of the Monsters</a>)</span></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-subjectpageheader">
+</div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.0.0-alpha17" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div class="shortdescription nomobile noexcerpt noprint searchaux" style="display:none" about="#mwt1" typeof="mw:Transclusion" id="mwAg" data-mw='{"parts":[{"template":{"target":{"wt":"short description","href":"./Template:Short_description"},"params":{"1":{"wt":"1969 film by Noriaki Yuasa"}},"i":0}}]}'>1969 film by Noriaki Yuasa</div><span class="mw-empty-elt" about="#mwt1"><link rel="mw:PageProp/Category" href="./Category:Articles_with_short_description"/><link rel="mw:PageProp/Category" href="./Category:Short_description_matches_Wikidata"/></span>
+<span class="mw-empty-elt" about="#mwt2" typeof="mw:Transclusion" id="mwAw" data-mw='{"parts":[{"template":{"target":{"wt":"Infobox film\n","href":"./Template:Infobox_film"},"params":{"name":{"wt":"Gamera vs. Guiron"},"image":{"wt":"Gamera vs gurion poster.jpg"},"alt":{"wt":""},"caption":{"wt":"Japanese theatrical release poster"},"native_name":{"wt":"&lt;!-- {{Infobox name module|language|title}} or {{Infobox name module|title}} -->\n\n{{Infobox Japanese| kanji=ガメラ対大悪獣ギロン | revhep=Gamera tai Daiakujū Giron}}"},"director":{"wt":"[[Noriaki Yuasa]]"},"producer":{"wt":"[[Hidemasa Nagata]]{{sfn|Galbraith IV|1996|p=106}}"},"writer":{"wt":"&lt;!-- or: | writers = -->"},"screenplay":{"wt":"[[Niisan Takahashi]]{{sfn|Galbraith IV|1996|p=106}}"},"story":{"wt":""},"based_on":{"wt":"&lt;!-- {{based on|title of the original work|writer of the original work}} -->"},"starring":{"wt":"{{plainlist|*Nobuhiro Kajima\n*Christopher Murphy\n*Miyuki Akiyama\n*Yuko Hamada}}"},"music":{"wt":"[[Shunsuke Kikuchi]]{{sfn|Galbraith IV|1996|p=106}}"},"cinematography":{"wt":"Akira Kitazaki{{sfn|Galbraith IV|1996|p=106}}"},"editing":{"wt":"Yoshiyuki Miyazaki"},"studio":{"wt":"[[Daiei Film]]{{sfn|Galbraith IV|1996|p=106}}"},"distributor":{"wt":"&lt;!-- or: | distributors = -->"},"released":{"wt":"{{film date|1969|3|21|Japan}}"},"runtime":{"wt":"82 minutes{{sfn|Galbraith IV|1996|p=106}}"},"country":{"wt":"Japan"},"language":{"wt":""},"budget":{"wt":"¥24 million{{sfn|Galbraith IV|1998|p=74}}"},"gross":{"wt":"&lt;!--(please use condensed and rounded values, e.g. \"£11.6 million\" not \"£11,586,221\")-->"}},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r1358620234" typeof="mw:Extension/templatestyles" about="#mwt3" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Infobox/styles.css"},"body":{"extsrc":""}}'>@media(min-width:640px){.mw-parser-output .infobox{margin-left:1em;float:right;clear:right;width:22em}}.mw-parser-output .infobox-subbox{padding:0;border:none;margin:-3px;width:auto;min-width:100%;font-size:100%;clear:none;float:none;background-color:transparent;color:inherit}.mw-parser-output .infobox-3cols-child{margin:-3px}.mw-parser-output .infobox .navbar{font-size:100%}.mw-parser-output .infobox-hiddenrow,body.skin--responsive.skin--responsive .mw-parser-output .infobox .infobox-hiddenrow{display:none}@media screen{html.skin-theme-clientpref-night .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media(min-width:640px){body.skin--responsive .mw-parser-output .infobox-table{display:table!important}body.skin--responsive .mw-parser-output .infobox-table>caption{display:table-caption!important}body.skin--responsive .mw-parser-output .infobox-table>tbody{display:table-row-group}body.skin--responsive .mw-parser-output .infobox-table th,body.skin--responsive .mw-parser-output .infobox-table td{padding-left:inherit;padding-right:inherit}}</style></span><table class="infobox vevent" about="#mwt2" id="mwBA"><tbody><tr><th colspan="2" class="infobox-above summary" style="font-size: 125%; font-style: italic;">Gamera vs. Guiron</th></tr><tr><td colspan="2" class="infobox-image"><span class="mw-default-size" typeof="mw:File/Frameless"><a href="https://en.wikipedia.org/wiki/File:Gamera_vs_gurion_poster.jpg" class="mw-file-description"><img resource="https://en.wikipedia.org/wiki/File:Gamera_vs_gurion_poster.jpg" src="//upload.wikimedia.org/wikipedia/en/5/50/Gamera_vs_gurion_poster.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled" decoding="async" data-file-width="200" data-file-height="285" data-file-type="bitmap" height="285" width="200" class="mw-file-element mw-file-upright" style="--mw-file-upright: 1"/></a></span><div class="infobox-caption">Japanese theatrical release poster</div></td></tr><tr class="infobox-hiddenrow"><td colspan="2" class="infobox-full-data description"><span class="mw-empty-elt"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1358620234" about="#mwt4" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Infobox/styles.css"},"body":{"extsrc":""}}'/></span></td></tr><tr><th colspan="2" class="infobox-header" style="background-color: #b0c4de; color: inherit;">Japanese name</th></tr><tr><th scope="row" class="infobox-label" style="font-weight: normal;"><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Kanji" title="Kanji">Kanji</a></b></th><td class="infobox-data"><span title="Japanese-language text"><span lang="ja" style="font-size: 0.9rem;">ガメラ対大悪獣ギロン</span></span><link rel="mw:PageProp/Category" href="./Category:Articles_containing_Japanese-language_text"/></td></tr><tr><td colspan="2" class="infobox-full-data"><span class="mw-empty-elt"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1358620234" about="#mwt5" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Infobox/styles.css"},"body":{"extsrc":""}}'/></span><table class="infobox-subbox mw-collapsible mw-collapsed"><tbody><tr><th colspan="2" class="infobox-above" style="font-size: 100%; text-align: left; background-color: #f9ffbc; color: inherit;">Transcriptions</th></tr><tr><th scope="row" class="infobox-label" style="font-weight:normal;"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Hepburn_romanization" title="Hepburn romanization">Revised Hepburn</a></th><td class="infobox-data">Gamera tai Daiakujū Giron</td></tr></tbody></table></td></tr><tr style="display:none"><td colspan="2">
+</td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowra
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 17:37:07
+
+args: url=https://en.wikipedia.org/wiki/The_Adventures_of_Captain_Marvel
+result: <!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-feature-navigation-update-disabled vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Adventures of Captain Marvel - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-feature-navigation-update-disabled vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"40c7d144-348f-489b-849b-b85bd79a5f7b","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Adventures_of_Captain_Marvel","wgTitle":"Adventures of Captain Marvel","wgCurRevisionId":1356852614,"wgRevisionId":1356852614,"wgArticleId":2060144,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description matches Wikidata","Use American English from August 2020","All Wikipedia articles written in American English","Use mdy dates from August 2020","Template film date with 1 release date","All articles with unsourced statements","Articles with unsourced statements from June 2022","Commons category link from Wikidata","Articles with Internet Archive links","Articles containing video clips","1941 films","1941 fantasy films","1940s superhero films","1941 English-language films","American black-and-white films","Captain Marvel (DC Comics) in other media","Live-action films based on DC Comics","Films directed by John English","Films directed by William Witney","Republic Pictures film serials","American superhero films","American fantasy films","Films with screenplays by Joseph F. Poland","1941 American films","Films based on DC Comics","Superhero film serials","English-language action films"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Adventures_of_Captain_Marvel","wgRelevantArticleId":2060144,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"The_Adventures_of_Captain_Marvel","wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}}},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditForceShowCaptcha":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgMediaViewerMobileBeta":false,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":30000,"wgInternalRedirectTargetUrl":"/wiki/Adventures_of_Captain_Marvel","wgParsoidHtmlVersion":"2.8.0","parsermigration-parsoid":true,"wgPageAssessments":{"Comics":{"class":"C","importance":"Low"},"Comics/Comic book films work group":{"class":"C","importance":""},"Comics/DC Comics work group":{"class":"C","importance":""},"Film":{"class":"C","importance":""},"Film/American cinema":{"class":"C","importance":""},"Film/British cinema":{"class":"C","importance":""},"Film/Comic book films":{"class":"C","importance":""},"Project-independent assessment":{"class":"C","importance":""}},"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]},"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgULSLanguageSelectorV2Enabled":true,"wgWikibaseItemId":"Q1607114","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgPersonalDashboardMenuVisible":false};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.wikimediamessages.styles":"ready","ext.cite.parsoid.styles":"ready","ext.cite.styles":"ready","ext.tmh.player.styles":"ready","mediawiki.skinning.content.parsoid":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","jquery.makeCollapsible.styles":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready"};RLPAGEMODULES=["mediawiki.action.view.redirect","ext.cite.ux-enhancements","mediawiki.page.media","ext.tmh.player","site","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","ext.testKitchen","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.quicksurveys.init"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.parsoid.styles%7Cext.cite.styles%7Cext.tmh.player.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cjquery.makeCollapsible.styles%7Cmediawiki.skinning.content.parsoid%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.47.0-wmf.13">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/7f/Adventures_of_Captain_Marvel.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail_unscaled">
+<meta property="og:image:width" content="804">
+<meta property="og:image:height" content="1200">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Adventures of Captain Marvel - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/Adventures_of_Captain_Marvel">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Adventures_of_Captain_Marvel rootpage-Adventures_of_Captain_Marvel skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"   >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin" aria-label="Move Main menu to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin" aria-label="Hide Main menu">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search cdx-button__icon"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"   >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Adventures+of+Captain+Marvel" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Adventures+of+Captain+Marvel" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out vector-user-links-dropdown--collapsible"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"   >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-ellipsis mw-ui-icon-wikimedia-ellipsis cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart cdx-button__icon"></span>
+
+<span>Donate</span></a>
+</li>
+<li id="pt-createaccount" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Adventures+of+Captain+Marvel" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span>Create account</span></a>
+</li>
+<li id="pt-login" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Adventures+of+Captain+Marvel" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn cdx-button__icon"></span>
+
+<span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin" aria-label="Move Contents to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin" aria-label="Hide Contents">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Plot"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Plot">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Plot</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Plot-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle Plot subsection</span>
+			</button>
+		
+		<ul id="toc-Plot-sublist" class="vector-toc-list">
+			<li id="toc-Chapters"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Chapters">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">1.1</span>
+					<span>Chapters</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Chapters-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-Cast"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Cast">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Cast</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Cast-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Production"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Production">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Production</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Production-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle Production subsection</span>
+			</button>
+		
+		<ul id="toc-Production-sublist" class="vector-toc-list">
+			<li id="toc-Casting"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Casting">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">3.1</span>
+					<span>Casting</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Casting-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Special_effects"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Special_effects">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">3.2</span>
+					<span>Special effects</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Special_effects-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Costume"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Costume">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">3.3</span>
+					<span>Costume</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Costume-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-Release"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Release">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Release</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Release-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle Release subsection</span>
+			</button>
+		
+		<ul id="toc-Release-sublist" class="vector-toc-list">
+			<li id="toc-Theatrical_releases"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Theatrical_releases">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">4.1</span>
+					<span>Theatrical releases</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Theatrical_releases-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Home_media"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Home_media">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">4.2</span>
+					<span>Home media</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Home_media-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-Critical_reception"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Critical_reception">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>Critical reception</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Critical_reception-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Influence"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Influence">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>Influence</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Influence-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-References"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#References">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>References</span>
+			</div>
+		</a>
+		
+		<ul id="toc-References-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">8</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"   >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><i>Adventures of Captain Marvel</i></h1>
+							
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector"  aria-label="12 languages" aria-description="Go to an article in another language. Available in 12 languages"  >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-12" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">12 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-cs mw-list-item"><a href="https://cs.wikipedia.org/wiki/Adventures_of_Captain_Marvel" title="Adventures of Captain Marvel – Czech" lang="cs" hreflang="cs" data-title="Adventures of Captain Marvel" data-language-autonym="Čeština" data-language-local-name="Czech" class="interlanguage-link-target"><span>Čeština</span></a></li><li class="interlanguage-link interwiki-de mw-list-item"><a href="https://de.wikipedia.org/wiki/Adventures_of_Captain_Marvel" title="Adventures of Captain Marvel – German" lang="de" hreflang="de" data-title="Adventures of Captain Marvel" data-language-autonym="Deutsch" data-language-local-name="German" class="interlanguage-link-target"><span>Deutsch</span></a></li><li class="interlanguage-link interwiki-fa mw-list-item"><a href="https://fa.wikipedia.org/wiki/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%D9%87%D8%A7%DB%8C_%DA%A9%D8%A7%D9%BE%DB%8C%D8%AA%D8%A7%D9%86_%D9%85%D8%A7%D8%B1%D9%88%D9%84" title="ماجراهای کاپیتان مارول – Persian" lang="fa" hreflang="fa" data-title="ماجراهای کاپیتان مارول" data-language-autonym="فارسی" data-language-local-name="Persian" class="interlanguage-link-target"><span>فارسی</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Le_Capitaine_Marvel" title="Le Capitaine Marvel – French" lang="fr" hreflang="fr" data-title="Le Capitaine Marvel" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-hif mw-list-item"><a href="https://hif.wikipedia.org/wiki/Adventures_of_Captain_Marvel" title="Adventures of Captain Marvel – Fiji Hindi" lang="hif" hreflang="hif" data-title="Adventures of Captain Marvel" data-language-autonym="Fiji Hindi" data-language-local-name="Fiji Hindi" class="interlanguage-link-target"><span>Fiji Hindi</span></a></li><li class="interlanguage-link interwiki-it mw-list-item"><a href="https://it.wikipedia.org/wiki/Adventures_of_Captain_Marvel" title="Adventures of Captain Marvel – Italian" lang="it" hreflang="it" data-title="Adventures of Captain Marvel" data-language-autonym="Italiano" data-language-local-name="Italian" class="interlanguage-link-target"><span>Italiano</span></a></li><li class="interlanguage-link interwiki-ko mw-list-item"><a href="https://ko.wikipedia.org/wiki/%EC%BA%A1%ED%8B%B4_%EB%A7%88%EB%B8%94%EC%9D%98_%EB%AA%A8%ED%97%98" title="캡틴 마블의 모험 – Korean" lang="ko" hreflang="ko" data-title="캡틴 마블의 모험" data-language-autonym="한국어" data-language-local-name="Korean" class="interlanguage-link-target"><span>한국어</span></a></li><li class="interlanguage-link interwiki-nl mw-list-item"><a href="https://nl.wikipedia.org/wiki/Adventures_of_Captain_Marvel" title="Adventures of Captain Marvel – Dutch" lang="nl" hreflang="nl" data-title="Adventures of Captain Marvel" data-language-autonym="Nederlands" data-language-local-name="Dutch" class="interlanguage-link-target"><span>Nederlands</span></a></li><li class="interlanguage-link interwiki-pt mw-list-item"><a href="https://pt.wikipedia.org/wiki/Adventures_of_Captain_Marvel" title="Adventures of Captain Marvel – Portuguese" lang="pt" hreflang="pt" data-title="Adventures of Captain Marvel" data-language-autonym="Português" data-language-local-name="Portuguese" class="interlanguage-link-target"><span>Português</span></a></li><li class="interlanguage-link interwiki-ru mw-list-item"><a href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9A%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B0_%D0%9C%D0%B0%D1%80%D0%B2%D0%B5%D0%BB%D0%B0" title="Приключения Капитана Марвела – Russian" lang="ru" hreflang="ru" data-title="Приключения Капитана Марвела" data-language-autonym="Русский" data-language-local-name="Russian" class="interlanguage-link-target"><span>Русский</span></a></li><li class="interlanguage-link interwiki-sh mw-list-item"><a href="https://sh.wikipedia.org/wiki/Adventures_of_Captain_Marvel" title="Adventures of Captain Marvel – Serbo-Croatian" lang="sh" hreflang="sh" data-title="Adventures of Captain Marvel" data-language-autonym="Srpskohrvatski / српскохрватски" data-language-local-name="Serbo-Croatian" class="interlanguage-link-target"><span>Srpskohrvatski / српскохрватски</span></a></li><li class="interlanguage-link interwiki-simple mw-list-item"><a href="https://simple.wikipedia.org/wiki/Adventures_of_Captain_Marvel" title="Adventures of Captain Marvel – Simple English" lang="en-simple" hreflang="en-simple" data-title="Adventures of Captain Marvel" data-language-autonym="Simple English" data-language-local-name="Simple English" class="interlanguage-link-target"><span>Simple English</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q1607114#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-nstab-main" class="selected mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Adventures_of_Captain_Marvel" title="View the content page [c]" accesskey="c" class=""><span>Article</span></a>
+</li>
+<li id="ca-talk" class="mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Talk:Adventures_of_Captain_Marvel" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t" class=""><span>Talk</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"    >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+			    
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view" class="selected mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/wiki/Adventures_of_Captain_Marvel" class=""><span>Read</span></a>
+</li>
+<li id="ca-edit" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span>Edit</span></a>
+</li>
+<li id="ca-history" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+			</nav>
+
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"   >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-verticalEllipsis mw-ui-icon-wikimedia-verticalEllipsis cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin" aria-label="Move Tools to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin" aria-label="Hide Tools">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet"  >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view-more" class="selected mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/wiki/Adventures_of_Captain_Marvel" class=""><span class="vector-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye cdx-button__icon"></span>
+
+<span>Read</span></a>
+</li>
+<li id="ca-edit-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span class="vector-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit cdx-button__icon"></span>
+
+<span>Edit</span></a>
+</li>
+<li id="ca-history-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span class="vector-icon mw-ui-icon-history mw-ui-icon-wikimedia-history cdx-button__icon"></span>
+
+<span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Adventures_of_Captain_Marvel" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Adventures_of_Captain_Marvel" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;oldid=1356852614" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Adventures_of_Captain_Marvel&amp;id=1356852614&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAdventures_of_Captain_Marvel"><span>Get shortened URL</span></a></li><li class="mw-list-item"><a href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;useparsoid=0"><span>Switch to legacy parser</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Adventures_of_Captain_Marvel&amp;action=show-download-screen" title="Download this page as a PDF file"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="/w/index.php?title=Adventures_of_Captain_Marvel&amp;printable=yes" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li class="wb-otherproject-link wb-otherproject-commons mw-list-item"><a href="https://commons.wikimedia.org/wiki/Category:Adventures_of_Captain_Marvel" hreflang="en"><span>Wikimedia Commons</span></a></li><li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q1607114" title="Structured data on this page hosted by Wikidata [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin" aria-label="Move Appearance to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin" aria-label="Hide Appearance">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikipedia, the free encyclopedia</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"><span class="mw-redirectedfrom">(Redirected from <a href="/w/index.php?title=The_Adventures_of_Captain_Marvel&amp;redirect=no" class="mw-redirect" title="The Adventures of Captain Marvel">The Adventures of Captain Marvel</a>)</span></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-subjectpageheader">
+</div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.0.0-alpha17" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div class="shortdescription nomobile noexcerpt noprint searchaux" style="display:none" about="#mwt1" typeof="mw:Transclusion" id="mwAg" data-mw='{"parts":[{"template":{"target":{"wt":"Short description","href":"./Template:Short_description"},"params":{"1":{"wt":"1941 serial by William Witney, John English"}},"i":0}}]}'>1941 serial by William Witney, John English</div><span class="mw-empty-elt" about="#mwt1"><link rel="mw:PageProp/Category" href="./Category:Articles_with_short_description"/><link rel="mw:PageProp/Category" href="./Category:Short_description_matches_Wikidata"/></span>
+<p class="mw-empty-elt" id="mwAw"><span typeof="mw:Nowiki mw:Transclusion" about="#mwt2" id="mwBA" data-mw='{"parts":[{"template":{"target":{"wt":"Use American English","href":"./Template:Use_American_English"},"params":{"date":{"wt":"August 2020"}},"i":0}}]}'></span><link rel="mw:PageProp/Category" href="./Category:Use_American_English_from_August_2020" about="#mwt2"/><link rel="mw:PageProp/Category" href="./Category:All_Wikipedia_articles_written_in_American_English" about="#mwt2" id="mwBQ"/>
+<span typeof="mw:Nowiki mw:Transclusion" about="#mwt3" id="mwBg" data-mw='{"parts":[{"template":{"target":{"wt":"use mdy dates","href":"./Template:Use_mdy_dates"},"params":{"date":{"wt":"August 2020"}},"i":0}}]}'></span><link rel="mw:PageProp/Category" href="./Category:Use_mdy_dates_from_August_2020" about="#mwt3" id="mwBw"/></p>
+<span class="mw-empty-elt" about="#mwt4" typeof="mw:Transclusion" id="mwCA" data-mw='{"parts":[{"template":{"target":{"wt":"Infobox film\n","href":"./Template:Infobox_film"},"params":{"name":{"wt":"Adventures of Captain Marvel"},"image":{"wt":"Adventures of Captain Marvel.jpg"},"caption":{"wt":"Theatrical release poster &lt;br /> for Chapter 10: \"Doom Ship\""},"director":{"wt":"[[William Witney]] &lt;br /> [[John English (film director)|John English]]"},"producer":{"wt":
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 17:37:07
+
+args: url=https://en.wikipedia.org/wiki/Captain_Video:_Master_of_the_Stratosphere
+result: <!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-feature-navigation-update-disabled vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Captain Video: Master of the Stratosphere - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-feature-navigation-update-disabled vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"2140daa4-28e7-4830-aedd-8f01b0ff4af3","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Captain_Video:_Master_of_the_Stratosphere","wgTitle":"Captain Video: Master of the Stratosphere","wgCurRevisionId":1339331675,"wgRevisionId":1339331675,"wgArticleId":3549468,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description is different from Wikidata","Use mdy dates from February 2026","Use American English from January 2025","All Wikipedia articles written in American English","Template film date with 1 release date","All accuracy disputes","Articles with disputed statements from October 2021","1951 films","1951 English-language films","1950s science fiction adventure films","American black-and-white films","Columbia Pictures film serials","Films based on television series","Films directed by Spencer Gordon Bennet","American science fiction adventure films","Films with screenplays by George H. Plympton","Films with screenplays by Joseph F. Poland","1951 American films","English-language science fiction adventure films","Films with screenplays by Sherman Lowe","Films about dictators","Films about alien invasions","Films about climate change","Films produced by Sam Katzman","1951 science fiction films"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Captain_Video:_Master_of_the_Stratosphere","wgRelevantArticleId":3549468,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}}},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditForceShowCaptcha":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgMediaViewerMobileBeta":false,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":9000,"wgParsoidHtmlVersion":"2.8.0","parsermigration-parsoid":true,"wgPageAssessments":{"Film":{"class":"Start","importance":""},"Film/American cinema":{"class":"Start","importance":""},"Project-independent assessment":{"class":"Start","importance":""}},"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]},"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgULSLanguageSelectorV2Enabled":true,"wgWikibaseItemId":"Q2719168","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgPersonalDashboardMenuVisible":false};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.wikimediamessages.styles":"ready","ext.cite.parsoid.styles":"ready","ext.cite.styles":"ready","mediawiki.skinning.content.parsoid":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","jquery.makeCollapsible.styles":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready"};RLPAGEMODULES=["ext.cite.ux-enhancements","site","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","ext.testKitchen","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.quicksurveys.init"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.parsoid.styles%7Cext.cite.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cjquery.makeCollapsible.styles%7Cmediawiki.skinning.content.parsoid%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.47.0-wmf.14">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/en/0/05/Videoslugs.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail_unscaled">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="864">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Captain Video: Master of the Stratosphere - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/Captain_Video:_Master_of_the_Stratosphere">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Captain_Video_Master_of_the_Stratosphere rootpage-Captain_Video_Master_of_the_Stratosphere skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"   >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin" aria-label="Move Main menu to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin" aria-label="Hide Main menu">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search cdx-button__icon"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"   >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Captain+Video%3A+Master+of+the+Stratosphere" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Captain+Video%3A+Master+of+the+Stratosphere" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out vector-user-links-dropdown--collapsible"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"   >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart cdx-button__icon"></span>
+
+<span>Donate</span></a>
+</li>
+<li id="pt-createaccount" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Captain+Video%3A+Master+of+the+Stratosphere" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span>Create account</span></a>
+</li>
+<li id="pt-login" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Captain+Video%3A+Master+of+the+Stratosphere" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn cdx-button__icon"></span>
+
+<span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin" aria-label="Move Contents to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin" aria-label="Hide Contents">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Plot"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Plot">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Plot</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Plot-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Cast"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Cast">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Cast</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Cast-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Production"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Production">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Production</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Production-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Release"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Release">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Release</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Release-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle Release subsection</span>
+			</button>
+		
+		<ul id="toc-Release-sublist" class="vector-toc-list">
+			<li id="toc-Theatrical"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Theatrical">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">4.1</span>
+					<span>Theatrical</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Theatrical-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-Critical_reception"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Critical_reception">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>Critical reception</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Critical_reception-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Gadgets"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Gadgets">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>Gadgets</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Gadgets-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Chapter_titles"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Chapter_titles">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>Chapter titles</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Chapter_titles-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-See_also"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#See_also">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">8</span>
+				<span>See also</span>
+			</div>
+		</a>
+		
+		<ul id="toc-See_also-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-References"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#References">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">9</span>
+				<span>References</span>
+			</div>
+		</a>
+		
+		<ul id="toc-References-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">10</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"   >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><i>Captain Video: Master of the Stratosphere</i></h1>
+							
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector"  aria-label="8 languages" aria-description="Go to an article in another language. Available in 8 languages"  >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-8" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">8 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-ca mw-list-item"><a href="https://ca.wikipedia.org/wiki/Captain_Video:_Master_of_The_Stratosphere" title="Captain Video: Master of The Stratosphere – Catalan" lang="ca" hreflang="ca" data-title="Captain Video: Master of The Stratosphere" data-language-autonym="Català" data-language-local-name="Catalan" class="interlanguage-link-target"><span>Català</span></a></li><li class="interlanguage-link interwiki-cy mw-list-item"><a href="https://cy.wikipedia.org/wiki/Captain_Video:_Master_of_The_Stratosphere" title="Captain Video: Master of The Stratosphere – Welsh" lang="cy" hreflang="cy" data-title="Captain Video: Master of The Stratosphere" data-language-autonym="Cymraeg" data-language-local-name="Welsh" class="interlanguage-link-target"><span>Cymraeg</span></a></li><li class="interlanguage-link interwiki-de mw-list-item"><a href="https://de.wikipedia.org/wiki/Captain_Video:_Master_of_the_Stratosphere" title="Captain Video: Master of the Stratosphere – German" lang="de" hreflang="de" data-title="Captain Video: Master of the Stratosphere" data-language-autonym="Deutsch" data-language-local-name="German" class="interlanguage-link-target"><span>Deutsch</span></a></li><li class="interlanguage-link interwiki-fa mw-list-item"><a href="https://fa.wikipedia.org/wiki/%DA%A9%D8%A7%D9%BE%DB%8C%D8%AA%D8%A7%D9%86_%D9%88%DB%8C%D8%AF%D8%A6%D9%88:_%D8%A7%D8%B1%D8%A8%D8%A7%D8%A8_%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%88%D8%B3%D9%81%D8%B1" title="کاپیتان ویدئو: ارباب استراتوسفر – Persian" lang="fa" hreflang="fa" data-title="کاپیتان ویدئو: ارباب استراتوسفر" data-language-autonym="فارسی" data-language-local-name="Persian" class="interlanguage-link-target"><span>فارسی</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Captain_Video:_Master_of_the_Stratosphere" title="Captain Video: Master of the Stratosphere – French" lang="fr" hreflang="fr" data-title="Captain Video: Master of the Stratosphere" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-id mw-list-item"><a href="https://id.wikipedia.org/wiki/Captain_Video:_Master_of_the_Stratosphere" title="Captain Video: Master of the Stratosphere – Indonesian" lang="id" hreflang="id" data-title="Captain Video: Master of the Stratosphere" data-language-autonym="Bahasa Indonesia" data-language-local-name="Indonesian" class="interlanguage-link-target"><span>Bahasa Indonesia</span></a></li><li class="interlanguage-link interwiki-pt mw-list-item"><a href="https://pt.wikipedia.org/wiki/Captain_Video:_Master_of_the_Stratosphere" title="Captain Video: Master of the Stratosphere – Portuguese" lang="pt" hreflang="pt" data-title="Captain Video: Master of the Stratosphere" data-language-autonym="Português" data-language-local-name="Portuguese" class="interlanguage-link-target"><span>Português</span></a></li><li class="interlanguage-link interwiki-ro mw-list-item"><a href="https://ro.wikipedia.org/wiki/Captain_Video:_Master_of_the_Stratosphere" title="Captain Video: Master of the Stratosphere – Romanian" lang="ro" hreflang="ro" data-title="Captain Video: Master of the Stratosphere" data-language-autonym="Română" data-language-local-name="Romanian" class="interlanguage-link-target"><span>Română</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q2719168#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-nstab-main" class="selected mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Captain_Video:_Master_of_the_Stratosphere" title="View the content page [c]" accesskey="c" class=""><span>Article</span></a>
+</li>
+<li id="ca-talk" class="mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Talk:Captain_Video:_Master_of_the_Stratosphere" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t" class=""><span>Talk</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"    >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+			    
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view" class="selected mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/wiki/Captain_Video:_Master_of_the_Stratosphere" class=""><span>Read</span></a>
+</li>
+<li id="ca-edit" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span>Edit</span></a>
+</li>
+<li id="ca-history" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+			</nav>
+
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"   >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-verticalEllipsis mw-ui-icon-wikimedia-verticalEllipsis cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin" aria-label="Move Tools to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin" aria-label="Hide Tools">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet"  >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view-more" class="selected mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/wiki/Captain_Video:_Master_of_the_Stratosphere" class=""><span class="vector-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye cdx-button__icon"></span>
+
+<span>Read</span></a>
+</li>
+<li id="ca-edit-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span class="vector-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit cdx-button__icon"></span>
+
+<span>Edit</span></a>
+</li>
+<li id="ca-history-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span class="vector-icon mw-ui-icon-history mw-ui-icon-wikimedia-history cdx-button__icon"></span>
+
+<span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Captain_Video:_Master_of_the_Stratosphere" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Captain_Video:_Master_of_the_Stratosphere" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;oldid=1339331675" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Captain_Video%3A_Master_of_the_Stratosphere&amp;id=1339331675&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCaptain_Video%3A_Master_of_the_Stratosphere"><span>Get shortened URL</span></a></li><li class="mw-list-item"><a href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;useparsoid=0"><span>Switch to legacy parser</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Captain_Video%3A_Master_of_the_Stratosphere&amp;action=show-download-screen" title="Download this page as a PDF file"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="/w/index.php?title=Captain_Video:_Master_of_the_Stratosphere&amp;printable=yes" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q2719168" title="Structured data on this page hosted by Wikidata [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin" aria-label="Move Appearance to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin" aria-label="Hide Appearance">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikipedia, the free encyclopedia</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-subjectpageheader">
+</div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.0.0-alpha17" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div class="shortdescription nomobile noexcerpt noprint searchaux" style="display:none" about="#mwt1" typeof="mw:Transclusion" id="mwAg" data-mw='{"parts":[{"template":{"target":{"wt":"Short description","href":"./Template:Short_description"},"params":{"1":{"wt":"1951 film by Spencer Gordon Bennet and Wallace Grissell"}},"i":0}}]}'>1951 film by Spencer Gordon Bennet and Wallace Grissell</div><span class="mw-empty-elt" about="#mwt1"><link rel="mw:PageProp/Category" href="./Category:Articles_with_short_description"/><link rel="mw:PageProp/Category" href="./Category:Short_description_is_different_from_Wikidata"/></span>
+<p class="mw-empty-elt" id="mwAw"><span typeof="mw:Nowiki mw:Transclusion" about="#mwt2" id="mwBA" data-mw='{"parts":[{"template":{"target":{"wt":"Use mdy dates","href":"./Template:Use_mdy_dates"},"params":{"date":{"wt":"February 2026"}},"i":0}}]}'></span><link rel="mw:PageProp/Category" href="./Category:Use_mdy_dates_from_February_2026" about="#mwt2" id="mwBQ"/>
+<span typeof="mw:Nowiki mw:Transclusion" about="#mwt3" id="mwBg" data-mw='{"parts":[{"template":{"target":{"wt":"Use American English","href":"./Template:Use_American_English"},"params":{"date":{"wt":"January 2025"}},"i":0}}]}'></span><link rel="mw:PageProp/Category" href="./Category:Use_American_English_from_January_2025" about="#mwt3"/><link rel="mw:PageProp/Category" href="./Category:All_Wikipedia_articles_written_in_American_English" about="#mwt3" id="mwBw"/></p>
+<span class="mw-empty-elt" about="#mwt4" typeof="mw:Transclusion" id="mwCA" data-mw='{"parts":[{"template":{"target":{"wt":"Infobox film\n","href":"./Template:Infobox_film"},"params":{"name":{"wt":"Captain Video: Master of the Stratosphere"},"image":{"wt":"videoslugs.jpg"},"caption":{"wt":"Judd Holdren and a native of Atoma"},"director":{"wt":"[[Spencer Gordon Bennet]]&lt;br />[[Wallace Grissell]]"},"producer":{"wt":"[[Sam Katzman]]"},"screenplay":{"wt":"Royal K. Cole&lt;br>[[Sherman L. Lowe]]&lt;br>[[Joseph F. Poland]]"},"story":{"wt":"[[George H. Plympton]]"},"narrator":{"wt":""},"starring":{"wt":"[[Judd Holdren]]&lt;br>Larry Stewart"},"cinematography":{"wt":"[[Fayte M. Browne]]"},"editing":{"wt":"[[Earl Turner (film editor)|Earl Turner]]"},"color_process":{"wt":"[[Black and white]]"},"studio":{"wt":"Sam Katzman Productions"},"distributor":{"wt":"[[Columbia Pictures]]"},"released":{"wt":"{{Film date|1951|12|27}}"},"runtime":{"wt":"287 minutes&lt;br>(15 episodes)"},"country":{"wt":"United States"},"language":{"wt":"English"},"budget":{"wt":""}},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r1358620234" typeof="mw:Extension/templatestyles" about="#mwt5" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Infobox/styles.css"},"body":{"extsrc":""}}'>@media(min-width:640px){.mw-parser-output .infobox{margin-left:1em;float:right;clear:right;width:22em}}.mw-parser-output .infobox-subbox{padding:0;border:none;margin:-3px;width:auto;min-width:100%;font-size:100%;clear:none;float:none;background-color:transparent;color:inherit}.mw-parser-output .infobox-3cols-child{margin:-3px}.mw-parser-output .infobox .navbar{font-size:100%}.mw-parser-output .infobox-hiddenrow,body.skin--responsive.skin--responsive .mw-parser-output .infobox .infobox-hiddenrow{display:none}@media screen{html.skin-theme-clientpref-night .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media(min-width:640px){body.skin--responsive .mw-parser-output .infobox-table{display:table!important}body.skin--responsive .mw-parser-output .infobox-table>caption{display:table-caption!important}body.skin--responsive .mw-parser-output .infobox-table>tbody{display:table-row-group}body.skin--responsive .mw-parser-output .infobox-table th,body.skin--responsive .mw-parser-output .infobox-table td{padding-left:inherit;padding-right:inherit}}</style></span><table class="infobox vevent" about="#mwt4" id="mwCQ"><tbody><tr><th colspan="2" class="infobox-above summary" style="font-size: 125%; font-style: italic;">Captain Video: Master of the Stratosphere</th></tr><tr><td colspan="2" class="infobox-image"><span class="mw-default-size" typeof="mw:File/Frameless"><a href="https://en.wikipedia.org/wiki/File:Videoslugs.jpg" class="mw-file-description"><img resource="https://en.wikipedia.org/wiki/File:Videoslugs.jpg" src="//upload.wikimedia.org/wikipedia/en/thumb/0/05/Videoslugs.jpg/250px-Videoslugs.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" data-file-width="336" data-file-height="242" data-file-type="bitmap" height="180" width="250" srcset="//upload.wikimedia.org/wikipedia/en/0/05/Videoslugs.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled 2x" class="mw-file-element mw-file-upright" style="--mw-file-upright: 1"/></a></span><div class="infobox-caption">Judd Holdren and a native of Atoma</div></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Directed by</th><td class="infobox-data"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wi
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 17:37:14
+
+args: url=https://www.google.com/search?q=%22Beyond+the+Stars+Lies+an+Unforgettable+Adventure%22+%22Anthony+Dexter%22
+result: <!DOCTYPE html><html lang="it" dir="ltr"><head><style nonce="RC-DjSr6XB6Ga7hq6vGm-w">
+a, a:link, a:visited, a:active, a:hover {
+  color: #1a73e8;
+  text-decoration: none;
+}
+body {
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+.youtubeContainerUIModernization,
+.boxUIModernization {
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px;
+}
+.signInContainerUIModernization {
+    display: flex;
+    justify-content: flex-end;
+}
+h1 {
+  color: #2c2c2c;
+  font-size: 24px;
+  hyphens: auto;
+  margin: 24px 0;
+}
+.openInNewIcon,
+.openInNewIconYouTube {
+  height: 12px;
+  width: 12px;
+  margin-bottom: -2px;
+  margin-left: 2px;
+
+  
+}
+.openInNewIcon {
+  fill: #0b57d0; // gm3-primary-blue
+}
+.openInNewIconYouTube {
+  fill: #065fd4; // yt-primary-dark-blue
+}
+.icaCallout {
+  background-color: #f8f9fa;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutGm3 {
+  background-color: #f8fafd;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutUIModernization,
+.icaCalloutUIModernizationGm3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  background-color: #f8f9fa;
+  padding: 12px 24px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.icaCalloutUIModernization > a {
+  color: #065fd4;  /* youtube dark-blue color */
+}
+.icaCalloutUIModernizationGm3 > a {
+  color: #065fd4;  /* youtube dark-blue color */
+  text-decoration: underline;
+}
+.subUIModernization,
+.subUIModernizationGm3,
+.contentTextUIModernization,
+.contentTextUIModernization > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernization > a,
+.contentTextUIModernization > p > a {
+  color: #065fd4;
+}
+.contentTextUIModernization > p {
+  margin: 16px 0;
+}
+.contentTextUIModernization > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+p, .sub, .contentText, .icaCallout {
+  color: #5f6368;;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+.signin {
+  text-align: right;
+}
+.signInIconContainer {
+  width: 24px;
+  height: 24px;
+  margin: 0 6px 0 -6px;
+}
+.signInIcon {
+  fill: #065fd4; /* dark-blue-color */
+}
+.signinUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  text-align: right;
+}
+.bulletUIModernization {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.signinButtonDisplayUIModernization {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+.horizontalContainerEndUIModernization {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.cardHeaderUIModernization {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.logoCenter {
+  justify-content: center;
+}
+.logoUIModernization {
+  margin-right: auto;
+}
+.youTubeHeaderUIModernization {
+ padding: 20px 24px 0;
+}
+.saveButtonContainer,
+.saveButtonContainerNarrowScreen {
+  width: 100%;
+  margin-top: 12px;
+}
+.saveButtonContainerNarrowScreenUIModernization {
+  width: 100%;
+}
+.customButtonContainer {
+  height: 20px;
+  padding: 8px 0;
+  margin-top: 8px;
+}
+.navigationCtasYoutube {
+  text-align: right;
+}
+a.button {
+  color: #fff;
+}
+a.hairlinebutton,
+a.nolinebutton{
+  color: #1a73e8;
+}
+.navigationCtasYoutube a.hairlinebutton {
+  border-color: #1a73e8;
+}
+button, .button {
+  background-color: #1a73e8;
+  border: none;
+  color: #fff;
+}
+input.button {
+  -webkit-appearance: none;
+}
+.basebutton {
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 36px;
+  margin: 12px 4px 0;
+  padding: 8px 24px;
+}
+.hairlinebutton {
+  background-color: #fff;
+  border-width: 1px;
+  border-color: #dadce0;
+  border-style: solid;
+  max-height: 15px;
+}
+.basebuttonUIModernization {
+  outline: none;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 18px;
+  cursor: pointer;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+  height: 36px;
+  min-width: 72px;
+  border-radius: 18px;
+  padding: 0 16px;
+}
+.basebuttonUIModernization:focus,
+.basebuttonUIModernization:focus-visible,
+.basebuttonUIModernization:hover:focus,
+.basebuttonUIModernization:hover:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.signInButtonUIModernization {
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  color: #065fd4;
+}
+.signInButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover {
+  background-color: #f2f8ff;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover:focus-visible {
+  background-color: #f2f8ff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:active,
+.signInButtonUIModernization:active:hover,
+.signInButtonUIModernization:active:focus-visible {
+  background-color: #e5e5e5;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signinUIModernization a,
+.signinUIModernization a:link,
+.signinUIModernization a:visited,
+.signinUIModernization a:active,
+.signinUIModernization a:hover,
+.signinUIModernization a:focus-visible {
+  color: #065fd4;
+}
+.hairlinebuttonUIModernization {
+  background-color: #0f0f0f;
+  border: 2px solid transparent;
+  color: #fff;
+  }
+.hairlinebuttonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:hover {
+  background-color: #272727;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.hairlinebuttonUIModernization:hover:focus-visible {
+  background-color: #e7e7e7;
+  border: 2px solid transparent;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:active,
+.hairlinebuttonUIModernization:active:hover,
+.hairlinebuttonUIModernization:active:focus-visible {
+  background-color: #3f3f3f;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.customizeButtonContainerUIModernization {
+  display: flex;
+  text-align: center;
+}
+.customizeButtonUIModernization {
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+  border: 2px solid transparent;
+  text-align: center;
+}
+.customizeButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+}
+.customizeButtonUIModernization:hover {
+  background-color: #e6e6e6;
+  border: 2px solid transparent;
+}
+.customizeButtonUIModernization:active,
+.customizeButtonUIModernization:active:hover,
+.customizeButtonUIModernization:active:focus-visible {
+  background-color: #cfcfcf;
+  border: 2px solid transparent;
+}
+a.basebuttonUIModernization.customizeButtonUIModernization,
+a.basebuttonUIModernization.customizeButtonUIModernization:link,
+a.basebuttonUIModernization.customizeButtonUIModernization:visited,
+a.basebuttonUIModernization.customizeButtonUIModernization:active,
+a.basebuttonUIModernization.customizeButtonUIModernization:focus {
+  color: #0f0f0f;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+.saveButtonUIModernization {
+  text-align: center;
+}
+.detailsButtonUIModernization {
+  margin-top: 16px;
+  min-width: 220px;
+}
+.error {
+  border: 2px solid #d93025;
+  border-radius: 5px;
+  color: #d93025;
+  margin: auto;
+  padding: 5px;
+}
+.boxUIModernization a:hover {
+  text-decoration: underline;
+}
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+.footerUIModernization a {
+  margin-left: 8px;
+  padding: 0 8px;
+}
+.footerUIModernization a,
+.footerUIModernization input,
+.footerUIModernization select {
+  color: #606060;  /* grey5 color - youtube secondary color */
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+}
+.footerUIModernization form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+#language-form,
+#language-select {
+  margin: 0 2px;
+}
+#language-select {
+  color: #757575;
+}
+.settingUIModernization {
+  border: 1px solid #dadce0;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 24px;
+  text-align: right;
+}
+.sub {
+  padding: 24px 0 34px;
+}
+hr {
+  margin: 12px -24px 12px;
+  border: 0;
+  border-top: 1px solid #dadce0;
+}
+fieldset {
+  border: none;
+  padding: 0;
+}
+label {
+  margin: 24px;
+}
+td {
+  vertical-align: top;
+}
+.setting h2, .setting h3, h3 {
+  color: #3c4043;
+  margin: 0;
+  text-align: left;
+}
+.yt-text {
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 300;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.settingUIModernization p,
+.subUIModernization > p,
+.subUIModernization > ul,
+.subUIModernizationGm3 > p,
+.subUIModernizationGm3 > ul {
+  margin: 16px 0;
+}
+.subUIModernization p:last-of-type,
+.subUIModernizationGm3 p:last-of-type {
+  margin-bottom: 0;
+}
+.settingUIModernization fieldset {
+  margin: 0;  /* removing the default margin of the fieldset element */
+}
+.subUIModernization > ul,
+.subUIModernizationGm3 > ul {
+  padding-left: 36px;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.settingUIModernization h2 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernization > a,
+.subUIModernization > p > a {
+  color: #065fd4;
+}
+.subUIModernization,
+.subUIModernizationGm3 {
+  padding: 0 24px;
+}
+.ytMainHeaderUIModernization {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.ytTextUIModernization {
+  color: #606060;
+  font-family: 'Google Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 28px;
+  margin-left: 8px;
+  vertical-align: middle;
+  display: inline-block;
+}
+.productLogoContainer {
+  margin: auto;
+  max-width: 360px;
+}
+.ytLogoUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+}
+.ytLogoImageUIModernization {
+  vertical-align: middle;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.horizontalSeparator {
+  margin: 12px -24px;
+}
+.horizontalSeparatorUIModernization {
+  margin: 16px -24px;
+}
+.container {
+  align-content: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 716px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin: 24px 8px 48px;
+  max-width: 700px;
+  padding: 64px 16px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.cardContentGm3 {
+  max-width: 500px;
+  align-content: center;
+}
+.icaCalloutGm3,
+.contentTextGm3,
+.contentTextGm3 > p,
+.contentTextGm3 > ul > li {
+  color: #1f1f1f; // gm3-text-primary-color
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-size: 14px;
+  text-align: left;
+}
+.setting a,
+.icaCalloutGm3 > a,
+.contentTextGm3 > a,
+.contentTextGm3 > p > a {
+  text-decoration: underline;
+  color: #0b57d0; // gm3-primary-blue
+}
+.contentTextUIModernizationGm3,
+.contentTextUIModernizationGm3 > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernizationGm3 > a,
+.contentTextUIModernizationGm3 > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.contentTextUIModernizationGm3 > p {
+  margin: 16px 0;
+}
+.contentTextUIModernizationGm3 > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+.baseButtonGm3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  margin: 4px;
+  padding: 0 24px;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+.filledButtonGm3 {
+  background-color: #0b57d0; // gm3-primary-blue
+  color: #fff;
+  border: 1px solid transparent; // Required for high-contrast mode (b/348425836)
+}
+.filledButtonGm3:focus-visible {
+  background-color: #2367d5;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:hover {
+  background-color: #1e64d4;
+  color: #fff;
+}
+.filledButtonGm3:hover:focus-visible {
+  background-color: #1e64d4;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:active,
+.filledButtonGm3:active:hover,
+.filledButtonGm3:active:focus-visible {
+  background-color: #3474d7;
+  color: #fff;
+}
+a.filledButtonGm3.signInButtonGm3,
+a.filledButtonGm3.signInButtonGm3:link,
+a.filledButtonGm3.signInButtonGm3:visited,
+a.filledButtonGm3.signInButtonGm3:active,
+a.filledButtonGm3.signInButtonGm3:focus {
+  color: #fff;
+  text-decoration: none;
+}
+.outlinedButtonGm3 {
+  background-color: #fff;
+  border: 1px solid #747775; // gm3-border-outline-grey
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:hover {
+  background-color: #ecf2fc;
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:hover:focus-visible {
+  background-color: #ecf2fc;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:active,
+.outlinedButtonGm3:active:hover,
+.outlinedButtonGm3:active:focus-visible {
+  background-color: #d9e5f7;
+}
+a.outlinedButtonGm3.customizeButtonGm3,
+a.outlinedButtonGm3.customizeButtonGm3:link,
+a.outlinedButtonGm3.customizeButtonGm3:visited,
+a.outlinedButtonGm3.customizeButtonGm3:active,
+a.outlinedButtonGm3.customizeButtonGm3:focus {
+  color: #0b57d0; // gm3-primary-blue
+  text-decoration: none;
+}
+.customButtonContainerGm3 {
+  height: 48px;
+  min-width: 120px;
+}
+
+.detailspage {
+  margin: 24px auto 0 auto;
+  max-width: 704px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.detailspage h1, .detailspage h2 {
+  font-size: 22px
+}
+.sub > p,
+.sub > ul > li,
+.detailspage > p {
+  color: #1f1f1f;
+}
+.sub > a,
+.sub > p > a,
+.detailspage > a,
+.detailspage > p > a {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+.sub > h3 {
+  font-size: 14px;
+}
+.detailspageYoutube {
+  margin: 0 auto;
+  max-width: 700px;
+}
+.detailspageYoutube p{
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.detailspageYoutube > p {
+  margin: 16px 0;
+}
+.detailspageYoutube h1{
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.detailspageYoutube h3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernizationGm3 > a,
+.subUIModernizationGm3 > p > a,
+.detailspageYoutube > a,
+.detailspageYoutube > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.setting {
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 11px;
+  padding: 24px 24px 20px 24px;
+  text-align: right;
+}
+.setting p {
+  color: #1f1f1f;
+}
+.settingContent {
+  width: 100%;
+}
+.settingTitleAndDescription {
+  text-align: left;
+}
+.onOffButtons > label {
+  margin: 24px 16px 24px 0;
+}
+.imgContainer {
+  vertical-align: middle;
+}
+.img {
+  width: 100%;
+  height: auto;
+}
+.footer {
+  margin-top: 48px;
+}
+.footer a {
+  margin-left: 24px;
+  white-space: nowrap;
+}
+.footer a, .footer select, .footer input {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.languagePicker,
+.languagePicker select,
+.languagePicker input,
+.languagePicker #language-select {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languagePickerYouTube,
+.languagePickerYouTube select,
+.languagePickerYouTube input,
+.languagePickerYouTube #language-select {
+  color: #606060;
+  font-size: 12px;
+  font-weight: 400;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languageMenuItem {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media screen and (forced-colors: active) {
+  .signInIcon,
+  .openInNewIcon,
+  .openInNewIconYouTube {
+    fill: LinkText;
+  }
+}
+
+/** Narrow screen (for example a mobile device). */
+@media only screen and (max-width: 480px) {
+  body {
+    margin: 18px 14px;
+  }
+  .bodyUIModernization {
+    margin: 24px 16px;
+  }
+  .ytLogoUIModernization {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ytLogoImageUIModernization {
+    margin-bottom: 0;
+  }
+  .cardHeaderUIModernization {
+    justify-content: space-between;
+  }
+  .ytTextUIModernization {
+    margin-left: 0;
+    margin-top: -4px;
+  }
+  .settingUIModernization {
+    padding: 16px;
+  }
+  .settingUIModernization p {
+    margin-top: 8px;
+  }
+  .subUIModernization,
+  .subUIModernizationGm3 {
+    padding: 0;
+  }
+  .horizontalSeparatorUIModernization {
+    margin: 16px 0;
+  }
+  .footer form {
+    margin-bottom: 3px;
+    display: block;
+  }
+  .imgContainer {
+    text-align: center;
+    vertical-align: middle;
+    max-width: 232.5px;
+    max-height: 84px;
+  }
+  .img {
+    max-width: 232.5px;
+    max-height: 84px;
+    margin-bottom: 16px;
+  }
+  button, .button {
+    width:100%;
+  }
+  .basebutton {
+    margin: 12px 0 0;
+  }
+  .hideOnSmallWidth {
+    display: none;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: inline-block;
+  }
+  .saveButtonContainer {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: none;
+  }
+  .navigationCtasYoutube a.hairlinebutton {
+    display: block;
+    text-align: center;
+  }
+  .detailsButtonUIModernization,
+  .saveButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+    margin-bottom: 16px;
+  }
+  .customizeButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+  .box {
+    margin: 0;
+    padding: 20px 16px;
+  }
+  .customButtonContainerGm3 {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+}
+
+@media only screen and (max-width: 380px) {
+  .imgContainer {
+    min-width: 72px;
+  }
+}
+
+/** Normal/non-narrow screen. */
+@media not screen and (max-width: 480px) {
+  body {
+    margin: 18px 25px;
+  }
+  .bodyUIModernization {
+    margin: 24px;
+  }
+  .boxUIModernization {
+    border: 1px solid #dadce0; /* grey-300 color */
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .signInContainerUIModernization {
+    margin-bottom: 24px;
+  }
+  .footer form {
+    display: inline;
+  }
+  .imgContainer {
+    width: 50%;
+  }
+  button, .button {
+    width: auto;
+  }
+  .searchButton {
+    min-width: 182px;
+  }
+  .detailsButton,
+  .detailsButtonGm3 {
+    min-width: 220px;
+  }
+  .hideOnNormalWidth {
+    display: none;
+  }
+  .saveButtonContainer {
+    display: inline-block;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+  .saveButtonUIModernization {
+    margin-left: 8px;
+  }
+  .box {
+    align-items: center;
+  }
+  .detailspage {
+    padding-top: 48px;
+  }
+}
+</style><title>Prima di continuare sul Motore di Ricerca Google Search</title><meta name="viewport" content="initial-scale=1, maximum-scale=5, width=device-width"><link rel="shortcut icon" href="//www.google.com/favicon.ico"></head><body class=""><div role="main"><div><div class="signin"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.google.com/search?q%3D%2522Beyond%2Bthe%2BStars%2BLies%2Ban%2BUnforgettable%2BAdventure%2522%2B%2522Anthony%2BDexter%2522&amp;gae=cb-bip" class="baseButtonGm3 filledButtonGm3 signInButtonGm3 hideOnSmallWidth">Accedi</a></div></div><div class="container"><div class="box"><div class="cardHeaderUIModernization logoCenter"><img src="//www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_68x28dp.png" srcset="//www.gstatic.com/images/branding/googlelogo/2x/googlelogo_color_68x28dp.png 2x" width="68" height="28" alt="Google"><div class="signin"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.google.com/search?q%3D%2522Beyond%2Bthe%2BStars%2BLies%2Ban%2BUnforgettable%2BAdventure%2522%2B%2522Anthony%2BDexter%2522&amp;gae=cb-bip" class="baseButtonGm3 filledButtonGm3 signInButtonGm3 hideOnNormalWidth">Accedi</a></div></div><h1>Prima di continuare su Google</h1><div class="cardContentGm3"><div class="icaCalloutGm3">Ricordiamo che i nostri servizi sono finanziati principalmente tramite la pubblicazione di annunci. Scopri di più su come utilizziamo i <a href="https://howwemakemoney.withgoogle.com/it" target="_blank">dati per la pubblicità<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a>.</div><div class="contentTextGm3"><p>Usiamo <a href="https://policies.google.com/technologies/cookies?hl=it&utm_source=ucb" target="_blank">cookie<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a> e dati, inclusi gli indirizzi IP, per</p><ul><li>fornire e gestire i servizi Google;</li><li>monitorare le interruzioni dei servizi e proteggere da spam, attività fraudolente e abusi;</li><li>misurare il coinvolgimento del pubblico e le statistiche dei siti per capire come vengono usati i nostri servizi e per migliorarne la qualità.</li></ul><p>Se scegli "Accetta tutto", useremo cookie e dati, inclusi gli indirizzi IP, anche per</p><ul><li>sviluppare nuovi servizi e migliorarli;</li><li>pubblicare annunci e valutarne l'efficacia;</li><li>mostrare contenuti personalizzati, in base alle tue impostazioni;</li><li>mostrare annunci personalizzati, in base alle tue impostazioni.</li></ul><p>Se scegli "Rifiuta tutto", non useremo cookie o indirizzi IP per queste finalità aggiuntive.</p><p>I contenuti non personalizzati sono basati, ad esempio, sui contenuti che stai guardando, sull'attività nella sessione di ricerca attiva e sulla tua posizione. Gli annunci non personalizzati sono basati sui contenuti che stai guardando e sulla tua posizione generica. I contenuti e gli annunci personalizzati possono includere anche risultati, consigli e annunci mirati più pertinenti basati sull'attività svolta in passato sul browser in uso, ad esempio ricerche precedenti eseguite su Google. Usiamo cookie e dati anche per adattare l'esperienza in base all'età, se pertinente.</p><p>Seleziona "Altre opzioni" per avere ulteriori informazioni, inclusi dettagli sulla gestione delle impostazioni della privacy. Puoi anche visitare g.co/privacytools in qualsiasi momento.</p></div></div><div class="saveButtonContainer"><form action="https://consent.google.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22Beyond+the+Stars+Lies+an+Unforgettable+Adventure%22+%22Anthony+Dexter%22"><input type="hidden" name="hl" value="it"><input type="hidden" name="uxe" value="bip"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z7ztbpXFC7il7CPdGRcr4kNoilvfHJ9aJzRqSGTi2xPSrfo7disR4m97aA6J-40ECyrhigI9qAItjxqn8izxlYRoS4asiJ9"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="baseButtonGm3 filledButtonGm3 button searchButton" aria-label="Rifiuta tutto"/></form><form action="https://consent.google.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22Beyond+the+Stars+Lies+an+Unforgettable+Adventure%22+%22Anthony+Dexter%22"><input type="hidden" name="hl" value="it"><input type="hidden" name="uxe" value="bip"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z7ztbpXFC7il7CPdGRcr4kNoilvfHJ9aJzRqSGTi2xPSrfo7disR4m97aA6J-40ECyrhigI9qAItjxqn8izxlYRoS4asiJ9"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_sc" value="true"><input type="hidden" name="set_aps" value="true"><input type="submit" value="Accetta tutto" class="baseButtonGm3 filledButtonGm3 button searchButton" aria-label="Accetta tutto"/></form></div><div class="saveButtonContainerNarrowScreen"><form action="https://consent.google.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22Beyond+the+Stars+Lies+an+Unforgettable+Adventure%22+%22Anthony+Dexter%22"><input type="hidden" name="hl" value="it"><input type="hidden" name="uxe" value="bip"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z7ztbpXFC7il7CPdGRcr4kNoilvfHJ9aJzRqSGTi2xPSrfo7disR4m97aA6J-40ECyrhigI9qAItjxqn8izxlYRoS4asiJ9"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_sc" value="true"><input type="hidden" name="set_aps" value="true"><input type="submit" value="Accetta tutto" class="baseButtonGm3 filledButtonGm3 button searchButton" aria-label="Accetta tutto"/></form><form action="https://consent.google.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22Beyond+the+Stars+Lies+an+Unforgettable+Adventure%22+%22Anthony+Dexter%22"><input type="hidden" name="hl" value="it"><input type="hidden" name="uxe" value="bip"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z7ztbpXFC7il7CPdGRcr4kNoilvfHJ9aJzRqSGTi2xPSrfo7disR4m97aA6J-40ECyrhigI9qAItjxqn8izxlYRoS4asiJ9"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="baseButtonGm3 filledButtonGm3 button searchButton" aria-label="Rifiuta tutto"/></form></div><div class="customButtonContainerGm3"><a href="https://consent.google.com/dl?continue=https://www.google.com/search?q%3D%2522Beyond%2Bthe%2BStars%2BLies%2Ban%2BUnforgettable%2BAdventure%2522%2B%2522Anthony%2BDexter%2522&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=srp&amp;uxe=bip&amp;src=1&amp;escs=AZ-r6Z7ztbpXFC7il7CPdGRcr4kNoilvfHJ9aJzRqSGTi2xPSrfo7disR4m97aA6J-40ECyrhigI9qAItjxqn8izxlYRoS4asiJ9" class="baseButtonGm3 outlinedButtonGm3 customizeButtonGm3 button" aria-label="Altre opzioni  per le impostazioni di personalizzazione e i cookie">Altre opzioni</a></div></div><div class="footer"><form action="https://consent.google.com/ml" method="get" class="languagePicker"><select id="language-select" name="hl" aria-label="Lingua: Italiano"><option class="languageMenuItem" value="af">Afrikaans</option><option class="languageMenuItem" value="az">azərbaycan</option><option class="languageMenuItem" value="bs">bosanski</option><option class="languageMenuItem" value="ca">català</option><option class="languageMenuItem" value="cs">Čeština</option><option class="languageMenuItem" value="cy">Cymraeg</option><option class="languageMenuItem" value="da">Dansk</option><option class="languageMenuItem" value="de">Deutsch</option><option class="languageMenuItem" value="et">eesti</option><option class="languageMenuItem" value="en-GB">English&nbsp;(United Kingdom)</option><option class="languageMenuItem" value="en">English&nbsp;(United States)</option><option class="languageMenuItem" value="es">Español&nbsp;(España)</option><option class="languageMenuItem" value="es-419">Español&nbsp;(Latinoamérica)</option><option class="languageMenuItem" value="eu">euskara</option><option class="languageMenuItem" value="fil">Filipino</option><option class="languageMenuItem" value="fr-CA">Français&nbsp;(Canada)</option><option class="languageMenuItem" value="fr">Français&nbsp;(France)</option><option class="languageMenuItem" value="ga">Gaeilge</option><option class="languageMenuItem" value="gl">galego</option><option class="languageMenuItem" value="hr">Hrvatski</option><option class="languageMenuItem" value="id">Indonesia</option><option class="languageMenuItem" value="zu">isiZulu</option><option class="languageMenuItem" value="is">íslenska</option><option class="languageMenuItem" value="it" selected>Italiano</option><option class="languageMenuItem" value="sw">Kiswahili</option><option class="languageMenuItem" value="lv">latviešu</option><option class="languageMenuItem" value="lt">lietuvių</option><option class="languageMenuItem" value="hu">magyar</option><option class="languageMenuItem" value="ms">Melayu</option><option class="languageMenuItem" value="nl">Nederlands</option><option class="languageMenuItem" value="no">norsk</option><option class="languageMenuItem" value="uz">o‘zbek</option><option class="languageMenuItem" value="pl">polski</option><option class="languageMenuItem" value="pt-BR">Português&nbsp;(Brasil)</option><option class="languageMenuItem" value="pt-PT">Português&nbsp;(Portugal)</option><option class="languageMenuItem" value="ro">română</option><option class="languageMenuItem" value="sq">shqip</option><option class="languageMenuItem" value="sk">Slovenčina</option><option class="languageMenuItem" value="sl">slovenščina</option><option class="languageMenuItem" value="sr-Latn">srpski (latinica)</option><option class="languageMenuItem" value="fi">Suomi</option><option class="languageMenuItem" value="sv">Svenska</option><option class="languageMenuItem" value="vi">Tiếng Việt</option><option class="languageMenuItem" value="tr">Türkçe</option><option class="languageMenuItem" value="el">Ελληνικά</option><option class="languageMenuItem" value="be">беларуская</option><option class="languageMenuItem" value="bg">български</option><option class="languageMenuItem" value="ky">кыргызча</option><option class="languageMenuItem" value="kk">қазақ тілі</option><option class="languageMenuItem" value="mk">македонски</option><option class="languageMenuItem" value="mn">монгол</option><option class="languageMenuItem" value="ru">Русский</option><option class="languageMenuItem" value="sr">српски</option><option class="languageMenuItem" value="uk">Українська</option><option class="languageMenuItem" value="ka">ქართული</option><option class="languageMenuItem" value="hy">հայերեն</option><option class="languageMenuItem" value="iw">עברית</option><option class="languageMenuItem" value="ur">اردو</option><option class="languageMenuItem" value="ar">العربية</option><option class="languageMenuItem" value="fa">فارسی</option><option class="languageMenuItem" value="am">አማርኛ</option><option class="languageMenuItem" value="ne">नेपाली</option><option class="languageMenuItem" value="mr">मराठी</option><option class="languageMenuItem" value="hi">हिन्दी</option><option class="languageMenuItem" value="as">অসমীয়া</option><option class="languageMenuItem" value="bn">বাংলা</option><option class="languageMenuItem" value="pa">ਪੰਜਾਬੀ</option><option class="languageMenuItem" value="gu">ગુજરાતી</option><option class="languageMenuItem" value="or">ଓଡ଼ିଆ</option><option class="languageMenuItem" value="ta">தமிழ்</option><option class="languageMenuItem" value="te">తెలుగు</option><option class="languageMenuItem" value="kn">ಕನ್ನಡ</option><option class="languageMenuItem" value="ml">മലയാളം</option><option class="languageMenuItem" value="si">සිංහල</option><option class="languageMenuItem" value="th">ไทย</option><option class="languageMenuItem" value="lo">ລາວ</option><option class="languageMenuItem" value="my">မြန်မာ</option><option class="languageMenuItem" value="km">ខ្មែរ</option><option class="languageMenuItem" value="ko">한국어</option><option class="languageMenuItem" value="ja">日本語</option><option class="languageMenuItem" value="zh-CN">简体中文</option><option class="languageMenuItem" value="zh-TW">繁體中文</option><option class="languageMenuItem" value="zh-HK">繁體中文&nbsp;(香港)</option></select><input type="hidden" name="oldhl" value="it"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22Beyond+the+Stars+Lies+an+Unforgettable+Adventure%22+%22Anthony+Dexter%22"><input type="hidden" name="src" value="1"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z7ztbpXFC7il7CPdGRcr4kNoilvfHJ9aJzRqSGTi2xPSrfo7disR4m97aA6J-40ECyrhigI9qAItjxqn8izxlYRoS4asiJ9"><input type="submit" value="Cambio della lingua"></form><a href="https://policies.google.com/privacy?hl=it&utm_source=ucb" target="_blank">Norme sulla privacy</a> <a href="https://policies.google.com/terms?hl=it&utm_source=ucb" target="_blank">Termini di servizio</a></div></div></div></body></html>
+
+---
+
+### TOOL — FileSystem.WriteFile — 17:37:38
+
+args: relativePath=src/js/FilmRepository.js, content=export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw']
+    ];
+    const newIds = new Set(['xrXkJw6NiO8','FXKxEyh6A5k','mewRC9y_mMM','UppWqgsKF_Q','3GumuFLYf3s','QSseP8A-S9s','cKhZjQ1YtBU','9vGu55liVMM','jI1k35m-aG8','hZQJCdIaG28','giV-Kz9qe_o','rw-bMtsjVc8','UbRWcpLs9fw']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+result: OK — written src/js/FilmRepository.js (6994 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 17:37:53
+
+args: relativePath=docs/CATALOGO.md, content=# Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **6 agosto 2026** · **57 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto importato da `newfilms` comprende **10 nuovi titoli** e le nuove copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom**.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+result: OK — written docs/CATALOGO.md (5712 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 17:38:06
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 6 agosto 2026
+
+#### Importazione dal file `newfilms`
+
+- Letti 18 URL, corrispondenti a 16 ID YouTube unici; rimossi due duplicati interni al file.
+- Aggiunti 10 titoli: **Gamera vs. Guiron** (1969), **Superargo and the Faceless Giants** (1968), **Adventures of Captain Marvel** (1941), **Fire Maidens from Outer Space** (1956), **Cyborg 2087** (1966), **Buck Rogers** (1939), **Mission Mars** (1968), **Earth vs. the Flying Saucers** (1956), **Captain Video: Master of the Stratosphere** (1951) e **Destination Moon** (1950).
+- Sostituite le copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom** con i nuovi video; i record sono stati spostati in fondo nel rispetto dell'ordine d'inserimento.
+- Non catalogati tre link non pertinenti come film completi: **The Chantays — Pipeline** (brano musicale), **Batman Chapter 1** (singolo capitolo di un serial già presente integralmente) e **William Powell — Classic Film Marathon** (raccolta non identificata come singolo film sci-fi).
+- Tutti i 13 record aggiunti o aggiornati costituiscono l'unico lotto **Novità**.
+- Catalogo aggiornato da **47 a 57 titoli**.
+
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (5469 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:38:10
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw']
+    ];
+    const newIds = new Set(['xrXkJw6NiO8','FXKxEyh6A5k','mewRC9y_mMM','UppWqgsKF_Q','3GumuFLYf3s','QSseP8A-S9s','cKhZjQ1YtBU','9vGu55liVMM','jI1k35m-aG8','hZQJCdIaG28','giV-Kz9qe_o','rw-bMtsjVc8','UbRWcpLs9fw']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:38:10
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **6 agosto 2026** · **57 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto importato da `newfilms` comprende **10 nuovi titoli** e le nuove copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom**.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:38:10
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 6 agosto 2026
+
+#### Importazione dal file `newfilms`
+
+- Letti 18 URL, corrispondenti a 16 ID YouTube unici; rimossi due duplicati interni al file.
+- Aggiunti 10 titoli: **Gamera vs. Guiron** (1969), **Superargo and the Faceless Giants** (1968), **Adventures of Captain Marvel** (1941), **Fire Maidens from Outer Space** (1956), **Cyborg 2087** (1966), **Buck Rogers** (1939), **Mission Mars** (1968), **Earth vs. the Flying Saucers** (1956), **Captain Video: Master of the Stratosphere** (1951) e **Destination Moon** (1950).
+- Sostituite le copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom** con i nuovi video; i record sono stati spostati in fondo nel rispetto dell'ordine d'inserimento.
+- Non catalogati tre link non pertinenti come film completi: **The Chantays — Pipeline** (brano musicale), **Batman Chapter 1** (singolo capitolo di un serial già presente integralmente) e **William Powell — Classic Film Marathon** (raccolta non identificata come singolo film sci-fi).
+- Tutti i 13 record aggiunti o aggiornati costituiscono l'unico lotto **Novità**.
+- Catalogo aggiornato da **47 a 57 titoli**.
+
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:38:10
+
+args: relativePath=src/js/main.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new MarcoParenzanLink().render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+  new ResponsiveLayout().apply();
+});
+
+
+---
+
+### TOOL — StaticServer.Start — 17:38:14
+
+args: port=0
+result: http://127.0.0.1:51750
+
+---
+
+### AGENT — 17:38:18
+
+Leggo ora `newfilms` e la checklist già salvata nel progetto. Identificherò i video, scarterò duplicati o link non validi, quindi inserirò i nuovi record in fondo a `FilmRepository.js`; soltanto questo lotto sarà marcato come “Novità”, con catalogo Markdown e log sincronizzati.
+Ho verificato i 18 URL: due sono duplicati interni al file. Tre contenuti non sono film completi adatti al catalogo (un brano musicale, una maratona di William Powell e il solo capitolo 1 di Batman) e verranno ignorati; tre link sostituiscono copie già catalogate. Aggiungo quindi 10 titoli e aggiorno 3 copie esistenti, spostando tutti i record interessati in fondo come lotto “Novità”.
+Aggiornamento completato dal file `newfilms`.
+
+### Catalogo
+
+- **10 nuovi titoli** aggiunti
+- **3 film esistenti** aggiornati con nuove copie:
+  - Rocketship X-M
+  - Battle of the Worlds
+  - The Phantom
+- I 13 record sono stati spostati in fondo e costituiscono il nuovo lotto **Novità**
+- Totale aggiornato: **57 titoli**
+
+### Link esclusi
+
+Non ho catalogato:
+
+- **The Chantays — Pipeline**: brano musicale
+- **Batman Chapter 1**: singolo episodio di un serial già presente integralmente
+- **William Powell — Classic Film Marathon**: raccolta non identificabile come singolo film sci-fi
+
+Ho inoltre eliminato i due URL duplicati presenti in `newfilms` e aggiornato:
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `PROMPTS.md`
+
+**Anteprima:** http://127.0.0.1:51750/
+
+---
+
+### USER — 17:38:39
+
+Aggiungi questo https://www.youtube.co/watch?v=k801osUdBxI
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:38:43
+
+args: relativePath=PROMPTS.md
+result: # Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+4. **Richiesta:** "Nel file newfilms. ci sono nuovi film da aggiungere+"
+   **Intervento previsto:** individuare e leggere il file `newfilms`, verificare i link e i duplicati, aggiungere i film validi in fondo al repository come unico lotto Novità e sincronizzare catalogo e log.
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 17:38:49
+
+args: relativePath=PROMPTS.md, content=# Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+4. **Richiesta:** "Nel file newfilms. ci sono nuovi film da aggiungere+"
+   **Intervento previsto:** individuare e leggere il file `newfilms`, verificare i link e i duplicati, aggiungere i film validi in fondo al repository come unico lotto Novità e sincronizzare catalogo e log.
+
+5. **Richiesta:** "Aggiungi questo https://www.youtube.co/watch?v=k801osUdBxI"
+   **Intervento previsto:** correggere il dominio YouTube, identificare e verificare il video, aggiungerlo in fondo come unico titolo Novità se valido e sincronizzare catalogo e log.
+
+result: OK — written PROMPTS.md (1577 chars)
+
+---
+
+### TOOL — Web.FetchUrl — 17:38:54
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=k801osUdBxI&format=json
+result: {"title":"Un film cult degli anni \u201950 che non si pu\u00f2 scordare!! Un classico leggendario | Film di fantascienza","author_name":"Kutsokon Film","author_url":"https://www.youtube.com/@KutsokonFilm-m5h","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/k801osUdBxI/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/k801osUdBxI?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Un film cult degli anni \u201950 che non si pu\u00f2 scordare!! Un classico leggendario | Film di fantascienza\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:38:54
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw']
+    ];
+    const newIds = new Set(['xrXkJw6NiO8','FXKxEyh6A5k','mewRC9y_mMM','UppWqgsKF_Q','3GumuFLYf3s','QSseP8A-S9s','cKhZjQ1YtBU','9vGu55liVMM','jI1k35m-aG8','hZQJCdIaG28','giV-Kz9qe_o','rw-bMtsjVc8','UbRWcpLs9fw']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:38:54
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **6 agosto 2026** · **57 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto importato da `newfilms` comprende **10 nuovi titoli** e le nuove copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom**.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:38:54
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 6 agosto 2026
+
+#### Importazione dal file `newfilms`
+
+- Letti 18 URL, corrispondenti a 16 ID YouTube unici; rimossi due duplicati interni al file.
+- Aggiunti 10 titoli: **Gamera vs. Guiron** (1969), **Superargo and the Faceless Giants** (1968), **Adventures of Captain Marvel** (1941), **Fire Maidens from Outer Space** (1956), **Cyborg 2087** (1966), **Buck Rogers** (1939), **Mission Mars** (1968), **Earth vs. the Flying Saucers** (1956), **Captain Video: Master of the Stratosphere** (1951) e **Destination Moon** (1950).
+- Sostituite le copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom** con i nuovi video; i record sono stati spostati in fondo nel rispetto dell'ordine d'inserimento.
+- Non catalogati tre link non pertinenti come film completi: **The Chantays — Pipeline** (brano musicale), **Batman Chapter 1** (singolo capitolo di un serial già presente integralmente) e **William Powell — Classic Film Marathon** (raccolta non identificata come singolo film sci-fi).
+- Tutti i 13 record aggiunti o aggiornati costituiscono l'unico lotto **Novità**.
+- Catalogo aggiornato da **47 a 57 titoli**.
+
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — Web.FetchUrl — 17:39:00
+
+args: url=https://www.youtube.com/watch?v=k801osUdBxI
+result: <!DOCTYPE html><html style="font-size: 62.5%;font-family: Roboto, Arial, sans-serif;" lang="it-IT" darker-dark-theme darker-dark-theme-deprecate system-icons color-version="v2_0" typography typography-spacing><head><script data-id="_gd" nonce="PXd8bxWXhb6Nr1ULby1otQ">window.WIZ_global_data = {"AfY8Hf":true,"FL1an":true,"HiPsbb":0,"MUE6Ne":"youtube_web","MuJWjd":true,"UUFaWc":"%.@.null,1000,2]","cfb2h":"youtube.web-front-end-critical_20260802.05_p0","fPDxwd":[],"hsFLT":"%.@.null,10,3]","iCzhFc":false,"nQyAE":{},"oxN3nb":{"1":false,"0":false,"610401301":false,"899588437":false,"772657768":true,"513659523":false,"568333945":true,"1331761403":true,"651175828":false,"722764542":false,"748402145":false,"748402146":false,"748402147":true,"1602613185":false,"861377723":false,"861377724":false,"869336903":false,"882674507":false,"869336904":false,"869336905":false,"283953155":false,"919444824":false,"931468047":false,"928875398":false,"683749201":false},"u4g7r":"%.@.null,1,3]","xnI9P":true,"xwAfE":true,"yFnxrf":2486};</script><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta http-equiv="origin-trial" content="ApvK67ociHgr2egd6c2ZjrfPuRs8BHcvSggogIOPQNH7GJ3cVlyJ1NOq/COCdj0+zxskqHt9HgLLETc8qqD+vwsAAABteyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJQcml2YWN5U2FuZGJveEFkc0FQSXMiLCJleHBpcnkiOjE2OTUxNjc5OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="/><meta name="apple-itunes-app" content="app-id=544007664, app-argument=https://www.youtube.com/watch?v=k801osUdBxI&amp;referring_app=com.apple.mobilesafari-smartbanner, affiliate-data=ct=smart_app_banner_polymer&amp;pt=9008"><script nonce="PXd8bxWXhb6Nr1ULby1otQ">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+window.ytcfg.set('EMERGENCY_BASE_URL', '\/error_204?t\x3djserror\x26level\x3dERROR\x26client.name\x3d1\x26client.version\x3d2.20260805.01.00');</script><script nonce="PXd8bxWXhb6Nr1ULby1otQ">(function(){window.yterr=window.yterr||true;window.unhandledErrorMessages={};window.unhandledErrorCount=0;
+window.onerror=function(msg,url,line,columnNumber,error){var err;if(error)err=error;else{err=new Error;err.stack="";err.message=msg;err.fileName=url;err.lineNumber=line;if(!isNaN(columnNumber))err["columnNumber"]=columnNumber}var message=String(err.message);if(!err.message||message in window.unhandledErrorMessages||window.unhandledErrorCount>=5)return;window.unhandledErrorCount+=1;window.unhandledErrorMessages[message]=true;var img=new Image;window.emergencyTimeoutImg=img;img.onload=img.onerror=function(){delete window.emergencyTimeoutImg};
+var combinedLineAndColumn=err.lineNumber;if(!isNaN(err["columnNumber"]))combinedLineAndColumn=combinedLineAndColumn+(":"+err["columnNumber"]);var stack=err.stack||"";var values={"msg":message,"type":err.name,"client.params":"unhandled window error","file":err.fileName,"line":combinedLineAndColumn,"stack":stack.substr(0,500)};var thirdPartyScript=!err.fileName||err.fileName==="<anonymous>"||stack.indexOf("extension://")>=0;var replaced=stack.replace(/https:\/\/www.youtube.com\//g,"");if(replaced.match(/https?:\/\/[^/]+\//))thirdPartyScript=
+true;else if(stack.indexOf("trapProp")>=0&&stack.indexOf("trapChain")>=0)thirdPartyScript=true;else if(message.indexOf("redefine non-configurable")>=0)thirdPartyScript=true;var baseUrl=window["ytcfg"].get("EMERGENCY_BASE_URL","https://www.youtube.com/error_204?t=jserror&level=ERROR");var unsupported=message.indexOf("window.customElements is undefined")>=0;if(thirdPartyScript||unsupported)baseUrl=baseUrl.replace("level=ERROR","level=WARNING");var parts=[baseUrl];var key;for(key in values){var value=
+values[key];if(value)parts.push(key+"="+encodeURIComponent(value))}img.src=parts.join("&")};
+(function(){function _getExtendedNativePrototype(tag){var p=this._nativePrototypes[tag];if(!p){p=Object.create(this.getNativePrototype(tag));var p$=Object.getOwnPropertyNames(window["Polymer"].Base);var i=0;var n=void 0;for(;i<p$.length&&(n=p$[i]);i++)if(!window["Polymer"].BaseDescriptors[n])try{p[n]=window["Polymer"].Base[n]}catch(e){throw new Error("Error while copying property: "+n+". Tag is "+tag);}try{Object.defineProperties(p,window["Polymer"].BaseDescriptors)}catch(e){throw new Error("Polymer define property failed for "+
+Object.keys(p));}this._nativePrototypes[tag]=p}return p}function handlePolymerError(msg){window.onerror(msg,window.location.href,0,0,new Error(Array.prototype.join.call(arguments,",")))}var origPolymer=window["Polymer"];var newPolymer=function(config){if(!origPolymer._ytIntercepted&&window["Polymer"].Base){origPolymer._ytIntercepted=true;window["Polymer"].Base._getExtendedNativePrototype=_getExtendedNativePrototype;window["Polymer"].Base._error=handlePolymerError;window["Polymer"].Base._warn=handlePolymerError}return origPolymer.apply(this,
+arguments)};var origDescriptor=Object.getOwnPropertyDescriptor(window,"Polymer");Object.defineProperty(window,"Polymer",{set:function(p){if(origDescriptor&&origDescriptor.set&&origDescriptor.get){origDescriptor.set(p);origPolymer=origDescriptor.get()}else origPolymer=p;if(typeof origPolymer==="function")Object.defineProperty(window,"Polymer",{value:origPolymer,configurable:true,enumerable:true,writable:true})},get:function(){return typeof origPolymer==="function"?newPolymer:origPolymer},configurable:true,
+enumerable:true})})();}).call(this);
+</script><script nonce="PXd8bxWXhb6Nr1ULby1otQ">window.Polymer=window.Polymer||{};window.Polymer.legacyOptimizations=true;window.Polymer.setPassiveTouchGestures=true;window.ShadyDOM={force:true,preferPerformance:true,noPatch:true};
+window.polymerSkipLoadingFontRoboto = true;window.ShadyCSS = {disableRuntime: true};</script><link rel="shortcut icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon.ico" type="image/x-icon"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_32x32.png" sizes="32x32"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_48x48.png" sizes="48x48"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_96x96.png" sizes="96x96"><link rel="icon" href="https://www.youtube.com/s/desktop/c9bb4632/img/favicon_144x144.png" sizes="144x144"><script nonce="PXd8bxWXhb6Nr1ULby1otQ">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><script nonce="PXd8bxWXhb6Nr1ULby1otQ">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="PXd8bxWXhb6Nr1ULby1otQ">(function() {var img = new Image().src = "https://i.ytimg.com/generate_204";})();</script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js" nonce="PXd8bxWXhb6Nr1ULby1otQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js" nonce="PXd8bxWXhb6Nr1ULby1otQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/fetch-polyfill.vflset/fetch-polyfill.js" nonce="PXd8bxWXhb6Nr1ULby1otQ"></script><script src="https://www.youtube.com/s/desktop/c9bb4632/jsbin/intersection-observer.min.vflset/intersection-observer.min.js" nonce="PXd8bxWXhb6Nr1ULby1otQ"></script><script nonce="PXd8bxWXhb6Nr1ULby1otQ">if (window.ytcsi) {window.ytcsi.tick('lpcs', null, '');}</script><script nonce="PXd8bxWXhb6Nr1ULby1otQ">(function() {window.ytplayer={};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"k6p0au-mDPqN8PMPx9WGwAg","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apb_b":true,"ab_det_apm":true,"ab_det_el_h":true,"action_companion_center_align_description":true,"align_ask_youtube_input_on_focus":true,"allow_skip_networkless":true,"att_web_record_metrics":true,"attmusi":true,"attmusiw":true,"bg_st_hr":true,"browse_next_continuations_migration_playlist":true,"browse_reload_continuations_migration_home":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"channel_details_shelf_resize_observer":true,"check_user_lact_at_prompt_shown_time_on_web":true,"client_respect_autoplay_switch_button_renderer":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"cold_missing_history":true,"compress_gel":true,"config_age_report_killswitch":true,"course_hide_playlist_panel_shuffle_and_loop_buttons":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"defer_menus":true,"defer_overlays":true,"delay_sheet_open_killswitch":true,"delhi_modern_web_player_compact_video_actions_controls":true,"delhi_modern_web_player_disable_frosted_glass":true,"delhi_modern_web_player_icons":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"delhi_web_player_use_external_playlist_panel":true,"deprecate_pair_servlet_enabled":true,"desktop_add_to_playlist_renderer_dialog_popup":true,"desktop_delay_player_resizing":true,"desktop_enable_dmpanel_click_drag_scroll":true,"desktop_enable_dmpanel_scroll":true,"desktop_enable_dmpanel_wheel_scroll":true,"desktop_enable_entity_suggest":true,"desktop_enable_new_video_metadata":true,"desktop_enable_scrollable_suggestions_panel":true,"desktop_enable_single_suggestion_highlight":true,"desktop_enable_suggestions_panel_padding":true,"desktop_enable_visual_suggest":true,"desktop_keyboard_capture_keydown_killswitch":true,"desktop_mix_use_sampled_color_for_bottom_bar":true,"desktop_mix_use_sampled_color_for_bottom_bar_search":true,"desktop_mix_use_sampled_color_for_bottom_bar_watch_next":true,"desktop_shorts_v2_anchored_panel":true,"desktop_shorts_v2_persistent_anchored_panel":true,"desktop_show_ios_smart_banner":true,"desktop_sparkles_light_cta_button":true,"desktop_use_new_history_manager":true,"disable_child_node_auto_formatted_strings":true,"disable_features_for_supex":true,"disable_legacy_desktop_remote_queue":true,"disable_log_to_visitor_layer":true,"disable_mention_encoded_channel_handle_in_post":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"disable_super_chat_buy_button":true,"download_invalid_policy_error_handling":true,"embeds_desktop_enable_volume_slider":true,"embeds_enable_shorts":true,"embeds_enable_shorts_counterfactual":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ads_web_ep_buenos_aires_and_padding_fix":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_att_for_transcript_request_on_web_client":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_button_behavior_reuse":true,"enable_client_only_wiz_tooltips":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_command_handler_screen_manager":true,"enable_community_page_on_desktop":true,"enable_connect_icon_update_web":true,"enable_creator_details_shelf_m2":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_description_content_list_support":true,"enable_desktop_amsterdam_info_panels":true,"enable_desktop_search_bigger_thumbs":true,"enable_desktop_search_bigger_thumbs_square":true,"enable_desktop_vdc_components":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_force_imp_autoplay_on_desktop_search":true,"enable_full_length_inline_playback_desktop_search_shorts":true,"enable_gaia_reauthentication":true,"enable_gel_log_commands":true,"enable_grid_shelf_view_model_for_desktop_shorts_grid":true,"enable_handle_search_on_channel_switcher":true,"enable_handles_account_menu_switcher":true,"enable_handles_in_mention_suggest_posts":true,"enable_hlp_client_icon_pick":true,"enable_image_poll_post_creation":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_inline_shorts_on_wn":true,"enable_interstitial_entity_check":true,"enable_ios_webview_radio_button_responsiveness":true,"enable_lcr_emoji_fountain":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_lwe_web_mute":true,"enable_m0_logging_fixes":true,"enable_main_app_watch_redux":true,"enable_masthead_quartile_ping_fix":true,"enable_memberships_and_purchases":true,"enable_mentions_in_reposts":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_microformat_data":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mixed_direction_formatted_strings":true,"enable_multi_image_post_creation":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_neon_buttons":true,"enable_network_request_logging_on_game_events":true,"enable_new_channel_creation_for_id4all":true,"enable_new_paid_product_placement":true,"enable_new_shield_moderator_badge":true,"enable_on_visibility_change_commands_for_panels":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_page_entry_point":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_player_resize_transition":true,"enable_polymer_resin":true,"enable_polymer_resin_migration":true,"enable_post_cct_links":true,"enable_post_scheduling":true,"enable_premium_voluntary_pause":true,"enable_programmed_playlist_color_sample":true,"enable_programmed_playlist_redesign":true,"enable_ptc_home_location_on_web":true,"enable_purchase_activity_in_paid_memberships":true,"enable_pv_screen_modern_text":true,"enable_quiz_creation":true,"enable_redirect_linking_for_desktop_web_client":true,"enable_reel_action_bar_view_model":true,"enable_reel_watch_sequence":true,"enable_rfa_external_links":true,"enable_rfa_rate_limits":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_search_page_stacking_context":true,"enable_seedless_shorts_url":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_server_stitched_dai":true,"enable_service_ajax_csn":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_audio_pivot_url":true,"enable_sfv_effect_pivot_url":true,"enable_shadydom_free_scoped_node_methods":true,"enable_shadydom_free_scoped_query_methods":true,"enable_shadydom_free_scoped_readonly_properties_batch_one":true,"enable_share_panel_navigation_logging_fix_on_web":true,"enable_short_dr_for_desktop_launchable":true,"enable_shorts_grid_on_desktop_serp":true,"enable_shorts_heart_icon_in_shorts_watch_page":true,"enable_shorts_new_carousel":true,"enable_shorts_poll_stickers_web":true,"enable_show_more_button_for_desktop_shorts_grid":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_structured_description_shorts_web_mweb":true,"enable_structured_text_list_group_parsing":true,"enable_tectonic_ad_ux_for_halftime":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_topsoil_wta_for_halftime_live_infra":true,"enable_unified_cancellation_for_premium":true,"enable_unified_cancellation_for_premium_immediate_refunds":true,"enable_variable_timeout_web":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_video_display_full_on_wn_web_expansion":true,"enable_view_pronouns_on_main_app":true,"enable_web_animated_like_fix":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_ketchup_hero_animation":true,"enable_web_premium_varispeed":true,"enable_web_premium_varispeed_upsell":true,"enable_web_shorts_audio_track":true,"enable_web_shorts_mention_pivot":true,"enable_web_tiered_gel":true,"enable_web_watch_fullscreen_overflow_menu_fixes":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_yoodle":true,"enable_youchat_latex_rendering":true,"enable_your_playables_feed_entrypoint":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"enable_ytc_refunds_submit_form_signal_action":true,"enable_ytc_self_serve_refunds":true,"enable_zero_prefix_mention_suggestion_web":true,"endpoint_handler_logging_cleanup_killswitch":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"external_fullscreen":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"fix_alignment_search_desktop_text_image_ads_small_screens":true,"fix_masthead_player_on_imp":true,"fix_masthead_player_on_scroll":true,"global_spacebar_pause":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"handles_in_mention_suggest_posts":true,"hide_channel_creation_title_for_mweb":true,"hide_live_chat_button_when_collapsed":true,"high_ccv_client_side_caching_h5":true,"html5_hide_unavailable_subtitles_button":true,"html5_log_trigger_events_with_debug_data":true,"html5_offline_playback_position_sync":true,"html5_recognize_predict_start_cue_point":true,"html5_server_stitched_dai_group":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"include_autoplay_count_in_playlists":true,"increase_masthead_ad_height_web":true,"is_part_of_any_user_engagement_experiment":true,"json_condensed_response":true,"kevlar_a11y_font_fix":true,"kevlar_autonav_popup_filtering":true,"kevlar_cache_cold_load_response":true,"kevlar_cache_on_ttl_player":true,"kevlar_cancel_scheduled_comment_jobs_on_navigate":true,"kevlar_channel_trailer_multi_attach":true,"kevlar_check_current_page_on_stop_old_player":true,"kevlar_clear_duplicate_pref_cookie":true,"kevlar_clear_non_displayable_url_params":true,"kevlar_client_enable_shorts_player_bootstrap":true,"kevlar_client_side_screens":true,"kevlar_command_handler":true,"kevlar_command_handler_formatted_string":true,"kevlar_command_url":true,"kevlar_continue_playback_without_player_response":true,"kevlar_decorate_endpoint_with_onesie_config":true,"kevlar_defer_app_js":true,"kevlar_disable_background_prefetch":true,"kevlar_droppable_prefetchable_requests":true,"kevlar_early_popup_close":true,"kevlar_enable_editable_playlists":true,"kevlar_enable_reorderable_playlists":true,"kevlar_enable_shorts_prefetch_in_sequence":true,"kevlar_exit_fullscreen_leaving_watch":true,"kevlar_filter_unknown_source":true,"kevlar_flexible_menu":true,"kevlar_gel_error_routing":true,"kevlar_help_use_locale":true,"kevlar_hide_pp_url_param":true,"kevlar_hide_time_continue_url_param":true,"kevlar_home_skeleton":true,"kevlar_js_fixes":true,"kevlar_keyboard_button_focus":true,"kevlar_lazy_list_resume_for_autofill":true,"kevlar_legacy_browsers":true,"kevlar_log_updated_time_for_smart_downloads":true,"kevlar_macro_markers_keyboard_shortcut":true,"kevlar_mealbar_above_player":true,"kevlar_miniplayer_expand_top":true,"kevlar_miniplayer_play_pause_on_scrim":true,"kevlar_mix_handle_first_endpoint_different":true,"kevlar_op_infra":true,"kevlar_op_warm_pages":true,"kevlar_passive_event_listeners":true,"kevlar_playback_associated_queue":true,"kevlar_player_check_ad_state_on_stop":true,"kevlar_player_new_bootstrap_adoption":true,"kevlar_player_playlist_use_local_index":true,"kevlar_player_watch_endpoint_navigation":true,"kevlar_playlist_drag_handles":true,"kevlar_playlist_use_x_close_button":true,"kevlar_prefetch":true,"kevlar_prevent_polymer_dynamic_font_load":true,"kevlar_service_command_check":true,"kevlar_shorts_seedless_retry_initial_load":true,"kevlar_show_playlist_dl_btn":true,"kevlar_system_icons":true,"kevlar_thumbnail_fluid":true,"kevlar_touch_feedback":true,"kevlar_trim_player_behavior":true,"kevlar_tuner_should_defer_detach":true,"kevlar_typography_spacing_update":true,"kevlar_typography_update":true,"kevlar_unified_errors_init":true,"kevlar_use_response_ttl_to_invalidate_cache":true,"kevlar_use_vimio_behavior":true,"kevlar_use_wil_icons":true,"kevlar_vimio_use_shared_monitor":true,"kevlar_voice_search_use_yt_endpoint":true,"kevlar_watch_cinematics":true,"kevlar_watch_color_update":true,"kevlar_watch_flexy_comments_manager":true,"kevlar_watch_flexy_gestures_manager":true,"kevlar_watch_flexy_playlist_manager":true,"kevlar_watch_flexy_theater_manager":true,"kevlar_watch_focus_on_engagement_panels":true,"kevlar_watch_hide_comments_while_panel_open":true,"kevlar_watch_js_panel_height":true,"kevlar_watch_metadata_refresh":true,"kevlar_watch_metadata_refresh_no_old_secondary_data":true,"kevlar_watch_no_top_margin":true,"kevlar_watch_reduced_top_margin":true,"kevlar_woffle_fallback_image":true,"kevlar_woffle_log_thumbnail_failure_ve":true,"kevlar_ytb_live_badges":true,"killswitch_toggle_button_behavior_resolve_command":true,"limit_ytcsi_debug_array_size":true,"live_chat_cow_visibility_set_up":true,"live_chat_disable_send_button_in_slow_mode":true,"live_chat_enable_close_for_ticker_item":true,"live_chat_enable_fast_first_poll":true,"live_chat_enable_rta_manager":true,"live_chat_fix_remove_items_by_author_leak":true,"live_chat_gifts_on_classic_web":true,"live_chat_gifts_on_classic_web_for_viewers":true,"live_chat_message_renderer_fix":true,"live_chat_prune_all_participants_char_map":true,"live_chat_relocate_web_banner_update":true,"live_chat_require_space_for_autocomplete_emoji":true,"live_chat_web_debounce_context_menu_requests":true,"live_chat_web_fix_high_speed_autoscroll":true,"live_chat_web_use_emoji_manager_singleton":true,"log_click_with_layer_from_element_in_command_handler":true,"log_gel_compression_latency":true,"log_heartbeat_with_lifecycles":true,"maw_enable_network_machine":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"modernize_structured_description_playlist_lockups_v2":true,"music_on_main_open_playlist_recommended_videos_in_miniplayer":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_heart_new_double_tap":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_to_native_upsell_cold_load_fix":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"network_status_banner_display_none":true,"networkless_logging":true,"offline_error_handling":true,"optimal_reading_width_comments_ep":true,"owl_pl_await":true,"pageid_as_header_web":true,"par_at_ep":true,"pdg_enable_flow_logging_for_super_chat":true,"pdg_enable_flow_logging_for_super_stickers":true,"player_bootstrap_method":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_volume_controls_use_player_props":true,"player_doubletap_to_seek":true,"player_enable_playback_playlist_change":true,"polymer2_not_shady_build":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"problem_walkthrough_sd":true,"qoe_send_and_write":true,"record_app_crashed_web":true,"reels_web_use_pbs_first_shorts":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"rich_grid_enable_dynamic_offset":true,"roscas":true,"scf_enable_input_glow":true,"searchbox_reporting":true,"serve_pdp_at_canonical_url":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"service_worker_static_routing_exclude_embed":true,"service_worker_static_routing_registration":true,"shell_load_gcf":true,"shorts_desktop_watch_while_sdp":true,"shorts_enable_reel_carousel":true,"shorts_in_playlists_web":true,"shorts_overlay_reshuffle":true,"should_clear_video_data_on_player_cued_unstarted":true,"should_use_yt_voice_endpoint_in_kaios":true,"skip_ls_gel_retry":true,"small_avatars_for_comments":true,"small_avatars_for_comments_ep":true,"smarter_ve_dedupping":true,"sponsorships_enable_redirect_to_membership_tab_desktop":true,"sponsorships_free_creator_gifting":true,"start_client_gcf":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"transport_use_scheduler":true,"use_ads_engagement_panel_desktop_footer_cta":true,"use_better_post_dismissals":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_not_now_dl_upsell_dismiss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_skip_survey_text_for_survey_skip_button_on_web_main":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_white_filled_heart_icon_in_shorts_watch_page":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"warm_op_csn_cleanup":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_amsterdam_post_mvp_playlists":true,"web_animated_actions":true,"web_animated_actions_v2":true,"web_api_url":true,"web_atagconfig_pointerdown":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_badge_shape_defrag":true,"web_button_icon_size_experiment":true,"web_button_mainstage_padding":true,"web_button_or_anchor_list_item":true,"web_button_rework":true,"web_button_rework_with_live":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_chat_prevent_chat_header_overflow":true,"web_comment_continuation_insert_bugfix":true,"web_comment_panel_easy_expand":true,"web_comment_threading_scroll_on_collapse":true,"web_csi_action_sampling_enabled":true,"web_csi_debug_sample_enabled":true,"web_dedupe_ve_grafting":true,"web_delay_scroll_to_top_during_transition":true,"web_delhi_colorful_sd":true,"web_delhi_comment_threads":true,"web_disable_chip_view_model_mutation":true,"web_disable_ep_scrim":true,"web_downloads_page_header_buttons_right_aligned":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_adaptive_appl_signal":true,"web_enable_arrow_key_navigation_in_dropdown":true,"web_enable_ask_disclaimer_update":true,"web_enable_aspect_ratio_fix":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_creator_chatbot_client":true,"web_enable_deeper_metadata_highlight_styling":true,"web_enable_effect_pivot_panel":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_ghost_cards_for_chip_bar":true,"web_enable_invite_collaborators_link":true,"web_enable_keyboard_shortcut_for_timely_actions":true,"web_enable_merch_item_rounding_fix":true,"web_enable_network_machine":true,"web_enable_player_creator_endscreen_manager":true,"web_enable_playlist_panel_renderer_panel_interface":true,"web_enable_rich_item_on_focus_effect":true,"web_enable_rich_item_on_focus_effect_monet":true,"web_enable_rich_item_on_focus_effect_monet_additive":true,"web_enable_safety_mode_unlock_gaia_check":true,"web_enable_shopping_timely_shelf_client":true,"web_enable_shorts_remix_handoff_ep":true,"web_enable_shorts_sequence_refactor":true,"web_enable_thumbnail_overlay_alignment":true,"web_enable_timely_actions":true,"web_enable_utc_time_in_input_composer":true,"web_enable_varispeed_panel":true,"web_enable_voting_animation":true,"web_engagement_panel_renderer_behavior":true,"web_engagement_panel_show_description":true,"web_ep_header_focus_a11y_fix":true,"web_ep_restyling":true,"web_ephemeral_companion_ads":true,"web_fix_fine_scrubbing_false_play":true,"web_fix_missing_action_buttons":true,"web_fix_rolling_numbers_zoom_safari":true,"web_fix_sticky_playlist_header":true,"web_fix_sticky_playlist_header_v2":true,"web_fix_teaser_scroll_bug":true,"web_focus_first_element_sheet":true,"web_forward_command_on_pbj":true,"web_frosted_glass":true,"web_frosted_glass_disable_watch":true,"web_fullscreen_components":true,"web_fullscreen_shorts":true,"web_fullscreen_shorts_menu_item":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_generate_att_data_for_get_transcript_request":true,"web_get_updated_metadata_fantasy_panel_continuation_params":true,"web_get_updated_metadata_send_params":true,"web_header_eu_about_these_results":true,"web_hide_watch_info_empty":true,"web_hide_your_data_on_automotive":true,"web_home_reflow_options_tuning":true,"web_horizontal_shelf_imp_thumbnail_border_rounding":true,"web_horizontal_shelf_resize_fix":true,"web_hover_effect_refactor":true,"web_image_dont_reload_same_src":true,"web_image_dont_reload_same_src_simulate_load":true,"web_imp_enable_csi_start_tick":true,"web_imp_occlusion_tracking_enabled":true,"web_imp_stability_check_enabled":true,"web_imp_theater_bugfix":true,"web_infocards_teaser_show_logging_fix":true,"web_log_memory_total_kbytes":true,"web_log_player_watch_next_ticks":true,"web_log_reels_ticks":true,"web_manual_downloads_only_toast":true,"web_mix_long_byline_from_data":true,"web_modern_buttons":true,"web_modern_collections":true,"web_modern_dialogs":true,"web_modern_official_card_enable_shorts":true,"web_modern_official_card_for_events":true,"web_modern_official_card_for_music_artists":true,"web_modern_official_card_two_column_for_events":true,"web_modern_tabs":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_move_autoplay_video_under_chip":true,"web_no_skip_video_on_verification_checks":true,"web_non_navigating_atag":true,"web_now_playing_badge":true,"web_official_card_concise_lockup_metadata":true,"web_official_card_hide_playlist_tracks":true,"web_official_card_mixed_content_shelf":true,"web_official_card_music_artist_description":true,"web_official_card_rich_imagery":true,"web_open_ai_support_links_external_window":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_autonav_use_server_provided_state":true,"web_player_enable_featured_product_banner_exclusives_on_desktop":true,"web_player_enable_featured_product_banner_promotion_text_on_desktop":true,"web_player_enable_fullscreen_feature":true,"web_player_enable_premium_hbr_in_h5_api":true,"web_player_enable_premium_hbr_playback_cap":true,"web_player_entities_middleware":true,"web_player_log_click_before_generating_ve_conversion_params":true,"web_player_move_autonav_toggle":true,"web_player_pip_logging_fix":true,"web_player_quick_action_buttons_icon_only":true,"web_player_rtr_ctrls":true,"web_player_updated_entrypoint":true,"web_player_use_new_api_for_quality_pullback":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_reels_enable_audio_pivot_in_engagement_panel":true,"web_remove_broken_subscribe_endscreen":true,"web_remove_snackbar_actions":true,"web_responsive_current":true,"web_rich_shelf_show_more_button":true,"web_scroll_to_engagement_panel_bugfix":true,"web_search_hide_key_moments":true,"web_section_list_renderer_wrapped_contents":true,"web_service_params_response_processor":true,"web_settings_menu_surface_custom_playback":true,"web_settings_use_input_slider":true,"web_shorts_2_by_3_lockups_study":true,"web_shorts_audio_track_picker":true,"web_shorts_comment_stickers":true,"web_shorts_early_continuation":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_fade_overlay":true,"web_shorts_fallback_sticker":true,"web_shorts_fixed_number_of_previous_thumbnails":true,"web_shorts_keyboard_enable_mute_shortcut":true,"web_shorts_panel_caching_bugfix":true,"web_shorts_prefetch_service_enabled":true,"web_shorts_scroll_top":true,"web_shorts_scrubber_bar":true,"web_shorts_shelf_on_search":true,"web_shorts_show_overlay_when_rendering_finished":true,"web_shorts_sound_metadata":true,"web_shorts_surveys":true,"web_shorts_wn_shelf_header_tuning":true,"web_skip_missing_vimio_observer":true,"web_sleep_timer":true,"web_speedmaster_spacebar_control":true,"web_streaming_watch":true,"web_structured_description_show_more":true,"web_supports_animations_api":true,"web_thumbnail_to_watch_transition":true,"web_timeline_view_section_list_renderer":true,"web_tokenize_button_icon_size":true,"web_tooltip_location_fix":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_use_cache_for_image_fallback":true,"web_video_companion_modern_transcript":true,"web_video_preview_transparent_loading":true,"web_video_preview_use_intersection_observer":true,"web_watch_add_viewport_meta_tag":true,"web_watch_cinematics_preferred_reduced_motion_default_disabled":true,"web_watch_close_eps_on_fullscreen":true,"web_watch_compact_comments":true,"web_watch_controls_state_signals":true,"web_watch_disable_playlist_auto_miniplayer":true,"web_watch_eligible_to_switch_to_grid":true,"web_watch_enable_fs_squeezeback_panels":true,"web_watch_enable_learning_journey":true,"web_watch_enable_single_column_grid_view":true,"web_watch_enable_tm_esc_key":true,"web_watch_ep_enable_property_observers":true,"web_watch_fill_description_more_text":true,"web_watch_fix_ambient_mode_cutoff":true,"web_watch_fullerscreen_deprecation_ui":true,"web_watch_get_updated_metadata_manager":true,"web_watch_hero_list":true,"web_watch_hide_key_moments":true,"web_watch_item_section_renderer_related_chips_caching":true,"web_watch_metadata_visibility_logging":true,"web_watch_move_lockup_overflow_menu":true,"web_watch_move_summary_to_sd":true,"web_watch_next_secondary_results_limit_results":true,"web_watch_next_secondary_results_stamper_cleanup":true,"web_watch_next_secondary_results_stamper_cleanup_round_2":true,"web_watch_no_dividers":true,"web_watch_panel_content_match_theme":true,"web_watch_playlist_after_panels":true,"web_watch_provide_undefined_comments":true,"web_watch_rounded_player_large":true,"web_watch_stop_collapsing_replay_chat":true,"web_watch_stop_scheduler_on_player_response":true,"web_watch_theater_chat":true,"web_watch_transscript_use_parent_max_height":true,"web_watch_typography_title_headline_xs":true,"web_watch_update_panel_fix":true,"web_watch_updated_metadata_server_initial_delay":true,"web_watch_use_secondary_max_width_percent":true,"web_watch_use_sidebar_width_percentage":true,"web_watch_video_details_hide_subtitle":true,"web_watch_video_details_single_line_title":true,"web_watch_video_details_transparent_background":true,"web_yt_searchbox":true,"webfe_mweb_watch_microdata":true,"webfe_preload_attc":true,"webfe_reporting_telemetry_module_enabled":true,"webfe_use_enf_mod":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wil_icon_render_when_idle":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"woffle_enable_download_status":true,"woffle_playlist_visitor_fix":true,"wp_lat_b":true,"wug_networking_gzip_request":true,"ww_squeezeback_killswitch":true,"youthere_supported":true,"yt_iron_overlay_click_tap_killswitch":true,"ytd_expander_use_resize_observer":true,"ytpopup_close_sibling_popups_killswitch":true,"H5_async_logging_delay_ms":30000.0,"annotation_module_vast_cards_load_logging_fraction":0.0,"app_shell_asset_log_fraction":0.01,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_letterbox_opacity":0.4,"cinematic_watch_effect_opacity":0.4,"dynamic_metadata_update_interaction_delay_period_sec":5.0,"kevlar_tuner_clamp_device_pixel_ratio":2.0,"kevlar_tuner_thumbnail_factor":1.0,"kevlar_unified_player_logging_threshold":1.0,"kevlar_watch_sidebar_width_percentage":0.275,"log_window_onerror_fraction":0.1,"polymer_property_access_logging_percent":0.0,"polymer_report_client_url_requested_rate":0.001,"polymer_report_missing_web_navigation_endpoint_rate":0.001,"prefetch_coordinator_error_logging_sampling_rate":1.0,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_flexible_menu_logging_rate_limit":1.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_shorts_error_logging_threshold":0.001,"web_system_health_fraction":0.01,"web_watch_big_player_wide_screen_aspect_ratio":2.0,"web_watch_responsive_secondary_minimum_visible_items":2.5,"web_watch_secondary_max_width_percent":0.35,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":200,"autoplay_pause_by_lact_sec":0,"autoplay_time":8000,"autoplay_time_for_fullscreen":3000,"autoplay_time_for_music_content":3000,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"cinematic_watch_transition_frame_rate":15,"client_streamz_web_flush_count":100,"client_streamz_web_flush_interval_seconds":60,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"delayed_cta_on_web_delay_milliseconds":1000,"desktop_fountain_emoji_size_px":20,"desktop_search_suggestion_tap_target":0,"desktop_suggestions_panel_row_height":44,"endemic_high_ccv_smearing_max_window_seconds":60,"exp_shorts_ads_mvp_filtering_hex_value_web":0,"external_fullscreen_button_click_threshold":2,"external_fullscreen_button_shown_threshold":10,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":300000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"initial_gel_batch_timeout":2000,"kevlar_lockup_hover_delay":32,"kevlar_mini_guide_width_threshold":791,"kevlar_persistent_guide_width_threshold":1312,"kevlar_time_caching_end_threshold":15,"kevlar_time_caching_start_threshold":15,"kevlar_tooltip_impression_cap":2,"kevlar_tuner_scheduler_soft_state_timer_ms":800,"kevlar_tuner_visibility_time_between_jobs_ms":100,"kevlar_watch_flexy_metadata_height":48,"kevlar_watch_max_player_width":1840,"kevlar_watch_page_columns_top_padding":12,"kevlar_watch_page_horizontal_margin":16,"kevlar_watch_secondary_max_width":700,"kevlar_watch_secondary_width":402,"kevlar_watch_sidebar_min_width":320,"kevlar_watch_two_column_width_threshold":1000,"live_chat_chunk_rendering":0,"live_chat_chunking_qps_threshold":-1,"live_chat_cold_load_smoothing_duration_sec":0,"live_chat_cold_load_smoothing_viewership_threshold":2000000,"max_body_size_to_compress":500000,"max_num_images_per_post_web_ui":10,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":11000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"pbj_navigate_limit":-1,"play_ping_interval_ms":10000,"prefetch_coordinator_command_timeout_ms":60000,"prefetch_coordinator_max_inflight_requests":1,"rich_grid_default_max_items_per_row":6,"rich_grid_dynamic_offset_anchor_width":1200,"rich_grid_dynamic_offset_lower_bound":-40,"rich_grid_dynamic_offset_offset_per_100":20,"rich_grid_max_item_width":700,"rich_grid_min_item_width":310,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"swatcheroo_provide_all_data_delay_ms":250,"theater_mode_cookie_max_age_seconds":-1,"translate_button_style_on_web":3,"user_engagement_experiments_rate_limit_ms":86400000,"user_mention_suggestions_edu_impression_cap":10,"visibility_time_between_jobs_ms":100,"web_ai_search_rollout_version":1,"web_browse_page_transition_delay_ms":100,"web_cold_open_animation_initial_delay":2000,"web_continuation_handler_margin":0,"web_emulated_idle_callback_delay":0,"web_flexible_menu_logging_update_threshold":1000,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":60000,"web_imp_hover_delay_ms":-1,"web_imp_open_delay_ms":50,"web_live_guide_horizontal_padding":12,"web_live_guide_width":250,"web_logging_max_batch":150,"web_max_tracing_events":50,"web_page_transition_enter_fast_ms":50,"web_page_transition_enter_ms":200,"web_page_transition_exit_ms":50,"web_page_transition_wait_ms":50,"web_page_transition_watch_enter_ms":50,"web_page_transition_watch_exit_ms":50,"web_page_transition_watch_next_delay_ms":100,"web_page_transition_watch_next_enter_fast_ms":50,"web_page_transition_watch_next_enter_ms":200,"web_page_transition_watch_next_exit_ms":50,"web_page_transition_watch_next_wait_ms":50,"web_page_transition_watch_wait_ms":50,"web_rich_grid_row_margin":0,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_shorts_early_continuation_number_prior_to_last_short":2,"web_shorts_number_of_thumbnails_shown":5,"web_tracing_session_replay":0,"web_watch_feed_narrow_threshold":300,"web_watch_hero_list_3_line_title_height_threshold":120,"web_watch_next
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 17:39:00
+
+args: url=https://www.google.com/search?q=%22k801osUdBxI%22
+result: <!DOCTYPE html><html lang="it" dir="ltr"><head><style nonce="W_JAchKYiedyRBB91p11Gg">
+a, a:link, a:visited, a:active, a:hover {
+  color: #1a73e8;
+  text-decoration: none;
+}
+body {
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+.youtubeContainerUIModernization,
+.boxUIModernization {
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px;
+}
+.signInContainerUIModernization {
+    display: flex;
+    justify-content: flex-end;
+}
+h1 {
+  color: #2c2c2c;
+  font-size: 24px;
+  hyphens: auto;
+  margin: 24px 0;
+}
+.openInNewIcon,
+.openInNewIconYouTube {
+  height: 12px;
+  width: 12px;
+  margin-bottom: -2px;
+  margin-left: 2px;
+
+  
+}
+.openInNewIcon {
+  fill: #0b57d0; // gm3-primary-blue
+}
+.openInNewIconYouTube {
+  fill: #065fd4; // yt-primary-dark-blue
+}
+.icaCallout {
+  background-color: #f8f9fa;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutGm3 {
+  background-color: #f8fafd;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutUIModernization,
+.icaCalloutUIModernizationGm3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  background-color: #f8f9fa;
+  padding: 12px 24px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.icaCalloutUIModernization > a {
+  color: #065fd4;  /* youtube dark-blue color */
+}
+.icaCalloutUIModernizationGm3 > a {
+  color: #065fd4;  /* youtube dark-blue color */
+  text-decoration: underline;
+}
+.subUIModernization,
+.subUIModernizationGm3,
+.contentTextUIModernization,
+.contentTextUIModernization > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernization > a,
+.contentTextUIModernization > p > a {
+  color: #065fd4;
+}
+.contentTextUIModernization > p {
+  margin: 16px 0;
+}
+.contentTextUIModernization > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+p, .sub, .contentText, .icaCallout {
+  color: #5f6368;;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+.signin {
+  text-align: right;
+}
+.signInIconContainer {
+  width: 24px;
+  height: 24px;
+  margin: 0 6px 0 -6px;
+}
+.signInIcon {
+  fill: #065fd4; /* dark-blue-color */
+}
+.signinUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  text-align: right;
+}
+.bulletUIModernization {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.signinButtonDisplayUIModernization {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+.horizontalContainerEndUIModernization {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.cardHeaderUIModernization {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.logoCenter {
+  justify-content: center;
+}
+.logoUIModernization {
+  margin-right: auto;
+}
+.youTubeHeaderUIModernization {
+ padding: 20px 24px 0;
+}
+.saveButtonContainer,
+.saveButtonContainerNarrowScreen {
+  width: 100%;
+  margin-top: 12px;
+}
+.saveButtonContainerNarrowScreenUIModernization {
+  width: 100%;
+}
+.customButtonContainer {
+  height: 20px;
+  padding: 8px 0;
+  margin-top: 8px;
+}
+.navigationCtasYoutube {
+  text-align: right;
+}
+a.button {
+  color: #fff;
+}
+a.hairlinebutton,
+a.nolinebutton{
+  color: #1a73e8;
+}
+.navigationCtasYoutube a.hairlinebutton {
+  border-color: #1a73e8;
+}
+button, .button {
+  background-color: #1a73e8;
+  border: none;
+  color: #fff;
+}
+input.button {
+  -webkit-appearance: none;
+}
+.basebutton {
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 36px;
+  margin: 12px 4px 0;
+  padding: 8px 24px;
+}
+.hairlinebutton {
+  background-color: #fff;
+  border-width: 1px;
+  border-color: #dadce0;
+  border-style: solid;
+  max-height: 15px;
+}
+.basebuttonUIModernization {
+  outline: none;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 18px;
+  cursor: pointer;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+  height: 36px;
+  min-width: 72px;
+  border-radius: 18px;
+  padding: 0 16px;
+}
+.basebuttonUIModernization:focus,
+.basebuttonUIModernization:focus-visible,
+.basebuttonUIModernization:hover:focus,
+.basebuttonUIModernization:hover:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.signInButtonUIModernization {
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  color: #065fd4;
+}
+.signInButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover {
+  background-color: #f2f8ff;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover:focus-visible {
+  background-color: #f2f8ff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:active,
+.signInButtonUIModernization:active:hover,
+.signInButtonUIModernization:active:focus-visible {
+  background-color: #e5e5e5;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signinUIModernization a,
+.signinUIModernization a:link,
+.signinUIModernization a:visited,
+.signinUIModernization a:active,
+.signinUIModernization a:hover,
+.signinUIModernization a:focus-visible {
+  color: #065fd4;
+}
+.hairlinebuttonUIModernization {
+  background-color: #0f0f0f;
+  border: 2px solid transparent;
+  color: #fff;
+  }
+.hairlinebuttonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:hover {
+  background-color: #272727;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.hairlinebuttonUIModernization:hover:focus-visible {
+  background-color: #e7e7e7;
+  border: 2px solid transparent;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:active,
+.hairlinebuttonUIModernization:active:hover,
+.hairlinebuttonUIModernization:active:focus-visible {
+  background-color: #3f3f3f;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.customizeButtonContainerUIModernization {
+  display: flex;
+  text-align: center;
+}
+.customizeButtonUIModernization {
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+  border: 2px solid transparent;
+  text-align: center;
+}
+.customizeButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+}
+.customizeButtonUIModernization:hover {
+  background-color: #e6e6e6;
+  border: 2px solid transparent;
+}
+.customizeButtonUIModernization:active,
+.customizeButtonUIModernization:active:hover,
+.customizeButtonUIModernization:active:focus-visible {
+  background-color: #cfcfcf;
+  border: 2px solid transparent;
+}
+a.basebuttonUIModernization.customizeButtonUIModernization,
+a.basebuttonUIModernization.customizeButtonUIModernization:link,
+a.basebuttonUIModernization.customizeButtonUIModernization:visited,
+a.basebuttonUIModernization.customizeButtonUIModernization:active,
+a.basebuttonUIModernization.customizeButtonUIModernization:focus {
+  color: #0f0f0f;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+.saveButtonUIModernization {
+  text-align: center;
+}
+.detailsButtonUIModernization {
+  margin-top: 16px;
+  min-width: 220px;
+}
+.error {
+  border: 2px solid #d93025;
+  border-radius: 5px;
+  color: #d93025;
+  margin: auto;
+  padding: 5px;
+}
+.boxUIModernization a:hover {
+  text-decoration: underline;
+}
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+.footerUIModernization a {
+  margin-left: 8px;
+  padding: 0 8px;
+}
+.footerUIModernization a,
+.footerUIModernization input,
+.footerUIModernization select {
+  color: #606060;  /* grey5 color - youtube secondary color */
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+}
+.footerUIModernization form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+#language-form,
+#language-select {
+  margin: 0 2px;
+}
+#language-select {
+  color: #757575;
+}
+.settingUIModernization {
+  border: 1px solid #dadce0;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 24px;
+  text-align: right;
+}
+.sub {
+  padding: 24px 0 34px;
+}
+hr {
+  margin: 12px -24px 12px;
+  border: 0;
+  border-top: 1px solid #dadce0;
+}
+fieldset {
+  border: none;
+  padding: 0;
+}
+label {
+  margin: 24px;
+}
+td {
+  vertical-align: top;
+}
+.setting h2, .setting h3, h3 {
+  color: #3c4043;
+  margin: 0;
+  text-align: left;
+}
+.yt-text {
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 300;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.settingUIModernization p,
+.subUIModernization > p,
+.subUIModernization > ul,
+.subUIModernizationGm3 > p,
+.subUIModernizationGm3 > ul {
+  margin: 16px 0;
+}
+.subUIModernization p:last-of-type,
+.subUIModernizationGm3 p:last-of-type {
+  margin-bottom: 0;
+}
+.settingUIModernization fieldset {
+  margin: 0;  /* removing the default margin of the fieldset element */
+}
+.subUIModernization > ul,
+.subUIModernizationGm3 > ul {
+  padding-left: 36px;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.settingUIModernization h2 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernization > a,
+.subUIModernization > p > a {
+  color: #065fd4;
+}
+.subUIModernization,
+.subUIModernizationGm3 {
+  padding: 0 24px;
+}
+.ytMainHeaderUIModernization {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.ytTextUIModernization {
+  color: #606060;
+  font-family: 'Google Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 28px;
+  margin-left: 8px;
+  vertical-align: middle;
+  display: inline-block;
+}
+.productLogoContainer {
+  margin: auto;
+  max-width: 360px;
+}
+.ytLogoUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+}
+.ytLogoImageUIModernization {
+  vertical-align: middle;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.horizontalSeparator {
+  margin: 12px -24px;
+}
+.horizontalSeparatorUIModernization {
+  margin: 16px -24px;
+}
+.container {
+  align-content: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 716px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin: 24px 8px 48px;
+  max-width: 700px;
+  padding: 64px 16px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.cardContentGm3 {
+  max-width: 500px;
+  align-content: center;
+}
+.icaCalloutGm3,
+.contentTextGm3,
+.contentTextGm3 > p,
+.contentTextGm3 > ul > li {
+  color: #1f1f1f; // gm3-text-primary-color
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-size: 14px;
+  text-align: left;
+}
+.setting a,
+.icaCalloutGm3 > a,
+.contentTextGm3 > a,
+.contentTextGm3 > p > a {
+  text-decoration: underline;
+  color: #0b57d0; // gm3-primary-blue
+}
+.contentTextUIModernizationGm3,
+.contentTextUIModernizationGm3 > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernizationGm3 > a,
+.contentTextUIModernizationGm3 > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.contentTextUIModernizationGm3 > p {
+  margin: 16px 0;
+}
+.contentTextUIModernizationGm3 > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+.baseButtonGm3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  margin: 4px;
+  padding: 0 24px;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+.filledButtonGm3 {
+  background-color: #0b57d0; // gm3-primary-blue
+  color: #fff;
+  border: 1px solid transparent; // Required for high-contrast mode (b/348425836)
+}
+.filledButtonGm3:focus-visible {
+  background-color: #2367d5;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:hover {
+  background-color: #1e64d4;
+  color: #fff;
+}
+.filledButtonGm3:hover:focus-visible {
+  background-color: #1e64d4;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:active,
+.filledButtonGm3:active:hover,
+.filledButtonGm3:active:focus-visible {
+  background-color: #3474d7;
+  color: #fff;
+}
+a.filledButtonGm3.signInButtonGm3,
+a.filledButtonGm3.signInButtonGm3:link,
+a.filledButtonGm3.signInButtonGm3:visited,
+a.filledButtonGm3.signInButtonGm3:active,
+a.filledButtonGm3.signInButtonGm3:focus {
+  color: #fff;
+  text-decoration: none;
+}
+.outlinedButtonGm3 {
+  background-color: #fff;
+  border: 1px solid #747775; // gm3-border-outline-grey
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:hover {
+  background-color: #ecf2fc;
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:hover:focus-visible {
+  background-color: #ecf2fc;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:active,
+.outlinedButtonGm3:active:hover,
+.outlinedButtonGm3:active:focus-visible {
+  background-color: #d9e5f7;
+}
+a.outlinedButtonGm3.customizeButtonGm3,
+a.outlinedButtonGm3.customizeButtonGm3:link,
+a.outlinedButtonGm3.customizeButtonGm3:visited,
+a.outlinedButtonGm3.customizeButtonGm3:active,
+a.outlinedButtonGm3.customizeButtonGm3:focus {
+  color: #0b57d0; // gm3-primary-blue
+  text-decoration: none;
+}
+.customButtonContainerGm3 {
+  height: 48px;
+  min-width: 120px;
+}
+
+.detailspage {
+  margin: 24px auto 0 auto;
+  max-width: 704px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.detailspage h1, .detailspage h2 {
+  font-size: 22px
+}
+.sub > p,
+.sub > ul > li,
+.detailspage > p {
+  color: #1f1f1f;
+}
+.sub > a,
+.sub > p > a,
+.detailspage > a,
+.detailspage > p > a {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+.sub > h3 {
+  font-size: 14px;
+}
+.detailspageYoutube {
+  margin: 0 auto;
+  max-width: 700px;
+}
+.detailspageYoutube p{
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.detailspageYoutube > p {
+  margin: 16px 0;
+}
+.detailspageYoutube h1{
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.detailspageYoutube h3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernizationGm3 > a,
+.subUIModernizationGm3 > p > a,
+.detailspageYoutube > a,
+.detailspageYoutube > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.setting {
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 11px;
+  padding: 24px 24px 20px 24px;
+  text-align: right;
+}
+.setting p {
+  color: #1f1f1f;
+}
+.settingContent {
+  width: 100%;
+}
+.settingTitleAndDescription {
+  text-align: left;
+}
+.onOffButtons > label {
+  margin: 24px 16px 24px 0;
+}
+.imgContainer {
+  vertical-align: middle;
+}
+.img {
+  width: 100%;
+  height: auto;
+}
+.footer {
+  margin-top: 48px;
+}
+.footer a {
+  margin-left: 24px;
+  white-space: nowrap;
+}
+.footer a, .footer select, .footer input {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.languagePicker,
+.languagePicker select,
+.languagePicker input,
+.languagePicker #language-select {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languagePickerYouTube,
+.languagePickerYouTube select,
+.languagePickerYouTube input,
+.languagePickerYouTube #language-select {
+  color: #606060;
+  font-size: 12px;
+  font-weight: 400;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languageMenuItem {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media screen and (forced-colors: active) {
+  .signInIcon,
+  .openInNewIcon,
+  .openInNewIconYouTube {
+    fill: LinkText;
+  }
+}
+
+/** Narrow screen (for example a mobile device). */
+@media only screen and (max-width: 480px) {
+  body {
+    margin: 18px 14px;
+  }
+  .bodyUIModernization {
+    margin: 24px 16px;
+  }
+  .ytLogoUIModernization {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ytLogoImageUIModernization {
+    margin-bottom: 0;
+  }
+  .cardHeaderUIModernization {
+    justify-content: space-between;
+  }
+  .ytTextUIModernization {
+    margin-left: 0;
+    margin-top: -4px;
+  }
+  .settingUIModernization {
+    padding: 16px;
+  }
+  .settingUIModernization p {
+    margin-top: 8px;
+  }
+  .subUIModernization,
+  .subUIModernizationGm3 {
+    padding: 0;
+  }
+  .horizontalSeparatorUIModernization {
+    margin: 16px 0;
+  }
+  .footer form {
+    margin-bottom: 3px;
+    display: block;
+  }
+  .imgContainer {
+    text-align: center;
+    vertical-align: middle;
+    max-width: 232.5px;
+    max-height: 84px;
+  }
+  .img {
+    max-width: 232.5px;
+    max-height: 84px;
+    margin-bottom: 16px;
+  }
+  button, .button {
+    width:100%;
+  }
+  .basebutton {
+    margin: 12px 0 0;
+  }
+  .hideOnSmallWidth {
+    display: none;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: inline-block;
+  }
+  .saveButtonContainer {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: none;
+  }
+  .navigationCtasYoutube a.hairlinebutton {
+    display: block;
+    text-align: center;
+  }
+  .detailsButtonUIModernization,
+  .saveButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+    margin-bottom: 16px;
+  }
+  .customizeButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+  .box {
+    margin: 0;
+    padding: 20px 16px;
+  }
+  .customButtonContainerGm3 {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+}
+
+@media only screen and (max-width: 380px) {
+  .imgContainer {
+    min-width: 72px;
+  }
+}
+
+/** Normal/non-narrow screen. */
+@media not screen and (max-width: 480px) {
+  body {
+    margin: 18px 25px;
+  }
+  .bodyUIModernization {
+    margin: 24px;
+  }
+  .boxUIModernization {
+    border: 1px solid #dadce0; /* grey-300 color */
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .signInContainerUIModernization {
+    margin-bottom: 24px;
+  }
+  .footer form {
+    display: inline;
+  }
+  .imgContainer {
+    width: 50%;
+  }
+  button, .button {
+    width: auto;
+  }
+  .searchButton {
+    min-width: 182px;
+  }
+  .detailsButton,
+  .detailsButtonGm3 {
+    min-width: 220px;
+  }
+  .hideOnNormalWidth {
+    display: none;
+  }
+  .saveButtonContainer {
+    display: inline-block;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+  .saveButtonUIModernization {
+    margin-left: 8px;
+  }
+  .box {
+    align-items: center;
+  }
+  .detailspage {
+    padding-top: 48px;
+  }
+}
+</style><title>Prima di continuare sul Motore di Ricerca Google Search</title><meta name="viewport" content="initial-scale=1, maximum-scale=5, width=device-width"><link rel="shortcut icon" href="//www.google.com/favicon.ico"></head><body class=""><div role="main"><div><div class="signin"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.google.com/search?q%3D%2522k801osUdBxI%2522&amp;gae=cb-bip" class="baseButtonGm3 filledButtonGm3 signInButtonGm3 hideOnSmallWidth">Accedi</a></div></div><div class="container"><div class="box"><div class="cardHeaderUIModernization logoCenter"><img src="//www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_68x28dp.png" srcset="//www.gstatic.com/images/branding/googlelogo/2x/googlelogo_color_68x28dp.png 2x" width="68" height="28" alt="Google"><div class="signin"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.google.com/search?q%3D%2522k801osUdBxI%2522&amp;gae=cb-bip" class="baseButtonGm3 filledButtonGm3 signInButtonGm3 hideOnNormalWidth">Accedi</a></div></div><h1>Prima di continuare su Google</h1><div class="cardContentGm3"><div class="icaCalloutGm3">Ricordiamo che i nostri servizi sono finanziati principalmente tramite la pubblicazione di annunci. Scopri di più su come utilizziamo i <a href="https://howwemakemoney.withgoogle.com/it" target="_blank">dati per la pubblicità<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a>.</div><div class="contentTextGm3"><p>Usiamo <a href="https://policies.google.com/technologies/cookies?hl=it&utm_source=ucb" target="_blank">cookie<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a> e dati, inclusi gli indirizzi IP, per</p><ul><li>fornire e gestire i servizi Google;</li><li>monitorare le interruzioni dei servizi e proteggere da spam, attività fraudolente e abusi;</li><li>misurare il coinvolgimento del pubblico e le statistiche dei siti per capire come vengono usati i nostri servizi e per migliorarne la qualità.</li></ul><p>Se scegli "Accetta tutto", useremo cookie e dati, inclusi gli indirizzi IP, anche per</p><ul><li>sviluppare nuovi servizi e migliorarli;</li><li>pubblicare annunci e valutarne l'efficacia;</li><li>mostrare contenuti personalizzati, in base alle tue impostazioni;</li><li>mostrare annunci personalizzati, in base alle tue impostazioni.</li></ul><p>Se scegli "Rifiuta tutto", non useremo cookie o indirizzi IP per queste finalità aggiuntive.</p><p>I contenuti non personalizzati sono basati, ad esempio, sui contenuti che stai guardando, sull'attività nella sessione di ricerca attiva e sulla tua posizione. Gli annunci non personalizzati sono basati sui contenuti che stai guardando e sulla tua posizione generica. I contenuti e gli annunci personalizzati possono includere anche risultati, consigli e annunci mirati più pertinenti basati sull'attività svolta in passato sul browser in uso, ad esempio ricerche precedenti eseguite su Google. Usiamo cookie e dati anche per adattare l'esperienza in base all'età, se pertinente.</p><p>Seleziona "Altre opzioni" per avere ulteriori informazioni, inclusi dettagli sulla gestione delle impostazioni della privacy. Puoi anche visitare g.co/privacytools in qualsiasi momento.</p></div></div><div class="saveButtonContainer"><form action="https://consent.google.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22k801osUdBxI%22"><input type="hidden" name="hl" value="it"><input type="hidden" name="uxe" value="bip"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z4A2iG2x53nVcyb_T8_OQxigWbfWvZTqQRuCursu4oW7jVKC0MF5Y5P7y1rC0IEJWI-lRn43QQZPwd4oSjY6Ja9fjhPK2E8"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="baseButtonGm3 filledButtonGm3 button searchButton" aria-label="Rifiuta tutto"/></form><form action="https://consent.google.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22k801osUdBxI%22"><input type="hidden" name="hl" value="it"><input type="hidden" name="uxe" value="bip"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z4A2iG2x53nVcyb_T8_OQxigWbfWvZTqQRuCursu4oW7jVKC0MF5Y5P7y1rC0IEJWI-lRn43QQZPwd4oSjY6Ja9fjhPK2E8"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_sc" value="true"><input type="hidden" name="set_aps" value="true"><input type="submit" value="Accetta tutto" class="baseButtonGm3 filledButtonGm3 button searchButton" aria-label="Accetta tutto"/></form></div><div class="saveButtonContainerNarrowScreen"><form action="https://consent.google.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22k801osUdBxI%22"><input type="hidden" name="hl" value="it"><input type="hidden" name="uxe" value="bip"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z4A2iG2x53nVcyb_T8_OQxigWbfWvZTqQRuCursu4oW7jVKC0MF5Y5P7y1rC0IEJWI-lRn43QQZPwd4oSjY6Ja9fjhPK2E8"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_sc" value="true"><input type="hidden" name="set_aps" value="true"><input type="submit" value="Accetta tutto" class="baseButtonGm3 filledButtonGm3 button searchButton" aria-label="Accetta tutto"/></form><form action="https://consent.google.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22k801osUdBxI%22"><input type="hidden" name="hl" value="it"><input type="hidden" name="uxe" value="bip"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z4A2iG2x53nVcyb_T8_OQxigWbfWvZTqQRuCursu4oW7jVKC0MF5Y5P7y1rC0IEJWI-lRn43QQZPwd4oSjY6Ja9fjhPK2E8"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="baseButtonGm3 filledButtonGm3 button searchButton" aria-label="Rifiuta tutto"/></form></div><div class="customButtonContainerGm3"><a href="https://consent.google.com/dl?continue=https://www.google.com/search?q%3D%2522k801osUdBxI%2522&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=srp&amp;uxe=bip&amp;src=1&amp;escs=AZ-r6Z4A2iG2x53nVcyb_T8_OQxigWbfWvZTqQRuCursu4oW7jVKC0MF5Y5P7y1rC0IEJWI-lRn43QQZPwd4oSjY6Ja9fjhPK2E8" class="baseButtonGm3 outlinedButtonGm3 customizeButtonGm3 button" aria-label="Altre opzioni  per le impostazioni di personalizzazione e i cookie">Altre opzioni</a></div></div><div class="footer"><form action="https://consent.google.com/ml" method="get" class="languagePicker"><select id="language-select" name="hl" aria-label="Lingua: Italiano"><option class="languageMenuItem" value="af">Afrikaans</option><option class="languageMenuItem" value="az">azərbaycan</option><option class="languageMenuItem" value="bs">bosanski</option><option class="languageMenuItem" value="ca">català</option><option class="languageMenuItem" value="cs">Čeština</option><option class="languageMenuItem" value="cy">Cymraeg</option><option class="languageMenuItem" value="da">Dansk</option><option class="languageMenuItem" value="de">Deutsch</option><option class="languageMenuItem" value="et">eesti</option><option class="languageMenuItem" value="en-GB">English&nbsp;(United Kingdom)</option><option class="languageMenuItem" value="en">English&nbsp;(United States)</option><option class="languageMenuItem" value="es">Español&nbsp;(España)</option><option class="languageMenuItem" value="es-419">Español&nbsp;(Latinoamérica)</option><option class="languageMenuItem" value="eu">euskara</option><option class="languageMenuItem" value="fil">Filipino</option><option class="languageMenuItem" value="fr-CA">Français&nbsp;(Canada)</option><option class="languageMenuItem" value="fr">Français&nbsp;(France)</option><option class="languageMenuItem" value="ga">Gaeilge</option><option class="languageMenuItem" value="gl">galego</option><option class="languageMenuItem" value="hr">Hrvatski</option><option class="languageMenuItem" value="id">Indonesia</option><option class="languageMenuItem" value="zu">isiZulu</option><option class="languageMenuItem" value="is">íslenska</option><option class="languageMenuItem" value="it" selected>Italiano</option><option class="languageMenuItem" value="sw">Kiswahili</option><option class="languageMenuItem" value="lv">latviešu</option><option class="languageMenuItem" value="lt">lietuvių</option><option class="languageMenuItem" value="hu">magyar</option><option class="languageMenuItem" value="ms">Melayu</option><option class="languageMenuItem" value="nl">Nederlands</option><option class="languageMenuItem" value="no">norsk</option><option class="languageMenuItem" value="uz">o‘zbek</option><option class="languageMenuItem" value="pl">polski</option><option class="languageMenuItem" value="pt-BR">Português&nbsp;(Brasil)</option><option class="languageMenuItem" value="pt-PT">Português&nbsp;(Portugal)</option><option class="languageMenuItem" value="ro">română</option><option class="languageMenuItem" value="sq">shqip</option><option class="languageMenuItem" value="sk">Slovenčina</option><option class="languageMenuItem" value="sl">slovenščina</option><option class="languageMenuItem" value="sr-Latn">srpski (latinica)</option><option class="languageMenuItem" value="fi">Suomi</option><option class="languageMenuItem" value="sv">Svenska</option><option class="languageMenuItem" value="vi">Tiếng Việt</option><option class="languageMenuItem" value="tr">Türkçe</option><option class="languageMenuItem" value="el">Ελληνικά</option><option class="languageMenuItem" value="be">беларуская</option><option class="languageMenuItem" value="bg">български</option><option class="languageMenuItem" value="ky">кыргызча</option><option class="languageMenuItem" value="kk">қазақ тілі</option><option class="languageMenuItem" value="mk">македонски</option><option class="languageMenuItem" value="mn">монгол</option><option class="languageMenuItem" value="ru">Русский</option><option class="languageMenuItem" value="sr">српски</option><option class="languageMenuItem" value="uk">Українська</option><option class="languageMenuItem" value="ka">ქართული</option><option class="languageMenuItem" value="hy">հայերեն</option><option class="languageMenuItem" value="iw">עברית</option><option class="languageMenuItem" value="ur">اردو</option><option class="languageMenuItem" value="ar">العربية</option><option class="languageMenuItem" value="fa">فارسی</option><option class="languageMenuItem" value="am">አማርኛ</option><option class="languageMenuItem" value="ne">नेपाली</option><option class="languageMenuItem" value="mr">मराठी</option><option class="languageMenuItem" value="hi">हिन्दी</option><option class="languageMenuItem" value="as">অসমীয়া</option><option class="languageMenuItem" value="bn">বাংলা</option><option class="languageMenuItem" value="pa">ਪੰਜਾਬੀ</option><option class="languageMenuItem" value="gu">ગુજરાતી</option><option class="languageMenuItem" value="or">ଓଡ଼ିଆ</option><option class="languageMenuItem" value="ta">தமிழ்</option><option class="languageMenuItem" value="te">తెలుగు</option><option class="languageMenuItem" value="kn">ಕನ್ನಡ</option><option class="languageMenuItem" value="ml">മലയാളം</option><option class="languageMenuItem" value="si">සිංහල</option><option class="languageMenuItem" value="th">ไทย</option><option class="languageMenuItem" value="lo">ລາວ</option><option class="languageMenuItem" value="my">မြန်မာ</option><option class="languageMenuItem" value="km">ខ្មែរ</option><option class="languageMenuItem" value="ko">한국어</option><option class="languageMenuItem" value="ja">日本語</option><option class="languageMenuItem" value="zh-CN">简体中文</option><option class="languageMenuItem" value="zh-TW">繁體中文</option><option class="languageMenuItem" value="zh-HK">繁體中文&nbsp;(香港)</option></select><input type="hidden" name="oldhl" value="it"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="srp"><input type="hidden" name="continue" value="https://www.google.com/search?q=%22k801osUdBxI%22"><input type="hidden" name="src" value="1"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z4A2iG2x53nVcyb_T8_OQxigWbfWvZTqQRuCursu4oW7jVKC0MF5Y5P7y1rC0IEJWI-lRn43QQZPwd4oSjY6Ja9fjhPK2E8"><input type="submit" value="Cambio della lingua"></form><a href="https://policies.google.com/privacy?hl=it&utm_source=ucb" target="_blank">Norme sulla privacy</a> <a href="https://policies.google.com/terms?hl=it&utm_source=ucb" target="_blank">Termini di servizio</a></div></div></div></body></html>
+
+---
+
+### TOOL — Web.FetchUrl — 17:39:00
+
+args: url=https://www.bing.com/search?q=%22k801osUdBxI%22
+result: <!DOCTYPE html><html dir="ltr" lang="it" xml:lang="it" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=" >//<![CDATA[
+window.si_ST=new Date
+//]]></script><head><!--pc--><title>&quot;k801osUdBxI&quot; - Cerca</title><meta content="text/html; charset=utf-8" http-equiv="content-type" /><meta name="referrer" content="origin-when-cross-origin" /><meta property="og:description" content="Grazie alla ricerca intelligente di Bing puoi trovare ciò che cerchi in modo semplice e rapido accumulando punti." /><meta property="og:site_name" content="Bing" /><meta property="og:title" content="&quot;k801osUdBxI&quot; - Bing" /><meta property="og:url" content="https://www.bing.com/search?q=&quot;k801osUdBxI&quot;" /><meta property="fb:app_id" content="3732605936979161" /><meta property="og:image" content="http://www.bing.com/sa/simg/facebook_sharing_5.png" /><meta property="og:type" content="website" /><meta property="og:image:width" content="600" /><meta property="og:image:height" content="315" /><link rel="alternate"
+                      href="/search?format=rss&amp;q=%22k801osUdBxI%22"title='XML'type='text/xml' /><link rel="alternate"
+                      href="/search?format=rss&amp;q=%22k801osUdBxI%22"title='RSS'type='application/rss+xml' /><link rel="icon"
+                      href="/sa/simg/favicon-trans-bg-blue-mg.ico" /><link rel="preconnect" href="https://r.bing.com" /><link rel="preconnect" href="https://r.bing.com" crossorigin/><link rel="dns-prefetch" href="https://r.bing.com" /><link rel="dns-prefetch" href="https://r.bing.com" crossorigin/><link rel="preconnect" href="https://th.bing.com" /><link rel="preconnect" href="https://th.bing.com" crossorigin/><link rel="dns-prefetch" href="https://th.bing.com" /><link rel="dns-prefetch" href="https://th.bing.com" crossorigin/><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=">//<![CDATA[
+window._G={Region:"IT",Lang:"it-IT",ST:(typeof si_ST!=='undefined'?si_ST:new Date),Mkt:"it-IT",RevIpCC:"it",RTL:false,Ver:"32",IG:"A59791D23133424F9C9804C7CB39BED9",EventID:"6a74aa94b22b4bc0ab31f8f2e2b5a27b",V:"web",P:"SERP",DA:"LONE01",CID:"07A1230A65DA673F0D6134A764046617",SUIH:"Mr6ULhiCh6CUVxTjuNvj7Q",adc:"b_ad",EF:{swapphases:1,bmasynctrigger:1,getslctspt:1,clicktodynevent:1,newtabsloppyclick:1,chevroncheckmousemove:1,sharepreview:1,shareoutimage:1,sharefixreadnum:1,clickbackRSAfterOnP1:1,clickbackRSonTopW:1,cbRSHoveronTopW:1,clickbackRSonAdAlgo:1,lastadclickrslog:1,cbrsmoprslog:1,enableClickbackRSInTab:1,isClickbackRSInTab:1,clickbackAjaxRsFlare:1,clickbackRsAdsFlare:1,cbrsalgoflare:1,cbRSOnAnswer:1,cbrsAnswerHover:1,cbRSOnAnswerFlare:1,encbrshovercheck:1,cbrshovercheck:1,cbrshoverchecklog:1,cbrsEndAjaxFlare:1,cbRSInLastMLTA:1,cbRSInLastMLTAFlare:1,cbRSBelowMLTA:1,cbrsOffscreen:1,cbrsOnP1Delay:1,cbrsScrollGate:1,cbrscopyboprs:1,enableAlgoRenderOutside:1,enableAlgoRenderOutsideLog:1,lastclickback:1,lastclickbacklog:1,enableMultiCBRS:1,multiCBRSLog:1,disMultiCBRSAlgoBop:1,opendismcbrs:1,sharepreviewthumbnailid:1,rslinkclamp:1,shareencodefix:1,chatskip2content:1,fablogfix:1,uaclickbackas:1,uaasnodisappear:1,hoverlinkoriginal:1,clearuspreo:1,noreidhv1:1,ftsiFlare:1,ftsa:1,asyncBOPMRSFlare:1,webcsco:1,bmbu:1,hideasbfr:1,noresbfv4:1,noresbfv6:1,noresbfrefocus:1,noresbfrequery:1,norescp:1,qserrfix:1},gpUrl:"\/fd\/ls\/GLinkPing.aspx?",Salt:"CfDJ8A8rLfEh4ZdMhJ19YNJ4FtR-P902VDODNHICYYHXAqz9YM1dANy8DhoggOJSvb2bsdaqTa8MnaEihnoQIB7yBwjkgUTahPE2GBZSJs5J2Gt-UKCwm8dIgeT2ndmuOuJWLbCLJ3qKNjUQVTaazQ-2YIzfZcwvG5_nJHQRIQXvJhVBYrgzE6C0k-5aphhz0KZFLQ" }; _G.lsUrl="/fd/ls/l?IG="+_G.IG+"&CID="+_G.CID ;window.curUrl="https:\/\/www.bing.com\/search";_G.EnableCompression=true;_G.XLSC="\/web\/xlsc.aspx"; _G.XLS="\/web\/xls.aspx"; _G.XLSM="\/threshold\/xls.aspx";_G.XLSOvr=8;_G.XLSThrottle=500;_G.XLSNoFlush=true; _G.DirectLogFlight=3; function directLog(d,g,f){if(window.Log&&Log.DirectLog){Log.DirectLog(d,g,f);}else if (window.sj_gx){var x=sj_gx();x.open('GET',_G.lsUrl+"&Type=Event.ClientInst&DATA="+d+"&dl=4");x.send()}}; _G.LSP = "/fd/ls/lsp.aspx?dl=3";_G.DLPState = 1;function si_T(a){var ig='';if(!(a.length>2&&a.substring(0,3)==="IG=")){ig='IG='+_G.IG;}if(document.images){_G.GPImg=new Image;_G.GPImg.src=_G.gpUrl+ig+'&CID='+_G.CID+'&'+a;}return true;}_G.BAT="0";_G.NTT="600000";_G.RTO="86400000";_G.CTT="3000";_G.BNFN="Default";_G.LG="160";_G.CBRSHT="400";_G.CBRSHTAM="400";_G.BDVFY=true;_G.multiCBRSType="3";_G.maxMultiCBRS="4";_G.RMHGTLOG=true;;_G.SID='03187FA47B4167BD2A3668097A9F66A4';_G.InpOpt=true;;_G.EnableRMSINPOpt=true;;_G.AJAX_NAV_START_CHANGE=true;;_G.ClearTimersOpt=true;;_G.AJAX_SERP_PLT_OPTIMIZATION=true;;
+//]]></script><link rel="stylesheet" href="https://r.bing.com/rs/4/16/cc,nc/HRXc0Ol4mny16Z0L2YjjdOUNhJI.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/1a/cc,nc/XY1jJ6klaUWi4F3_c_4HR_oQdGE.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/1e/cc,nc/m6GZivkZTxxG1Uz__10V98VUSi0.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/1u/cc,nc/dpaXuSJlaIdMQpQGH2UEsBGB_W0.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/hY/cc,nc/KGkGR9O_9-_z3gmjZgc_n5ed54k.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/iU/cc,nc/ra8pg6BSE7Mw5MI3_aBRhW_HwtM.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/iW/cc,nc/zSceO6IS0K6V2RMeAWIyJ9FAPvg.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/lm/cc,nc/4R7adfHf6e8rieniGCddPNsyHBI.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/lS/cc,nc/RkpQSVjJoNS307YmBaqAKKAl5eM.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/DlxwDH64vesxTXi5GGFUurhjrzE.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5V/cc,nc/v-ink1ufdbbEmWQ3BU82QC8scyg.css?bu=AZ8L&or=w" type="text/css"/><link rel="stylesheet" href="/rp/Erq9eyxnIqqfCkw2PYReovqPn4w.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5V/cc,nc/wlO4TSp30X_-acjYhMjsnKH_mJ8.css?bu=IW9vxQfzB2-DCKoI8Aj3CIoJb2-tCtYN-A1v4g6VEG9vsw6rBK4Eb1GWAcEDb6oazRpvb7wD&or=w" type="text/css"/><link rel="stylesheet" href="/rp/Aji23gyH8ORF6N2JryShZ6wvcAM.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5V/cir3,cc,nc/O0jFaG8TEh3QEf-miyw2lWfh1NI.css?bu=EJsRlhLjEu4SqRPyFP8UihX9FcsV0hK3EW9vb28&or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/3d/cc,nc/SxXkarLThNItIjv1QYI-2ahPJZk.css?or=w" type="text/css"/><style type="text/css">.b_searchbox { width: 571px; } .hasmic .b_searchbox { width: 535px; } .hassbi .b_searchbox { width: 535px; } .hasmic.hassbi .b_searchbox { width: 499px; } #b_header .b_searchboxForm .b_searchbox.b_softkey { width: 533px; } #b_header .hasmic .b_searchboxForm .b_searchbox.b_softkey { width: 497px; } #b_header .hassbi .b_searchboxForm .b_searchbox.b_softkey { width: 497px; } #b_header .hasmic.hassbi .b_searchboxForm .b_searchbox.b_softkey { width: 461px; } .b_searchboxForm.as_rsform .b_searchbox { width: 897px; } .hasmic .b_searchboxForm.as_rsform .b_searchbox { width: 861px; } .hassbi .b_searchboxForm.as_rsform .b_searchbox { width: 861px; } .hasmic.hassbi .b_searchboxForm.as_rsform .b_searchbox { width: 825px; } #b_header .b_searchboxForm.as_rsform .b_searchbox.b_softkey { width: 859px; } #b_header .hasmic .b_searchboxForm.as_rsform .b_searchbox.b_softkey { width: 823px; } #b_header .hassbi .b_searchboxForm.as_rsform .b_searchbox.b_softkey { width: 823px; } #b_header .hasmic.hassbi .b_searchboxForm.as_rsform .b_searchbox.b_softkey { width: 787px; }</style><link rel="stylesheet" href="https://r.bing.com/rb/5T/cir3,cc,nc/eibzzB2zwLwuwRCjCZ8a25Btxts.css?bu=BagVhRXGFccWhQE&or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/KU/cc,nc/cq5zhgzo4iv4w_XsdcR_XFP14no.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/F751d4RtNcEBN4b_SjaDv_AR7Mc.css" type="text/css"/><link rel="stylesheet" href="/rp/Hgrb7jMDFa47DinximwgoHwr5Fc.css" type="text/css"/><link rel="stylesheet" href="/rp/fkZskvyk5mgbguVrKjI_PGfWMJQ.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/L2/cc,nc/FoC2MBMceIs80cUahTdIUje4-Mk.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/GQoiYPj26EFrxyGI2uiSROFvwZU.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/bq/cc,nc/dasqSyz63ykXo1rNdXhKeVgJuLE.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5T/cir3,cc,nc/YOQWLL8b80COTRaRTUsUgyMu24A.css?bu=AvEXjRg&or=w" type="text/css"/><link rel="stylesheet" href="/rp/JnfKpfPlpyaRPcu6Va9rA7skhnI.css" type="text/css"/><link rel="stylesheet" href="/rp/XCmDc7U0YGKDO1zoAQqwM5eDk78.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1qM/cc,nc/cQK6YehKAp_nCVfrmuIKwRzzWMc.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/2H/N/cc,nc/HUEH797DIe8z-cwNfE6VHV9W4FI.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4t/h1/cc,nc/-uwPpvSfLsFhfo2sT-v3U1uH3Xo.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/kK4BL49BOsulUACE14PTHsaKoVE.css" type="text/css"/><link rel="stylesheet" href="/rp/YNBwfbCTiCcAzH_mzH4LasR6_VU.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5T/cc,nc/xiOH1011zEtLyyxTHzXh1A6qpxA.css?bu=BIUBsResF6UX&or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1mt/cc,nc/pHmOVEqTZHoRq6L52AVyBujQxGU.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1lR/cc,nc/9FNAH2FDxWtpqARABkKgIPJjKX0.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1hp/cc,nc/d3MKWhpO9CLwpaouWQFhEfFRkC4.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1hd/cir3,cc,nc/lANMik3NlfVUQCBcZ3iigLENyxc.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1hv/cir3,cc,nc/bmw-a2aAilQKEULUrrp-mZjCL20.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/oE/cir3,cc,nc/uo8l_8vMv_prnO2OFOIn62NKK9I.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1lu/cc,nc/vz6dRcgrs5SJNxKwOJOuzho628c.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/lqNzuXAg0UXgJVBhddp9UAWgmUo.css" type="text/css"/><link rel="stylesheet" href="/rp/-5u5lB_Tubv2ubIOlQN2nU0P2rE.css" type="text/css"/><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=">//<![CDATA[
+var PoWConfig ={"ct":"aa283fd9a2bd7886","cd":1,"ms":200};var __assign=this&&this.__assign||function(){return __assign=Object.assign||function(n){for(var t,r,i=1,u=arguments.length;i<u;i++){t=arguments[i];for(r in t)Object.prototype.hasOwnProperty.call(t,r)&&(n[r]=t[r])}return n},__assign.apply(this,arguments)},logE=function(n,t,i){t===void 0&&(t=null);i===void 0&&(i="ClientInst");var r=[__assign({T:"CI.".concat(i),FID:"CI",Name:n},t&&{Text:t})];typeof _G!="undefined"&&_w.directLog(encodeURIComponent(JSON.stringify(r)),2)},CSPIF;window.CSPEL=[];CSPIF=function(n){return["chrome-extension","moz-extension","user-script"].some(function(t){return n.sourceFile.includes(t)})||["javascript:void(0)","javascript: void(0)","var bd_nd_",].some(function(t){return n.sample.includes(t)})?!0:window.CSPEL.includes(n.sample)?!0:(window.CSPEL.push(n.sample),!1)};try{var ignErr=["ResizeObserver loop","Script error"],ignCSPErr=["unsafe-eval"],maxErr=3,ignoreCurrentError=function(n,t){return(ignErr.some(function(t){return n.includes(t)})||ignCSPErr.some(function(t){return n.includes(t)}))?ignCSPErr.some(function(t){return n.includes(t)})&&t.filename&&!t.filename.includes("chrome-extension://")?!1:(t!=null&&(typeof sj_sp!="undefined"&&sj_sp(t),typeof sj_pd!="undefined"&&sj_pd(t)),!0):!1},regexEsc=function(n){return n.replace(/([.?*+^$&[\]\\(){}|<>-])/g,"\\$1")},sendLog=function(n,t,i){var u=(new Date).getTime(),f='"T":"CI.'+t+'","FID":"CI","Name":"'+n+'","Text":'+i,e="<E><T>Event.ClientInst<\/T><IG>"+_G.IG+"<\/IG><TS>"+u+"<\/TS><D><![CDATA[[{"+f+"}]]\]><\/D><\/E>",o="<ClientInstRequest><Events>"+e+"<\/Events><STS>"+u+"<\/STS><\/ClientInstRequest>",r=new XMLHttpRequest;r.open("POST","/fd/ls/lsp.aspx?",!0);r.setRequestHeader("Content-Type","text/xml");r.send(o)};window.jsErrorHandler=function(n){var f,y,h,it,rt,u,e,ut,o,a,v,s;try{if(f='"noMessage"',y=(n.error||n).message||f,ignoreCurrentError(y,n))return;if(h=(window.ERC?window.ERC:0)+1,window.ERC=h,h>maxErr){logE("max errors reached");return}var c=n.error||n,p=n.filename,w=n.lineno,b=n.colno,k=n.extra,l=c.severity||"Error",d=c.message||f,i=c.stack,t='"'+escape(d.replace(/"/g,""))+'"',g=new RegExp(regexEsc(location.href),"g"),nt=window.lirab,tt=window.liraa,r=nt?" hint == ["+nt:"";if(r=r+(tt?", "+tt+")":r?"]":""),i){for(it=/\(([^\)]+):[0-9]+:[0-9]+\)/g,u={};(rt=it.exec(i))!==null;)e=rt[1],u[e]?u[e]++:u[e]=1;o=0;for(a in u)u[a]>1&&(v=regexEsc(a),ut=new RegExp(v,"g"),i=i.replace(ut,o),i+="#"+o+"="+v,o++);i=i.replace(g,"self").replace(/"/g,"");t+=',"Stack":"'+(escape(i)+'"')}if(p?t+=',"Meta":"'+escape(p.replace(g,"self"))+r+'"':r&&(t+=',"Meta":"'+r+'"'),w&&(t+=',"Line":"'+w+'"'),b&&(t+=',"Char":"'+b+'"'),k&&(t+=',"ExtraInfo":"'+k+'"'),d===f)if(l="Warning",t+=',"ObjectToString":"'+n.toString()+'"',JSON&&JSON.stringify)t+=',"JSON":"'+escape(JSON.stringify(n))+'"';else for(s in n)n.hasOwnProperty(s)&&(t+=',"'+s+'":"'+n[s]+'"');sendLog("JS"+l,l,t);typeof sj_evt!="undefined"&&sj_evt.fire("ErrorInstrumentation",t)}catch(ft){logE("MetaJSError","Failed to execute error handler. "+ft.message)}};window.CSPEH=function(n){CSPIF(n)||sendLog("CSPViolation","Error",'"'+escape(n.sample)+'"')};window.addEventListener&&(window.addEventListener("error",window.jsErrorHandler,!1),window.addEventListener("unhandledrejection",window.jsErrorHandler,!1),window.addEventListener("securitypolicyviolation",window.CSPEH))}catch(e){logE("MetaJSError","Failed to bind error handler "+e.message)};var amd,define,require;(function(n){function e(n,i,u){t[n]||(t[n]={dependencies:i,callback:u},r(n))}function r(n){if(n){if(n)return u(n)}else{if(!f){for(var r in t)u(r);f=!0}return i}}function u(n){var s,e;if(i[n])return i[n];if(t.hasOwnProperty(n)){var h=t[n],f=h.dependencies,l=h.callback,a=r,o={},c=[a,o];if(f.length<2)throw"invalid usage";else if(f.length>2)for(s=f.slice(2,f.length),e=0;e<s.length;e++)c.push(u(s[e]));return l.apply(this,c),i[n]=o,o}}var t={},i={},f=!1;n.define=e;n.require=r})(amd||(amd={}));define=amd.define;require=amd.require;var _w=window,_d=document,sb_ie=window.ActiveXObject!==undefined,sb_i6=sb_ie&&!_w.XMLHttpRequest,_ge=function(n){return _d.getElementById(n)},_qs=function(n,t){return t=typeof t=="undefined"?_d:t,t.querySelector?t.querySelector(n):null},sb_st=function(n,t){return setTimeout(n,t)},sb_rst=sb_st,sb_ct=function(n){clearTimeout(n)},sb_gt=function(){return(new Date).getTime()},sj_gx=function(){return sb_i6?new ActiveXObject("MSXML2.XMLHTTP"):new XMLHttpRequest};_w.sj_ce=function(n,t,i){var r=_d.createElement(n);return t&&(r.id=t),i&&(r.className=i),r};_w.sj_cook=_w.sj_cook||{get:function(n,t){var i=_d.cookie.match(new RegExp("\\b"+n+"=[^;]+")),r;return t&&i?(r=i[0].match(new RegExp("\\b"+t+"=([^&]*)")),r?r[1]:null):i?i[0]:null}};_w.sk_merge||(_w.sk_merge=function(n){_d.cookie=n});_w.bbe="A:rms:answers:Shared:BingCore.Bundle";define("fallback",["require","exports"],function(n,t){"use strict";function f(){var n=function(){for(var h,c,l,r=[],t=0;t<arguments.length;t++)r[t]=arguments[t];if(h=s(n),u&&(c=e(h),c.toString()!=f().toString()))return c.apply(null,arguments);l=i[h].q;r[0]==="onPP"&&o();l.push(r)};return n}function s(n){for(var t in i)if(i[t].h===n)return t}function e(n,t){for(var u,e=n.split("."),i=_w,r=0;r<e.length;r++)u=e[r],typeof i[u]=="undefined"&&t&&(i[u]=r===e.length-1?f():{}),i=i[u];return i}function o(){var e=i["rms.js"].q,o,f,r,t,s,u,n;if(e.length>0)for(o=!1,f=0;f<e.length;f++){for(r=e[f],t=0;t<r.length;t++)if(s=_w.bbe,u=r[t][s],u||(u=r[t]["A:rmsBu0"]),u){n=_d.createElement("script");n.setAttribute("data-rms","1");n.setAttribute("crossorigin","anonymous");n.setAttribute("fetchpriority","high");n.src=u;n.type="text/javascript";_d.body.appendChild(n);r.splice(t,1);o=!0;break}if(o)break}}function h(){var n,t,f;for(u=!1,n=0;n<r.length;n++)t=r[n],f=e(t,!0),i[t]={h:f,q:[]}}function c(){for(var t,n=0;n<r.length;n++){var o=r[n],s=i[o].q,h=e(o);for(t=0;t<s.length;t++)h.toString()!==f().toString()&&h.apply(null,s[t])}u=!0}function l(n,t,i,r){n&&((n===_w||n===_d||n===_d.body)&&t=="load"?_w.sj_evt.bind("onP1",i,!0):n.addEventListener?n.addEventListener(t,i,r):n.attachEvent?n.attachEvent("on"+t,i):n["on"+t]=i)}Object.defineProperty(t,"__esModule",{value:!0});t.replay=c;var r=["rms.js","sj_evt.bind","sj_evt.fire","sj_jb","sj_wf","sj_cook.get","sj_cook.set","sj_pd","sj_sp","sj_be","sj_go","sj_ev","sj_ue","sj_evt.unbind","sj_et","Log.Log","Log.LogFilterFlare","Log.LogCustomData","Log.DirectLog","sj_mo","sj_so"],i={},u=!1;typeof _G!="undefined"&&_G.DLPState!=null&&r.push("Log.LogPerf");_w.fb_is=o;h();_w.sj_be=l});function lb(){_w.si_sendCReq&&sb_st(_w.si_sendCReq,800);_w.lbc&&_w.lbc()};(function(){function n(n){n=sb_ie?_w.event:n;(!n.altKey||n.ctrlKey||n.shiftKey)&&(n.key&&n.key==="Enter"||n.keyCode&&n.keyCode===13)&&_w.si_ct(sb_ie?n.srcElement:n.target,!1,n,"enter")}sj_be(document,"keydown",n,!1)})();(function(){function n(n){_w.si_ct(sb_ie?_w.event.srcElement:n.target,!1,_w.event||n)}sj_be(document,"mousedown",n,!1)})();_w.ClTrCo={furl:!0};var ctcc=0,clc=_w.ClTrCo||{},SerpMode;(function(n){n.Home="home";n.Search="search";n.Conversation="conversation";n.OffStage="off-stage";n.Notebook="notebook";n.GPTCreator="gpt-creator"})(SerpMode||(SerpMode={}));_w.si_ct=function(n,t,i,r){var u,o,s,a,e,k,v,w,l,y,b,c,f,h,d,g;if(clc.SharedClickSuppressed)return!0;u="getAttribute";try{for(;n!==document.body;n=n.parentNode){if(!n||n===document||n[u]("data-noct"))break;if(o=(n.tagName==="A"||n[u]("data-clicks"))&&(n[u]("h")||n[u]("data-h")||n[u]("data-cspi"))||n[u]("_ct"),o){if(s=n[u]("_ctf"),a=-1,i&&(i.type==="keydown"?a=-2:i.button!=null&&(a=i.button)),s&&_w[s]||(s="si_T"),s==="si_T"&&(e=n[u]("href"),_G!==undefined&&_G.EF!==undefined&&_G.EF.newtabredironclicktracking===1&&e.indexOf("/newtabredir")==0?(k=new RegExp("[?&]?url=([^&]*)(&|$)"),v=e.match(k),v&&(e=e.indexOf("&be=1")>=0?encodeURIComponent(atob(decodeURIComponent(v[1]))):v[1])):e=encodeURIComponent(n[u]("href")),clc.furl&&!n[u]("data-private")?o+="&url="+e:clc.mfurl&&(o+="&abc="+e)),r&&(o+="&source="+r),w="",clc.mc&&(w="&c="+ctcc++),l="",y=n[u]("data-ig"),y&&(l+="IG="+y),l+="&"+o+w,!y&&_G!==undefined&&_G.EF!==undefined&&_G.EF.clicktodynevent===1){for(b=!1,c=n;c&&c!==document.body;){if(c.id==="b_header"){b=!0;break}c=c.parentNode}if(!b){for(f=n;f&&f!==document.body&&f.tagName!=="A";)f=f.parentNode;if(h=f&&f.tagName==="A"?f[u]("href"):"",h=h||"",d=h.toLowerCase(),g=!h||h==="#"||d.indexOf("javascript:")===0,g){var p=o.match(/ID=([^,]+),([^,&]+)/),nt=p?p[1]:"",it=p?p[2]:"";if(_w.Log&&_w.Log.LogCustomData){_w.Log.LogCustomData("CI.PositiveInteractionEvent","APSAT","NonNavClick",nt,{AppNS:nt,K:it,OrigHref:h});break}}}}_w.si_sbwu(l)||_w[s]&&_w[s](l,n,i,a);break}if(t)break}}catch(tt){_w.SharedLogHelper?SharedLogHelper.LogWarning("clickEX",null,tt):_w.directLog('[{"T":"CI.Warning","FID":"CI","Name":"JSWarning","Text":"'+tt.message+'"}]',1)}return!0};_w.si_sbwu||(_w.si_sbwu=function(){return!1}),function(){_w._G&&(_G.si_ct_e="click")}();
+//]]></script><script type="text/javascript" crossorigin="anonymous" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=" src="/rp/AmS6D4O7TrDP7O50l0Rwq47UljY.js"></script><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=">//<![CDATA[
+var wlc_d = 1500, wlc_t =63921627540;;var sj_log=function(n,t,i){var r=window.directLog;r&&r(JSON.stringify([{T:n,FID:"CI",Name:t,Text:encodeURIComponent(i.replace(/"/g,"")),SDK:"SJ"}]),0)};(function(n,t,i){function r(n){var t=n.indexOf("#");return t===-1?n:n.substring(0,t)}function u(){var n=location.href;n.indexOf("ajaxserp=0")==-1&&r(n)!==r(i)&&location.replace(n+"&ajf=100")}function f(n){n&&n.length>1&&n[1]&&(i=n[1])}sj_be(n,t,u,!1);var e="ajax.state.update";sj_evt.bind(e,f,1);sj_evt.bind("ajaxReady",function(){sj_ue(n,t,u,!1);sj_evt.unbind(e,f)})})(_w,"popstate",location.href);_G.JCache=1;;var perf;(function(n){function f(n){return i.hasOwnProperty(n)?i[n]:n}function e(n){var t="S";return n==0?t="P":n==2&&(t="M"),t}function o(n){for(var c,i=[],t={},r,l=0;l<n.length;l++){var a=n[l],o=a.v,s=a.t,h=a.k;s===0&&(h=f(h),o=o.toString(36));s===3?i.push("".concat(h,":").concat(o)):(r=t[s]=t[s]||[],r.push("".concat(h,":").concat(o)))}for(c in t)t.hasOwnProperty(c)&&(r=t[c],i.push("".concat(e(+c),':"').concat(r.join(","),'"')));return i.push(u),i}for(var r=["redirectStart","redirectEnd","fetchStart","domainLookupStart","domainLookupEnd","connectStart","secureConnectionStart","connectEnd","requestStart","responseStart","responseEnd","domLoading","domInteractive","domContentLoadedEventStart","domContentLoadedEventEnd","domComplete","loadEventStart","loadEventEnd","unloadEventStart","unloadEventEnd","firstChunkEnd","secondChunkStart","htmlEnd","pageEnd","msFirstPaint"],u="v:1.1",i={},t=0;t<r.length;t++)i[r[t]]=t;n.compress=o})(perf||(perf={}));window.perf=window.perf||{},function(n){n.log=function(t,i){var r=n.compress(t),u;r.push('T:"CI.Perf",FID:"CI",Name:"PerfV2"');var e="/fd/ls/lsp.aspx?",o="sendBeacon",h="<E><T>Event.ClientInst<\/T><IG>".concat(_G.IG,"<\/IG><TS>").concat(i,"<\/TS><D><![CDATA[{").concat(r.join(","),"}]\]><\/D><\/E>"),s="<ClientInstRequest><Events>".concat(h,"<\/Events><STS>").concat(i,"<\/STS><\/ClientInstRequest>"),f=!_w.navigator||!navigator[o];if(!f)try{_G.DLPState!=null&&typeof Log!="undefined"&&Log&&Log.LogPerf?Log.LogPerf("{".concat(r.join(","),"}")):navigator[o](e,s)}catch(c){f=!0}f&&(_G.DLPState!=null&&typeof Log!="undefined"&&Log&&Log.LogPerf?Log.LogPerf("{".concat(r.join(","),"}")):(u=sj_gx(),u.open("POST",e,!0),u.setRequestHeader("Content-Type","text/xml"),u.send(s)))}}(window.perf);var perf;(function(n){function a(){return c(Math.random()*1e4)}function o(){return y?c(f.now())+l:+new Date}function v(n,r,f){t.length===0&&i&&sb_st(u,1e3);t.push({k:n,v:r,t:f})}function p(n){return i||(r=n),!i}function w(n,t){t||(t=o());v(n,t,0)}function b(n,t){v(n,t,1)}function u(){var u,f;if(t.length){for(u=0;u<t.length;u++)f=t[u],f.t===0&&(f.v-=r);t.push({k:"id",v:e,t:3});n.log(t,o());t=[];i=!0}}function k(){r=o();e=a();i=!1;sj_evt.bind("onP1",u)}var s="performance",h=!!_w[s],f=_w[s],y=h&&!!f.now,c=Math.round,t=[],i=!1,l,r,e;h?l=r=f.timing.navigationStart:r=_w.si_ST?_w.si_ST:+new Date;e=a();n.setStartTime=p;n.mark=w;n.record=b;n.flush=u;n.reset=k;sj_be(window,"load",u,!1);sj_be(window,"beforeunload",u,!1)})(perf||(perf={}));_w.si_PP=function(n,t,i){var r,h,e,a,o,s,l;if(!_G.PPS){for(h=["FC","BC","SE","TC","H","BP",null];r=h.shift();)h.push('"'+r+'":'+(_G[r+"T"]?_G[r+"T"]-_G.ST:-1));var u=_w.perf,c="navigation",r,f=i||_w.performance&&_w.performance.timing;if(f&&u){if(e=f.navigationStart,typeof _w.ajaxNavT=="number"&&e<_w.ajaxNavT&&(e=_w.ajaxNavT),i&&(_G===null||_G===void 0?void 0:_G.AJAX_NAV_START_CHANGE)&&typeof _w.ajaxNavT=="number"&&(e=_w.ajaxNavT),u.setStartTime(e),e>=0){a=!1;for(r in f)o=f[r],typeof o=="number"&&o>0&&r!=="navigationStart"&&r!==c&&(typeof _w.ajaxloadT=="number"&&r==="loadEventEnd"&&(o=_w.ajaxloadT),u.mark(r,o),r==="loadEventEnd"&&(a=!0));a||typeof _w.ajaxloadT!="number"||u.mark("loadEventEnd",_w.ajaxloadT);_G.FCT&&u.mark("FN",_G.FCT);_G.BCT&&u.mark("BN",_G.BCT)}u.record("nav",c in f?f[c]:performance[c].type)}s="connection";l="";_w.navigator&&navigator[s]&&(l=',"net":"'.concat(navigator[s].type,'"'),navigator[s].downlinkMax&&(l+=',"dlMax":"'.concat(navigator[s].downlinkMax,'"')));_G.PPImg=new Image;_G.PPImg.src=_G.lsUrl+'&Type=Event.CPT&DATA={"pp":{"S":"'+(t||"L")+'",'+h.join(",")+',"CT":'+(n-_G.ST)+',"IL":'+_d.images.length+"}"+(_G.C1?","+_G.C1:"")+l+"}"+(_G.P?"&P="+_G.P:"")+(_G.DA?"&DA="+_G.DA:"")+(_G.MN?"&MN="+_G.MN:"")+"&dl=5";_G.PPS=1;sb_st(function(){u&&u.flush();sj_evt.fire("onPP");sj_evt.fire(_w.p1)},1)}};_w.onbeforeunload=function(){si_PP(new Date,"A")};sj_evt.bind("ajax.requestSent",function(){window.perf&&perf.reset()});var RightRailMetricModule;(function(){var n,i,t;typeof _w.isFRPEvaluated=="undefined"&&(_w.isFRPEvaluated=!1);typeof _w.isRightRailPaintEvaluated=="undefined"&&(_w.isRightRailPaintEvaluated=!1);typeof PerformanceObserver!="undefined"&&typeof PerformanceObserver=="function"&&(i=PerformanceObserver.supportedEntryTypes||[],i.indexOf("element")>=0&&(t=new PerformanceObserver(function(n){n.getEntries().forEach(function(n){var r,i,u,f;((r=n===null||n===void 0?void 0:n.identifier)===null||r===void 0?void 0:r.length)>0&&(i=n.identifier,i.startsWith("frp")&&i!=="frp.SearchBox"&&(u=Math.round(n.renderTime),_G.frp=u,_w.perf&&!_w.isFRPEvaluated&&(_w.perf.record&&_w.perf.record("FRP",u),_w.isFRPEvaluated=!0)),i==="RightRailPaint"&&(f=Math.round(n.renderTime),_G.RightRailPaint=f,_w.perf&&!_w.isRightRailPaintEvaluated&&(_w.perf.record&&_w.perf.record("RightRailPaint",f),_w.isRightRailPaintEvaluated=!0)),_w.isFRPEvaluated&&_w.isRightRailPaintEvaluated&&t.disconnect())})}),t.observe({entryTypes:["element"]})));typeof _G!="undefined"&&((n=_G===null||_G===void 0?void 0:_G.EF)===null||n===void 0?void 0:n.rightRailJsOptCFLog)===1&&typeof Log!="undefined"&&Log&&Log.LogFilterFlare&&Log.LogFilterFlare(["rightRailJsOptCFLog"])})(RightRailMetricModule||(RightRailMetricModule={}));(function(){var n,t;((t=(n=performance.getEntriesByType("navigation"))===null||n===void 0?void 0:n[0])===null||t===void 0?void 0:t.confidence)&&(perf===null||perf===void 0?void 0:perf.record("confidence",performance.getEntriesByType("navigation")[0].confidence.value))})();var BM=BM||{},adrule="."+_G.adc+" > ul";BM.rules={".b_scopebar":[0,0,0],".b_logo":[-1,-1,0],".b_searchboxForm":[100,40,0],"#id_h":[-1,0,0],"#b_tween":[-1,-1,1],"#b_results":[100,-1,1],"#b_context":[710,-1,1],".b_footer":[0,-1,0],"#b_notificationContainer":[-1,-1,0],"#ajaxMaskLayer":[-1,-1,0],"#me_gutter":[-1,-1,1],"#me_featurelist":[-1,-1,1],".sh_dayul":[-1,-1,1],".main":[-1,-1,1],".bottom":[-1,-1,0],".sw_menu":[-1,-1,1],"#Body_EventDetail":[-1,-1,1],".sb_adsNv2 > ul":[-1,-1,1],"img,div[data-src],.rms_img":[-1,-1,0],iframe:[-1,-1,0],"#b_topw":[-1,-1,1]};BM.rules[adrule]=[-1,-1,1];var BM=BM||{};(function(n){function u(n,u){n in t||(t[n]=[]);!u.compute||n in r||(r[n]=u.compute);!u.unload||n in i||(i[n]=u.unload);u.load&&u.load()}function f(n,i){t[n].push({t:h(),i:i})}function e(n){return n in i&&i[n](),n in t?t[n]:void 0}function o(){for(var n in r)r[n]()}function s(){for(var n in t)t[n]=[];i={};r={}}function h(){return n.time?n.time():window.performance&&performance.now?Math.round(performance.now()):new Date-window.si_ST}var t={},i={},r={};n.wireup=u;n.enqueue=f;n.dequeue=e;n.trigger=o;n.resetQueue=s})(BM||(BM={}));(function(n){function i(){var i=document.documentElement,r=document.body,u="innerWidth"in window?window.innerWidth:i.clientWidth,f="innerHeight"in window?window.innerHeight:i.clientHeight,e=window.pageXOffset||i.scrollLeft,o=window.pageYOffset||i.scrollTop,s=document.visibilityState||"default";n.enqueue(t,{x:e,y:o,w:u,h:f,dw:r.clientWidth,dh:r.clientHeight,v:s})}var t="V";n.wireup(t,{load:null,compute:i,unload:null})})(BM);(function(n){function i(){var e,o,u,s,f,r;if(document.querySelector&&document.querySelectorAll){e=[];o=n.rules;for(u in o)for(s=o[u],u+=!s[2]?"":" >*",f=document.querySelectorAll(u),r=0;r<f.length;r++){var i=f[r],h=0,c=0,l=i.offsetWidth,a=i.offsetHeight;do h+=i.offsetLeft,c+=i.offsetTop;while(i=i.offsetParent);e.push({_e:f[r],x:h,y:c,w:l,h:a})}n.enqueue(t,e)}}var t="L";n.wireup(t,{load:null,compute:i,unload:null})})(BM);(function(n){function f(){u(sj_be,r)}function e(){var n,i,r,t;typeof sj_cook!="undefined"&&(n=sj_cook.get("_SS","fldcp"),n&&n=="1")||(i=""+Math.round((new Date).getTime()/1e3),r=(_G===null||_G===void 0?void 0:_G.Salt)||"notFound",typeof sj_cook!="undefined"&&(sj_cook.set("SRCHHPGUSR","HV",i,!1,"/"),sj_cook.set("SRCHHPGUSR","HVE",r,!1,"/")),t=document.getElementById("b_content"),t&&(t.style.visibility="hidden"),_G&&_G.lsUrl&&_w.directLog('[{"T":"CI.BM","FID":"CI","Name":"HV"}]',1))}function r(i){return i&&n.enqueue&&n.enqueue(t,i),!0}function o(){u(sj_ue,r)}function u(n,t){for(var u,r=0;r<i.length;r++)u=i[r],n(u==="resize"?window:document,window.navigator.pointerEnabled?u.replace("mouse","pointer"):u,t,!1)}var t="EVT",i=["click","mousedown","mouseup","touchstart","touchend","mousemove","touchmove","scroll","keydown","resize"];n.wireup&&n.wireup(t,{load:f,compute:e,unload:o})})(BM);
+//]]></script><script type="text/javascript" crossorigin="anonymous" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=" src="/rp/DISEblLHmugSz0M7czOCA4DzCY8.js"></script><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=">//<![CDATA[
+function sj_pt(n,t){var i=_w.scheduler;if(i&&typeof i.postTask=="function")try{return i.postTask(n,t||{priority:"user-visible"})}catch(r){}return sb_st(n,0)}_w.sj_pt=sj_pt;var _d,sb_de;typeof _d=="undefined"&&(_d=document);sb_de=_d.documentElement;window.FallBackToDefaultProfilePic = function (e) { var new_element = document.createElement('span'); new_element.setAttribute('id', 'id_p'); new_element.setAttribute('class', 'sw_spd id_avatar'); new_element.setAttribute('aria-label', "Immagine profilo predefinita"); new_element.setAttribute('role', 'link'); var p = e.parentNode; p && p.replaceChild(new_element, e); };;
+//]]></script></head><body class="b_respl"><header id="b_header" role="banner" class=""><a id="b_skip_to_content" data-priority="2" href="#" role="button" tabindex="0"><div class="text-back"><div class="text" href="#">Vai al contenuto</div></div></a><a id="b_a11y_feedback" data-priority="2" href="#" role="button" tabindex="0"><div class="text-back"><div class="text" href="#">Feedback sull'accessibilit&#224;</div></div></a><form action="/search" id="sb_form" class=" hassbi"><a class="b_logoArea" target="" href="/?FORM=Z9FD1" h="ID=SERP,5038.1"><h1 class="b_logo" title="Torna alla ricerca di Bing"></h1></a><div class="b_searchboxForm" role="search"><div id="sb_search"><div id="sb_go_par"  data-sbtip='Cerca sul Web' ><div id="b_icon_spyglass" class="sb_icon"></div><input type="submit" class="b_searchboxSubmit" id="sb_form_go" tabIndex="0" name="go" value="Cerca"/></div></div><input class="b_searchbox b_softkey " id="sb_form_q" name="q" aria-autocomplete="both" aria-label="Immetti qui ciò che vuoi cercare - Mentre digiti verranno visualizzati suggerimenti di ricerca" type="search" value="&quot;k801osUdBxI&quot;"
+                                                       maxlength="1000"
+                                                       dir="" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" /><div id="sb_clt" class="sb_clrhov" data-second-sbtipx="Cancella" data-sbtipx="Cancella"><a id="sw_clx" data-second-href=javascript:void(0) tabindex="0" aria-label="Cancella testo" role="button"><div class="sw_close"></div></a></div><span id="vkeyIcon" data-sbtip="Cerca usando una tastiera su schermo"><div id="b_icon_keyboard" class="sb_icon"></div></span><div id="sbiarea" data-idprefix="sb" data-ptn=""><div id="sb_sbip" data-sbtip="Cerca utilizzando un'immagine" data-lgdgevt="0"><div id="sb_sbi" tabindex="0" role="button" data-scrtl="1"
+                             aria-label="Cerca utilizzando un'immagine"><div id="sbi_b" class="sb_icon disabled"></div></div></div></div><div id="sbicom_loader" style="display:none" data-ptn="Web" data-iid=".5081" data-evt="" data-ep="0" data-iconpl="1"></div><input id="sa_qs" name="qs" value="ds" type="hidden" /><input type="hidden" value="QBRE" name="form" /></div></form><div id="id_h" class="id_tooltip_container"
+                role="complementary"
+                aria-label="Premi e preferenze account" data-priority="2"><a class="id_button tooltip  linkBtn" data-priority="2" id="id_rh_w" dir="ltr" aria-label="Microsoft Rewards" aria-expanded="false" aria-controls="rewid-f" aria-haspopup="true" role="button" tabindex="0" href="javascript:void(0)" h="ID=SERP,5052.1"><div id="rh_rwm"
+                 class="serp  kumo_rewards  " data-rewards-widget="medallion" data-content="eyJiYWxhbmNlIjowLCJnb2FsVHJhY2tFbmFibGVkIjpmYWxzZSwiZ29hbFRyYWNrQmFsYW5jZSI6MCwic2xpbSI6ZmFsc2UsImF1dG9PcGVuRmx5b3V0SWRTZWxlY3RvciI6ImlkX2giLCJuYXZVcmwiOiIiLCJkaXNhYmxlRmx5b3V0IjpmYWxzZSwiaXNOZXdMZXZlbE1lZGFsbGlvbkVuYWJsZWQiOnRydWUsImlzTmV3TGV2ZWxNZWRhbGxpb25FbmFibGVkRm9yQWxsVmVydGljYWwiOnRydWUsIm5ld0xldmVsVHJlYXRtZW50IjoiVDIiLCJpc1ZOZXh0SG9tZXBhZ2UiOmZhbHNlLCJ0b29sdGlwIjp7ImJ5RmVhdHVyZSI6eyJOZXdMZXZlbCI6bnVsbCwiU2lnbkluIjoiQWNjZWRpIHBlciBndWFkYWduYXJlIGNvbiBNaWNyb3NvZnQgUmV3YXJkcyIsIkRhaWx5U2VhcmNoIjoie3tlYXJuZWR9fSBkaSB7e2xpbWl0fX0gcHVudGkgb2dnaSBcdTAwQjcgVG90YWxlIHt7YmFsYW5jZX19In19LCJpc0t1bW9IZWFkZXJFbmFibGVkIjp0cnVlLCJpc01lZGFsbGlvbk9uQ29waWxvdFNlYXJjaEVuYWJsZWQiOmZhbHNlLCJpc0JhbGFuY2VBbmltYXRpb25EaXNhYmxlZCI6ZmFsc2UsImZseW91dCI6eyJpc09wZW5CeURlZmF1bHRFbmFibGVkIjpmYWxzZSwib3BlbkJ5RGVmYXVsdE1vZGUiOiJkaXNhYmxlZCJ9LCJpc0dsb3dNZWRhbGxpb25FbmFibGVkIjpmYWxzZSwiaXNHbG93TWVkYWxsaW9uQ29udHJvbEVuYWJsZWQiOmZhbHNlLCJpc1ZOZXh0Rmx5b3V0RW5hYmxlZCI6ZmFsc2UsInVzZXJQcm9ncmVzcyI6eyJkaXNwbGF5IjoiIiwiYW5pbWF0ZSI6IiIsInZlcnNpb24iOiIifSwiaXNOZXdMZXZlbE1lZGFsbGlvbkVuYWJsZWRGb3JDb3BpbG90VmVydGljYWwiOmZhbHNlLCJuZXdMZXZlbE1lZGFsbGlvblRyZWF0bWVudEZvckNvcGlsb3RWZXJ0aWNhbCI6IlQyIiwibGV2ZWwiOm51bGwsInJlZERvdEZsaWdodFN0YXRlIjoiIiwiaXNSZXdhcmRzVXNlciI6ZmFsc2V9"></div></a><span id="nc_iid" _IG="A59791D23133424F9C9804C7CB39BED9" _iid="SERP.5050"></span><a id="id_l" class="id_button tooltip_hide linkBtn" aria-haspopup="true" aria-controls="id_d" data-clarity-mask="true" href="javascript:void(0)" h="ID=SERP,5044.1"><div class="b_hide">  <span id="3D10BA_1_btn" class="cbtn" data-wire="I;button_init;; |" data-appns="SERP" data-k="5085.1"><input type="submit" name="submit" value="Accedi" aria-label=""/></span></div><span class="sw_spd id_avatar" id="id_a" aria-hidden="false" aria-label="Accedi"></span><img id="id_p" class="id_avatar sw_spd" style="display:none" alt="Immagine profilo" data-alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNgYAAAAAMAASsJTYQAAAAASUVORK5CYII="/></a><span id="id_d" _iid="SERP.5064"></span><span id="id_hbfo" _iid="SERP.5063" class="slide_up nohpfo" tabindex='-1' aria-hidden="true" aria-labelledby="id_sc" role="menu"></span></div><span id="langChange" class="b_hide"><a data-noajax="1" href="/search?q=%22k801osUdBxI%22&amp;setlang=en&amp;sid=03187FA47B4167BD2A3668097A9F66A4" h="ID=SERP,5036.1">English</a></span><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=">//<![CDATA[
+var sj_b=_d.body;(function(){var n=window.onerror;window.jserrors=[];window.onerror=function(t,i,r,u,f){window.jserrors.push({timestamp:(new Date).toLocaleString(),message:t,source:i,line:r,col:u,stack:f&&typeof f=="object"&&typeof f.stack=="string"?f.stack:"No stack trace available"});n&&n(t,i,r,u,f)}})(),function(){var n=window.onunhandledrejection;window.promiseerrors=[];window.onunhandledrejection=function(t){window.promiseerrors.push({timestamp:(new Date).toLocaleString(),reason:t.reason,promise:t.promise});n&&n(t)}}(),function(){function n(){sj_evt.bind("ErrorInstrumentation",function(n){var t=_ge("js_err_div"),i,r;t||(t=sj_ce("div","js_err_div"),t.style.height="0px",t.style.width="0px",t.style.overflow="hidden",sj_b.appendChild(t));i=n[1];n[2]&&(i=JSON.stringify(n[2]),n[2].c||(n[3]===1?console.error(i):n[3]===2&&console.warn(i)));n[2]&&n[3]!==1||(r=document.createTextNode(i),t.appendChild(r))},1)}typeof sj_evt!="undefined"?n():document.addEventListener("DOMContentLoaded",function(){typeof sj_evt!="undefined"&&n()})}();var BMTrigger;(function(n){function t(){_G!==undefined&&_G.EF!==undefined&&_G.EF.bmasynctrigger===1&&window.requestAnimationFrame!==undefined&&document.visibilityState!==undefined&&document.visibilityState==="visible"?requestAnimationFrame(function(){_G.EF.bmasynctrigger2===1?requestAnimationFrame(function(){BM.trigger()}):_G.EF.bmasynctrigger3===1?requestAnimationFrame(function(){setTimeout(function(){BM.trigger()},0)}):setTimeout(function(){BM.trigger()},0)}):BM.trigger()}n.execute=t})(BMTrigger||(BMTrigger={}));BMTrigger.execute();var AwayTimeThreshold = 25; var AwayTimeThresholdCustomControl = false; var AwayTimeScrollTopPoleRS = false;;var pinHeadConfig ={"onDown":true,"gradAnim":false,"triggerHeight":-1,"triggerHeightPct":0,"checkBOPCP":false,"awstg":false,"enableNormalPHLog":false,"adssec":"","tri1stt":true,"hidcom":false};;var SBI;(function(n){var t;(function(n){function u(n){function r(){sj_evt.unbind(t,r);sj_evt.fire("sbidlg.show",n.parentElement)}i||(n.clicked||(sj_evt.bind(t,r,!0),n.clicked=!0),sj_log("CI.VisualSearch","SbiPreClick","BeforeLoad"))}function r(){i=!0;sj_evt.unbind(t,r)}var t="sbiLoaded",i=!1;n.handleIconClick=u;sj_evt.bind(t,r,!0)})(t=n.IconLoader||(n.IconLoader={}))})(SBI||(SBI={}));var SB_Config ={"enableinlineSB":false,"enableSERPASSB":false};;var SBPHelper;(function(){function n(){var n=_qs(".b_searchboxForm");n&&(_w.sbf_default=n.outerHTML)}n()})(SBPHelper||(SBPHelper={}));var Identity; (function(Identity) { Identity.sglid =false; Identity.orgIdPhotoUrl ="https://business.bing.com/api/v3/search/person/photo?caller=IP\u0026id={0}"; Identity.setLoginPreference =false; Identity.isExplicitMsaSignIn =false; })(Identity || (Identity = {}));;window.data_iid = "SERP.5060";;_G.AppVer="71614476";
+//]]></script><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=" >//<![CDATA[
+_G.FCT=new Date;
+//]]></script><nav class="b_scopebar" role="navigation" aria-label="Filtro di ricerca"><ul><li class=" b_active" data-menuUrl id="b-scopeListItem-web"  data-query><a class="" aria-current="page" disableRedirectLink="False" href="/?scope=web&amp;FORM=HDRSC1" h="ID=SERP,5028.1">Tutto</a></li><li class="" data-menuUrl id="b-scopeListItem-copilotsearch"  data-query><a class="" aria-current="false" disableRedirectLink="False" href="/copilotsearch?q=%22k801osUdBxI%22&amp;FORM=CSSCOP" h="ID=SERP,5035.1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none"><path d="M6.779 15h4.815c1.022 0 1.779-.656 2.327-1.472.55-.818.958-1.89 1.275-2.94.363-1.204.82-2.721.803-3.943-.008-.618-.137-1.24-.535-1.714-.414-.49-1.038-.728-1.839-.728h-.433a.96.96 0 0 1-.822-.64l-.434-1.25A1.95 1.95 0 0 0 10.094 1H4.406c-1.022 0-1.779.656-2.327 1.472-.55.818-.958 1.89-1.275 2.94C.44 6.617-.016 8.134 0 9.356c.009.618.138 1.24.536 1.714.414.49 1.038.728 1.839.728h.433c.374.031.697.28.822.64l.434 1.25A1.95 1.95 0 0 0 5.906 15zm.996-8.342.25-.786a.955.955 0 0 1 .91-.666h.53q-.11.196-.174.418a945 945 0 0 1-1.066 3.718l-.25.786a.955.955 0 0 1-.91.666h-.53q.11-.195.174-.418c.262-.919.661-2.317 1.066-3.718m-.25 5.081c-.127.428-.24.811-.362 1.15-.136.38-.27.67-.414.874-.087.123-.253.237-.625.237h-.218a.955.955 0 0 1-.901-.643l-.434-1.25a2 2 0 0 0-.139-.31h.4q.057 0 .113-.003h2.12q.237 0 .46-.055m3.904-7.847q.057.164.139.31h-.4l-.113.004h-2.12q-.237 0-.46.055c.127-.428.24-.811.362-1.15.136-.38.27-.67.414-.874.087-.123.253-.237.625-.237h.218c.406 0 .768.258.901.643zm-9.672 1.81c.309-1.022.682-1.979 1.148-2.67C3.372 2.335 3.865 2 4.406 2h3.825a6 6 0 0 0-.332.773c-.137.384-.265.817-.396 1.263l-.03.099A723 723 0 0 0 5.752 10.1a.96.96 0 0 1-.92.696H2.376c-.602 0-.907-.172-1.078-.374-.185-.22-.293-.57-.3-1.082-.015-1.034.383-2.387.76-3.639m11.338 7.267c-.467.695-.96 1.03-1.501 1.03H7.769c.127-.237.234-.5.332-.773.137-.383.265-.816.396-1.262l.03-.099A721 721 0 0 0 10.248 5.9a.96.96 0 0 1 .92-.696h2.456c.602 0 .908.172 1.078.374.185.22.293.57.3 1.082.015 1.034-.383 2.387-.76 3.639-.309 1.022-.682 1.979-1.148 2.67"/></svg>Cerca</a></li><li class="" data-menuUrl id="b-scopeListItem-images"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=00f2e817ee858431e0315735e4619b88881d69d6a595a4ce3681dc2539ce309aJmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L2ltYWdlcy9zZWFyY2g_cT0lMjJrODAxb3NVZEJ4SSUyMiZGT1JNPUhEUlNDMg&amp;ntb=1" h="ID=SERP,5029.1">Immagini</a></li><li class="" data-menuUrl id="b-scopeListItem-video"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=e9f318df5fcc30780551f63c5cfaec5815ca2c73a57d99e938c300943a36fcf5JmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJrODAxb3NVZEJ4SSUyMiZGT1JNPUhEUlNDMw&amp;ntb=1" h="ID=SERP,5030.1">Video</a></li><li class="" data-menuUrl id="b-scopeListItem-local"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=3f6e5edd78328eb38d6175038c5c9aa69c76f8980c45ec37cf0c0d2e904cfcb1JmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L21hcHM_cT0lMjJrODAxb3NVZEJ4SSUyMiZGT1JNPUhEUlNDNA&amp;ntb=1" h="ID=SERP,5031.1">Mappe</a></li><li class="" data-menuUrl id="b-scopeListItem-news"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=496b9dbb3edf4c74dced16394ed093a72d4dca7d742a6a42d7ec0f2966e91814JmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L25ld3Mvc2VhcmNoP3E9JTIyazgwMW9zVWRCeEklMjImRk9STT1IRFJTQzY&amp;ntb=1" h="ID=SERP,5032.1">Notizie</a></li><li id="b-scopeListItem-menu"><a target="_self" aria-current="false" href="javascript:void(0);" tabindex="0" aria-haspopup="true" role="button" ><span class="b_sp_menu_separ"><svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"></path></svg></span>Espandi</a><div class="b_sp_over_cont"><ul class="b_sp_over_menu"><li class=" b_sp_over_item b_scopebar_item" data-menuUrl id="b-scopeListItem-shop"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=62ca350504e6817843af8536cc75799b1181c479e357dbf2c6a56ae4a696f138JmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L3Nob3A_cT0lMjJrODAxb3NVZEJ4SSUyMiZGT1JNPVNIT1BUQg&amp;ntb=1" h="ID=SERP,5033.1">Shopping</a></li><li class=" b_sp_over_item b_scopebar_item" data-menuUrl id="b-scopeListItem-flights"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=1077f84fab6de3c77819b1253dc10d5cc1118ec5a9118601e5377a86dfbc82fcJmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L3RyYXZlbC9zZWFyY2g_cT0lMjJrODAxb3NVZEJ4SSUyMiZtPWZsaWdodHMmRk9STT1GQlNDT1A&amp;ntb=1" h="ID=SERP,5034.1">Voli</a></li><li id="scope_tools_wrapper" class="b_sp_over_item b_scopebar_item"><a class="linkBtn" href="javascript:void(0)" h="ID=SERP,5043.1">Strumenti</a></li></ul></div></li></ul></nav></header><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=" >//<![CDATA[
+_G.BCT=new Date;
+//]]></script><script type="text/javascript" nonce="4VCpVkEbUJgTVzxhoBs4V1axdZm3ZKkh6YSlBtaZT3E=">//<![CDATA[
+var DynScopesPromoted;(function(){function i(i,f){var e,o;t||(n=i,sj_evt.fire("dynamicscopesrearranging",f),sj_evt.bind("onP1",u),((e=_G===null||_G===void 0?void 0:_G.EF)===null||e===void 0?void 0:e.logforctl)===1&&(o=_qs("#b_header .b_logoArea"),sj_be(o,"click",r)),t=!0)}function r(){_w.sj_log&&sj_log("CI.HeaderMSLogo","WebLogoClick",(_G===null||_G===void 0?void 0:_G.V)||"other")}function u(){if(sj_cook&&sj_cook.set&&sj_cook.clear){var t="dsc";sj_cook.clear(t,"/");n&&sj_cook.set(t,"order",n,!1,"/")}}var t=!1,n;_w.DynScopesPromoted={init:i}})(DynScopesPromoted||(DynScopesPromoted={}));(function(n){var i,r,t;if(document.querySelector){i=[];r="ad";function u(){var b=sb_gt(),a=document.documentElement,h=document.body,u=0,n=-1,k=a.clientHeight,v=["#b_results ."+_G.adc,".sb_adsWv2",".ads","#b_topw ."+_G.adc],t,f,o,w,l,s,r;if(h){t=0;f=document.querySelector("#b_pole .b_PolePAContainer");f&&(t=f.offsetHeight,n=f?f.offsetTop:n);var y=document.querySelector("#b_results #productAdCarousel"),e=document.querySelector("#b_results .pa_b_supertop"),p=document.querySelector("#b_results .bn_wide"),c=document.querySelector("#b_wpt_ads_container .top_ads_magazine");for(e?(n=e?e.offsetTop:n,t=e.offsetHeight):p?t+=p.offsetHeight:y&&(t+=y.offsetHeight),c&&c.parentElement&&(t+=c.parentElement.offsetHeight,n===-1&&(n=document.getElementById("b_wpt_ads_container").offsetTop)),u=t,o=0;o<v.length;o++)for(w=v[o],l=document.querySelectorAll(w),s=0;s<l.length;s++)r=l[s],r&&r.className.indexOf("b_adTop")!==-1&&(u+=r.offsetHeight,n===-1&&(n=r?r.offsetTop:-1));u===0&&(u=-1);i=[n,u,a.clientWidth,k,h.offsetWidth,h.offsetHeight,sb_gt()-b]}}n?(t=n.onbeforefire,n.onbeforefire=function(){t&&t();u();n.mark(r,i)}):(t=si_PP,si_PP=function(){u();var n='"'+r+'":['+i.join()+"]";_G.C1=_G.C1?_G.C1+","+n:n;t.apply(null,[].slice.apply(arguments))})}})(_w.pp);_w.AM=["live.com","azureedge.net","virtualearth.net","windows.net","onenote","hexun.com","dict.bing.com.cn","msn.com","variflight.com","bing.net","msftoffers.com","chinacloudapp.cn","cbsnews.com","swx.cdn.skype.com","swc.cdn.skype.com","latest-swx.cdn.skype.com","a.config.skype.com","b.config.skype.com","platform.bing.com","microsofttranslator.com","bing.com","facebook.net",".delve.office.com",".uservoice.com",".cdn.office.net","platform.twitter.com","cdn.syndication.twimg.com","spoprod-a.akamaihd.net","bingstatic.com","yahoo.co.jp","youtube.com","ytimg.com","r.msftstatic.com","rafd.bing.com","rafd.staging-bing-int.com","raka.bing.com","r.bing.com","r.staging-bing-int.com","raka.staging-bing-int.com","rcf.staging-bing-int.com","rcf.bing.com","s.cn.bing.net","xpaycdn-int.azureedge.net","xpaycdn.azureedge.net","ssl.kaptcha.com","tst.kaptcha.com","snrproxy.binginternal.com","snrproxyeast.binginternal.com","snrproxync.binginternal.com","snrproxysc.binginternal.com","snrproxywest.binginternal.com","cetonc.binginternal.com","cetosc.binginternal.com","cetoeast.binginternal.com","cetowest.binginternal.com","akam.bing.com","akam.staging-bing-int.com","ewlmaakam.staging-bing-int.com","akamproxyeast.staging-bing-int.com","akamproxync.staging-bing-int.com","akamproxysc.staging-bing-int.com","akamproxywest.staging-bing-int.com","cfproxync.staging-bing-int.com","cfproxyeast.staging-bing-int.com","cfproxywest.staging-bing-int.com","cjfdbemmaeeohgibnhdhlakiahifjjcf","ewlmaakam.staging-bing-int.com","bngpiglbalmenaabohcooocpnljgfemj","rwww.bing.com","vlscppe.microsoft.com","ov-df.microsoft.com","content.lifecycle.officeppe.net","content.lifecycle.office.net","pmservices.cp.microsoft.com","paymentinstruments.mp.microsoft.com","paymentinstruments-int.mp.microsoft.com","edge.payments.microsoft.com","uniblends.www.microsoft.com","login.microsoftonline.com","login.live.com","fpt.microsoft.com","cdn.fluidpreview.office.net","microsoft-api.arkoselabs.com","msn.cn","challenges.cloudflare.com","akchal.bing.com","akchal-staging.bing.com"];var __spreadArray=this&&this.__spreadArray||function(n,t,i){if(i||arguments.length===2)for(var r=0,f=t.length,u;r<f;r++)!u&&r in t||(u||(u=Array.prototype.slice.call(t,0,r)),u[r]=t[r]);return n.concat(u||Array.prototype.slice.call(t))};_w.APD=[".delve.office.com",".uservoice.com",".cdn.office.net","a.config.skype.com","abcnews.go.com","amazon.com","api.mapbox.com","apps.powerapps.com","app.powerbi.com","app.powerbi.cn","app.powerbi.de","app.powerbigov.us","b.config.skype.com","bfb","bfb-int","bing.com","bing.net","bing-int.com","bingsandbox.com","bingweathermap.azureedge.net","bloomberg.com","c.tenor.com","cbsnews.com","cdn.syndication.twimg.com","channel9.msdn.com","chinacloudapp.cn","clarity.ms","cnn.com","covid19healthbot.cdc.gov","covid19healthbot-dev.cdc.gov","ctmbing.azurefd.net","dailymotion.com","dict.bing.com.cn","downvids.com","downvids.net","edition.cnn.com","embed.vevo.com","euronews.com","facebook.com","fave.api.cnn.io","hexun.com","huffingtonpost.com","idsync.rlcdn.com","ign.com","imdb.com","latest-swx.cdn.skype.com","live.com","login.live-int.com","mashable.com","microsoft.com","microsoftonline.com","microsofttranslator.com","mathsolver.microsoft.com","msecnd.net","msftoffers.com","msit.powerbi.com","msn.com","msn.cn","mtv.com","onenote","photosynth.net","platform.bing.com","platform.twitter.com","powerbi-df.analysis-df.windows.net","r.msftstatic.com","rafd.bing.com","rafd.staging-bing-int.com","raka.bing.com","r.bing.com","r.staging-bing-int.com","raka.staging-bing-int.com","rcf.staging-bing-int.com","rcf.bing.com","rottentomatoes.com","s.cn.bing.net","skype.com","snrproxy.binginternal.com","snrproxyeast.binginternal.com","snrproxync.binginternal.com","snrproxysc.binginternal.com","snrproxywest.binginternal.com","spoprod-a.akamaihd.net","substrate.office.com","swc.cdn.skype.com","swx.cdn.skype.com","tiktok.com","variflight.com","veplatppe.maps.live-int.com","video.disney.com","videoplayercdn.osi.office.net","vimeo.com","azureedge.net","virtualearth.net","web.powerapps.com","widgets.icanbuy.com","widgets.ign.com","windows.net","wsj.com","xpaycdn-int.azureedge.net","xpaycdn.azureedge.net","ssl.kaptcha.com","tst.kaptcha.com","yahoo.co.jp","youtube.com","ytimg.com","zdnet.com","chrome-extension://haldlgldplgnggkjaafhelgiaglafanh","player.twitch.tv","mixer.com","
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:39:06
+
+args: relativePath=links/(581) Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario - Film di fantascienza - YouTube.url
+result: [InternetShortcut]
+URL=https://www.youtube.com/watch?v=k801osUdBxI&t=17s
+
+
+---
+
+### TOOL — Web.FetchUrl — 17:39:12
+
+args: url=https://noembed.com/embed?url=https://www.youtube.com/watch?v=k801osUdBxI
+result: {"thumbnail_height":360,"version":"1.0","html":"<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/k801osUdBxI?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen title=\"Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario | Film di fantascienza\"></iframe>","type":"video","provider_name":"YouTube","height":113,"width":200,"title":"Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario | Film di fantascienza","url":"https://www.youtube.com/watch?v=k801osUdBxI","author_name":"Kutsokon Film","thumbnail_width":480,"author_url":"https://www.youtube.com/@KutsokonFilm-m5h","thumbnail_url":"https://i.ytimg.com/vi/k801osUdBxI/hqdefault.jpg","provider_url":"https://www.youtube.com/"}
+
+---
+
+### TOOL — Web.FetchUrl — 17:39:12
+
+args: url=https://piped.video/api/v1/search?q=k801osUdBxI&filter=videos
+result: <!DOCTYPE html>
+<html style="background: #0f0f0f" lang="en" >
+    <head>
+        <base href="/"/>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <link rel="icon" href="/favicon.ico" />
+        <link title="Piped" type="application/opensearchdescription+xml" rel="search" href="/opensearch.xml" />
+        <title>Piped</title>
+        <meta name="theme-color" content="#0f0f0f">
+        <meta property="og:title" content="Piped" />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="/img/icons/favicon-32x32.png" />
+        <meta property="og:url" content="/" />
+        <meta
+            property="og:description"
+            content="An alternative privacy-friendly YouTube frontend which is efficient by design."
+        />
+      <script type="module" crossorigin src="/assets/index-B7nyaTt0.js"></script>
+      <link rel="modulepreload" crossorigin href="/assets/preload-helper-DzyYoeor.js">
+      <link rel="modulepreload" crossorigin href="/assets/chunk-DECur_0Z.js">
+      <link rel="modulepreload" crossorigin href="/assets/vue.runtime.esm-bundler-C3LLirJM.js">
+      <link rel="modulepreload" crossorigin href="/assets/useApi-BEBM_-oW.js">
+      <link rel="modulepreload" crossorigin href="/assets/useFormatting-rTuuv9LN.js">
+      <link rel="modulepreload" crossorigin href="/assets/vue-i18n.runtime-DFdci9FA.js">
+      <link rel="modulepreload" crossorigin href="/assets/hotkeys-js-Bex2W1es.js">
+      <link rel="modulepreload" crossorigin href="/assets/vue-router-B-a5hsG7.js">
+      <link rel="modulepreload" crossorigin href="/assets/useChannelGroups-DR8Vcd3z.js">
+      <link rel="modulepreload" crossorigin href="/assets/useMisc-DjWdW4vT.js">
+      <link rel="modulepreload" crossorigin href="/assets/useSubscriptions-DgqNNCGZ.js">
+      <link rel="modulepreload" crossorigin href="/assets/en-D1FO_4qO.js">
+      <link rel="modulepreload" crossorigin href="/assets/eye-C4CdUKtu.js">
+      <link rel="stylesheet" crossorigin href="/assets/index-BChc0Aen.css">
+      <script type="module">import'data:text/javascript,if(!import.meta.resolve)throw Error("import.meta.resolve not supported")';import.meta.url;import("_").catch(()=>1);(async function*(){})().next();window.__vite_is_modern_browser=true</script>
+      <script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
+    <link rel="manifest" href="/manifest.webmanifest"></head>
+
+    <noscript>
+        <strong style="color: #fff"
+            >We're sorry but Piped doesn't work properly without JavaScript enabled. Please enable it to
+            continue.</strong
+        >
+    </noscript>
+    <div id="app"></div>
+<script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
+<script nomodule crossorigin id="vite-legacy-polyfill" src="/assets/polyfills-legacy-DV_oPFJZ.js"></script>
+<script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-F8yoY6uL.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+
+</html>
+
+
+---
+
+### TOOL — Web.FetchUrl — 17:39:13
+
+args: url=https://inv.nadeko.net/api/v1/videos/k801osUdBxI
+result: ERROR fetching https://inv.nadeko.net/api/v1/videos/k801osUdBxI: Response status code does not indicate success: 403 (Forbidden).
+
+---
+
+### TOOL — Web.FetchUrl — 17:39:14
+
+args: url=https://yewtu.be/api/v1/videos/k801osUdBxI
+result: ERROR fetching https://yewtu.be/api/v1/videos/k801osUdBxI: Response status code does not indicate success: 403 (Forbidden).
+
+---
+
+### TOOL — Web.FetchUrl — 17:39:18
+
+args: url=https://www.bing.com/search?q=%22Un+film+cult+degli+anni+%E2%80%9950+che+non+si+pu%C3%B2+scordare%22
+result: <!DOCTYPE html><html dir="ltr" lang="it" xml:lang="it" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=" >//<![CDATA[
+window.si_ST=new Date
+//]]></script><head><!--pc--><title>&quot;Un film cult degli anni ’50 che non si pu&#242; scordare&quot; - Cerca</title><meta content="text/html; charset=utf-8" http-equiv="content-type" /><meta name="referrer" content="origin-when-cross-origin" /><meta property="og:description" content="Grazie alla ricerca intelligente di Bing puoi trovare ciò che cerchi in modo semplice e rapido accumulando punti." /><meta property="og:site_name" content="Bing" /><meta property="og:title" content="&quot;Un film cult degli anni ’50 che non si può scordare&quot; - Bing" /><meta property="og:url" content="https://www.bing.com/search?q=&quot;Un+film+cult+degli+anni+’50+che+non+si+può+scordare&quot;" /><meta property="fb:app_id" content="3732605936979161" /><meta property="og:image" content="http://www.bing.com/sa/simg/facebook_sharing_5.png" /><meta property="og:type" content="website" /><meta property="og:image:width" content="600" /><meta property="og:image:height" content="315" /><link rel="alternate"
+                      href="/search?format=rss&amp;q=%22Un+film+cult+degli+anni+%E2%80%9950+che+non+si+pu%C3%B2+scordare%22"title='XML'type='text/xml' /><link rel="alternate"
+                      href="/search?format=rss&amp;q=%22Un+film+cult+degli+anni+%E2%80%9950+che+non+si+pu%C3%B2+scordare%22"title='RSS'type='application/rss+xml' /><link rel="icon"
+                      href="/sa/simg/favicon-trans-bg-blue-mg.ico" /><link rel="preconnect" href="https://r.bing.com" /><link rel="preconnect" href="https://r.bing.com" crossorigin/><link rel="dns-prefetch" href="https://r.bing.com" /><link rel="dns-prefetch" href="https://r.bing.com" crossorigin/><link rel="preconnect" href="https://th.bing.com" /><link rel="preconnect" href="https://th.bing.com" crossorigin/><link rel="dns-prefetch" href="https://th.bing.com" /><link rel="dns-prefetch" href="https://th.bing.com" crossorigin/><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=">//<![CDATA[
+window._G={Region:"IT",Lang:"it-IT",ST:(typeof si_ST!=='undefined'?si_ST:new Date),Mkt:"it-IT",RevIpCC:"it",RTL:false,Ver:"32",IG:"6E71A0C3767D4CD3A6FCE0CBD906A82D",EventID:"6a74aaa6072d4fad9d5f83f4e9e33b80",V:"web",P:"SERP",DA:"LONE01",SUIH:"Mr6ULhiCh6CUVxTjuNvj7Q",adc:"b_ad",EF:{swapphases:1,bmasynctrigger:1,getslctspt:1,clicktodynevent:1,newtabsloppyclick:1,chevroncheckmousemove:1,sharepreview:1,shareoutimage:1,sharefixreadnum:1,clickbackRSAfterOnP1:1,clickbackRSonTopW:1,cbRSHoveronTopW:1,clickbackRSonAdAlgo:1,lastadclickrslog:1,cbrsmoprslog:1,enableClickbackRSInTab:1,isClickbackRSInTab:1,clickbackAjaxRsFlare:1,clickbackRsAdsFlare:1,cbrsalgoflare:1,cbRSOnAnswer:1,cbrsAnswerHover:1,cbRSOnAnswerFlare:1,encbrshovercheck:1,cbrshovercheck:1,cbrshoverchecklog:1,cbrsEndAjaxFlare:1,cbRSInLastMLTA:1,cbRSInLastMLTAFlare:1,cbRSBelowMLTA:1,cbrsOffscreen:1,cbrsOnP1Delay:1,cbrsScrollGate:1,cbrscopyboprs:1,enableAlgoRenderOutside:1,enableAlgoRenderOutsideLog:1,lastclickback:1,lastclickbacklog:1,enableMultiCBRS:1,multiCBRSLog:1,disMultiCBRSAlgoBop:1,opendismcbrs:1,sharepreviewthumbnailid:1,rslinkclamp:1,shareencodefix:1,chatskip2content:1,fablogfix:1,uaclickbackas:1,uaasnodisappear:1,hoverlinkoriginal:1,clearuspreo:1,noreidhv1:1,ftsiFlare:1,ftsa:1,asyncBOPMRSFlare:1,webcsco:1,bmbu:1,hideasbfr:1,noresbfv4:1,noresbfv6:1,noresbfrefocus:1,noresbfrequery:1,norescp:1,qserrfix:1},gpUrl:"\/fd\/ls\/GLinkPing.aspx?",Salt:"CfDJ8A8rLfEh4ZdMhJ19YNJ4FtQDoJ17ItIn2qu8tXrhL3lQEhJZGagVYBHP1Fuy7sZFTivQ_BWfpzGWxYzXcCu5YP4spPnNm92fPpdCiROGBHJtqeJ07BrsJ4OthIudFLAxbacE5qUL5F8ezbDSswdpMSX7pg04Yjn81FvWIGMlv9MzqjWNa6IPl0_HqxvlisfpRw" }; _G.lsUrl="/fd/ls/l?IG="+_G.IG ;window.curUrl="https:\/\/www.bing.com\/search";_G.EnableCompression=true;_G.XLSC="\/web\/xlsc.aspx"; _G.XLS="\/web\/xls.aspx"; _G.XLSM="\/threshold\/xls.aspx";_G.XLSOvr=8;_G.XLSThrottle=500;_G.XLSNoFlush=true; _G.DirectLogFlight=3; function directLog(d,g,f){if(window.Log&&Log.DirectLog){Log.DirectLog(d,g,f);}else if (window.sj_gx){var x=sj_gx();x.open('GET',_G.lsUrl+"&Type=Event.ClientInst&DATA="+d+"&dl=4");x.send()}}; _G.LSP = "/fd/ls/lsp.aspx?dl=3";_G.DLPState = 1;function si_T(a){var ig='';if(!(a.length>2&&a.substring(0,3)==="IG=")){ig='IG='+_G.IG;}if(document.images){_G.GPImg=new Image;_G.GPImg.src=_G.gpUrl+ig+'&'+a;}return true;}_G.BAT="0";_G.NTT="600000";_G.RTO="86400000";_G.CTT="3000";_G.BNFN="Default";_G.LG="160";_G.CBRSHT="400";_G.CBRSHTAM="400";_G.BDVFY=true;_G.multiCBRSType="3";_G.maxMultiCBRS="4";_G.RMHGTLOG=true;;_G.SID='03187FA47B4167BD2A3668097A9F66A4';_G.InpOpt=true;;_G.EnableRMSINPOpt=true;;_G.AJAX_NAV_START_CHANGE=true;;_G.ClearTimersOpt=true;;_G.AJAX_SERP_PLT_OPTIMIZATION=true;;
+//]]></script><link rel="stylesheet" href="https://r.bing.com/rs/4/16/cc,nc/HRXc0Ol4mny16Z0L2YjjdOUNhJI.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/1a/cc,nc/XY1jJ6klaUWi4F3_c_4HR_oQdGE.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/1e/cc,nc/m6GZivkZTxxG1Uz__10V98VUSi0.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/1u/cc,nc/dpaXuSJlaIdMQpQGH2UEsBGB_W0.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/hY/cc,nc/KGkGR9O_9-_z3gmjZgc_n5ed54k.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/iU/cc,nc/ra8pg6BSE7Mw5MI3_aBRhW_HwtM.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/iW/cc,nc/zSceO6IS0K6V2RMeAWIyJ9FAPvg.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/lm/cc,nc/4R7adfHf6e8rieniGCddPNsyHBI.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4/lS/cc,nc/RkpQSVjJoNS307YmBaqAKKAl5eM.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/DlxwDH64vesxTXi5GGFUurhjrzE.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5V/cc,nc/v-ink1ufdbbEmWQ3BU82QC8scyg.css?bu=AZ8L&or=w" type="text/css"/><link rel="stylesheet" href="/rp/Erq9eyxnIqqfCkw2PYReovqPn4w.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5V/cc,nc/wlO4TSp30X_-acjYhMjsnKH_mJ8.css?bu=IW9vxQfzB2-DCKoI8Aj3CIoJb2-tCtYN-A1v4g6VEG9vsw6rBK4Eb1GWAcEDb6oazRpvb7wD&or=w" type="text/css"/><link rel="stylesheet" href="/rp/Aji23gyH8ORF6N2JryShZ6wvcAM.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5V/cir3,cc,nc/O0jFaG8TEh3QEf-miyw2lWfh1NI.css?bu=EJsRlhLjEu4SqRPyFP8UihX9FcsV0hK3EW9vb28&or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/3d/cc,nc/SxXkarLThNItIjv1QYI-2ahPJZk.css?or=w" type="text/css"/><style type="text/css">.b_searchbox { width: 571px; } .hasmic .b_searchbox { width: 535px; } .hassbi .b_searchbox { width: 535px; } .hasmic.hassbi .b_searchbox { width: 499px; } #b_header .b_searchboxForm .b_searchbox.b_softkey { width: 533px; } #b_header .hasmic .b_searchboxForm .b_searchbox.b_softkey { width: 497px; } #b_header .hassbi .b_searchboxForm .b_searchbox.b_softkey { width: 497px; } #b_header .hasmic.hassbi .b_searchboxForm .b_searchbox.b_softkey { width: 461px; } .b_searchboxForm.as_rsform .b_searchbox { width: 897px; } .hasmic .b_searchboxForm.as_rsform .b_searchbox { width: 861px; } .hassbi .b_searchboxForm.as_rsform .b_searchbox { width: 861px; } .hasmic.hassbi .b_searchboxForm.as_rsform .b_searchbox { width: 825px; } #b_header .b_searchboxForm.as_rsform .b_searchbox.b_softkey { width: 859px; } #b_header .hasmic .b_searchboxForm.as_rsform .b_searchbox.b_softkey { width: 823px; } #b_header .hassbi .b_searchboxForm.as_rsform .b_searchbox.b_softkey { width: 823px; } #b_header .hasmic.hassbi .b_searchboxForm.as_rsform .b_searchbox.b_softkey { width: 787px; }</style><link rel="stylesheet" href="https://r.bing.com/rb/5T/cir3,cc,nc/eibzzB2zwLwuwRCjCZ8a25Btxts.css?bu=BagVhRXGFccWhQE&or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/KU/cc,nc/cq5zhgzo4iv4w_XsdcR_XFP14no.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/F751d4RtNcEBN4b_SjaDv_AR7Mc.css" type="text/css"/><link rel="stylesheet" href="/rp/Hgrb7jMDFa47DinximwgoHwr5Fc.css" type="text/css"/><link rel="stylesheet" href="/rp/fkZskvyk5mgbguVrKjI_PGfWMJQ.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/L2/cc,nc/FoC2MBMceIs80cUahTdIUje4-Mk.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/GQoiYPj26EFrxyGI2uiSROFvwZU.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/bq/cc,nc/dasqSyz63ykXo1rNdXhKeVgJuLE.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5T/cir3,cc,nc/YOQWLL8b80COTRaRTUsUgyMu24A.css?bu=AvEXjRg&or=w" type="text/css"/><link rel="stylesheet" href="/rp/JnfKpfPlpyaRPcu6Va9rA7skhnI.css" type="text/css"/><link rel="stylesheet" href="/rp/XCmDc7U0YGKDO1zoAQqwM5eDk78.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1qM/cc,nc/cQK6YehKAp_nCVfrmuIKwRzzWMc.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/2H/N/cc,nc/HUEH797DIe8z-cwNfE6VHV9W4FI.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/4t/h1/cc,nc/-uwPpvSfLsFhfo2sT-v3U1uH3Xo.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/kK4BL49BOsulUACE14PTHsaKoVE.css" type="text/css"/><link rel="stylesheet" href="/rp/YNBwfbCTiCcAzH_mzH4LasR6_VU.css" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rb/5T/cc,nc/xiOH1011zEtLyyxTHzXh1A6qpxA.css?bu=BIUBsResF6UX&or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1mt/cc,nc/pHmOVEqTZHoRq6L52AVyBujQxGU.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1lR/cc,nc/9FNAH2FDxWtpqARABkKgIPJjKX0.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1hp/cc,nc/d3MKWhpO9CLwpaouWQFhEfFRkC4.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1hd/cir3,cc,nc/lANMik3NlfVUQCBcZ3iigLENyxc.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1hv/cir3,cc,nc/bmw-a2aAilQKEULUrrp-mZjCL20.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/oE/cir3,cc,nc/uo8l_8vMv_prnO2OFOIn62NKK9I.css?or=w" type="text/css"/><link rel="stylesheet" href="https://r.bing.com/rs/5T/1lu/cc,nc/vz6dRcgrs5SJNxKwOJOuzho628c.css?or=w" type="text/css"/><link rel="stylesheet" href="/rp/lqNzuXAg0UXgJVBhddp9UAWgmUo.css" type="text/css"/><link rel="stylesheet" href="/rp/-5u5lB_Tubv2ubIOlQN2nU0P2rE.css" type="text/css"/><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=">//<![CDATA[
+var PoWConfig ={"ct":"ef625a6f56bfc1f9","cd":1,"ms":200};var __assign=this&&this.__assign||function(){return __assign=Object.assign||function(n){for(var t,r,i=1,u=arguments.length;i<u;i++){t=arguments[i];for(r in t)Object.prototype.hasOwnProperty.call(t,r)&&(n[r]=t[r])}return n},__assign.apply(this,arguments)},logE=function(n,t,i){t===void 0&&(t=null);i===void 0&&(i="ClientInst");var r=[__assign({T:"CI.".concat(i),FID:"CI",Name:n},t&&{Text:t})];typeof _G!="undefined"&&_w.directLog(encodeURIComponent(JSON.stringify(r)),2)},CSPIF;window.CSPEL=[];CSPIF=function(n){return["chrome-extension","moz-extension","user-script"].some(function(t){return n.sourceFile.includes(t)})||["javascript:void(0)","javascript: void(0)","var bd_nd_",].some(function(t){return n.sample.includes(t)})?!0:window.CSPEL.includes(n.sample)?!0:(window.CSPEL.push(n.sample),!1)};try{var ignErr=["ResizeObserver loop","Script error"],ignCSPErr=["unsafe-eval"],maxErr=3,ignoreCurrentError=function(n,t){return(ignErr.some(function(t){return n.includes(t)})||ignCSPErr.some(function(t){return n.includes(t)}))?ignCSPErr.some(function(t){return n.includes(t)})&&t.filename&&!t.filename.includes("chrome-extension://")?!1:(t!=null&&(typeof sj_sp!="undefined"&&sj_sp(t),typeof sj_pd!="undefined"&&sj_pd(t)),!0):!1},regexEsc=function(n){return n.replace(/([.?*+^$&[\]\\(){}|<>-])/g,"\\$1")},sendLog=function(n,t,i){var u=(new Date).getTime(),f='"T":"CI.'+t+'","FID":"CI","Name":"'+n+'","Text":'+i,e="<E><T>Event.ClientInst<\/T><IG>"+_G.IG+"<\/IG><TS>"+u+"<\/TS><D><![CDATA[[{"+f+"}]]\]><\/D><\/E>",o="<ClientInstRequest><Events>"+e+"<\/Events><STS>"+u+"<\/STS><\/ClientInstRequest>",r=new XMLHttpRequest;r.open("POST","/fd/ls/lsp.aspx?",!0);r.setRequestHeader("Content-Type","text/xml");r.send(o)};window.jsErrorHandler=function(n){var f,y,h,it,rt,u,e,ut,o,a,v,s;try{if(f='"noMessage"',y=(n.error||n).message||f,ignoreCurrentError(y,n))return;if(h=(window.ERC?window.ERC:0)+1,window.ERC=h,h>maxErr){logE("max errors reached");return}var c=n.error||n,p=n.filename,w=n.lineno,b=n.colno,k=n.extra,l=c.severity||"Error",d=c.message||f,i=c.stack,t='"'+escape(d.replace(/"/g,""))+'"',g=new RegExp(regexEsc(location.href),"g"),nt=window.lirab,tt=window.liraa,r=nt?" hint == ["+nt:"";if(r=r+(tt?", "+tt+")":r?"]":""),i){for(it=/\(([^\)]+):[0-9]+:[0-9]+\)/g,u={};(rt=it.exec(i))!==null;)e=rt[1],u[e]?u[e]++:u[e]=1;o=0;for(a in u)u[a]>1&&(v=regexEsc(a),ut=new RegExp(v,"g"),i=i.replace(ut,o),i+="#"+o+"="+v,o++);i=i.replace(g,"self").replace(/"/g,"");t+=',"Stack":"'+(escape(i)+'"')}if(p?t+=',"Meta":"'+escape(p.replace(g,"self"))+r+'"':r&&(t+=',"Meta":"'+r+'"'),w&&(t+=',"Line":"'+w+'"'),b&&(t+=',"Char":"'+b+'"'),k&&(t+=',"ExtraInfo":"'+k+'"'),d===f)if(l="Warning",t+=',"ObjectToString":"'+n.toString()+'"',JSON&&JSON.stringify)t+=',"JSON":"'+escape(JSON.stringify(n))+'"';else for(s in n)n.hasOwnProperty(s)&&(t+=',"'+s+'":"'+n[s]+'"');sendLog("JS"+l,l,t);typeof sj_evt!="undefined"&&sj_evt.fire("ErrorInstrumentation",t)}catch(ft){logE("MetaJSError","Failed to execute error handler. "+ft.message)}};window.CSPEH=function(n){CSPIF(n)||sendLog("CSPViolation","Error",'"'+escape(n.sample)+'"')};window.addEventListener&&(window.addEventListener("error",window.jsErrorHandler,!1),window.addEventListener("unhandledrejection",window.jsErrorHandler,!1),window.addEventListener("securitypolicyviolation",window.CSPEH))}catch(e){logE("MetaJSError","Failed to bind error handler "+e.message)};var amd,define,require;(function(n){function e(n,i,u){t[n]||(t[n]={dependencies:i,callback:u},r(n))}function r(n){if(n){if(n)return u(n)}else{if(!f){for(var r in t)u(r);f=!0}return i}}function u(n){var s,e;if(i[n])return i[n];if(t.hasOwnProperty(n)){var h=t[n],f=h.dependencies,l=h.callback,a=r,o={},c=[a,o];if(f.length<2)throw"invalid usage";else if(f.length>2)for(s=f.slice(2,f.length),e=0;e<s.length;e++)c.push(u(s[e]));return l.apply(this,c),i[n]=o,o}}var t={},i={},f=!1;n.define=e;n.require=r})(amd||(amd={}));define=amd.define;require=amd.require;var _w=window,_d=document,sb_ie=window.ActiveXObject!==undefined,sb_i6=sb_ie&&!_w.XMLHttpRequest,_ge=function(n){return _d.getElementById(n)},_qs=function(n,t){return t=typeof t=="undefined"?_d:t,t.querySelector?t.querySelector(n):null},sb_st=function(n,t){return setTimeout(n,t)},sb_rst=sb_st,sb_ct=function(n){clearTimeout(n)},sb_gt=function(){return(new Date).getTime()},sj_gx=function(){return sb_i6?new ActiveXObject("MSXML2.XMLHTTP"):new XMLHttpRequest};_w.sj_ce=function(n,t,i){var r=_d.createElement(n);return t&&(r.id=t),i&&(r.className=i),r};_w.sj_cook=_w.sj_cook||{get:function(n,t){var i=_d.cookie.match(new RegExp("\\b"+n+"=[^;]+")),r;return t&&i?(r=i[0].match(new RegExp("\\b"+t+"=([^&]*)")),r?r[1]:null):i?i[0]:null}};_w.sk_merge||(_w.sk_merge=function(n){_d.cookie=n});_w.bbe="A:rms:answers:Shared:BingCore.Bundle";define("fallback",["require","exports"],function(n,t){"use strict";function f(){var n=function(){for(var h,c,l,r=[],t=0;t<arguments.length;t++)r[t]=arguments[t];if(h=s(n),u&&(c=e(h),c.toString()!=f().toString()))return c.apply(null,arguments);l=i[h].q;r[0]==="onPP"&&o();l.push(r)};return n}function s(n){for(var t in i)if(i[t].h===n)return t}function e(n,t){for(var u,e=n.split("."),i=_w,r=0;r<e.length;r++)u=e[r],typeof i[u]=="undefined"&&t&&(i[u]=r===e.length-1?f():{}),i=i[u];return i}function o(){var e=i["rms.js"].q,o,f,r,t,s,u,n;if(e.length>0)for(o=!1,f=0;f<e.length;f++){for(r=e[f],t=0;t<r.length;t++)if(s=_w.bbe,u=r[t][s],u||(u=r[t]["A:rmsBu0"]),u){n=_d.createElement("script");n.setAttribute("data-rms","1");n.setAttribute("crossorigin","anonymous");n.setAttribute("fetchpriority","high");n.src=u;n.type="text/javascript";_d.body.appendChild(n);r.splice(t,1);o=!0;break}if(o)break}}function h(){var n,t,f;for(u=!1,n=0;n<r.length;n++)t=r[n],f=e(t,!0),i[t]={h:f,q:[]}}function c(){for(var t,n=0;n<r.length;n++){var o=r[n],s=i[o].q,h=e(o);for(t=0;t<s.length;t++)h.toString()!==f().toString()&&h.apply(null,s[t])}u=!0}function l(n,t,i,r){n&&((n===_w||n===_d||n===_d.body)&&t=="load"?_w.sj_evt.bind("onP1",i,!0):n.addEventListener?n.addEventListener(t,i,r):n.attachEvent?n.attachEvent("on"+t,i):n["on"+t]=i)}Object.defineProperty(t,"__esModule",{value:!0});t.replay=c;var r=["rms.js","sj_evt.bind","sj_evt.fire","sj_jb","sj_wf","sj_cook.get","sj_cook.set","sj_pd","sj_sp","sj_be","sj_go","sj_ev","sj_ue","sj_evt.unbind","sj_et","Log.Log","Log.LogFilterFlare","Log.LogCustomData","Log.DirectLog","sj_mo","sj_so"],i={},u=!1;typeof _G!="undefined"&&_G.DLPState!=null&&r.push("Log.LogPerf");_w.fb_is=o;h();_w.sj_be=l});function lb(){_w.si_sendCReq&&sb_st(_w.si_sendCReq,800);_w.lbc&&_w.lbc()};(function(){function n(n){n=sb_ie?_w.event:n;(!n.altKey||n.ctrlKey||n.shiftKey)&&(n.key&&n.key==="Enter"||n.keyCode&&n.keyCode===13)&&_w.si_ct(sb_ie?n.srcElement:n.target,!1,n,"enter")}sj_be(document,"keydown",n,!1)})();(function(){function n(n){_w.si_ct(sb_ie?_w.event.srcElement:n.target,!1,_w.event||n)}sj_be(document,"mousedown",n,!1)})();_w.ClTrCo={furl:!0};var ctcc=0,clc=_w.ClTrCo||{},SerpMode;(function(n){n.Home="home";n.Search="search";n.Conversation="conversation";n.OffStage="off-stage";n.Notebook="notebook";n.GPTCreator="gpt-creator"})(SerpMode||(SerpMode={}));_w.si_ct=function(n,t,i,r){var u,o,s,a,e,k,v,w,l,y,b,c,f,h,d,g;if(clc.SharedClickSuppressed)return!0;u="getAttribute";try{for(;n!==document.body;n=n.parentNode){if(!n||n===document||n[u]("data-noct"))break;if(o=(n.tagName==="A"||n[u]("data-clicks"))&&(n[u]("h")||n[u]("data-h")||n[u]("data-cspi"))||n[u]("_ct"),o){if(s=n[u]("_ctf"),a=-1,i&&(i.type==="keydown"?a=-2:i.button!=null&&(a=i.button)),s&&_w[s]||(s="si_T"),s==="si_T"&&(e=n[u]("href"),_G!==undefined&&_G.EF!==undefined&&_G.EF.newtabredironclicktracking===1&&e.indexOf("/newtabredir")==0?(k=new RegExp("[?&]?url=([^&]*)(&|$)"),v=e.match(k),v&&(e=e.indexOf("&be=1")>=0?encodeURIComponent(atob(decodeURIComponent(v[1]))):v[1])):e=encodeURIComponent(n[u]("href")),clc.furl&&!n[u]("data-private")?o+="&url="+e:clc.mfurl&&(o+="&abc="+e)),r&&(o+="&source="+r),w="",clc.mc&&(w="&c="+ctcc++),l="",y=n[u]("data-ig"),y&&(l+="IG="+y),l+="&"+o+w,!y&&_G!==undefined&&_G.EF!==undefined&&_G.EF.clicktodynevent===1){for(b=!1,c=n;c&&c!==document.body;){if(c.id==="b_header"){b=!0;break}c=c.parentNode}if(!b){for(f=n;f&&f!==document.body&&f.tagName!=="A";)f=f.parentNode;if(h=f&&f.tagName==="A"?f[u]("href"):"",h=h||"",d=h.toLowerCase(),g=!h||h==="#"||d.indexOf("javascript:")===0,g){var p=o.match(/ID=([^,]+),([^,&]+)/),nt=p?p[1]:"",it=p?p[2]:"";if(_w.Log&&_w.Log.LogCustomData){_w.Log.LogCustomData("CI.PositiveInteractionEvent","APSAT","NonNavClick",nt,{AppNS:nt,K:it,OrigHref:h});break}}}}_w.si_sbwu(l)||_w[s]&&_w[s](l,n,i,a);break}if(t)break}}catch(tt){_w.SharedLogHelper?SharedLogHelper.LogWarning("clickEX",null,tt):_w.directLog('[{"T":"CI.Warning","FID":"CI","Name":"JSWarning","Text":"'+tt.message+'"}]',1)}return!0};_w.si_sbwu||(_w.si_sbwu=function(){return!1}),function(){_w._G&&(_G.si_ct_e="click")}();
+//]]></script><script type="text/javascript" crossorigin="anonymous" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=" src="/rp/AmS6D4O7TrDP7O50l0Rwq47UljY.js"></script><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=">//<![CDATA[
+var wlc_d = 1500, wlc_t =63921627558;;var sj_log=function(n,t,i){var r=window.directLog;r&&r(JSON.stringify([{T:n,FID:"CI",Name:t,Text:encodeURIComponent(i.replace(/"/g,"")),SDK:"SJ"}]),0)};(function(n,t,i){function r(n){var t=n.indexOf("#");return t===-1?n:n.substring(0,t)}function u(){var n=location.href;n.indexOf("ajaxserp=0")==-1&&r(n)!==r(i)&&location.replace(n+"&ajf=100")}function f(n){n&&n.length>1&&n[1]&&(i=n[1])}sj_be(n,t,u,!1);var e="ajax.state.update";sj_evt.bind(e,f,1);sj_evt.bind("ajaxReady",function(){sj_ue(n,t,u,!1);sj_evt.unbind(e,f)})})(_w,"popstate",location.href);_G.JCache=1;;var perf;(function(n){function f(n){return i.hasOwnProperty(n)?i[n]:n}function e(n){var t="S";return n==0?t="P":n==2&&(t="M"),t}function o(n){for(var c,i=[],t={},r,l=0;l<n.length;l++){var a=n[l],o=a.v,s=a.t,h=a.k;s===0&&(h=f(h),o=o.toString(36));s===3?i.push("".concat(h,":").concat(o)):(r=t[s]=t[s]||[],r.push("".concat(h,":").concat(o)))}for(c in t)t.hasOwnProperty(c)&&(r=t[c],i.push("".concat(e(+c),':"').concat(r.join(","),'"')));return i.push(u),i}for(var r=["redirectStart","redirectEnd","fetchStart","domainLookupStart","domainLookupEnd","connectStart","secureConnectionStart","connectEnd","requestStart","responseStart","responseEnd","domLoading","domInteractive","domContentLoadedEventStart","domContentLoadedEventEnd","domComplete","loadEventStart","loadEventEnd","unloadEventStart","unloadEventEnd","firstChunkEnd","secondChunkStart","htmlEnd","pageEnd","msFirstPaint"],u="v:1.1",i={},t=0;t<r.length;t++)i[r[t]]=t;n.compress=o})(perf||(perf={}));window.perf=window.perf||{},function(n){n.log=function(t,i){var r=n.compress(t),u;r.push('T:"CI.Perf",FID:"CI",Name:"PerfV2"');var e="/fd/ls/lsp.aspx?",o="sendBeacon",h="<E><T>Event.ClientInst<\/T><IG>".concat(_G.IG,"<\/IG><TS>").concat(i,"<\/TS><D><![CDATA[{").concat(r.join(","),"}]\]><\/D><\/E>"),s="<ClientInstRequest><Events>".concat(h,"<\/Events><STS>").concat(i,"<\/STS><\/ClientInstRequest>"),f=!_w.navigator||!navigator[o];if(!f)try{_G.DLPState!=null&&typeof Log!="undefined"&&Log&&Log.LogPerf?Log.LogPerf("{".concat(r.join(","),"}")):navigator[o](e,s)}catch(c){f=!0}f&&(_G.DLPState!=null&&typeof Log!="undefined"&&Log&&Log.LogPerf?Log.LogPerf("{".concat(r.join(","),"}")):(u=sj_gx(),u.open("POST",e,!0),u.setRequestHeader("Content-Type","text/xml"),u.send(s)))}}(window.perf);var perf;(function(n){function a(){return c(Math.random()*1e4)}function o(){return y?c(f.now())+l:+new Date}function v(n,r,f){t.length===0&&i&&sb_st(u,1e3);t.push({k:n,v:r,t:f})}function p(n){return i||(r=n),!i}function w(n,t){t||(t=o());v(n,t,0)}function b(n,t){v(n,t,1)}function u(){var u,f;if(t.length){for(u=0;u<t.length;u++)f=t[u],f.t===0&&(f.v-=r);t.push({k:"id",v:e,t:3});n.log(t,o());t=[];i=!0}}function k(){r=o();e=a();i=!1;sj_evt.bind("onP1",u)}var s="performance",h=!!_w[s],f=_w[s],y=h&&!!f.now,c=Math.round,t=[],i=!1,l,r,e;h?l=r=f.timing.navigationStart:r=_w.si_ST?_w.si_ST:+new Date;e=a();n.setStartTime=p;n.mark=w;n.record=b;n.flush=u;n.reset=k;sj_be(window,"load",u,!1);sj_be(window,"beforeunload",u,!1)})(perf||(perf={}));_w.si_PP=function(n,t,i){var r,h,e,a,o,s,l;if(!_G.PPS){for(h=["FC","BC","SE","TC","H","BP",null];r=h.shift();)h.push('"'+r+'":'+(_G[r+"T"]?_G[r+"T"]-_G.ST:-1));var u=_w.perf,c="navigation",r,f=i||_w.performance&&_w.performance.timing;if(f&&u){if(e=f.navigationStart,typeof _w.ajaxNavT=="number"&&e<_w.ajaxNavT&&(e=_w.ajaxNavT),i&&(_G===null||_G===void 0?void 0:_G.AJAX_NAV_START_CHANGE)&&typeof _w.ajaxNavT=="number"&&(e=_w.ajaxNavT),u.setStartTime(e),e>=0){a=!1;for(r in f)o=f[r],typeof o=="number"&&o>0&&r!=="navigationStart"&&r!==c&&(typeof _w.ajaxloadT=="number"&&r==="loadEventEnd"&&(o=_w.ajaxloadT),u.mark(r,o),r==="loadEventEnd"&&(a=!0));a||typeof _w.ajaxloadT!="number"||u.mark("loadEventEnd",_w.ajaxloadT);_G.FCT&&u.mark("FN",_G.FCT);_G.BCT&&u.mark("BN",_G.BCT)}u.record("nav",c in f?f[c]:performance[c].type)}s="connection";l="";_w.navigator&&navigator[s]&&(l=',"net":"'.concat(navigator[s].type,'"'),navigator[s].downlinkMax&&(l+=',"dlMax":"'.concat(navigator[s].downlinkMax,'"')));_G.PPImg=new Image;_G.PPImg.src=_G.lsUrl+'&Type=Event.CPT&DATA={"pp":{"S":"'+(t||"L")+'",'+h.join(",")+',"CT":'+(n-_G.ST)+',"IL":'+_d.images.length+"}"+(_G.C1?","+_G.C1:"")+l+"}"+(_G.P?"&P="+_G.P:"")+(_G.DA?"&DA="+_G.DA:"")+(_G.MN?"&MN="+_G.MN:"")+"&dl=5";_G.PPS=1;sb_st(function(){u&&u.flush();sj_evt.fire("onPP");sj_evt.fire(_w.p1)},1)}};_w.onbeforeunload=function(){si_PP(new Date,"A")};sj_evt.bind("ajax.requestSent",function(){window.perf&&perf.reset()});var RightRailMetricModule;(function(){var n,i,t;typeof _w.isFRPEvaluated=="undefined"&&(_w.isFRPEvaluated=!1);typeof _w.isRightRailPaintEvaluated=="undefined"&&(_w.isRightRailPaintEvaluated=!1);typeof PerformanceObserver!="undefined"&&typeof PerformanceObserver=="function"&&(i=PerformanceObserver.supportedEntryTypes||[],i.indexOf("element")>=0&&(t=new PerformanceObserver(function(n){n.getEntries().forEach(function(n){var r,i,u,f;((r=n===null||n===void 0?void 0:n.identifier)===null||r===void 0?void 0:r.length)>0&&(i=n.identifier,i.startsWith("frp")&&i!=="frp.SearchBox"&&(u=Math.round(n.renderTime),_G.frp=u,_w.perf&&!_w.isFRPEvaluated&&(_w.perf.record&&_w.perf.record("FRP",u),_w.isFRPEvaluated=!0)),i==="RightRailPaint"&&(f=Math.round(n.renderTime),_G.RightRailPaint=f,_w.perf&&!_w.isRightRailPaintEvaluated&&(_w.perf.record&&_w.perf.record("RightRailPaint",f),_w.isRightRailPaintEvaluated=!0)),_w.isFRPEvaluated&&_w.isRightRailPaintEvaluated&&t.disconnect())})}),t.observe({entryTypes:["element"]})));typeof _G!="undefined"&&((n=_G===null||_G===void 0?void 0:_G.EF)===null||n===void 0?void 0:n.rightRailJsOptCFLog)===1&&typeof Log!="undefined"&&Log&&Log.LogFilterFlare&&Log.LogFilterFlare(["rightRailJsOptCFLog"])})(RightRailMetricModule||(RightRailMetricModule={}));(function(){var n,t;((t=(n=performance.getEntriesByType("navigation"))===null||n===void 0?void 0:n[0])===null||t===void 0?void 0:t.confidence)&&(perf===null||perf===void 0?void 0:perf.record("confidence",performance.getEntriesByType("navigation")[0].confidence.value))})();var BM=BM||{},adrule="."+_G.adc+" > ul";BM.rules={".b_scopebar":[0,0,0],".b_logo":[-1,-1,0],".b_searchboxForm":[100,40,0],"#id_h":[-1,0,0],"#b_tween":[-1,-1,1],"#b_results":[100,-1,1],"#b_context":[710,-1,1],".b_footer":[0,-1,0],"#b_notificationContainer":[-1,-1,0],"#ajaxMaskLayer":[-1,-1,0],"#me_gutter":[-1,-1,1],"#me_featurelist":[-1,-1,1],".sh_dayul":[-1,-1,1],".main":[-1,-1,1],".bottom":[-1,-1,0],".sw_menu":[-1,-1,1],"#Body_EventDetail":[-1,-1,1],".sb_adsNv2 > ul":[-1,-1,1],"img,div[data-src],.rms_img":[-1,-1,0],iframe:[-1,-1,0],"#b_topw":[-1,-1,1]};BM.rules[adrule]=[-1,-1,1];var BM=BM||{};(function(n){function u(n,u){n in t||(t[n]=[]);!u.compute||n in r||(r[n]=u.compute);!u.unload||n in i||(i[n]=u.unload);u.load&&u.load()}function f(n,i){t[n].push({t:h(),i:i})}function e(n){return n in i&&i[n](),n in t?t[n]:void 0}function o(){for(var n in r)r[n]()}function s(){for(var n in t)t[n]=[];i={};r={}}function h(){return n.time?n.time():window.performance&&performance.now?Math.round(performance.now()):new Date-window.si_ST}var t={},i={},r={};n.wireup=u;n.enqueue=f;n.dequeue=e;n.trigger=o;n.resetQueue=s})(BM||(BM={}));(function(n){function i(){var i=document.documentElement,r=document.body,u="innerWidth"in window?window.innerWidth:i.clientWidth,f="innerHeight"in window?window.innerHeight:i.clientHeight,e=window.pageXOffset||i.scrollLeft,o=window.pageYOffset||i.scrollTop,s=document.visibilityState||"default";n.enqueue(t,{x:e,y:o,w:u,h:f,dw:r.clientWidth,dh:r.clientHeight,v:s})}var t="V";n.wireup(t,{load:null,compute:i,unload:null})})(BM);(function(n){function i(){var e,o,u,s,f,r;if(document.querySelector&&document.querySelectorAll){e=[];o=n.rules;for(u in o)for(s=o[u],u+=!s[2]?"":" >*",f=document.querySelectorAll(u),r=0;r<f.length;r++){var i=f[r],h=0,c=0,l=i.offsetWidth,a=i.offsetHeight;do h+=i.offsetLeft,c+=i.offsetTop;while(i=i.offsetParent);e.push({_e:f[r],x:h,y:c,w:l,h:a})}n.enqueue(t,e)}}var t="L";n.wireup(t,{load:null,compute:i,unload:null})})(BM);(function(n){function f(){u(sj_be,r)}function e(){var n,i,r,t;typeof sj_cook!="undefined"&&(n=sj_cook.get("_SS","fldcp"),n&&n=="1")||(i=""+Math.round((new Date).getTime()/1e3),r=(_G===null||_G===void 0?void 0:_G.Salt)||"notFound",typeof sj_cook!="undefined"&&(sj_cook.set("SRCHHPGUSR","HV",i,!1,"/"),sj_cook.set("SRCHHPGUSR","HVE",r,!1,"/")),t=document.getElementById("b_content"),t&&(t.style.visibility="hidden"),_G&&_G.lsUrl&&_w.directLog('[{"T":"CI.BM","FID":"CI","Name":"HV"}]',1))}function r(i){return i&&n.enqueue&&n.enqueue(t,i),!0}function o(){u(sj_ue,r)}function u(n,t){for(var u,r=0;r<i.length;r++)u=i[r],n(u==="resize"?window:document,window.navigator.pointerEnabled?u.replace("mouse","pointer"):u,t,!1)}var t="EVT",i=["click","mousedown","mouseup","touchstart","touchend","mousemove","touchmove","scroll","keydown","resize"];n.wireup&&n.wireup(t,{load:f,compute:e,unload:o})})(BM);
+//]]></script><script type="text/javascript" crossorigin="anonymous" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=" src="/rp/DISEblLHmugSz0M7czOCA4DzCY8.js"></script><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=">//<![CDATA[
+function sj_pt(n,t){var i=_w.scheduler;if(i&&typeof i.postTask=="function")try{return i.postTask(n,t||{priority:"user-visible"})}catch(r){}return sb_st(n,0)}_w.sj_pt=sj_pt;window.FallBackToDefaultProfilePic = function (e) { var new_element = document.createElement('span'); new_element.setAttribute('id', 'id_p'); new_element.setAttribute('class', 'sw_spd id_avatar'); new_element.setAttribute('aria-label', "Immagine profilo predefinita"); new_element.setAttribute('role', 'link'); var p = e.parentNode; p && p.replaceChild(new_element, e); };;
+//]]></script></head><body class="b_respl"><header id="b_header" role="banner" class=""><a id="b_skip_to_content" data-priority="2" href="#" role="button" tabindex="0"><div class="text-back"><div class="text" href="#">Vai al contenuto</div></div></a><a id="b_a11y_feedback" data-priority="2" href="#" role="button" tabindex="0"><div class="text-back"><div class="text" href="#">Feedback sull'accessibilit&#224;</div></div></a><form action="/search" id="sb_form" class=" hassbi"><a class="b_logoArea" target="" href="/?FORM=Z9FD1" h="ID=SERP,5038.1"><h1 class="b_logo" title="Torna alla ricerca di Bing"></h1></a><div class="b_searchboxForm" role="search"><div id="sb_search"><div id="sb_go_par"  data-sbtip='Cerca sul Web' ><div id="b_icon_spyglass" class="sb_icon"></div><input type="submit" class="b_searchboxSubmit" id="sb_form_go" tabIndex="0" name="go" value="Cerca"/></div></div><input class="b_searchbox b_softkey " id="sb_form_q" name="q" aria-autocomplete="both" aria-label="Immetti qui ciò che vuoi cercare - Mentre digiti verranno visualizzati suggerimenti di ricerca" type="search" value="&quot;Un film cult degli anni ’50 che non si può scordare&quot;"
+                                                       maxlength="1000"
+                                                       dir="" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" /><div id="sb_clt" class="sb_clrhov" data-second-sbtipx="Cancella" data-sbtipx="Cancella"><a id="sw_clx" data-second-href=javascript:void(0) tabindex="0" aria-label="Cancella testo" role="button"><div class="sw_close"></div></a></div><span id="vkeyIcon" data-sbtip="Cerca usando una tastiera su schermo"><div id="b_icon_keyboard" class="sb_icon"></div></span><div id="sbiarea" data-idprefix="sb" data-ptn=""><div id="sb_sbip" data-sbtip="Cerca utilizzando un'immagine" data-lgdgevt="0"><div id="sb_sbi" tabindex="0" role="button" data-scrtl="1"
+                             aria-label="Cerca utilizzando un'immagine"><div id="sbi_b" class="sb_icon disabled"></div></div></div></div><div id="sbicom_loader" style="display:none" data-ptn="Web" data-iid=".5081" data-evt="" data-ep="0" data-iconpl="1"></div><input id="sa_qs" name="qs" value="ds" type="hidden" /><input type="hidden" value="QBRE" name="form" /></div></form><div id="id_h" class="id_tooltip_container"
+                role="complementary"
+                aria-label="Premi e preferenze account" data-priority="2"><a class="id_button tooltip  linkBtn" data-priority="2" id="id_rh_w" dir="ltr" aria-label="Microsoft Rewards" aria-expanded="false" aria-controls="rewid-f" aria-haspopup="true" role="button" tabindex="0" href="javascript:void(0)" h="ID=SERP,5052.1"><div id="rh_rwm"
+                 class="serp  kumo_rewards  " data-rewards-widget="medallion" data-content="eyJiYWxhbmNlIjowLCJnb2FsVHJhY2tFbmFibGVkIjpmYWxzZSwiZ29hbFRyYWNrQmFsYW5jZSI6MCwic2xpbSI6ZmFsc2UsImF1dG9PcGVuRmx5b3V0SWRTZWxlY3RvciI6ImlkX2giLCJuYXZVcmwiOiIiLCJkaXNhYmxlRmx5b3V0IjpmYWxzZSwiaXNOZXdMZXZlbE1lZGFsbGlvbkVuYWJsZWQiOnRydWUsImlzTmV3TGV2ZWxNZWRhbGxpb25FbmFibGVkRm9yQWxsVmVydGljYWwiOnRydWUsIm5ld0xldmVsVHJlYXRtZW50IjoiVDIiLCJpc1ZOZXh0SG9tZXBhZ2UiOmZhbHNlLCJ0b29sdGlwIjp7ImJ5RmVhdHVyZSI6eyJOZXdMZXZlbCI6bnVsbCwiU2lnbkluIjoiQWNjZWRpIHBlciBndWFkYWduYXJlIGNvbiBNaWNyb3NvZnQgUmV3YXJkcyIsIkRhaWx5U2VhcmNoIjoie3tlYXJuZWR9fSBkaSB7e2xpbWl0fX0gcHVudGkgb2dnaSBcdTAwQjcgVG90YWxlIHt7YmFsYW5jZX19In19LCJpc0t1bW9IZWFkZXJFbmFibGVkIjp0cnVlLCJpc01lZGFsbGlvbk9uQ29waWxvdFNlYXJjaEVuYWJsZWQiOmZhbHNlLCJpc0JhbGFuY2VBbmltYXRpb25EaXNhYmxlZCI6ZmFsc2UsImZseW91dCI6eyJpc09wZW5CeURlZmF1bHRFbmFibGVkIjpmYWxzZSwib3BlbkJ5RGVmYXVsdE1vZGUiOiJkaXNhYmxlZCJ9LCJpc0dsb3dNZWRhbGxpb25FbmFibGVkIjpmYWxzZSwiaXNHbG93TWVkYWxsaW9uQ29udHJvbEVuYWJsZWQiOmZhbHNlLCJpc1ZOZXh0Rmx5b3V0RW5hYmxlZCI6ZmFsc2UsInVzZXJQcm9ncmVzcyI6eyJkaXNwbGF5IjoiIiwiYW5pbWF0ZSI6IiIsInZlcnNpb24iOiIifSwiaXNOZXdMZXZlbE1lZGFsbGlvbkVuYWJsZWRGb3JDb3BpbG90VmVydGljYWwiOmZhbHNlLCJuZXdMZXZlbE1lZGFsbGlvblRyZWF0bWVudEZvckNvcGlsb3RWZXJ0aWNhbCI6IlQyIiwibGV2ZWwiOm51bGwsInJlZERvdEZsaWdodFN0YXRlIjoiIiwiaXNSZXdhcmRzVXNlciI6ZmFsc2V9"></div></a><span id="nc_iid" _IG="6E71A0C3767D4CD3A6FCE0CBD906A82D" _iid="SERP.5050"></span><a id="id_l" class="id_button tooltip_hide linkBtn" aria-haspopup="true" aria-controls="id_d" data-clarity-mask="true" href="javascript:void(0)" h="ID=SERP,5044.1"><div class="b_hide">  <span id="B53895_1_btn" class="cbtn" data-wire="I;button_init;; |" data-appns="SERP" data-k="5085.1"><input type="submit" name="submit" value="Accedi" aria-label=""/></span></div><span class="sw_spd id_avatar" id="id_a" aria-hidden="false" aria-label="Accedi"></span><img id="id_p" class="id_avatar sw_spd" style="display:none" alt="Immagine profilo" data-alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNgYAAAAAMAASsJTYQAAAAASUVORK5CYII="/></a><span id="id_d" _iid="SERP.5064"></span><span id="id_hbfo" _iid="SERP.5063" class="slide_up nohpfo" tabindex='-1' aria-hidden="true" aria-labelledby="id_sc" role="menu"></span></div><span id="langChange" class="b_hide"><a data-noajax="1" href="/search?q=%22Un+film+cult+degli+anni+%e2%80%9950+che+non+si+pu%c3%b2+scordare%22&amp;setlang=en&amp;sid=03187FA47B4167BD2A3668097A9F66A4" h="ID=SERP,5036.1">English</a></span><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=">//<![CDATA[
+var sj_b=_d.body;(function(){var n=window.onerror;window.jserrors=[];window.onerror=function(t,i,r,u,f){window.jserrors.push({timestamp:(new Date).toLocaleString(),message:t,source:i,line:r,col:u,stack:f&&typeof f=="object"&&typeof f.stack=="string"?f.stack:"No stack trace available"});n&&n(t,i,r,u,f)}})(),function(){var n=window.onunhandledrejection;window.promiseerrors=[];window.onunhandledrejection=function(t){window.promiseerrors.push({timestamp:(new Date).toLocaleString(),reason:t.reason,promise:t.promise});n&&n(t)}}(),function(){function n(){sj_evt.bind("ErrorInstrumentation",function(n){var t=_ge("js_err_div"),i,r;t||(t=sj_ce("div","js_err_div"),t.style.height="0px",t.style.width="0px",t.style.overflow="hidden",sj_b.appendChild(t));i=n[1];n[2]&&(i=JSON.stringify(n[2]),n[2].c||(n[3]===1?console.error(i):n[3]===2&&console.warn(i)));n[2]&&n[3]!==1||(r=document.createTextNode(i),t.appendChild(r))},1)}typeof sj_evt!="undefined"?n():document.addEventListener("DOMContentLoaded",function(){typeof sj_evt!="undefined"&&n()})}();var BMTrigger;(function(n){function t(){_G!==undefined&&_G.EF!==undefined&&_G.EF.bmasynctrigger===1&&window.requestAnimationFrame!==undefined&&document.visibilityState!==undefined&&document.visibilityState==="visible"?requestAnimationFrame(function(){_G.EF.bmasynctrigger2===1?requestAnimationFrame(function(){BM.trigger()}):_G.EF.bmasynctrigger3===1?requestAnimationFrame(function(){setTimeout(function(){BM.trigger()},0)}):setTimeout(function(){BM.trigger()},0)}):BM.trigger()}n.execute=t})(BMTrigger||(BMTrigger={}));BMTrigger.execute();var AwayTimeThreshold = 25; var AwayTimeThresholdCustomControl = false; var AwayTimeScrollTopPoleRS = false;;var pinHeadConfig ={"onDown":true,"gradAnim":false,"triggerHeight":-1,"triggerHeightPct":0,"checkBOPCP":false,"awstg":false,"enableNormalPHLog":false,"adssec":"","tri1stt":true,"hidcom":false};;var SBI;(function(n){var t;(function(n){function u(n){function r(){sj_evt.unbind(t,r);sj_evt.fire("sbidlg.show",n.parentElement)}i||(n.clicked||(sj_evt.bind(t,r,!0),n.clicked=!0),sj_log("CI.VisualSearch","SbiPreClick","BeforeLoad"))}function r(){i=!0;sj_evt.unbind(t,r)}var t="sbiLoaded",i=!1;n.handleIconClick=u;sj_evt.bind(t,r,!0)})(t=n.IconLoader||(n.IconLoader={}))})(SBI||(SBI={}));var SB_Config ={"enableinlineSB":false,"enableSERPASSB":false};;var SBPHelper;(function(){function n(){var n=_qs(".b_searchboxForm");n&&(_w.sbf_default=n.outerHTML)}n()})(SBPHelper||(SBPHelper={}));var Identity; (function(Identity) { Identity.sglid =false; Identity.orgIdPhotoUrl ="https://business.bing.com/api/v3/search/person/photo?caller=IP\u0026id={0}"; Identity.setLoginPreference =false; Identity.isExplicitMsaSignIn =false; })(Identity || (Identity = {}));;window.data_iid = "SERP.5060";;_G.AppVer="71614476";
+//]]></script><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=" >//<![CDATA[
+_G.FCT=new Date;
+//]]></script><nav class="b_scopebar" role="navigation" aria-label="Filtro di ricerca"><ul><li class=" b_active" data-menuUrl id="b-scopeListItem-web"  data-query><a class="" aria-current="page" disableRedirectLink="False" href="/?scope=web&amp;FORM=HDRSC1" h="ID=SERP,5028.1">Tutto</a></li><li class="" data-menuUrl id="b-scopeListItem-copilotsearch"  data-query><a class="" aria-current="false" disableRedirectLink="False" href="/copilotsearch?q=%22Un+film+cult+degli+anni+%e2%80%9950+che+non+si+pu%c3%b2+scordare%22&amp;FORM=CSSCOP" h="ID=SERP,5035.1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none"><path d="M6.779 15h4.815c1.022 0 1.779-.656 2.327-1.472.55-.818.958-1.89 1.275-2.94.363-1.204.82-2.721.803-3.943-.008-.618-.137-1.24-.535-1.714-.414-.49-1.038-.728-1.839-.728h-.433a.96.96 0 0 1-.822-.64l-.434-1.25A1.95 1.95 0 0 0 10.094 1H4.406c-1.022 0-1.779.656-2.327 1.472-.55.818-.958 1.89-1.275 2.94C.44 6.617-.016 8.134 0 9.356c.009.618.138 1.24.536 1.714.414.49 1.038.728 1.839.728h.433c.374.031.697.28.822.64l.434 1.25A1.95 1.95 0 0 0 5.906 15zm.996-8.342.25-.786a.955.955 0 0 1 .91-.666h.53q-.11.196-.174.418a945 945 0 0 1-1.066 3.718l-.25.786a.955.955 0 0 1-.91.666h-.53q.11-.195.174-.418c.262-.919.661-2.317 1.066-3.718m-.25 5.081c-.127.428-.24.811-.362 1.15-.136.38-.27.67-.414.874-.087.123-.253.237-.625.237h-.218a.955.955 0 0 1-.901-.643l-.434-1.25a2 2 0 0 0-.139-.31h.4q.057 0 .113-.003h2.12q.237 0 .46-.055m3.904-7.847q.057.164.139.31h-.4l-.113.004h-2.12q-.237 0-.46.055c.127-.428.24-.811.362-1.15.136-.38.27-.67.414-.874.087-.123.253-.237.625-.237h.218c.406 0 .768.258.901.643zm-9.672 1.81c.309-1.022.682-1.979 1.148-2.67C3.372 2.335 3.865 2 4.406 2h3.825a6 6 0 0 0-.332.773c-.137.384-.265.817-.396 1.263l-.03.099A723 723 0 0 0 5.752 10.1a.96.96 0 0 1-.92.696H2.376c-.602 0-.907-.172-1.078-.374-.185-.22-.293-.57-.3-1.082-.015-1.034.383-2.387.76-3.639m11.338 7.267c-.467.695-.96 1.03-1.501 1.03H7.769c.127-.237.234-.5.332-.773.137-.383.265-.816.396-1.262l.03-.099A721 721 0 0 0 10.248 5.9a.96.96 0 0 1 .92-.696h2.456c.602 0 .908.172 1.078.374.185.22.293.57.3 1.082.015 1.034-.383 2.387-.76 3.639-.309 1.022-.682 1.979-1.148 2.67"/></svg>Cerca</a></li><li class="" data-menuUrl id="b-scopeListItem-images"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=631d77a929364057d9f1bd0360ee6c8346c47c3c747547a7f4076adbffddf313JmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L2ltYWdlcy9zZWFyY2g_cT0lMjJVbitmaWxtK2N1bHQrZGVnbGkrYW5uaSslZTIlODAlOTk1MCtjaGUrbm9uK3NpK3B1JWMzJWIyK3Njb3JkYXJlJTIyJkZPUk09SERSU0My&amp;ntb=1" h="ID=SERP,5029.1">Immagini</a></li><li class="" data-menuUrl id="b-scopeListItem-video"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=97e98db47680f05bfbae2f0f45d5b74a7d91ccbefcccb14ca2c95d1ae2ae0a6eJmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJVbitmaWxtK2N1bHQrZGVnbGkrYW5uaSslZTIlODAlOTk1MCtjaGUrbm9uK3NpK3B1JWMzJWIyK3Njb3JkYXJlJTIyJkZPUk09SERSU0Mz&amp;ntb=1" h="ID=SERP,5030.1">Video</a></li><li class="" data-menuUrl id="b-scopeListItem-local"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=2fd82e2ec192488737f7e5b0583e635de00bf0a26b5e84f0bfa6d02871260bb8JmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L21hcHM_cT0lMjJVbitmaWxtK2N1bHQrZGVnbGkrYW5uaSslZTIlODAlOTk1MCtjaGUrbm9uK3NpK3B1JWMzJWIyK3Njb3JkYXJlJTIyJkZPUk09SERSU0M0&amp;ntb=1" h="ID=SERP,5031.1">Mappe</a></li><li class="" data-menuUrl id="b-scopeListItem-news"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=faf1792494317c76e3c5a1022f41b57630af258768d82dc4bac86bd75221713eJmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L25ld3Mvc2VhcmNoP3E9JTIyVW4rZmlsbStjdWx0K2RlZ2xpK2FubmkrJWUyJTgwJTk5NTArY2hlK25vbitzaStwdSVjMyViMitzY29yZGFyZSUyMiZGT1JNPUhEUlNDNg&amp;ntb=1" h="ID=SERP,5032.1">Notizie</a></li><li id="b-scopeListItem-menu"><a target="_self" aria-current="false" href="javascript:void(0);" tabindex="0" aria-haspopup="true" role="button" ><span class="b_sp_menu_separ"><svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"></path></svg></span>Espandi</a><div class="b_sp_over_cont"><ul class="b_sp_over_menu"><li class=" b_sp_over_item b_scopebar_item" data-menuUrl id="b-scopeListItem-shop"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=5e40d69eb17859ea71e327251bf989a6089a092c9dd4b5c05447a6b6e06ba02cJmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L3Nob3A_cT0lMjJVbitmaWxtK2N1bHQrZGVnbGkrYW5uaSslZTIlODAlOTk1MCtjaGUrbm9uK3NpK3B1JWMzJWIyK3Njb3JkYXJlJTIyJkZPUk09U0hPUFRC&amp;ntb=1" h="ID=SERP,5033.1">Shopping</a></li><li class=" b_sp_over_item b_scopebar_item" data-menuUrl id="b-scopeListItem-flights"  data-query><a class="" target="_blank" aria-current="false" disableRedirectLink="False" href="https://www.bing.com/ck/a?!&amp;&amp;p=1b4d15584f8e5933920c2c06f72b72e813fc19f0634633ae8b506459d99bae12JmltdHM9MTc4NTk3NDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=07a1230a-65da-673f-0d61-34a764046617&amp;u=a1L3RyYXZlbC9zZWFyY2g_cT0lMjJVbitmaWxtK2N1bHQrZGVnbGkrYW5uaSslZTIlODAlOTk1MCtjaGUrbm9uK3NpK3B1JWMzJWIyK3Njb3JkYXJlJTIyJm09ZmxpZ2h0cyZGT1JNPUZCU0NPUA&amp;ntb=1" h="ID=SERP,5034.1">Voli</a></li><li id="scope_tools_wrapper" class="b_sp_over_item b_scopebar_item"><a class="linkBtn" href="javascript:void(0)" h="ID=SERP,5043.1">Strumenti</a></li></ul></div></li></ul></nav></header><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=" >//<![CDATA[
+_G.BCT=new Date;
+//]]></script><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=">//<![CDATA[
+var _d,sb_de;typeof _d=="undefined"&&(_d=document);sb_de=_d.documentElement;
+//]]></script><script type="text/javascript" nonce="3frZZlFa6oO8uYcPz03XQCyEwVo4pLUP39XuBQ4JNYg=">//<![CDATA[
+var DynScopesPromoted;(function(){function i(i,f){var e,o;t||(n=i,sj_evt.fire("dynamicscopesrearranging",f),sj_evt.bind("onP1",u),((e=_G===null||_G===void 0?void 0:_G.EF)===null||e===void 0?void 0:e.logforctl)===1&&(o=_qs("#b_header .b_logoArea"),sj_be(o,"click",r)),t=!0)}function r(){_w.sj_log&&sj_log("CI.HeaderMSLogo","WebLogoClick",(_G===null||_G===void 0?void 0:_G.V)||"other")}function u(){if(sj_cook&&sj_cook.set&&sj_cook.clear){var t="dsc";sj_cook.clear(t,"/");n&&sj_cook.set(t,"order",n,!1,"/")}}var t=!1,n;_w.DynScopesPromoted={init:i}})(DynScopesPromoted||(DynScopesPromoted={}));(function(n){var i,r,t;if(document.querySelector){i=[];r="ad";function u(){var b=sb_gt(),a=document.documentElement,h=document.body,u=0,n=-1,k=a.clientHeight,v=["#b_results ."+_G.adc,".sb_adsWv2",".ads","#b_topw ."+_G.adc],t,f,o,w,l,s,r;if(h){t=0;f=document.querySelector("#b_pole .b_PolePAContainer");f&&(t=f.offsetHeight,n=f?f.offsetTop:n);var y=document.querySelector("#b_results #productAdCarousel"),e=document.querySelector("#b_results .pa_b_supertop"),p=document.querySelector("#b_results .bn_wide"),c=document.querySelector("#b_wpt_ads_container .top_ads_magazine");for(e?(n=e?e.offsetTop:n,t=e.offsetHeight):p?t+=p.offsetHeight:y&&(t+=y.offsetHeight),c&&c.parentElement&&(t+=c.parentElement.offsetHeight,n===-1&&(n=document.getElementById("b_wpt_ads_container").offsetTop)),u=t,o=0;o<v.length;o++)for(w=v[o],l=document.querySelectorAll(w),s=0;s<l.length;s++)r=l[s],r&&r.className.indexOf("b_adTop")!==-1&&(u+=r.offsetHeight,n===-1&&(n=r?r.offsetTop:-1));u===0&&(u=-1);i=[n,u,a.clientWidth,k,h.offsetWidth,h.offsetHeight,sb_gt()-b]}}n?(t=n.onbeforefire,n.onbeforefire=function(){t&&t();u();n.mark(r,i)}):(t=si_PP,si_PP=function(){u();var n='"'+r+'":['+i.join()+"]";_G.C1=_G.C1?_G.C1+","+n:n;t.apply(null,[].slice.apply(arguments))})}})(_w.pp);_w.AM=["live.com","azureedge.net","virtualearth.net","windows.net","onenote","hexun.com","dict.bing.com.cn","msn.com","variflight.com","bing.net","msftoffers.com","chinacloudapp.cn","cbsnews.com","swx.cdn.skype.com","swc.cdn.skype.com","latest-swx.cdn.skype.com","a.config.skype.com","b.config.skype.com","platform.bing.com","microsofttranslator.com","bing.com","facebook.net",".delve.office.com",".uservoice.com",".cdn.office.net","platform.twitter.com","cdn.syndication.twimg.com","spoprod-a.akamaihd.net","bingstatic.com","yahoo.co.jp","youtube.com","ytimg.com","r.msftstatic.com","rafd.bing.com","rafd.staging-bing-int.com","raka.bing.com","r.bing.com","r.staging-bing-int.com","raka.staging-bing-int.com","rcf.staging-bing-int.com","rcf.bing.com","s.cn.bing.net","xpaycdn-int.azureedge.net","xpaycdn.azureedge.net","ssl.kaptcha.com","tst.kaptcha.com","snrproxy.binginternal.com","snrproxyeast.binginternal.com","snrproxync.binginternal.com","snrproxysc.binginternal.com","snrproxywest.binginternal.com","cetonc.binginternal.com","cetosc.binginternal.com","cetoeast.binginternal.com","cetowest.binginternal.com","akam.bing.com","akam.staging-bing-int.com","ewlmaakam.staging-bing-int.com","akamproxyeast.staging-bing-int.com","akamproxync.staging-bing-int.com","akamproxysc.staging-bing-int.com","akamproxywest.staging-bing-int.com","cfproxync.staging-bing-int.com","cfproxyeast.staging-bing-int.com","cfproxywest.staging-bing-int.com","cjfdbemmaeeohgibnhdhlakiahifjjcf","ewlmaakam.staging-bing-int.com","bngpiglbalmenaabohcooocpnljgfemj","rwww.bing.com","vlscppe.microsoft.com","ov-df.microsoft.com","content.lifecycle.officeppe.net","content.lifecycle.office.net","pmservices.cp.microsoft.com","paymentinstruments.mp.microsoft.com","paymentinstruments-int.mp.microsoft.com","edge.payments.microsoft.com","uniblends.www.microsoft.com","login.microsoftonline.com","login.live.com","fpt.microsoft.com","cdn.fluidpreview.office.net","microsoft-api.arkoselabs.com","msn.cn","challenges.cloudflare.com","akchal.bing.com","akchal-staging.bing.com"];var __spreadArray=this&&this.__spreadArray||function(n,t,i){if(i||arguments.length===2)for(var r=0,f=t.length,u;r<f;r++)!u&&r in t||(u||(u=Array.prototype.slice.call(t,0,r)),u[r]=t[r]);return n.concat(u||Array.prototype.slice.call(t))};_w.APD=[".delve.office.com",".uservoice.com",".cdn.office.net","a.config.skype.com","abcnews.go.com","amazon.com","api.mapbox.com","apps.powerapps.com","app.powerbi.com","app.powerbi.cn","app.powerbi.de","app.powerbigov.us","b.config.skype.com","bfb","bfb-int","bing.com","bing.net","bing-int.com","bingsandbox.com","bingweathermap.azureedge.net","bloomberg.com","c.tenor.com","cbsnews.com","cdn.syndication.twimg.com","channel9.msdn.com","chinacloudapp.cn","clarity.ms","cnn.com","covid19healthbot.cdc.gov","covid19healthbot-dev.cdc.gov","ctmbing.azurefd.net","dailymotion.com","dict.bing.com.cn","downvids.com","downvids.net","edition.cnn.com","embed.vevo.com","euronews.com","facebook.com","fave.api.cnn.io","hexun.com","huffingtonpost.com","idsync.rlcdn.com","ign.com","imdb.com","latest-swx.cdn.skype.com","live.com","login.live-int.com","mashable.com","microsoft.com","microsoftonline.com","microsofttranslator.com","mathsolver.microsoft.com","msecnd.net","msftoffers.com","msit.powerbi.com","msn.com","msn.cn","mtv.com","onenote","photosynth.net","platform.bing.com","platform.twitter.com","powerbi-df.analysis-df.windows.net","r.msftstatic.com","rafd.bing.com","rafd.staging-bing-int.com","raka.bing.com","r.bing.com","r.staging-
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — AI.Ask — 17:42:25
+
+args: prompt=Identifica probabilmente il film nel video YouTube k801osUdBxI, titolo oEmbed italiano: "Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario | Film di fantascienza", canale Kutsokon Film. Cerca di determinare titolo, anno e cast usando conoscenza o indizi web; non inventare, indica confidenza.
+result: L’identificazione **più probabile** è:
+
+## *Plan 9 from Outer Space*
+- **Titolo italiano:** generalmente mantenuto come *Plan 9 from Outer Space*; talvolta reso *Piano 9 da un altro spazio*
+- **Anno:** **1957**, anche se alcune fonti/cataloghi riportano **1959**, anno della distribuzione cinematografica più ampia
+- **Regia:** Ed Wood
+- **Cast principale:**  
+  - Gregory Walcott — Jeff Trent  
+  - Mona McKinnon — Paula Trent  
+  - Tor Johnson — ispettore Daniel Clay  
+  - Maila Nurmi, alias Vampira  
+  - Bela Lugosi — l’anziano/ghoul, tramite materiale girato prima della sua morte  
+  - Tom Mason — controfigura di Lugosi  
+  - Criswell  
+  - Dudley Manlove  
+  - Joanna Lee  
+  - Tom Keene  
+  - Lyle Talbot  
+
+### Perché è il candidato più plausibile
+La combinazione «**film cult degli anni ’50**», «**classico leggendario**» e fantascienza corrisponde particolarmente bene a *Plan 9 from Outer Space*, probabilmente il cult fantascientifico più celebre del periodo. Inoltre il film circola molto spesso integralmente su YouTube perché è comunemente trattato come opera di pubblico dominio.
+
+Il titolo oEmbed, però, è volutamente generico e non contiene un’identificazione esplicita; senza poter verificare direttamente fotogrammi, descrizione completa o titoli di testa del video, non è una certezza.
+
+**Confidenza: circa 60%.**
+
+Alternative meno probabili sarebbero *Ultimatum alla Terra* (*The Day the Earth Stood Still*, 1951), *Invaders from Mars* (1953) o *Teenagers from Outer Space* (1959), ma l’uso marcato di «cult» favorisce *Plan 9*.
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:30
+
+args: url=https://www.youtube.com/get_video_info?video_id=k801osUdBxI
+result: ERROR fetching https://www.youtube.com/get_video_info?video_id=k801osUdBxI: Response status code does not indicate success: 410 (Gone).
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:30
+
+args: url=https://www.youtube.com/feeds/videos.xml?channel_id=UC
+result: ERROR fetching https://www.youtube.com/feeds/videos.xml?channel_id=UC: Response status code does not indicate success: 404 (Not Found).
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:30
+
+args: url=https://www.youtube.com/@KutsokonFilm-m5h/videos
+result: <!DOCTYPE html><html lang="it" dir="ltr"><head><style nonce="pr5GZJqf4XBodyftoUnOOA">
+a, a:link, a:visited, a:active, a:hover {
+  color: #1a73e8;
+  text-decoration: none;
+}
+body {
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+.youtubeContainerUIModernization,
+.boxUIModernization {
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px;
+}
+.signInContainerUIModernization {
+    display: flex;
+    justify-content: flex-end;
+}
+h1 {
+  color: #2c2c2c;
+  font-size: 24px;
+  hyphens: auto;
+  margin: 24px 0;
+}
+.openInNewIcon,
+.openInNewIconYouTube {
+  height: 12px;
+  width: 12px;
+  margin-bottom: -2px;
+  margin-left: 2px;
+
+  
+}
+.openInNewIcon {
+  fill: #0b57d0; // gm3-primary-blue
+}
+.openInNewIconYouTube {
+  fill: #065fd4; // yt-primary-dark-blue
+}
+.icaCallout {
+  background-color: #f8f9fa;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutGm3 {
+  background-color: #f8fafd;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.icaCalloutUIModernization,
+.icaCalloutUIModernizationGm3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  background-color: #f8f9fa;
+  padding: 12px 24px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.icaCalloutUIModernization > a {
+  color: #065fd4;  /* youtube dark-blue color */
+}
+.icaCalloutUIModernizationGm3 > a {
+  color: #065fd4;  /* youtube dark-blue color */
+  text-decoration: underline;
+}
+.subUIModernization,
+.subUIModernizationGm3,
+.contentTextUIModernization,
+.contentTextUIModernization > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernization > a,
+.contentTextUIModernization > p > a {
+  color: #065fd4;
+}
+.contentTextUIModernization > p {
+  margin: 16px 0;
+}
+.contentTextUIModernization > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+p, .sub, .contentText, .icaCallout {
+  color: #5f6368;;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+.signin {
+  text-align: right;
+}
+.signInIconContainer {
+  width: 24px;
+  height: 24px;
+  margin: 0 6px 0 -6px;
+}
+.signInIcon {
+  fill: #065fd4; /* dark-blue-color */
+}
+.signinUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  text-align: right;
+}
+.bulletUIModernization {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.signinButtonDisplayUIModernization {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+.horizontalContainerEndUIModernization {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.cardHeaderUIModernization {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.logoCenter {
+  justify-content: center;
+}
+.logoUIModernization {
+  margin-right: auto;
+}
+.youTubeHeaderUIModernization {
+ padding: 20px 24px 0;
+}
+.saveButtonContainer,
+.saveButtonContainerNarrowScreen {
+  width: 100%;
+  margin-top: 12px;
+}
+.saveButtonContainerNarrowScreenUIModernization {
+  width: 100%;
+}
+.customButtonContainer {
+  height: 20px;
+  padding: 8px 0;
+  margin-top: 8px;
+}
+.navigationCtasYoutube {
+  text-align: right;
+}
+a.button {
+  color: #fff;
+}
+a.hairlinebutton,
+a.nolinebutton{
+  color: #1a73e8;
+}
+.navigationCtasYoutube a.hairlinebutton {
+  border-color: #1a73e8;
+}
+button, .button {
+  background-color: #1a73e8;
+  border: none;
+  color: #fff;
+}
+input.button {
+  -webkit-appearance: none;
+}
+.basebutton {
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 36px;
+  margin: 12px 4px 0;
+  padding: 8px 24px;
+}
+.hairlinebutton {
+  background-color: #fff;
+  border-width: 1px;
+  border-color: #dadce0;
+  border-style: solid;
+  max-height: 15px;
+}
+.basebuttonUIModernization {
+  outline: none;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 18px;
+  cursor: pointer;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+  height: 36px;
+  min-width: 72px;
+  border-radius: 18px;
+  padding: 0 16px;
+}
+.basebuttonUIModernization:focus,
+.basebuttonUIModernization:focus-visible,
+.basebuttonUIModernization:hover:focus,
+.basebuttonUIModernization:hover:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.signInButtonUIModernization {
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  color: #065fd4;
+}
+.signInButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover {
+  background-color: #f2f8ff;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signInButtonUIModernization:hover:focus-visible {
+  background-color: #f2f8ff;
+  border: 1px solid #065fd4;
+  color: #065fd4;
+}
+.signInButtonUIModernization:active,
+.signInButtonUIModernization:active:hover,
+.signInButtonUIModernization:active:focus-visible {
+  background-color: #e5e5e5;
+  border: 1px solid transparent;
+  color: #065fd4;
+}
+.signinUIModernization a,
+.signinUIModernization a:link,
+.signinUIModernization a:visited,
+.signinUIModernization a:active,
+.signinUIModernization a:hover,
+.signinUIModernization a:focus-visible {
+  color: #065fd4;
+}
+.hairlinebuttonUIModernization {
+  background-color: #0f0f0f;
+  border: 2px solid transparent;
+  color: #fff;
+  }
+.hairlinebuttonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:hover {
+  background-color: #272727;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.hairlinebuttonUIModernization:hover:focus-visible {
+  background-color: #e7e7e7;
+  border: 2px solid transparent;
+  color: #0f0f0f;
+}
+.hairlinebuttonUIModernization:active,
+.hairlinebuttonUIModernization:active:hover,
+.hairlinebuttonUIModernization:active:focus-visible {
+  background-color: #3f3f3f;
+  border: 2px solid transparent;
+  color: #fff;
+}
+.customizeButtonContainerUIModernization {
+  display: flex;
+  text-align: center;
+}
+.customizeButtonUIModernization {
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+  border: 2px solid transparent;
+  text-align: center;
+}
+.customizeButtonUIModernization:focus-visible {
+  background-color: #fff;
+  border: 2px solid #0f0f0f;
+}
+.customizeButtonUIModernization:hover {
+  background-color: #e6e6e6;
+  border: 2px solid transparent;
+}
+.customizeButtonUIModernization:active,
+.customizeButtonUIModernization:active:hover,
+.customizeButtonUIModernization:active:focus-visible {
+  background-color: #cfcfcf;
+  border: 2px solid transparent;
+}
+a.basebuttonUIModernization.customizeButtonUIModernization,
+a.basebuttonUIModernization.customizeButtonUIModernization:link,
+a.basebuttonUIModernization.customizeButtonUIModernization:visited,
+a.basebuttonUIModernization.customizeButtonUIModernization:active,
+a.basebuttonUIModernization.customizeButtonUIModernization:focus {
+  color: #0f0f0f;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+.saveButtonUIModernization {
+  text-align: center;
+}
+.detailsButtonUIModernization {
+  margin-top: 16px;
+  min-width: 220px;
+}
+.error {
+  border: 2px solid #d93025;
+  border-radius: 5px;
+  color: #d93025;
+  margin: auto;
+  padding: 5px;
+}
+.boxUIModernization a:hover {
+  text-decoration: underline;
+}
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+.footerUIModernization a {
+  margin-left: 8px;
+  padding: 0 8px;
+}
+.footerUIModernization a,
+.footerUIModernization input,
+.footerUIModernization select {
+  color: #606060;  /* grey5 color - youtube secondary color */
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+}
+.footerUIModernization form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+#language-form,
+#language-select {
+  margin: 0 2px;
+}
+#language-select {
+  color: #757575;
+}
+.settingUIModernization {
+  border: 1px solid #dadce0;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 24px;
+  text-align: right;
+}
+.sub {
+  padding: 24px 0 34px;
+}
+hr {
+  margin: 12px -24px 12px;
+  border: 0;
+  border-top: 1px solid #dadce0;
+}
+fieldset {
+  border: none;
+  padding: 0;
+}
+label {
+  margin: 24px;
+}
+td {
+  vertical-align: top;
+}
+.setting h2, .setting h3, h3 {
+  color: #3c4043;
+  margin: 0;
+  text-align: left;
+}
+.yt-text {
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 300;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.settingUIModernization p,
+.subUIModernization > p,
+.subUIModernization > ul,
+.subUIModernizationGm3 > p,
+.subUIModernizationGm3 > ul {
+  margin: 16px 0;
+}
+.subUIModernization p:last-of-type,
+.subUIModernizationGm3 p:last-of-type {
+  margin-bottom: 0;
+}
+.settingUIModernization fieldset {
+  margin: 0;  /* removing the default margin of the fieldset element */
+}
+.subUIModernization > ul,
+.subUIModernizationGm3 > ul {
+  padding-left: 36px;
+}
+.subUIModernization > ul > li,
+.subUIModernizationGm3 > ul > li {
+  line-height: 18px;
+  margin: 8px 0;
+}
+.settingUIModernization h2 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernization > a,
+.subUIModernization > p > a {
+  color: #065fd4;
+}
+.subUIModernization,
+.subUIModernizationGm3 {
+  padding: 0 24px;
+}
+.ytMainHeaderUIModernization {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.ytTextUIModernization {
+  color: #606060;
+  font-family: 'Google Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 28px;
+  margin-left: 8px;
+  vertical-align: middle;
+  display: inline-block;
+}
+.productLogoContainer {
+  margin: auto;
+  max-width: 360px;
+}
+.ytLogoUIModernization {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+}
+.ytLogoImageUIModernization {
+  vertical-align: middle;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.horizontalSeparator {
+  margin: 12px -24px;
+}
+.horizontalSeparatorUIModernization {
+  margin: 16px -24px;
+}
+.container {
+  align-content: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 716px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin: 24px 8px 48px;
+  max-width: 700px;
+  padding: 64px 16px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.cardContentGm3 {
+  max-width: 500px;
+  align-content: center;
+}
+.icaCalloutGm3,
+.contentTextGm3,
+.contentTextGm3 > p,
+.contentTextGm3 > ul > li {
+  color: #1f1f1f; // gm3-text-primary-color
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-size: 14px;
+  text-align: left;
+}
+.setting a,
+.icaCalloutGm3 > a,
+.contentTextGm3 > a,
+.contentTextGm3 > p > a {
+  text-decoration: underline;
+  color: #0b57d0; // gm3-primary-blue
+}
+.contentTextUIModernizationGm3,
+.contentTextUIModernizationGm3 > p {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: left;
+}
+.contentTextUIModernizationGm3 > a,
+.contentTextUIModernizationGm3 > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.contentTextUIModernizationGm3 > p {
+  margin: 16px 0;
+}
+.contentTextUIModernizationGm3 > ul {
+  padding-left: 36px;
+  margin: 16px 0;
+}
+.baseButtonGm3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  margin: 4px;
+  padding: 0 24px;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+.filledButtonGm3 {
+  background-color: #0b57d0; // gm3-primary-blue
+  color: #fff;
+  border: 1px solid transparent; // Required for high-contrast mode (b/348425836)
+}
+.filledButtonGm3:focus-visible {
+  background-color: #2367d5;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:hover {
+  background-color: #1e64d4;
+  color: #fff;
+}
+.filledButtonGm3:hover:focus-visible {
+  background-color: #1e64d4;
+  color: #fff;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.filledButtonGm3:active,
+.filledButtonGm3:active:hover,
+.filledButtonGm3:active:focus-visible {
+  background-color: #3474d7;
+  color: #fff;
+}
+a.filledButtonGm3.signInButtonGm3,
+a.filledButtonGm3.signInButtonGm3:link,
+a.filledButtonGm3.signInButtonGm3:visited,
+a.filledButtonGm3.signInButtonGm3:active,
+a.filledButtonGm3.signInButtonGm3:focus {
+  color: #fff;
+  text-decoration: none;
+}
+.outlinedButtonGm3 {
+  background-color: #fff;
+  border: 1px solid #747775; // gm3-border-outline-grey
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:hover {
+  background-color: #ecf2fc;
+  color: #0b57d0; // gm3-primary-blue
+}
+.outlinedButtonGm3:hover:focus-visible {
+  background-color: #ecf2fc;
+  outline-offset: 2px;
+  outline: 2px solid #006390;
+}
+.outlinedButtonGm3:active,
+.outlinedButtonGm3:active:hover,
+.outlinedButtonGm3:active:focus-visible {
+  background-color: #d9e5f7;
+}
+a.outlinedButtonGm3.customizeButtonGm3,
+a.outlinedButtonGm3.customizeButtonGm3:link,
+a.outlinedButtonGm3.customizeButtonGm3:visited,
+a.outlinedButtonGm3.customizeButtonGm3:active,
+a.outlinedButtonGm3.customizeButtonGm3:focus {
+  color: #0b57d0; // gm3-primary-blue
+  text-decoration: none;
+}
+.customButtonContainerGm3 {
+  height: 48px;
+  min-width: 120px;
+}
+
+.detailspage {
+  margin: 24px auto 0 auto;
+  max-width: 704px;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+.detailspage h1, .detailspage h2 {
+  font-size: 22px
+}
+.sub > p,
+.sub > ul > li,
+.detailspage > p {
+  color: #1f1f1f;
+}
+.sub > a,
+.sub > p > a,
+.detailspage > a,
+.detailspage > p > a {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+.sub > h3 {
+  font-size: 14px;
+}
+.detailspageYoutube {
+  margin: 0 auto;
+  max-width: 700px;
+}
+.detailspageYoutube p{
+  color: #606060;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+.detailspageYoutube > p {
+  margin: 16px 0;
+}
+.detailspageYoutube h1{
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.detailspageYoutube h3 {
+  color: #0f0f0f;
+  font-family: Roboto, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0;
+  text-align: left;
+}
+.subUIModernizationGm3 > a,
+.subUIModernizationGm3 > p > a,
+.detailspageYoutube > a,
+.detailspageYoutube > p > a {
+  color: #065fd4;
+  text-decoration: underline;
+}
+.setting {
+  border: 1px solid #c4c7c5;
+  box-sizing: border-box;
+  border-radius: 8px;
+  margin-bottom: 11px;
+  padding: 24px 24px 20px 24px;
+  text-align: right;
+}
+.setting p {
+  color: #1f1f1f;
+}
+.settingContent {
+  width: 100%;
+}
+.settingTitleAndDescription {
+  text-align: left;
+}
+.onOffButtons > label {
+  margin: 24px 16px 24px 0;
+}
+.imgContainer {
+  vertical-align: middle;
+}
+.img {
+  width: 100%;
+  height: auto;
+}
+.footer {
+  margin-top: 48px;
+}
+.footer a {
+  margin-left: 24px;
+  white-space: nowrap;
+}
+.footer a, .footer select, .footer input {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.languagePicker,
+.languagePicker select,
+.languagePicker input,
+.languagePicker #language-select {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languagePickerYouTube,
+.languagePickerYouTube select,
+.languagePickerYouTube input,
+.languagePickerYouTube #language-select {
+  color: #606060;
+  font-size: 12px;
+  font-weight: 400;
+  display: inline-flex;
+  margin: 2px;
+}
+
+.languageMenuItem {
+  color: #444746;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media screen and (forced-colors: active) {
+  .signInIcon,
+  .openInNewIcon,
+  .openInNewIconYouTube {
+    fill: LinkText;
+  }
+}
+
+/** Narrow screen (for example a mobile device). */
+@media only screen and (max-width: 480px) {
+  body {
+    margin: 18px 14px;
+  }
+  .bodyUIModernization {
+    margin: 24px 16px;
+  }
+  .ytLogoUIModernization {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ytLogoImageUIModernization {
+    margin-bottom: 0;
+  }
+  .cardHeaderUIModernization {
+    justify-content: space-between;
+  }
+  .ytTextUIModernization {
+    margin-left: 0;
+    margin-top: -4px;
+  }
+  .settingUIModernization {
+    padding: 16px;
+  }
+  .settingUIModernization p {
+    margin-top: 8px;
+  }
+  .subUIModernization,
+  .subUIModernizationGm3 {
+    padding: 0;
+  }
+  .horizontalSeparatorUIModernization {
+    margin: 16px 0;
+  }
+  .footer form {
+    margin-bottom: 3px;
+    display: block;
+  }
+  .imgContainer {
+    text-align: center;
+    vertical-align: middle;
+    max-width: 232.5px;
+    max-height: 84px;
+  }
+  .img {
+    max-width: 232.5px;
+    max-height: 84px;
+    margin-bottom: 16px;
+  }
+  button, .button {
+    width:100%;
+  }
+  .basebutton {
+    margin: 12px 0 0;
+  }
+  .hideOnSmallWidth {
+    display: none;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: inline-block;
+  }
+  .saveButtonContainer {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: none;
+  }
+  .navigationCtasYoutube a.hairlinebutton {
+    display: block;
+    text-align: center;
+  }
+  .detailsButtonUIModernization,
+  .saveButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+    margin-bottom: 16px;
+  }
+  .customizeButtonUIModernization {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+  .box {
+    margin: 0;
+    padding: 20px 16px;
+  }
+  .customButtonContainerGm3 {
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+  }
+}
+
+@media only screen and (max-width: 380px) {
+  .imgContainer {
+    min-width: 72px;
+  }
+}
+
+/** Normal/non-narrow screen. */
+@media not screen and (max-width: 480px) {
+  body {
+    margin: 18px 25px;
+  }
+  .bodyUIModernization {
+    margin: 24px;
+  }
+  .boxUIModernization {
+    border: 1px solid #dadce0; /* grey-300 color */
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .signInContainerUIModernization {
+    margin-bottom: 24px;
+  }
+  .footer form {
+    display: inline;
+  }
+  .imgContainer {
+    width: 50%;
+  }
+  button, .button {
+    width: auto;
+  }
+  .searchButton {
+    min-width: 182px;
+  }
+  .detailsButton,
+  .detailsButtonGm3 {
+    min-width: 220px;
+  }
+  .hideOnNormalWidth {
+    display: none;
+  }
+  .saveButtonContainer {
+    display: inline-block;
+  }
+  .saveButtonContainerNarrowScreen,
+  .saveButtonContainerNarrowScreenUIModernization {
+    display: none;
+  }
+  .saveButtonContainerUIModernization {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+  .saveButtonUIModernization {
+    margin-left: 8px;
+  }
+  .box {
+    align-items: center;
+  }
+  .detailspage {
+    padding-top: 48px;
+  }
+}
+</style><title>Prima di continuare su YouTube</title><meta name="viewport" content="initial-scale=1, maximum-scale=5, width=device-width"><link rel="shortcut icon" href="//www.google.com/favicon.ico"></head><body class="bodyUIModernization"><div role="main"><div class="signInContainerUIModernization"><div class="signinUIModernization"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd%3D1&amp;gae=cb-" class="basebuttonUIModernization signInButtonUIModernization signinButtonDisplayUIModernization hideOnSmallWidth"><div class="signInIconContainer"><svg class="signInIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z"/></svg></div>Accedi</a></div></div><div class="youtubeContainerUIModernization"><div class="boxUIModernization"><div class="cardHeaderUIModernization"><div class="ytLogoUIModernization"><img src="//www.gstatic.com/ac/cb/cb_yt_logo_d_header_118x26_4dfe7c3d17767ffd2294ae90fb54337e.png" srcset="//www.gstatic.com/ac/cb/cb_yt_logo_d_header_236x52_32f50a7f5baad56e4faf48252fbc19d6.png 2x" width="93" height="20" class="ytLogoImageUIModernization" alt="YouTube"> <span class="ytTextUIModernization">Una società Google</span></div><div class="signinUIModernization"><a href="https://accounts.google.com/ServiceLogin?hl=it&amp;continue=https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd%3D1&amp;gae=cb-" class="basebuttonUIModernization signInButtonUIModernization signinButtonDisplayUIModernization hideOnNormalWidth"><div class="signInIconContainer"><svg class="signInIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z"/></svg></div>Accedi</a></div></div><h1><div class="ytMainHeaderUIModernization">Prima di continuare su YouTube</div></h1><div class=""><div class="icaCalloutUIModernizationGm3">Ricordiamo che i nostri servizi sono finanziati principalmente tramite la pubblicazione di annunci. Scopri di più su come utilizziamo i <a href="https://howwemakemoney.withgoogle.com/it" target="_blank">dati per la pubblicità<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIconYouTube" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a>.</div><div class="contentTextUIModernizationGm3"><p>Usiamo <a href="https://policies.google.com/technologies/cookies?hl=it&utm_source=ucb" target="_blank">cookie<span aria-label=" (Si apre in una nuova scheda)"><svg class="openInNewIconYouTube" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M216-144q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h264v72H216v528h528v-264h72v264q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm171-192-51-51 357-357H576v-72h240v240h-72v-117L387-336Z"/></svg></span></a> e dati, inclusi gli indirizzi IP, per</p><ul><li class="bulletUIModernization">fornire e gestire i servizi Google;</li><li class="bulletUIModernization">monitorare le interruzioni dei servizi e proteggere da spam, attività fraudolente e abusi;</li><li class="bulletUIModernization">misurare il coinvolgimento del pubblico e le statistiche dei siti per capire come vengono usati i nostri servizi e per migliorarne la qualità.</li></ul><p>Se scegli "Accetta tutto", useremo cookie e dati, inclusi gli indirizzi IP, anche per</p><ul><li class="bulletUIModernization">sviluppare nuovi servizi e migliorarli;</li><li class="bulletUIModernization">pubblicare annunci e valutarne l'efficacia;</li><li class="bulletUIModernization">mostrare contenuti personalizzati, in base alle tue impostazioni;</li><li class="bulletUIModernization">mostrare annunci personalizzati, in base alle tue impostazioni.</li></ul><p>Se scegli "Rifiuta tutto", non useremo cookie o indirizzi IP per queste finalità aggiuntive.</p><p>I contenuti e gli annunci non personalizzati sono basati, ad esempio, sui contenuti che stai guardando e sulla tua posizione (la pubblicazione di annunci è basata sulla posizione generica). I contenuti e gli annunci personalizzati possono includere anche consigli relativi a video, una home page di YouTube personalizzata e annunci mirati basati sull'attività passata, ad esempio i video guardati e le ricerche eseguite su YouTube. Usiamo cookie e dati anche per adattare l'esperienza in base all'età, se pertinente.</p><p>Seleziona "Altre opzioni" per avere ulteriori informazioni, inclusi dettagli sulla gestione delle impostazioni della privacy. Puoi anche visitare g.co/privacytools in qualsiasi momento.</p></div></div><div class="navigationCtasYoutube"><div class="saveButtonContainerUIModernization"><div class="customizeButtonContainerUIModernization"><a href="https://consent.youtube.com/dl?continue=https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd%3D1&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=yt&amp;src=1&amp;escs=AZ-r6Z5gNQcQlubRR0BfR_5cKsPmOyVy-lO6yVFo3_cx06qjiML5NHLN2-_YP1zol4QJispRxnd6XVxDJBIAPj_ZrkGYOhLDmjTt" class="basebuttonUIModernization customizeButtonUIModernization">Altre opzioni</a></div><form action="https://consent.youtube.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5gNQcQlubRR0BfR_5cKsPmOyVy-lO6yVFo3_cx06qjiML5NHLN2-_YP1zol4QJispRxnd6XVxDJBIAPj_ZrkGYOhLDmjTt"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Rifiuta tutto"/></form><form action="https://consent.youtube.com/save" method="POST" style="display:inline;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5gNQcQlubRR0BfR_5cKsPmOyVy-lO6yVFo3_cx06qjiML5NHLN2-_YP1zol4QJispRxnd6XVxDJBIAPj_ZrkGYOhLDmjTt"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_ytc" value="true"><input type="hidden" name="set_apyt" value="true"><input type="submit" value="Accetta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Accetta tutto"/></form></div><div class="saveButtonContainerNarrowScreenUIModernization"><form action="https://consent.youtube.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5gNQcQlubRR0BfR_5cKsPmOyVy-lO6yVFo3_cx06qjiML5NHLN2-_YP1zol4QJispRxnd6XVxDJBIAPj_ZrkGYOhLDmjTt"><input type="hidden" name="set_eom" value="false"><input type="hidden" name="set_ytc" value="true"><input type="hidden" name="set_apyt" value="true"><input type="submit" value="Accetta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Accetta tutto"/></form><form action="https://consent.youtube.com/save" method="POST" style="display:block;"><input type="hidden" name="bl" value="boq_identityfrontenduiserver_20260805.05_p0"><input type="hidden" name="x" value="8"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd=1"><input type="hidden" name="hl" value="it"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5gNQcQlubRR0BfR_5cKsPmOyVy-lO6yVFo3_cx06qjiML5NHLN2-_YP1zol4QJispRxnd6XVxDJBIAPj_ZrkGYOhLDmjTt"><input type="hidden" name="set_eom" value="true"><input type="submit" value="Rifiuta tutto" class="basebuttonUIModernization hairlinebuttonUIModernization saveButtonUIModernization" aria-label="Rifiuta tutto"/></form><a href="https://consent.youtube.com/dl?continue=https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd%3D1&amp;gl=IT&amp;hl=it&amp;cm=2&amp;pc=yt&amp;src=1&amp;escs=AZ-r6Z5gNQcQlubRR0BfR_5cKsPmOyVy-lO6yVFo3_cx06qjiML5NHLN2-_YP1zol4QJispRxnd6XVxDJBIAPj_ZrkGYOhLDmjTt" class="basebuttonUIModernization customizeButtonUIModernization" aria-label="Altre opzioni  per le impostazioni di personalizzazione e i cookie">Altre opzioni</a></div></div></div><div class="footerUIModernization"><form action="https://consent.youtube.com/ml" method="get" class="languagePickerYouTube"><select id="language-select" name="hl" aria-label="Lingua: Italiano"><option class="" value="af">Afrikaans</option><option class="" value="az">azərbaycan</option><option class="" value="bs">bosanski</option><option class="" value="ca">català</option><option class="" value="cs">Čeština</option><option class="" value="cy">Cymraeg</option><option class="" value="da">Dansk</option><option class="" value="de">Deutsch</option><option class="" value="et">eesti</option><option class="" value="en-GB">English&nbsp;(United Kingdom)</option><option class="" value="en">English&nbsp;(United States)</option><option class="" value="es">Español&nbsp;(España)</option><option class="" value="es-419">Español&nbsp;(Latinoamérica)</option><option class="" value="eu">euskara</option><option class="" value="fil">Filipino</option><option class="" value="fr-CA">Français&nbsp;(Canada)</option><option class="" value="fr">Français&nbsp;(France)</option><option class="" value="ga">Gaeilge</option><option class="" value="gl">galego</option><option class="" value="hr">Hrvatski</option><option class="" value="id">Indonesia</option><option class="" value="zu">isiZulu</option><option class="" value="is">íslenska</option><option class="" value="it" selected>Italiano</option><option class="" value="sw">Kiswahili</option><option class="" value="lv">latviešu</option><option class="" value="lt">lietuvių</option><option class="" value="hu">magyar</option><option class="" value="ms">Melayu</option><option class="" value="nl">Nederlands</option><option class="" value="no">norsk</option><option class="" value="uz">o‘zbek</option><option class="" value="pl">polski</option><option class="" value="pt-BR">Português&nbsp;(Brasil)</option><option class="" value="pt-PT">Português&nbsp;(Portugal)</option><option class="" value="ro">română</option><option class="" value="sq">shqip</option><option class="" value="sk">Slovenčina</option><option class="" value="sl">slovenščina</option><option class="" value="sr-Latn">srpski (latinica)</option><option class="" value="fi">Suomi</option><option class="" value="sv">Svenska</option><option class="" value="vi">Tiếng Việt</option><option class="" value="tr">Türkçe</option><option class="" value="el">Ελληνικά</option><option class="" value="be">беларуская</option><option class="" value="bg">български</option><option class="" value="ky">кыргызча</option><option class="" value="kk">қазақ тілі</option><option class="" value="mk">македонски</option><option class="" value="mn">монгол</option><option class="" value="ru">Русский</option><option class="" value="sr">српски</option><option class="" value="uk">Українська</option><option class="" value="ka">ქართული</option><option class="" value="hy">հայերեն</option><option class="" value="iw">עברית</option><option class="" value="ur">اردو</option><option class="" value="ar">العربية</option><option class="" value="fa">فارسی</option><option class="" value="am">አማርኛ</option><option class="" value="ne">नेपाली</option><option class="" value="mr">मराठी</option><option class="" value="hi">हिन्दी</option><option class="" value="as">অসমীয়া</option><option class="" value="bn">বাংলা</option><option class="" value="pa">ਪੰਜਾਬੀ</option><option class="" value="gu">ગુજરાતી</option><option class="" value="or">ଓଡ଼ିଆ</option><option class="" value="ta">தமிழ்</option><option class="" value="te">తెలుగు</option><option class="" value="kn">ಕನ್ನಡ</option><option class="" value="ml">മലയാളം</option><option class="" value="si">සිංහල</option><option class="" value="th">ไทย</option><option class="" value="lo">ລາວ</option><option class="" value="my">မြန်မာ</option><option class="" value="km">ខ្មែរ</option><option class="" value="ko">한국어</option><option class="" value="ja">日本語</option><option class="" value="zh-CN">简体中文</option><option class="" value="zh-TW">繁體中文</option><option class="" value="zh-HK">繁體中文&nbsp;(香港)</option></select><input type="hidden" name="oldhl" value="it"><input type="hidden" name="gl" value="IT"><input type="hidden" name="m" value="0"><input type="hidden" name="app" value="0"><input type="hidden" name="pc" value="yt"><input type="hidden" name="continue" value="https://www.youtube.com/@KutsokonFilm-m5h/videos?cbrd=1"><input type="hidden" name="src" value="1"><input type="hidden" name="cm" value="2"><input type="hidden" name="escs" value="AZ-r6Z5gNQcQlubRR0BfR_5cKsPmOyVy-lO6yVFo3_cx06qjiML5NHLN2-_YP1zol4QJispRxnd6XVxDJBIAPj_ZrkGYOhLDmjTt"><input type="submit" value="Cambio della lingua"></form><div class="footerLinks"><a href="https://policies.google.com/privacy?hl=it&utm_source=ucb" target="_blank">Privacy</a><a href="https://policies.google.com/terms?hl=it&utm_source=ucb" target="_blank">Termini</a></div></div></div></div></body></html>
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:36
+
+args: url=https://www.youtube.com/api/timedtext?v=k801osUdBxI&type=list
+result: 
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:36
+
+args: url=https://www.youtube.com/api/timedtext?v=k801osUdBxI&lang=it&fmt=vtt
+result: 
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:37
+
+args: url=https://www.youtube.com/api/timedtext?v=k801osUdBxI&lang=en&fmt=vtt
+result: 
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:37
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/embed/k801osUdBxI&format=json
+result: ERROR fetching https://www.youtube.com/oembed?url=https://www.youtube.com/embed/k801osUdBxI&format=json: Response status code does not indicate success: 404 (Not Found).
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:44
+
+args: url=https://www.youtube.com/embed/k801osUdBxI
+result: <!DOCTYPE html><html lang="it" dir="ltr" data-cast-api-enabled="true"><head><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><script nonce="1CYVvNpfKmW2wwFKmRNHyw">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><style name="www-roboto" nonce="VLJHrHbmzSakNpxu82KSSQ">@font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf)format('truetype');}@font-face{font-family:'Roboto';font-style:normal;font-weight:500;font-stretch:normal;src:url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf)format('truetype');}</style><script name="www-roboto" nonce="1CYVvNpfKmW2wwFKmRNHyw">if (document.fonts && document.fonts.load) {document.fonts.load("400 10pt Roboto", "I"); document.fonts.load("500 10pt Roboto", "I");}</script><link rel="stylesheet" href="/s/player/854a788e/www-player.css" name="www-player" nonce="VLJHrHbmzSakNpxu82KSSQ"><link rel="stylesheet" href="/s/_/ytembeds/_/ss/k=ytembeds.base.HJ7_onVj1K4.L.X.O/am=AAAAgA/d=1/rs=AGKMywGFo4M25SbrZEg2JqtNm8-9suXS-A/m=root,base" name="embed-ui" nonce="VLJHrHbmzSakNpxu82KSSQ"><style nonce="VLJHrHbmzSakNpxu82KSSQ">html {overflow: hidden;}body {font: 12px Roboto, Arial, sans-serif; background-color: #000; color: #fff; height: 100%; width: 100%; overflow: hidden; position: absolute; margin: 0; padding: 0;}#player {width: 100%; height: 100%;}h1 {text-align: center; color: #fff;}h3 {margin-top: 6px; margin-bottom: 3px;}.player-unavailable {position: absolute; top: 0; left: 0; right: 0; bottom: 0; padding: 25px; font-size: 13px; background: url(/img/meh7.png) 50% 65% no-repeat;}.player-unavailable .message {text-align: left; margin: 0 -5px 15px; padding: 0 5px 14px; border-bottom: 1px solid #888; font-size: 19px; font-weight: normal;}.player-unavailable a {color: #167ac6; text-decoration: none;}</style><script nonce="1CYVvNpfKmW2wwFKmRNHyw">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="1CYVvNpfKmW2wwFKmRNHyw">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+ytcfg.set({"CLIENT_CANARY_STATE":"holdback","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","EVENT_ID":"dKt0as3nCo6aur4Pkc6cwA8","EXPERIMENT_FLAGS":{"ab_det_apm":true,"ab_det_el_h":true,"action_companion_center_align_description":true,"allow_skip_networkless":true,"always_send_and_write":true,"att_web_record_metrics":true,"attmusi":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"config_age_report_killswitch":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"deprecate_pair_servlet_enabled":true,"desktop_sparkles_light_cta_button":true,"disable_child_node_auto_formatted_strings":true,"disable_log_to_visitor_layer":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"embeds_desktoff_nonmobile_eligible":true,"embeds_desktoff_nonmobile_enabled":true,"embeds_desktoff_save_user_volume":true,"embeds_desktop_enable_volume_slider":true,"embeds_enable_channel_subscribe_deprecation":true,"embeds_enable_delay_controls_hide":true,"embeds_enable_eid_enforcement_for_youtube":true,"embeds_enable_emc3ds_pfp":true,"embeds_muted_autoplay_sound_fix":true,"embeds_web_updated_shorts_definition_fix":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_m0_logging_fixes":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mini_guide_downloads_item":true,"enable_mixed_direction_formatted_strings":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_network_request_logging_on_game_events":true,"enable_new_paid_product_placement":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_ptc_home_location_on_web":true,"enable_pv_screen_modern_text":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_effect_pivot_url":true,"enable_shorts_new_carousel":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_shorts_audio_track":true,"enable_web_tiered_gel":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"hide_channel_creation_title_for_mweb":true,"high_ccv_client_side_caching_h5":true,"html5_disable_airplay_button_for_mweb":true,"html5_log_trigger_events_with_debug_data":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"json_condensed_response":true,"kevlar_filter_unknown_source":true,"kevlar_gel_error_routing":true,"kevlar_trim_player_behavior":true,"kevlar_watch_cinematics":true,"limit_ytcsi_debug_array_size":true,"live_chat_enable_rta_manager":true,"log_click_with_layer_from_element_in_command_handler":true,"maw_enable_network_machine":true,"maw_network_machine_raw_request":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_delhi_player":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"networkless_logging":true,"no_client_ve_attach_unless_shown":true,"pageid_as_header_web":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_use_player_api_context":true,"player_controls_volume_controls_use_player_props":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"qoe_send_and_write":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"roscas":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"shell_load_gcf":true,"shorten_initial_gel_batch_timeout":true,"shorts_enable_reel_carousel":true,"should_use_yt_voice_endpoint_in_kaios":true,"smarter_ve_dedupping":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_api_url":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_button_or_anchor_list_item":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_comment_panel_easy_expand":true,"web_csi_action_sampling_enabled":true,"web_dedupe_ve_grafting":true,"web_disable_backdrop_filter":true,"web_disable_chip_view_model_mutation":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_ask_disclaimer_update":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_lazy_css":true,"web_enable_thumbnail_overlay_alignment":true,"web_fix_teaser_scroll_bug":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_hide_your_data_on_automotive":true,"web_imp_enable_csi_start_tick":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_non_navigating_atag":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_updated_entrypoint":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_remove_snackbar_actions":true,"web_section_list_renderer_wrapped_contents":true,"web_shorts_audio_track_picker":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_wn_shelf_header_tuning":true,"web_typography_changes_sd_redesign":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_watch_controls_state_signals":true,"webfe_mweb_watch_microdata":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"wug_networking_gzip_request":true,"H5_async_logging_delay_ms":30000.0,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_opacity":0.4,"log_window_onerror_fraction":0.1,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_system_health_fraction":0.01,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":500,"autoplay_pause_by_lact_sec":0,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"embeds_widget_poll_interval_ms":0,"endemic_high_ccv_smearing_max_window_seconds":60,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":60000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"html5_embeds_seek_on_video_frame_stall_delay_ms":1000,"initial_gel_batch_timeout":2000,"max_body_size_to_compress":500000,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":5000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"play_ping_interval_ms":10000,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"web_ai_search_rollout_version":1,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":10000,"web_logging_max_batch":100,"web_max_tracing_events":50,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_tracing_session_replay":0,"wil_icon_max_concurrent_fetches":9999,"ytcsi_debug_max_size":100,"ytidb_remake_db_retries":1,"ytidb_reopen_db_retries":0,"WebClientReleaseProcessCritical__youtube_embeds_client_version_override":"","WebClientReleaseProcessCritical__youtube_embeds_web_client_version_override":"","debug_forced_internalcountrycode":"","enable_web_media_service":"DISABLED","il_payload_scraping":"","live_chat_unicode_emoji_json_url":"https://www.gstatic.com/youtube/img/emojis/emojis-svg-9.json","mweb_deep_link_feature_tag_suffix":"51831615","mweb_enable_shorts_innertube_player_prefetch_trigger":"NONE","mweb_fp_dpad":"home,search,browse,channel,create_channel,experiments,settings,trending,oops,404,paid_memberships,sponsorship,premium,shorts","mweb_fp_dpad_linear_navigation":"","mweb_fp_dpad_linear_navigation_visitor":"","mweb_fp_dpad_visitor":"","mweb_preload_video_by_player_vars":"","place_pivot_triggering_container_alternate":"","place_pivot_triggering_counterfactual_container_alternate":"","service_worker_push_force_notification_prompt_tag":"1","service_worker_scope":"/","suggest_exp_str":"","web_client_version_override":"","endemic_high_ccv_smearing_allowed_video_ids":["OJlwIdoFz9A","ArKbAx1K-2U","m_dhMSvUCIc","C1DhpJ07ZuE","Nq2wYlWFucg","JC7f3EUDaqw","vr3XyVCR4T0","gCNeDWCI0vo","kBTudm4geMs","FxsfVX6B1Mk","ylYJSBUgaMA","VWhQ6xspnSc","RHUauMcYlX0","cb12KmMMDJA","WJxEj_hrpSg","euhY-tmg9x8","TlIVI2EW7R0","MINfvOX4BzI","yHmPWzkhcZ8","p3w1vO9Xv24","VlaCnp1fxI8","-OfA04BD4GA","1odY3IYsNno","wiTTrVqRVDw","Dfm2rB-nQ9Y","Qm1Ftz8lVnI","9itAxq_SGDM","yFI3wpXy4zA","Py5JYZXJvzo","b4tE5aKhtlg","5JDxjsAVaGk","eUmfGPazuEM","W8nThq62Vb4","VLjvS3uflXc","BfdLKvJBM_c","weLXdwVjSxs","2Ja-uPOkz7I","A9QBVFEYxOQ","k-ZFQkkHUfc","wuu0D20AZqI","_HviSyC7zSU","__xOz_Q3qR4","w2sB87jLE1I","8rTTEMdMh8Q","-k6mpgmxerU","97cknrJyLWg","2FItVyxLNNc","otnxfcsGE-Y","s9xL1DpBsfQ","wfAGBVgUrro","nXH6TxQ-si8","WiI1Xg_nEu8","3flasGVUrCA","eDY_He92lcU","a47ckXKZjxI","I6WRXeKZK64","T9J5DqP2DKw","Ktk_I0pUpG8","eQ2czGqOCPg","hLmU49hmZ4c","7f7MgaME7Sc","QB5BNdBFujE","AGhtMU_fi70","p2RaQURRAwA","mz__EMYpWPw","6jhLuSQVIxU","rC83v_uuIqo","6DaGdJR_eLg","cm43uXjfvZY","Y1JsPpm2bmQ","z097jPyKeeo","TYVZWUTjkx0","VHaAvenfTDk","tv9OU_5Q0pQ","6oKCvzm6Hmg","BEFUERhT0n0","uTN-eu0-OXE","hbaprhR7zTo","2CV0V-oMNFM","u8dSOKoNJp0","H8MqqwmFsxY","IskkmNPJdUk","X9H_EzpDGXQ"],"kevlar_command_handler_command_banlist":[],"mini_app_ids_without_game_ready":["UgkxHHtsak1SC8mRGHMZewc4HzeAY3yhPPmJ","Ugkx7OgzFqE6z_5Mtf4YsotGfQNII1DF_RBm"],"web_op_signal_type_banlist":[],"web_tracing_enabled_spans":["event","command"]},"GAPI_HINT_PARAMS":"m;/_/scs/abc-static/_/js/k\u003dgapi.gapi.en.54_HDveOtkQ.O/d\u003d1/rs\u003dAHpOoo9QufOdPYTRkbTJadTW6smsxlWLMw/m\u003d__features__","GAPI_HOST":"https://apis.google.com","GAPI_LOCALE":"it_IT","GL":"IT","HL":"it","HTML_DIR":"ltr","HTML_LANG":"it-IT","INNERTUBE_API_KEY":"AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8","INNERTUBE_API_VERSION":"v1","INNERTUBE_CLIENT_NAME":"WEB_EMBEDDED_PLAYER","INNERTUBE_CLIENT_VERSION":"2.20260805.01.00-canary_control_2.20260806.01.00","INNERTUBE_CONTEXT":{"client":{"hl":"it","gl":"IT","remoteHost":"151.71.189.101","deviceMake":"","deviceModel":"","visitorData":"CgtxMGxuT1pucExqVSj01tLTBjIoCgJJVBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgGGLfAgrcAjIwLllUPWU3a0JTdmhFM2F3TDgzaXV3NGYybUxNYzFjNFZYclV6ZlFpNDRGWW01ek1uY2NEdFg5NXJ0NkZzVWZsQXViUUJKWlVUN3VHM3JqSmx3Z21tOG51S3ZrLU0weHA5b2tFVDVNbERtc3JpSllmeWkxamktYzZfZzdWemNxVnZ1a0lBVjJVWG9DaTZTcjVSTTVFdXJZcUxEd2FrWkZaTDFESlRxQ0o4QTZoMndrZF9NNjRDeW02bTFnUEYzcjBQNFluMm00UnhkY3BWdXpILXQ4bGI4b3JGQTNFNjJCUmpJS1NjdVFPV2NLZHFLTGEzcmM0T0hZM0xjVXdaNDNTS2tSVG9zdnhQYXhDTjdDOHQyd0FKbTU1YjdwT1Z6WWFWeWhXZWZnY1A0cmpXVzlpakZqbkh1WTdlT2xTOTV1QkpqeVdnMW8wdUY5bnFpSllyTjBRS0RfZTA2UQ%3D%3D","userAgent":"RalfAI/1.0,gzip(gfe)","clientName":"WEB_EMBEDDED_PLAYER","clientVersion":"2.20260805.01.00-canary_control_2.20260806.01.00","osVersion":"","originalUrl":"https://www.youtube.com/embed/k801osUdBxI","platform":"DESKTOP","clientFormFactor":"UNKNOWN_FORM_FACTOR","configInfo":{"appInstallData":"CPTW0tMGEKSh0hwQn8-AExD299EcENr3zhwQ8N7RHBC9mbAFELf4gBMQ8bTQHBCu1s8cEIv3zxwQ_LLOHBCZjbEFEParsAUQibDOHBCBzc4cEOn40RwQwY_QHBDevM4cEMr7gBMQpKnRHBD7m9IcEL6E0RwQqIOBExDNiLgiEIuHuCIQpI7SHBD8i9IcEMuT0hwQuOTOHBCdhrgiEMzfrgUQ2oXQHBDgt9EcEIeszhwQndCwBRCbldIcEL22rgUQr4bPHBCDh7giEOfr0RwQABCIkNEcEMn2gBMQvYqwBRC58NEcEIbhgBMQvKTQHBDV9oATELOd_xIQi5HSHBDszdAcEPTp0RwqbENBTVNUQlZQLVpxLURMaVVFcFFDbkE3NUZaMEY0UmFNMEEtekMtUUc4UVhlQlFBelhPcXc2UXN5b0t3RUE1Q3VBX3NtdHVRRzVJVVhuT1lFaUZ6WjFRWGRMT1ZHeE1BR2llWGhIdHNHSFFjPTAA"},"deviceExperimentId":"ChxOelkzTURrME5EVTRNRFExT0RFMU16QTNNZz09EPTW0tMGGPTW0tMG","rolloutToken":"CLeX5syJpe6MFhDj2-3iq4yWAxjJhrbpq4yWAw%3D%3D"},"user":{"lockedSafetyMode":false},"request":{"useSsl":true},"clickTracking":{"clickTrackingParams":"IhMIzfG16auMlgMVDo3OAR0RJwf4"},"thirdParty":{"embeddedPlayerContext":{"embeddedPlayerEncryptedContext":"ACmblBWM2xduqbFI6UNm-Qm-k4EQt0GWoJDK-STqECsuqCzVdbmSpF6XQIu3jFRVSBtIDB8Lxhr7ZtrkJwaxHRVJrkY","ancestorOriginsSupported":false}}},"INNERTUBE_CONTEXT_CLIENT_NAME":56,"INNERTUBE_CONTEXT_CLIENT_VERSION":"2.20260805.01.00-canary_control_2.20260806.01.00","INNERTUBE_CONTEXT_GL":"IT","INNERTUBE_CONTEXT_HL":"it","LATEST_ECATCHER_SERVICE_TRACKING_PARAMS":{"client.name":"WEB_EMBEDDED_PLAYER","client.jsfeat":"es5"},"LOGGED_IN":false,"PAGE_BUILD_LABEL":"youtube.embeds.web_20260805_01_RC00","PAGE_CL":959481687,"SERVER_NAME":"WebFE","VISITOR_DATA":"CgtxMGxuT1pucExqVSj01tLTBjIoCgJJVBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgGGLfAgrcAjIwLllUPWU3a0JTdmhFM2F3TDgzaXV3NGYybUxNYzFjNFZYclV6ZlFpNDRGWW01ek1uY2NEdFg5NXJ0NkZzVWZsQXViUUJKWlVUN3VHM3JqSmx3Z21tOG51S3ZrLU0weHA5b2tFVDVNbERtc3JpSllmeWkxamktYzZfZzdWemNxVnZ1a0lBVjJVWG9DaTZTcjVSTTVFdXJZcUxEd2FrWkZaTDFESlRxQ0o4QTZoMndrZF9NNjRDeW02bTFnUEYzcjBQNFluMm00UnhkY3BWdXpILXQ4bGI4b3JGQTNFNjJCUmpJS1NjdVFPV2NLZHFLTGEzcmM0T0hZM0xjVXdaNDNTS2tSVG9zdnhQYXhDTjdDOHQyd0FKbTU1YjdwT1Z6WWFWeWhXZWZnY1A0cmpXVzlpakZqbkh1WTdlT2xTOTV1QkpqeVdnMW8wdUY5bnFpSllyTjBRS0RfZTA2UQ%3D%3D","WEB_PLAYER_CONTEXT_CONFIGS":{"WEB_PLAYER_CONTEXT_CONFIG_ID_EMBEDDED_PLAYER":{"rootElementId":"movie_player","jsUrl":"/s/player/854a788e/player_embed.vflset/it_IT/base.js","cssUrl":"/s/player/854a788e/www-player.css","contextId":"WEB_PLAYER_CONTEXT_CONFIG_ID_EMBEDDED_PLAYER","eventLabel":"embedded","contentRegion":"IT","hl":"it_IT","hostLanguage":"it","innertubeApiKey":"AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8","innertubeApiVersion":"v1","innertubeContextClientVersion":"2.20260805.01.00-canary_control_2.20260806.01.00","device":{"brand":"","model":"","platform":"DESKTOP","interfaceName":"WEB_EMBEDDED_PLAYER","interfaceVersion":"2.20260805.01.00-canary_control_2.20260806.01.00"},"serializedExperimentIds":"24004644,51063643,51098299,51146015,51222973,51340662,51349914,51353393,51366423,51389629,51459424,51490331,51493208,51505436,51530495,51534669,51565115,51583821,51605258,51609829,51615065,51622845,51624036,51635954,51638271,51638932,51648336,51672162,51681662,51683502,51729217,51737134,51742828,51778340,51798928,51803587,51833241,51842422,51857838,51887880,51895405,51895771,51901437,51902605,51902977,51910736,51927188,51929568,51939703,51945056,51954922,51956518,51957445,51959694,51959809,51959967,51971776,51973819,51983366,51984717,51984827,51985580,52002806,52012523,52013932,52013942,52016136,52016324,52020031,52023332,52026586,52027099,52027751,52027753,52035644,52040385,52043227,52046518,52047146,52047685,52047687,52047690,52049421,52063677,52064135,52065017,52065590,52071487,52075922,52079161,52079164,52089950,52092087,52096507,52096926,52098685,52103089,52104786,52105544,52117522","serializedExperimentFlags":"H5_async_logging_delay_ms\u003d30000.0\u0026a11y_h5_associate_survey_question\u003dtrue\u0026ab_det_apm\u003dtrue\u0026ab_det_el_h\u003dtrue\u0026action_companion_center_align_description\u003dtrue\u0026ad_pod_disable_companion_persist_ads_quality\u003dtrue\u0026allow_autohide_on_paused_videos\u003dtrue\u0026allow_drm_override\u003dtrue\u0026allow_live_autoplay\u003dtrue\u0026allow_poltergust_autoplay\u003dtrue\u0026allow_skip_networkless\u003dtrue\u0026allow_vp9_1080p_mq_enc\u003dtrue\u0026always_cache_redirect_endpoint\u003dtrue\u0026always_send_and_write\u003dtrue\u0026annotation_module_vast_cards_load_logging_fraction\u003d0.0\u0026assign_drm_family_by_format\u003dtrue\u0026att_web_record_metrics\u003dtrue\u0026attach_experiment_propagation_context_to_config\u003dtrue\u0026attmusi\u003dtrue\u0026autoplay_time\u003d10000\u0026autoplay_time_for_fullscreen\u003d-1\u0026autoplay_time_for_music_content\u003d-1\u0026bg_vm_reinit_threshold\u003d7200000\u0026block_tvhtml5_simply_embedded\u003dtrue\u0026blocked_packages_for_sps\u003d[]\u0026botguard_async_snapshot_timeout_ms\u003d3000\u0026bypass_license_check_for_inline_muted\u003dtrue\u0026captions_url_add_ei\u003dtrue\u0026check_navigator_accuracy_timeout_ms\u003d0\u0026check_playability_status_in_fillers\u003dtrue\u0026client_ui_enable_multi_track_audio_on_web_embedded_player\u003dtrue\u0026compression_disable_point\u003d10\u0026cow_optimize_idom_compat\u003dtrue\u0026csi_on_gel\u003dtrue\u0026custom_active_view_tos_timeout_ms\u003d3600000\u0026dash_manifest_version\u003d5\u0026debug_bandaid_hostname\u003d\u0026debug_bandaid_port\u003d0\u0026debug_sherlog_username\u003d\u0026dedupping_server_ve\u003dtrue\u0026delhi_fast_follow_autonav_toggle\u003dtrue\u0026delhi_modern_player_default_thumbnail_percentage\u003d0.0\u0026delhi_modern_player_faster_autohide_delay_ms\u003d2000\u0026delhi_modern_player_pause_thumbnail_percentage\u003d0.6\u0026delhi_modern_web_player_blending_mode\u003d\u0026delhi_modern_web_player_disable_frosted_glass\u003dtrue\u0026delhi_modern_web_player_horizontal_volume_controls\u003dtrue\u0026delhi_modern_web_player_lhs_volume_controls\u003dtrue\u0026delhi_modern_web_player_responsive_compact_controls_threshold\u003d0\u0026deprecate_captions_track_count_display\u003dtrue\u0026deprecate_delay_ping\u003dtrue\u0026deprecate_pair_servlet_enabled\u003dtrue\u0026desktop_sparkles_light_cta_button\u003dtrue\u0026disable_av1_setting\u003dtrue\u0026disable_child_node_auto_formatted_strings\u003dtrue\u0026disable_lifa_in_2k_4k\u003dtrue\u0026disable_log_to_visitor_layer\u003dtrue\u0026disable_pacf_logging_for_memory_limited_tv\u003dtrue\u0026disable_reduced_fullscreen_autoplay_countdown_for_minors\u003dtrue\u0026disable_reel_item_watch_format_filtering\u003dtrue\u0026disable_touch_events_on_skip_button\u003dtrue\u0026duration_before_pause_ad_break_ms_for_system_pause\u003d5000\u0026edge_encryption_fill_primary_key_version\u003dtrue\u0026embeds_desktoff_enable_ads_top_bar\u003dtrue\u0026embeds_desktop_enable_volume_slider\u003dtrue\u0026embeds_enable_channel_subscribe_deprecation\u003dtrue\u0026embeds_enable_embed_config_for_muted_autoplay\u003dtrue\u0026embeds_enable_innertube_store\u003dtrue\u0026embeds_enable_move_set_center_crop_to_public\u003dtrue\u0026embeds_enable_per_video_embed_config\u003dtrue\u0026embeds_web_lite_mode\u003d1\u0026enable_a11y_focus_fix_for_mac_panel_on_desktop\u003dtrue\u0026enable_abandon_ping_for_ssdai\u003dtrue\u0026enable_access_code_service_rpc\u003dtrue\u0026enable_aci_on_lr_feeds\u003dtrue\u0026enable_active_view_display_ad_renderer_web_home\u003dtrue\u0026enable_active_view_lr_shorts_video\u003dtrue\u0026enable_active_view_web_shorts_video\u003dtrue\u0026enable_ad_cpn_macro_substitution_for_click_pings\u003dtrue\u0026enable_ad_disclosure_banner_a11y_fix\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_image_web\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_image_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_no_button_web\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_no_button_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_text_image_no_button_web\u003dtrue\u0026enable_ai_disclosure_for_text_image_no_button_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_top_landscape_image_web\u003dtrue\u0026enable_ai_disclosure_for_top_landscape_image_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_billboard_buttoned_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_buttoned_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_carousel_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_full_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_full_web_innertube\u003dtrue\u0026enable_antiscraping_web_player_expired\u003dtrue\u0026enable_app_promo_endcap_eml_on_tablet\u003dtrue\u0026enable_attention_logging_measure_on_shown\u003dtrue\u0026enable_au_u16_verify_age_page\u003dtrue\u0026enable_automotive_form_factor_check\u003dtrue\u0026enable_batched_cross_device_pings_in_gel_fanout\u003dtrue\u0026enable_capability_format_filter_in_watch_server\u003dtrue\u0026enable_cast_for_web_unplugged\u003dtrue\u0026enable_centered_caption_for_tvfilm_video\u003dtrue\u0026enable_cipher_for_manifest_urls\u003dtrue\u0026enable_cleanup_masthead_autoplay_hack_fix\u003dtrue\u0026enable_client_page_id_header_for_first_party_pings\u003dtrue\u0026enable_client_sli_logging\u003dtrue\u0026enable_client_ve_spec\u003dtrue\u0026enable_cta_banner_on_unplugged_lr\u003dtrue\u0026enable_custom_playhead_parsing\u003dtrue\u0026enable_custom_scrubber_v2\u003dtrue\u0026enable_dai_sdf_h5_preroll\u003dtrue\u0026enable_datasync_id_header_in_web_vss_pings\u003dtrue\u0026enable_default_mono_cta_migration_web_client\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_android\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_ios\u003dtrue\u0026enable_endemic_high_ccv_smearing_h5\u003dtrue\u0026enable_entity_store_from_dependency_injection\u003dtrue\u0026enable_error_corrections_infocard_web_client\u003dtrue\u0026enable_error_corrections_infocards_icon_web\u003dtrue\u0026enable_get_reminder_button_on_web\u003dtrue\u0026enable_inline_muted_playback_on_web_search\u003dtrue\u0026enable_inline_muted_playback_on_web_search_for_vdc\u003dtrue\u0026enable_inline_muted_playback_on_web_search_for_vdcb\u003dtrue\u0026enable_ltc_param_fetch_from_innertube\u003dtrue\u0026enable_mixed_direction_formatted_strings\u003dtrue\u0026enable_modern_skip_button_on_web\u003dtrue\u0026enable_mweb_audio_track_picker\u003dtrue\u0026enable_mweb_keyboard_shortcuts\u003dtrue\u0026enable_new_paid_product_placement\u003dtrue\u0026enable_open_in_new_tab_icon_for_short_dr_for_desktop_search\u003dtrue\u0026enable_out_of_stock_text_all_surfaces\u003dtrue\u0026enable_paid_content_overlay_bugfix\u003dtrue\u0026enable_pause_ads_on_ytv_html5\u003dtrue\u0026enable_player_captions_persistence_state_machine\u003dtrue\u0026enable_po_decoration_of_forced_tracks\u003dtrue\u0026enable_policy_based_hqa_filter_in_watch_server\u003dtrue\u0026enable_progres_commands_lr_feeds\u003dtrue\u0026enable_progress_commands_el_dai\u003dtrue\u0026enable_progress_commands_lr_shorts\u003dtrue\u0026enable_publishing_region_param_in_sus\u003dtrue\u0026enable_pv_screen_modern_text\u003dtrue\u0026enable_rpr_token_on_ltl_lookup\u003dtrue\u0026enable_screen_manager_layer_separation\u003dtrue\u0026enable_sdf_companion_h5\u003dtrue\u0026enable_sdf_dai_h5_midroll\u003dtrue\u0026enable_sdf_h5_endemic_mid_post_roll\u003dtrue\u0026enable_sdf_on_h5_unplugged_vod_midroll\u003dtrue\u0026enable_sdf_shorts_player_bytes_h5\u003dtrue\u0026enable_server_driven_abr\u003dtrue\u0026enable_server_driven_abr_for_backgroundable\u003dtrue\u0026enable_server_driven_abr_url_generation\u003dtrue\u0026enable_server_driven_readahead\u003dtrue\u0026enable_skip_ad_guidance_prompt\u003dtrue\u0026enable_skip_to_next_messaging\u003dtrue\u0026enable_skippable_ads_for_unplugged_ad_pod\u003dtrue\u0026enable_smart_skip_player_controls_shown_on_web\u003dtrue\u0026enable_smart_skip_player_controls_shown_on_web_increased_triggering_sensitivity\u003dtrue\u0026enable_smart_skip_speedmaster_on_web\u003dtrue\u0026enable_smearing_expansion_dai\u003dtrue\u0026enable_split_screen_ad_baseline_experience_endemic_live_h5\u003dtrue\u0026enable_subfragmented_caption_filtering\u003dtrue\u0026enable_to_call_playready_backend_directly\u003dtrue\u0026enable_unified_action_endcap_on_web\u003dtrue\u0026enable_venom_notification_cache\u003dtrue\u0026enable_video_display_compact_button_group_for_desktop_search\u003dtrue\u0026enable_voice_boost_feature\u003dtrue\u0026enable_vp9_appletv5_on_server\u003dtrue\u0026enable_web_delhi_icons\u003dtrue\u0026enable_web_home_top_landscape_image_layout_level_click\u003dtrue\u0026enable_web_media_session_metadata_fix\u003dtrue\u0026enable_web_premium_varispeed_upsell\u003dtrue\u0026enable_web_shorts_audio_track\u003dtrue\u0026enable_web_tiered_gel\u003dtrue\u0026enable_wiz_queue_effect_and_on_init_initial_runs\u003dtrue\u0026enable_yt_ata_iframe_authuser\u003dtrue\u0026enable_ytv_csdai_vp9\u003dtrue\u0026endemic_high_ccv_smearing_allowed_video_ids\u003d[OJlwIdoFz9A, ArKbAx1K-2U, m_dhMSvUCIc, C1DhpJ07ZuE, Nq2wYlWFucg, JC7f3EUDaqw, vr3XyVCR4T0, gCNeDWCI0vo, kBTudm4geMs, FxsfVX6B1Mk, ylYJSBUgaMA, VWhQ6xspnSc, RHUauMcYlX0, cb12KmMMDJA, WJxEj_hrpSg, euhY-tmg9x8, TlIVI2EW7R0, MINfvOX4BzI, yHmPWzkhcZ8, p3w1vO9Xv24, VlaCnp1fxI8, -OfA04BD4GA, 1odY3IYsNno, wiTTrVqRVDw, Dfm2rB-nQ9Y, Qm1Ftz8lVnI, 9itAxq_SGDM, yFI3wpXy4zA, Py5JYZXJvzo, b4tE5aKhtlg, 5JDxjsAVaGk, eUmfGPazuEM, W8nThq62Vb4, VLjvS3uflXc, BfdLKvJBM_c, weLXdwVjSxs, 2Ja-uPOkz7I, A9QBVFEYxOQ, k-ZFQkkHUfc, wuu0D20AZqI, _HviSyC7zSU, __xOz_Q3qR4, w2sB87jLE1I, 8rTTEMdMh8Q, -k6mpgmxerU, 97cknrJyLWg, 2FItVyxLNNc, otnxfcsGE-Y, s9xL1DpBsfQ, wfAGBVgUrro, nXH6TxQ-si8, WiI1Xg_nEu8, 3flasGVUrCA, eDY_He92lcU, a47ckXKZjxI, I6WRXeKZK64, T9J5DqP2DKw, Ktk_I0pUpG8, eQ2czGqOCPg, hLmU49hmZ4c, 7f7MgaME7Sc, QB5BNdBFujE, AGhtMU_fi70, p2RaQURRAwA, mz__EMYpWPw, 6jhLuSQVIxU, rC83v_uuIqo, 6DaGdJR_eLg, cm43uXjfvZY, Y1JsPpm2bmQ, z097jPyKeeo, TYVZWUTjkx0, VHaAvenfTDk, tv9OU_5Q0pQ, 6oKCvzm6Hmg, BEFUERhT0n0, uTN-eu0-OXE, hbaprhR7zTo, 2CV0V-oMNFM, u8dSOKoNJp0, H8MqqwmFsxY, IskkmNPJdUk, X9H_EzpDGXQ]\u0026endemic_high_ccv_smearing_max_window_seconds\u003d60\u0026expand_mediatek_denylist_to_all_live_vp9_in_backend_experiment\u003d[]\u0026export_networkless_options\u003dtrue\u0026export_player_version_to_ytconfig\u003dtrue\u0026fill_ads_ustreamer_config\u003dtrue\u0026fill_live_request_config_in_ustreamer_config\u003dtrue\u0026fill_single_video_with_notify_to_lasr\u003dtrue\u0026filter_vb_without_non_vb_equivalents\u003dtrue\u0026filter_vp9_for_live_dai\u003dtrue\u0026fix_ad_miniplayer_controls_rendering\u003dtrue\u0026fix_ads_tracking_for_swf_config_deprecation_mweb\u003dtrue\u0026fix_h5_toggle_button_a11y\u003dtrue\u0026fix_survey_color_contrast_on_destop\u003dtrue\u0026fresca_polling_delay_override\u003d0\u0026gab_return_sabr_ssdai_config\u003dtrue\u0026gel_min_batch_size\u003d3\u0026gel_queue_timeout_max_ms\u003d60000\u0026gvi_channel_client_screen\u003dtrue\u0026h5_companion_enable_adcpn_macro_substitution_for_click_pings\u003dtrue\u0026h5_enable_ad_mbs\u003dtrue\u0026h5_fetch_ad_pings_initial_delay_ms\u003d0\u0026h5_fetch_ad_pings_max_retries\u003d0\u0026h5_inplayer_enable_adcpn_macro_substitution_for_click_pings\u003dtrue\u0026h5_reset_cache_and_filter_before_update_masthead\u003dtrue\u0026h5_zero_duration_cue_range_for_dibs\u003dtrue\u0026hfr_dropped_framerate_fallback_threshold\u003d0\u0026high_ccv_client_side_caching_h5\u003dtrue\u0026hls_use_new_codecs_string_api\u003dtrue\u0026html5_ad_timeout_ms\u003d0\u0026html5_adaptation_step_count\u003d0\u0026html5_ads_preroll_lock_timeout_delay_ms\u003d15000\u0026html5_allow_multiview_tile_preload\u003dtrue\u0026html5_allow_preloading_with_idle_only_network_for_sabr\u003dtrue\u0026html5_allow_video_keyframe_without_audio\u003dtrue\u0026html5_apply_constraints_in_client_for_sabr\u003dtrue\u0026html5_apply_min_failures\u003dtrue\u0026html5_apply_start_time_within_ads_for_ssdai_transitions\u003dtrue\u0026html5_atr_disable_force_fallback\u003dtrue\u0026html5_att_playback_timeout_ms\u003d30000\u0026html5_attach_num_random_bytes_to_bandaid\u003d0\u0026html5_attach_po_token_to_bandaid\u003dtrue\u0026html5_autonav_cap_idle_secs\u003d0\u0026html5_autonav_quality_cap\u003d720\u0026html5_autoplay_default_quality_cap\u003d0\u0026html5_auxiliary_estimate_weight\u003d0.0\u0026html5_av1_ordinal_cap\u003d0\u0026html5_bandaid_attach_content_po_token\u003dtrue\u0026html5_block_pip_safari_delay\u003d0\u0026html5_bypass_contention_secs\u003d0.0\u0026html5_byterate_soft_cap\u003d0\u0026html5_check_for_idle_network_interval_ms\u003d1000\u0026html5_chipset_soft_cap\u003d8192\u0026html5_clamp_invalid_seek_to_min_seekable_time\u003dtrue\u0026html5_consume_all_buffered_bytes_one_poll\u003dtrue\u0026html5_continuous_goodput_probe_interval_ms\u003d0\u0026html5_d6de4_cloud_project_number\u003d868618676952\u0026html5_debug_data_log_probability\u003d0.0\u0026html5_decode_to_texture_cap\u003dtrue\u0026html5_default_ad_gain\u003d0.5\u0026html5_default_av1_threshold\u003d0\u0026html5_default_quality_cap\u003d0\u0026html5_defer_fetch_att_ms\u003d0\u0026html5_delayed_retry_count\u003d1\u0026html5_delayed_retry_delay_ms\u003d5000\u0026html5_deprecate_adaptive_formats_string\u003dtrue\u0026html5_deprecate_adservice\u003dtrue\u0026html5_deprecate_manifestful_fallback\u003dtrue\u0026html5_deprecate_video_tag_pool\u003dtrue\u0026html5_desktop_vr180_allow_panning\u003dtrue\u0026html5_df_downgrade_thresh\u003d0.6\u0026html5_disable_airplay_button_for_mweb\u003dtrue\u0026html5_disable_bandwidth_cofactors_for_sabr_live\u003dtrue\u0026html5_disable_client_autonav_cap_for_onesie\u003dtrue\u0026html5_disable_loop_range_for_shorts_ads\u003dtrue\u0026html5_disable_non_contiguous\u003dtrue\u0026html5_disable_peak_shave_for_onesie\u003dtrue\u0026html5_disable_ustreamer_constraint_for_sabr\u003dtrue\u0026html5_disable_web_safari_dai\u003dtrue\u0026html5_displayed_frame_rate_downgrade_threshold\u003d45\u0026html5_drm_byterate_soft_cap\u003d0\u0026html5_drm_check_all_key_error_states\u003dtrue\u0026html5_drm_cpi_license_key\u003dtrue\u0026html5_drm_live_byterate_soft_cap\u003d0\u0026html5_early_media_for_sharper_shorts\u003dtrue\u0026html5_embeds_seek_on_video_frame_stall_delay_ms\u003d1000\u0026html5_enable_ac3\u003dtrue\u0026html5_enable_audio_track_stickiness\u003dtrue\u0026html5_enable_audio_track_stickiness_phase_two\u003dtrue\u0026html5_enable_caption_changes_for_mosaic\u003dtrue\u0026html5_enable_composite_embargo\u003dtrue\u0026html5_enable_d6de4\u003dtrue\u0026html5_enable_d6de4_cold_start_and_error\u003dtrue\u0026html5_enable_drc\u003dtrue\u0026html5_enable_drc_toggle_api\u003dtrue\u0026html5_enable_eac3\u003dtrue\u0026html5_enable_embedded_player_visibility_signals\u003dtrue\u0026html5_enable_oduc\u003dtrue\u0026html5_enable_sabr_format_selection\u003dtrue\u0026html5_enable_sabr_from_watch_server\u003dtrue\u0026html5_enable_sabr_host_fallback\u003dtrue\u0026html5_enable_sabr_on_yt_embeds\u003dtrue\u0026html5_enable_sabr_vod_streaming_xhr\u003dtrue\u0026html5_enable_server_driven_request_cancellation\u003dtrue\u0026html5_enable_sps_retry_backoff_metadata_requests\u003dtrue\u0026html5_enable_ssdai_transition_with_only_enter_cuerange\u003dtrue\u0026html5_enable_triggering_cuepoint_for_slot\u003dtrue\u0026html5_enable_tvos_dash\u003dtrue\u0026html5_enable_tvos_encrypted_vp9\u003dtrue\u0026html5_encourage_array_coalescing\u003dtrue\u0026html5_fill_default_mosaic_audio_track_id\u003dtrue\u0026html5_fixed_media_duration_for_request\u003d0\u0026html5_flush_index_on_updated_timestamp_offset\u003dtrue\u0026html5_force_sabr_from_watch_server_for_dfss\u003dtrue\u0026html5_forward_click_tracking_params_on_reload\u003dtrue\u0026html5_gapless_ad_autoplay_on_video_to_ad_only\u003dtrue\u0026html5_gapless_ended_transition_buffer_ms\u003d200\u0026html5_gapless_handoff_close_end_long_rebuffer_cfl\u003dtrue\u0026html5_gapless_handoff_close_end_long_rebuffer_delay_ms\u003d0\u0026html5_gapless_loop_seek_offset_in_milli\u003d0\u0026html5_gapless_slow_seek_cfl\u003dtrue\u0026html5_gapless_slow_seek_delay_ms\u003d0\u0026html5_gapless_slow_start_delay_ms\u003d0\u0026html5_generate_content_po_token\u003dtrue\u0026html5_generate_session_po_token\u003dtrue\u0026html5_gl_fps_threshold\u003d0\u0026html5_hard_cap_max_vertical_resolution_for_shorts\u003d0\u0026html5_hdcp_probing_stream_url\u003d\u0026html5_head_miss_secs\u003d0.0\u0026html5_hfr_quality_cap\u003d0\u0026html5_high_res_logging_percent\u003d0.01\u0026html5_high_res_seek_logging\u003dtrue\u0026html5_hopeless_secs\u003d0\u0026html5_huli_ssdai_use_playback_state\u003dtrue\u0026html5_idle_rate_limit_ms\u003d0\u0026html5_ignore_partial_segment_from_live_readahead\u003dtrue\u0026html5_ignore_sabrseek_during_adskip\u003dtrue\u0026html5_innertube_heartbeats_for_fairplay\u003dtrue\u0026html5_innertube_heartbeats_for_widevine\u003dtrue\u0026html5_jumbo_mobile_subsegment_readahead_target\u003d3.0\u0026html5_jumbo_ull_nonstreaming_mffa_ms\u003d4000\u0026html5_jumbo_ull_subsegment_readahead_target\u003d1.3\u0026html5_kabuki_drm_live_51_default_off\u003dtrue\u0026html5_license_constraint_delay\u003d5000\u0026html5_live_abr_head_miss_fraction\u003d0.0\u0026html5_live_abr_repredict_fraction\u003d0.0\u0026html5_live_chunk_readahead_proxima_override\u003d0\u0026html5_live_low_latency_bandwidth_window\u003d0.0\u0026html5_live_normal_latency_bandwidth_window\u003d0.0\u0026html5_live_quality_cap\u003d0\u0026html5_live_ultra_low_latency_bandwidth_window\u003d0.0\u0026html5_liveness_drift_chunk_override\u003d0\u0026html5_liveness_drift_proxima_override\u003d0\u0026html5_log_audio_abr\u003dtrue\u0026html5_log_experiment_id_from_player_response_to_ctmp\u003d\u0026html5_log_first_ssdai_requests_killswitch\u003dtrue\u0026html5_log_rebuffer_events\u003d5\u0026html5_log_sabr_malformed_config_proto_shared\u003dtrue\u0026html5_log_trigger_events_with_debug_data\u003dtrue\u0026html5_log_vss_extra_lr_cparams_freq\u003d\u0026html5_long_rebuffer_jiggle_cmt_delay_ms\u003d0\u0026html5_long_rebuffer_threshold_ms\u003d30000\u0026html5_manifestless_vp9_otf\u003dtrue\u0026html5_max_buffer_health_for_downgrade_prop\u003d0.0\u0026html5_max_buffer_health_for_downgrade_secs\u003d0.0\u0026html5_max_byterate\u003d0\u0026html5_max_discontinuity_rewrite_count\u003d0\u0026html5_max_drift_per_track_secs\u003d0.0\u0026html5_max_headm_for_streaming_xhr\u003d0\u0026html5_max_live_dvr_window_plus_margin_secs\u003d46800.0\u0026html5_max_quality_sel_upgrade\u003d0\u0026html5_max_redirect_response_length\u003d8192\u0026html5_max_selectable_quality_ordinal\u003d0\u0026html5_max_vertical_resolution\u003d0\u0026html5_maximum_readahead_seconds\u003d0.0\u0026html5_media_fullscreen\u003dtrue\u0026html5_media_time_weight_prop\u003d0.0\u0026html5_mfc_max_queue_length\u003d1\u0026html5_mfc_min_buffer_health\u003d0\u0026html5_mfc_secs_left_to_start_preload\u003d0\u0026html5_min_failures_to_delay_retry\u003d3\u0026html5_min_media_duration_for_append_prop\u003d0.0\u0026html5_min_media_duration_for_cabr_slice\u003d0.01\u0026html5_min_playback_advance_for_steady_state_secs\u003d0\u0026html5_min_quality_ordinal\u003d0\u0026html5_min_readbehind_cap_secs\u003d60\u0026html5_min_readbehind_secs\u003d0\u0026html5_min_seconds_between_format_selections\u003d0.0\u0026html5_min_selectable_quality_ordinal\u003d0\u0026html5_min_startup_buffered_media_duration_for_live_secs\u003d0.0\u0026html5_min_startup_buffered_media_duration_secs\u003d1.2\u0026html5_min_startup_duration_live_secs\u003d0.25\u0026html5_min_underrun_buffered_pre_steady_state_ms\u003d0\u0026html5_min_upgrade_health_secs\u003d0.0\u0026html5_minimum_readahead_seconds\u003d0.0\u0026html5_mock_content_binding_for_session_token\u003d\u0026html5_move_disable_airplay\u003dtrue\u0026html5_no_placeholder_rollbacks\u003dtrue\u0026html5_non_onesie_attach_po_token\u003dtrue\u0026html5_o
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:45
+
+args: url=https://m.youtube.com/watch?v=k801osUdBxI&persist_app=1&app=m
+result: <!DOCTYPE html><html darker-dark-theme lang="it-IT"><head><script data-id="_gd" nonce="qmcTXBDgvKlirI2H1j4gpg">window.WIZ_global_data = {"AfY8Hf":true,"FL1an":true,"HiPsbb":0,"MUE6Ne":"youtube_web","MuJWjd":true,"UUFaWc":"%.@.null,1000,2]","cfb2h":"youtube.web-front-end-critical_20260802.05_p0","fPDxwd":[],"hsFLT":"%.@.null,10,3]","iCzhFc":false,"nQyAE":{},"oxN3nb":{"1":false,"0":false,"610401301":false,"899588437":false,"772657768":true,"513659523":false,"568333945":true,"1331761403":true,"651175828":false,"722764542":false,"748402145":false,"748402146":false,"748402147":true,"1602613185":false,"861377723":false,"861377724":false,"869336903":false,"882674507":false,"869336904":false,"869336905":false,"283953155":false,"919444824":false,"931468047":false,"928875398":false,"683749201":false},"u4g7r":"%.@.null,1,3]","xnI9P":true,"xwAfE":true,"yFnxrf":2486};</script><meta http-equiv="origin-trial" content="AhZ+nuiLHaXd5WiMXwoxO4Qa21jekJ4a9eVWQaakApp1EngcNtUgGbSyWPaqQqsvBTcoCEkax9aQHW2GaX2iZAEAAAB5eyJvcmlnaW4iOiJodHRwczovL20ueW91dHViZS5jb206NDQzIiwiZmVhdHVyZSI6IkF0dHJpYnV0aW9uUmVwb3J0aW5nQ3Jvc3NBcHBXZWIiLCJleHBpcnkiOjE3MTQ1MjE1OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="/><meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no,"><script nonce="qmcTXBDgvKlirI2H1j4gpg">window['ytInitialInnerHeight'] = window.innerHeight;</script><meta name="google-site-verification" content="Wq-n-QaxUP6b3GbKML3-IfS6tPC3lK5rHmsxmuMAktw"/><meta id="theme-meta" name="theme-color" content="#0f0f0f"><link rel="icon" href="https://m.youtube.com/static/favicon.ico" type="image/x-icon"><title>YouTube</title><meta name="description" content="Condividi i tuoi video con gli amici, i familiari e il mondo intero"><meta name="keywords" content="video, condivisione, telefono con videocamera, videotelefono, gratuito, caricare"><link rel="canonical" href="https://www.youtube.com/watch?v=k801osUdBxI"><meta property="og:url" content="https://www.youtube.com/watch?v=k801osUdBxI"><meta property="twitter:url" content="https://www.youtube.com/watch?v=k801osUdBxI"><link rel="stylesheet" href="//fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=optional" nonce="hx4EwwthsoH57p35gNyJtQ"><script name="www-roboto" nonce="qmcTXBDgvKlirI2H1j4gpg">if (document.fonts && document.fonts.load) {document.fonts.load("400 10pt Roboto", ""); document.fonts.load("500 10pt Roboto", "");}</script><script nonce="qmcTXBDgvKlirI2H1j4gpg">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><script src="/static/r/654639a7/scheduler.vflset/scheduler.js" nonce="qmcTXBDgvKlirI2H1j4gpg"></script></head><body dir="ltr" class="loading "><style nonce="hx4EwwthsoH57p35gNyJtQ">:root{--t7f4f2c6d54836ce0:initial;--t7d8b8e5ee291aec0:initial;--t4726c68ef6d7b08f:initial;--tf0a0d1154827847f:initial;--t3e41d7b17b187f69:initial;--tff65993384bb4560:initial;--te2867b13d771d055:initial;--t933d7922f3158dc5:initial;--t264e2c9cb87891f9:initial;--t206f3fa2e01af22d:initial;--t34f46f0f2c13d328:initial;--t854c79338d8ca8a7:initial;--t20480717de80f555:initial;--t2d807bb79e75606d:initial;--t617db776af0de196:initial;--tb628117fc164ad87:initial;--td545df04e2c659d7:initial;--t53991d599b1488f5:initial;--ta889dfda9605a358:initial;--t5978da8d584b8fe9:initial;--t124b7dafe9bc366d:initial;--tdbe50d27d51f5093:initial;--ta564d8212bccb16a:initial;--t99f774684cbb9703:initial;--t4e6df9b2b6b97e00:initial;--tb8b31ac562fbe9b5:initial;--t5884672004d56120:initial;--tef70ca245445b52b:initial;--t4f0922e5a3d0c20f:initial;--t7dfa6f84c9346edf:initial;--tecbdf924b63b27fc:initial;--t1405e70a39276293:initial;--tad8443faed66c111:initial;--te6d2b428de68554a:initial;--tc980c5478124c8c7:initial;--t965644ecdbe4b7b8:initial;--tb14a10c3b43a15a3:initial;--tb13ff8797829e79e:initial;--te5668e6111aba0ed:initial;--ta7d628facfe84d18:initial;--tbe42269534655e67:initial;--tab8059236063cadb:initial;--t735e435a8b7ad67c:initial;--t21af08fdbf6a1406:initial;--tc604113d09fee05d:initial;--t08a7c6c176cbc5c2:initial;--t8cdc9846a76caf1f:initial;--te1b64e6971040396:initial;--t416e5931fc464589:initial;--tb7d74bb3291c951d:initial;--tf3fc855af2285f5f:initial;--t0a1249f7c9e82b5e:initial;--t02c0a2c868c14ce8:initial;--td8562cdc203bc683:initial;--t53dda9125e8d1324:initial;--t544e31714f63d53c:initial;--t87eabf113a15ac96:initial;--t858b809f8044e962:initial;--t0f59291ce5504543:initial;--tfaae96692cc182e4:initial;--t518e925f61bdcb91:initial;--tb927f5c0149004c6:initial;--t832f22ce6618e99e:initial;--t45b2a38314924357:initial;--t6931aa1826b373b2:initial;--ted4236536899e4b3:initial;--tdc8af6750f0dad0d:initial;--t3410c91649e5eb8a:initial;--t4aeaa857de8a786b:initial;--t296c7f81dd09a9c3:initial;--tfa3475c508f5dfef:initial;--t9bc0b740242da017:initial;--t441a0e44e495381a:initial;--tde41338fc2bd4ba5:initial;--t4d7776c28db21122:initial;--t7e34d5baa4ea6277:initial;--tc4b26042d4cb141f:initial;--t5208fd177a788cfa:initial;--tffc2fd3a644f6275:initial;--t6216186c28b3834b:initial;--t4a6da19e16bf221a:initial;--td9c19f4f8cecd56e:initial;--t3f3bdb4140d3ead7:initial;--t904a88c623ca27ab:initial;--t2c3bbff6c15a3eb2:initial;--t0ccd1ace000d5e93:initial;--tc87f6a7f05e65fc4:initial;--tc04ba3e73561953c:initial;--t7c4965c11f8537c0:initial;--t432fbdbd7f2f3f71:initial;--taf1bdd961423c15f:initial;--t9d7bdcaefc975d44:initial;--t4fb0f67b251e1a42:initial;--ta08e036410c14538:initial;--t7f9b7e1603e20b94:initial}@-webkit-keyframes spinner{0%{-webkit-transform:rotate(0deg)}to{-webkit-transform:rotate(1turn)}}@keyframes spinner{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}to{-webkit-transform:rotate(1turn);transform:rotate(1turn)}}.spinnerWrapper{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center}.spinner{display:block;box-sizing:border-box;margin:12px auto;width:32px;height:32px;border-radius:50%;border:2px solid #eee;border-top-color:#666;-webkit-animation:spinner .8s linear infinite;animation:spinner .8s linear infinite}.spinner>.hidden{display:none}.spinner:not([hidden]){color:#333;font-size:1.6rem}html{color:#0f0f0f;background-color:#fff;font-size:10px;font-family:Roboto,Arial,sans-serif}body{margin:0;padding:0;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);font-size:1.2rem;overflow-x:hidden}[hidden][hidden]{display:none;visibility:hidden}ytm-app>.spinner{margin-top:100px}ytm-header{display:block}header{height:48px}.player-container{position:absolute;top:48px;right:0;right:env(safe-area-inset-right);left:0;left:env(safe-area-inset-left);overflow:hidden;z-index:2}[has-player-custom-control=true] .player-container{overflow:visible!important}#player.inline-player-hidden,.inline-player-hidden{opacity:0;pointer-events:none}.player-container .player-size,ytm-watch .player-size{position:relative;width:100%;padding-bottom:56.25%;overflow:hidden}.player-container #player.player-size,ytm-watch .player-size{background-color:#000}.player-cinematics{position:absolute;inset:0;pointer-events:none;background:#000}.player-cinematics~#player.player-size,.player-cinematics~.player-size{background-color:transparent}.page-shorts .player-container .player-size,.page-shorts ytm-watch .player-size{padding-bottom:0}.player-container .player-api{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:center;-webkit-justify-content:center;justify-content:center}.player-api[hidden],.player-api[loading=true],.player-api[playable=false]{display:none}#player.inline-on-thumbnail{padding:0;position:absolute;top:0;left:0;right:0;bottom:0}.player-container .html5-video-player{position:absolute;top:0;left:0;right:0;bottom:0}ytm-app{display:block;overflow-x:hidden}[has-soft-bar=true] ytm-app{padding-bottom:30px}[has-pivot-bar=true] ytm-app{padding-bottom:48px}ytm-header.is-automotive,ytm-header.sticky-player,ytm-mobile-topbar-renderer.is-automotive,ytm-mobile-topbar-renderer.shorts-topbar,ytm-mobile-topbar-renderer.sticky-player{position:fixed;top:0;left:0;right:0;z-index:4;padding:0;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left)}ytm-mobile-topbar-renderer.sticky-player.out{top:-48px;-webkit-transition:-webkit-transform 195ms cubic-bezier(.4,0,1,1);transition:-webkit-transform 195ms cubic-bezier(.4,0,1,1);transition:transform 195ms cubic-bezier(.4,0,1,1);transition:transform 195ms cubic-bezier(.4,0,1,1),-webkit-transform 195ms cubic-bezier(.4,0,1,1);-webkit-transition-property:all;transition-property:all}ytm-mobile-topbar-renderer.sticky-player.in{top:0;-webkit-transition:-webkit-transform 225ms cubic-bezier(0,0,.2,1);transition:-webkit-transform 225ms cubic-bezier(0,0,.2,1);transition:transform 225ms cubic-bezier(0,0,.2,1);transition:transform 225ms cubic-bezier(0,0,.2,1),-webkit-transform 225ms cubic-bezier(0,0,.2,1);-webkit-transition-property:all;transition-property:all}.player-container.sticky-player{position:fixed;top:48px;right:0;right:env(safe-area-inset-right);left:0;left:env(safe-area-inset-left);overflow:hidden;z-index:2}.player-container.header-in-player,.player-container.sticky-player.header-in-player{top:0}ytm-app.is-automotive,ytm-app.sticky-player{display:block;padding-top:48px}ytm-app.is-automotive.header-in-player,ytm-app.sticky-player.header-in-player{padding-top:0}@media (min-width:931px) and (orientation:landscape){body.page-shorts[engagement-panel-open] .player-container,body.page-shorts[engagement-panel-open] .player-container.sticky-player{right:256px}body.page-shorts[engagement-panel-open] .player-placeholder-wrapper{width:calc(100% - 256px)}body:not(.page-shorts) .player-container,body:not(.page-shorts) .player-container.sticky-player{right:256px}body:not(.page-shorts) .player-placeholder-wrapper{width:calc(100% - 256px)}.mweb-tablet-metadata-split-view body.page-shorts[engagement-panel-open] .player-container,.mweb-tablet-metadata-split-view body.page-shorts[engagement-panel-open] .player-container.sticky-player{right:336px}.mweb-tablet-metadata-split-view body.page-shorts[engagement-panel-open] .player-placeholder-wrapper{width:calc(100% - 336px)}.mweb-tablet-metadata-split-view body:not(.page-shorts) .player-container,.mweb-tablet-metadata-split-view body:not(.page-shorts) .player-container.sticky-player{right:336px}.mweb-tablet-metadata-split-view body:not(.page-shorts) .player-placeholder-wrapper{width:calc(100% - 336px)}.mweb-all-landscape-tablet-metadata-split-view .player-container{bottom:0;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center}@supports (aspect-ratio:16/9){.mweb-landscape-full-size-player .player-container .player-size,.mweb-landscape-full-size-player ytm-watch .player-size{padding-bottom:unset;aspect-ratio:16/9}}.mweb-landscape-full-size-player .player-container .player-size,.mweb-landscape-full-size-player ytm-watch .player-size{max-height:calc(100vh - 48px);max-height:calc(100svh - 48px)}}@media (min-aspect-ratio:21/10) and (min-width:931px) and (orientation:landscape){.mweb-tablet-metadata-split-view .player-container{bottom:0;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center}}@media (min-aspect-ratio:16/9) and (max-width:930px) and (orientation:landscape){.mweb-phone-metadata-split-view body.page-shorts[engagement-panel-open] .player-container,.mweb-phone-metadata-split-view body.page-shorts[engagement-panel-open] .player-container.sticky-player{right:336px}.mweb-phone-metadata-split-view body.page-shorts[engagement-panel-open] .player-placeholder-wrapper{width:calc(100% - 336px)}.mweb-phone-metadata-split-view body:not(.page-shorts) .player-container,.mweb-phone-metadata-split-view body:not(.page-shorts) .player-container.sticky-player{right:336px}.mweb-phone-metadata-split-view body:not(.page-shorts) .player-placeholder-wrapper{width:calc(100% - 336px)}.mweb-phone-metadata-split-view .player-container{bottom:0;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center}@supports (aspect-ratio:16/9){.mweb-landscape-full-size-player .mweb-phone-metadata-split-view .player-container .player-size,.mweb-landscape-full-size-player .mweb-phone-metadata-split-view ytm-watch .player-size{padding-bottom:unset;height:auto;aspect-ratio:16/9}}}@media (min-width:1280px) and (orientation:landscape){body.page-shorts[engagement-panel-open] .player-container,body.page-shorts[engagement-panel-open] .player-container.sticky-player{right:500px}body.page-shorts[engagement-panel-open] .player-placeholder-wrapper{width:calc(100% - 500px)}body:not(.page-shorts) .player-container,body:not(.page-shorts) .player-container.sticky-player{right:500px}body:not(.page-shorts) .player-placeholder-wrapper{width:calc(100% - 500px)}.mweb-tablet-metadata-split-view body.page-shorts[engagement-panel-open] .player-container,.mweb-tablet-metadata-split-view body.page-shorts[engagement-panel-open] .player-container.sticky-player{right:500px}.mweb-tablet-metadata-split-view body.page-shorts[engagement-panel-open] .player-placeholder-wrapper{width:calc(100% - 500px)}.mweb-tablet-metadata-split-view body:not(.page-shorts) .player-container,.mweb-tablet-metadata-split-view body:not(.page-shorts) .player-container.sticky-player{right:500px}.mweb-tablet-metadata-split-view body:not(.page-shorts) .player-placeholder-wrapper{width:calc(100% - 500px)}}@media (max-width:930px) and (orientation:landscape){ytm-mobile-topbar-renderer.shorts-topbar{right:72px}.player-container .player-size,ytm-watch .player-size{padding-bottom:calc(56.25% - 96px)}.mweb-landscape-full-size-player .player-container .player-size,.mweb-landscape-full-size-player ytm-watch .player-size{height:calc(56.25vw - 96px);padding-bottom:unset;max-height:calc(100vh - 48px);max-height:calc(100svh - 48px)}}@media (max-width:299px) and (orientation:landscape),(max-width:299px) and (orientation:portrait){.player-container .player-size,ytm-watch .player-size{padding-bottom:56.25%}}@media (max-width:320px) and (max-height:240px) and (orientation:landscape){.player-container .player-size,ytm-watch .player-size{padding-bottom:56.25%}}@media (min-width:550px) and (orientation:portrait),(min-width:931px) and (orientation:landscape){ytm-app{padding-top:48px}ytm-header,ytm-header-bar,ytm-mobile-topbar-renderer{position:fixed;top:0;left:0;right:0;z-index:4}}.content-error{font-size:1.4rem;padding:12px;text-align:center}#player-thumbnail-overlay{position:absolute;top:0;object-fit:cover;min-height:0}#player-container-id[playable=true] #player-thumbnail-overlay{visibility:hidden}body.page-shorts,html[page-shorts]{overscroll-behavior-y:none}body.loading.page-shorts #header,body.loading.page-shorts .player-placeholder-wrapper{display:none}body.page-shorts #player-container-id,body.page-shorts .player-container #player{height:100%;top:0}header.ghost-header{background-color:#fff;box-shadow:0 4px 2px -2px rgba(0,0,0,.2)}ytm-pivot-bar-renderer{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-justify-content:space-around;justify-content:space-around;position:fixed;bottom:0;left:0;right:0;padding:0;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);z-index:3;height:48px;border-top:1px solid rgba(0,0,0,0.1);background:#fff;color:#0f0f0f;font-size:1.1rem}ytm-pivot-bar-renderer.frosted-glass{background-color:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}.ghost-section{display:-webkit-box;display:-webkit-flex;display:flex;margin-top:12px}.ghost-details{margin-top:12px}.item{margin-top:12px;display:block}.item:last-child{margin-bottom:12px}@media (max-width:299px) and (orientation:landscape),(max-width:299px) and (orientation:portrait){.item{margin-top:8px}}ytm-item-section-renderer{display:block;border-bottom:1px solid rgba(0,0,0,0.1)}@media (max-width:299px) and (orientation:landscape),(max-width:299px) and (orientation:portrait){ytm-item-section-renderer.feature-phone-minimal-lockups .icon-button{padding:0 0 0 8px;width:24px;height:24px}}ytm-profile-icon{display:inline-block;overflow:hidden;-webkit-flex-shrink:0;flex-shrink:0;border-radius:50%;background-color:rgba(0,0,0,0.1)}ytm-profile-icon:has(img){background-color:unset}.ghost-ytm-rich-grid-renderer{margin:0 16px;font-size:0}.ghost-rich-grid-renderer-contents{margin:16px -8px 0}@media (max-width:527px){.ghost-rich-grid-renderer-contents,.ghost-ytm-rich-grid-renderer{margin:0}}.ghost-ytm-rich-item-renderer{display:inline-block;vertical-align:top;margin:0 8px 24px}.ghost-media-item-thumbnail-container{margin-bottom:12px}.ghost-video-thumbnail-container-large{width:100%;padding-top:56.25%;background-color:rgba(0,0,0,0.1);border-radius:12px}.ghost-details{width:100%}.ghost-media-item-headline-placeholder,.ghost-media-item-subhead-placeholder{height:16px;background-color:rgba(0,0,0,0.1);border-radius:2px}.ghost-media-item-headline-placeholder{width:100%;max-width:300px;margin-bottom:8px}.ghost-media-item-subhead-placeholder{width:120px}@media (max-width:527px){.ghost-ytm-rich-item-renderer{margin-left:0;margin-right:0;width:100%}.ghost-video-thumbnail-container-large{border-radius:0}.ghost-details{margin:0 12px;width:calc(100% - 24px)}}@media (min-width:528px){.ghost-ytm-rich-item-renderer{width:calc(50% - 16px)}}@media (min-width:994px){.ghost-ytm-rich-item-renderer{width:calc(33.3% - 16px)}}@media (min-width:1320px){.ghost-ytm-rich-item-renderer{width:calc(25% - 16px)}}@media (min-width:1646px){.ghost-ytm-rich-item-renderer{width:calc(20% - 16px)}}@media (min-width:1972px){.ghost-ytm-rich-item-renderer{width:calc(16.6% - 16px)}}@media (max-width:299px) and (orientation:landscape),(max-width:299px) and (orientation:portrait){.ghost-details{margin-left:8px;margin-right:8px}}.ghost-ytm-video-with-context-renderer{margin-bottom:16px}sentinel{}</style><div id="player-container-id" class="player-container sticky-player "><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeAAAAFoCAYAAACPNyggAAAOn0lEQVR4Xu3VsQnDQBBFwd3AakTuv8UTOHQuXjJXwC0MH97OzBmPAAECBAgQeFVgd+ecM/f9nev6zArwq94+J0CAAAECPwEBNgQCBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBAQYBsgQIAAAQKBgAAH6E4SIECAAAEBtgECBAgQIBAICHCA7iQBAgQIEBBgGyBAgAABAoGAAAfoThIgQIAAAQG2AQIECBAgEAgIcIDuJAECBAgQEGAbIECAAAECgYAAB+hOEiBAgAABAbYBAgQIECAQCAhwgO4kAQIECBD4D/ADV99NUy08rgcAAAAASUVORK5CYII=" width="100%" height="100%" id="player-thumbnail-overlay" fetchpriority="high" alt=""><div id="player-cinematics-container" class="player-cinematics"></div><div id="player" class="player-api player-size" initial-load></div><div id="player-control-container" initial-load></div><div id="player-endscreen-container" hidden></div><div id="player-shorts-container" hidden></div><div id="full-screen-content-id"></div></div><ytm-app id="app" class="sticky-player  "><ytm-header id="header" class="sticky-player "><header class="ghost-header"></header></ytm-header><div class="player-placeholder-wrapper" initial-load><div class="player-size sticky-player"></div></div><div key="spinner" class="spinner"></div></ytm-app><script nonce="qmcTXBDgvKlirI2H1j4gpg">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":true,"EVENT_ID":"dKt0aozbGs2ktNcP6P3uuQo","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apb_b":true,"ab_det_apm":true,"ab_det_el_h":true,"action_companion_center_align_description":true,"allow_skip_networkless":true,"att_web_record_metrics":true,"attmusi":true,"bg_st_hr":true,"bottom_sheet_fullscreen_content":true,"browse_reload_continuations_migration_home":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"compress_gel":true,"config_age_report_killswitch":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"disable_child_node_auto_formatted_strings":true,"disable_dark_fashion_destination_launch":true,"disable_log_to_visitor_layer":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"embeds_desktop_enable_volume_slider":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_connect_icon_update_web":true,"enable_creator_details_shelf_m2":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_description_content_list_support":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_gaia_reauthentication":true,"enable_gel_log_commands":true,"enable_handles_account_menu_switcher":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_interstitial_entity_check":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_m0_logging_fixes":true,"enable_main_app_watch_redux":true,"enable_mega_header_footer_for_main":true,"enable_memberships_and_purchases":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mixed_direction_formatted_strings":true,"enable_modern_saving_flow_client":true,"enable_mweb_audio_track_picker":true,"enable_mweb_channel_page_shorts_shelf":true,"enable_mweb_keyboard_shortcuts":true,"enable_mweb_premium_varispeed":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_neon_buttons":true,"enable_network_request_logging_on_game_events":true,"enable_new_paid_product_placement":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_page_entry_point":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_programmed_playlist_color_sample":true,"enable_programmed_playlist_redesign":true,"enable_ptc_home_location_on_web":true,"enable_purchase_activity_in_paid_memberships":true,"enable_pv_screen_modern_text":true,"enable_reel_action_bar_view_model":true,"enable_reel_watch_sequence":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_seedless_shorts_url":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_audio_pivot_url":true,"enable_sfv_effect_pivot_url":true,"enable_shorts_heart_icon_in_shorts_watch_page":true,"enable_shorts_new_carousel":true,"enable_shorts_singleton_channel_mweb":true,"enable_shorts_view_reel_item_renderers_mweb_tablets":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_structured_text_list_group_parsing":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_shorts_audio_track":true,"enable_web_shorts_mention_pivot":true,"enable_web_tiered_gel":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_youchat_latex_rendering":true,"enable_your_playables_feed_entrypoint":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"enable_ytc_self_serve_refunds":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"hide_channel_creation_title_for_mweb":true,"high_ccv_client_side_caching_h5":true,"html5_log_trigger_events_with_debug_data":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"json_condensed_response":true,"kevlar_filter_unknown_source":true,"kevlar_gel_error_routing":true,"kevlar_trim_player_behavior":true,"kevlar_watch_cinematics":true,"limit_ytcsi_debug_array_size":true,"live_chat_enable_rta_manager":true,"log_click_with_layer_from_element_in_command_handler":true,"log_gel_compression_latency":true,"log_heartbeat_with_lifecycles":true,"maw_enable_network_machine":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"mw_ab_det_eh":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_open_app_updated_ios_fallback":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_client_log_screen_associated":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_disable_watch_next_leave_behind_ads":true,"mweb_enable_adblock_detection_logging":true,"mweb_enable_autoplay_toggle_on_player":true,"mweb_enable_cairo_settings":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_explore_chip_for_tablets":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_fullscreen_gesture":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_heart_new_double_tap":true,"mweb_enable_shorts_innertube_player_prefetch":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_shorts_with_op":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_enable_youtab":true,"mweb_endscreen_in_player_controls":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_frosted_glass":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_improve_dtts_animations":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_larger_buttons_bottom_bar":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_mix_use_sampled_color_for_bottom_bar":true,"mweb_mix_use_sampled_color_for_bottom_bar_search":true,"mweb_mix_use_sampled_color_for_bottom_bar_watch_next":true,"mweb_mixes_inline_playback":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_new_player_controls":true,"mweb_new_player_controls_avoid_repaints":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_playlist_engagement_panel_autoscroll":true,"mweb_playlist_engagement_panel_buttons":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_2_by_3_lockups_study":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_shorts_overlay_reshuffle":true,"mweb_show_big_shorts_singleton":true,"mweb_show_macromarkers_carousel":true,"mweb_show_sign_in_button_from_header":true,"mweb_show_stable_volume_toggle":true,"mweb_streaming_watch":true,"mweb_use_fallback_topbar_home_command":true,"mweb_use_header_tag_for_video_description_title":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_voice_search":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_client_only_metadata_simplification":true,"mweb_watch_delhi_player":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"networkless_logging":true,"offline_error_handling":true,"owl_pl_await":true,"pageid_as_header_web":true,"par_at_ep":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_use_player_api_context":true,"player_controls_volume_controls_use_player_props":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"qoe_send_and_write":true,"record_app_crashed_web":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"render_lazy_engagement_panels":true,"roscas":true,"shell_load_gcf":true,"shorten_initial_gel_batch_timeout":true,"shorts_enable_reel_carousel":true,"shorts_in_playlists_web":true,"should_use_yt_voice_endpoint_in_kaios":true,"skip_ls_gel_retry":true,"smarter_ve_dedupping":true,"start_client_gcf":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"transport_use_scheduler":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_white_filled_heart_icon_in_shorts_watch_page":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"w2w_mweb_small_single_video_renderer":true,"watch_pubsub_refactor":true,"web_ad_metadata_clickable":true,"web_adaptive_repeat_ase":true,"web_animated_actions_v2":true,"web_api_url":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_button_or_anchor_list_item":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_comment_panel_easy_expand":true,"web_csi_action_sampling_enabled":true,"web_dedupe_ve_grafting":true,"web_disable_chip_view_model_mutation":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_adaptive_appl_signal":true,"web_enable_ask_disclaimer_update":true,"web_enable_canonical_url_manager":true,"web_enable_chunk_prediction":true,"web_enable_course_icon_update":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_lazy_css":true,"web_enable_thumbnail_overlay_alignment":true,"web_enable_utc_time_in_input_composer":true,"web_focus_first_element_sheet":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_hide_your_data_on_automotive":true,"web_image_dont_reload_same_src":true,"web_image_dont_reload_same_src_simulate_load":true,"web_imp_enable_csi_start_tick":true,"web_log_memory_total_kbytes":true,"web_log_player_watch_next_ticks":true,"web_log_reels_ticks":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_non_navigating_atag":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_autonav_use_server_provided_state":true,"web_player_updated_entrypoint":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_remove_snackbar_actions":true,"web_responsive_extra_compact_2x":true,"web_section_list_renderer_wrapped_contents":true,"web_shorts_audio_track_picker":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_scrubber_bar":true,"web_shorts_wn_shelf_header_tuning":true,"web_theme_update":true,"web_tokenize_button_icon_size":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_watch_controls_state_signals":true,"webfe_mweb_watch_microdata":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wil_icon_load_immediately":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"wp_lat_b":true,"wug_networking_gzip_request":true,"youthere_supported":true,"yt_searchbox_xhr":true,"H5_async_logging_delay_ms":30000.0,"cinematic_watch_effect_opacity":0.4,"log_window_onerror_fraction":0.1,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_system_health_fraction":0.01,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":500,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"endemic_high_ccv_smearing_max_window_seconds":60,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":60000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"initial_gel_batch_timeout":2000,"max_body_size_to_compress":500000,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":11000,"mweb_deep_link_fallback_timeout_ms":3000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":30,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"play_ping_interval_ms":10000,"send_config_hash_timer":0,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"web_ai_search_rollout_version":1,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":60000,"web_logging_max_batch":150,"web_max_tracing_events":50,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_tracing_session_replay":0,"wil_icon_max_concurrent_fetches":3,"ytcsi_debug_max_size":100,"ytidb_remake_db_retries":1,"ytidb_reopen_db_retries":0,"WebClientReleaseProcessCritical__youtube_mweb_client_version_override":"","debug_forced_internalcountrycode":"","enable_web_media_service":"DISABLED","il_payload_scraping":"","mweb_deep_link_feature_tag_suffix":"51888860","mweb_enable_shorts_innertube_player_prefetch_trigger":"PLAYBACK","mweb_fp_dpad":"home,search,browse,channel,create_channel,experiments,settings,trending,oops,404,paid_memberships,sponsorship,premium,shorts","mweb_fp_dpad_linear_navigation":"","mweb_fp_dpad_linear_navigation_visitor":"","mweb_fp_dpad_visitor":"","mweb_preload_video_by_player_vars":"","place_pivot_triggering_container_alternate":"9:trigger:legos","place_pivot_triggering_counterfactual_container_alternate":"","suggest_exp_str":"","web_client_version_override":"","endemic_high_ccv_smearing_allowed_video_ids":["OJlwIdoFz9A","ArKbAx1K-2U","m_dhMSvUCIc","C1DhpJ07ZuE","Nq2wYlWFucg","JC7f3EUDaqw","vr3XyVCR4T0","gCNeDWCI0vo","kBTudm4geMs","FxsfVX6B1Mk","ylYJSBUgaMA","VWhQ6xspnSc","RHUauMcYlX0","cb12KmMMDJA","WJxEj_hrpSg","euhY-tmg9x8","TlIVI2EW7R0","MINfvOX4BzI","yHmPWzkhcZ8","p3w1vO9Xv24","VlaCnp1fxI8","-OfA04BD4GA","1odY3IYsNno","wiTTrVqRVDw","Dfm2rB-nQ9Y","Qm1Ftz8lVnI","9itAxq_SGDM","yFI3wpXy4zA","Py5JYZXJvzo","b4tE5aKhtlg","5JDxjsAVaGk","eUmfGPazuEM","W8nThq62Vb4","VLjvS3uflXc","BfdLKvJBM_c","weLXdwVjSxs","2Ja-uPOkz7I","A9QBVFEYxOQ","k-ZFQkkHUfc","wuu0D20AZqI","_HviSyC7zSU","__xOz_Q3qR4","w2sB87jLE1I","8rTTEMdMh8Q","-k6mpgmxerU","97cknrJyLWg","2FItVyxLNNc","otnxfcsGE-Y","s9xL1DpBsfQ","wfAGBVgUrro","nXH6TxQ-si8","WiI1Xg_nEu8","3flasGVUrCA","eDY_He92lcU","a47ckXKZjxI","I6WRXeKZK64","T9J5DqP2DKw","Ktk_I0pUpG8","eQ2czGqOCPg","hLmU49hmZ4c","7f7MgaME7Sc","QB5BNdBFujE","AGhtMU_fi70","p2RaQURRAwA","mz__EMYpWPw","6jhLuSQVIxU","rC83v_uuIqo","6DaGdJR_eLg","cm43uXjfvZY","Y1JsPpm2bmQ","z097jPyKeeo","TYVZWUTjkx0","VHaAvenfTDk","tv9OU_5Q0pQ","6oKCvzm6Hmg","BEFUERhT0n0","uTN-eu0-OXE","hbaprhR7zTo","2CV0V-oMNFM","u8dSOKoNJp0","H8MqqwmFsxY","IskkmNPJdUk","X9H_EzpDGXQ"],"kevlar_command_handler_command_banlist":[],"mini_app_ids_without_game_ready":["UgkxHHtsak1SC8mRGHMZewc4HzeAY3yhPPmJ","Ugkx7OgzFqE6z_5Mtf4YsotGfQNII1DF_RBm"],"web_op_signal_type_banlist":[],"web_tracing_enabled_spans":["event","command"]},"GAPI_HINT_PARAMS":"m;/_/scs/abc-static/_/js/k\u003dgapi.gapi.en.54_HDveOtkQ.O/d\u003d1/rs\u003dAHpOoo9QufOdPYTRkbTJadTW6smsxlWLMw/m\u003d__features__","GAPI_HOST":"https://apis.google.com","GAPI_LOCALE":"it_IT","GL":"IT","GOOGLE_FEEDBACK_PRODUCT_ID":"77522","GOOGLE_FEEDBACK_PRODUCT_DATA":{"polymer":"active","polymer2":"active","accept_language":""},"HL":"it","HTML_DIR":"ltr","HTML_LANG":"it-IT","INNERTUBE_API_KEY":"AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8","INNERTUBE_API_VERSION":"v1","INNERTUBE_CLIENT_NAME":"MWEB","INNERTUBE_CLIENT_VERSION":"2.20260805.01.00","INNERTUBE_CONTEXT":{"client":{"hl":"it","gl":"IT","remoteHost":"151.71.189.101","deviceMake":"","deviceModel":"","visitorData":"CgszcjJXNzNyODJ1NCj01tLTBjIoCgJJVBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgEGLgAgrdAjE3LllURT1UMmtZX0s5OWU5cl85bWxneVRRWXRmUVF4Qk50alkybk11NUo0Ul9uV0pXdm0zMzdFS0hiMVNqeERYeGxabTYxV0dHbHd3VTBmRGttZER5TlRhTEFVcFpHdWN3MElMRmFoeTctZm9EX2RUYTBoRVJOaUpBcUhSLWRwSGhOQmlrQ285Z1hoM0pIZUVVUHlmM19SZkpkYmFrcG1CSWVSVzVZZVM2MGdLVFUyb2FFdk5QWnFHNnY1bTgtWmozS1JkbFVZaEZlOXZjekxVWG56Q1hUbTRtdDNQdlowaGFzSzBibF81RXpQOHo5VzhOMFlEekRfdWFHLU1Fd1J2c0wyVHBoWDV6bU5lWHJ2cWJTVTI5eElIV1NSRkZJNHllUU5hM1dVQV82TUdXMHk4a1lRNUVvcVdfZDB5dDJBamNTNUhDbDU2aHZBTVRabF9YUUhSTHVjVXQ5dWc%3D","userAgent":"RalfAI/1.0,gzip(gfe)","clientName":"MWEB","clientVersion":"2.20260805.01.00","osVersion":"","originalUrl":"https://m.youtube.com/watch?v\u003dk801osUdBxI\u0026persist_app\u003d1\u0026app\u003dm","playerType":"UNIPLAYER","platform":"MOBILE","clientFormFactor":"SMALL_FORM_FACTOR","configInfo":{"appInstallData":"CPTW0tMGEIv3zxwQzYi4IhC9tq4FEOn40RwQt_iAExDw3tEcEIbhgBMQ4IKAExCh-NAcEAAQ9vfRHBCS8tEcEM-o0RwQmY2xBRCdhrgiELyk0BwQwY_QHBCJsM4cEMqT0hwQyfaAExCt3tEcEP2L0hwQvoTRHBC0kdAcELnw0RwQ8bTQHBDgt9EcEKynsQUQg4e4IhCH1K8FEIeszhwQ8MzPHBCkqdEcENOi0RwQvZmwBRC-irAFEIHNzhwQiJDRHBDa984cEMzfrgUQi4e4IhD2q7AFEOfr0RwQrtbPHBCCj88cEJ_60BwQuOTOHBD3xIATENzS0BwQtMHQHBCd0LAFEKSh0hwQmZ_SHBCVrNAcEMr7gBMQpI7SHBD8ss4cEJ_PgBMQ3rzOHBDb0NEcEPTp0RwqhAFDQU1TWGhWZC1acS1ETWVVRXBVQ25BNzVGWjBGNFJhTTBBLXpDLVFHMXdJQWxnYmp4ZWNMZ2EwS2gwd3lvS3dFQTVDdUFfc210dVFHZ0JYd3J3VHBFNWg4LV9NRzBNVU8zWmdHeDhZRmlGeloxUVhkTE9WR2xkZ0d1TTNoSHRzR0hRYz0wAA%3D%3D"},"userInterfaceTheme":"USER_INTERFACE_THEME_LIGHT","deviceExperimentId":"ChxOelkzTURrME5EVTRNVFF6TnpFME56RXlPQT09EPTW0tMGGPTW0tMG","rolloutToken":"CLeX5syJpe6MFhDj2-3iq4yWAxjJhrbpq4yWAw%3D%3D"},"user":{"lockedSafetyMode":false},"request":{"useSsl":true},"clickTracking":{"clickTrackingParams":"IhMIjOXF6auMlgMVTRLtBB3ovjun"}},"INNERTUBE_CONTEXT_CLIENT_NAME":2,"INNERTUBE_CONTEXT_CLIENT_VERSION":"2.20260805.01.00","INNERTUBE_CONTEXT_GL":"IT","INNERTUBE_CONTEXT_HL":"it","LATEST_ECATCHER_SERVICE_TRACKING_PARAMS":{"client.name":"MWEB","client.jsfeat":"es5"},"LOGGED_IN":false,"PAGE_BUILD_LABEL":"youtube.mobile.web.client_20260805_01_RC00","PAGE_CL":959481610,"SERVER_NAME":"WebFE","SIGNIN_URL":"https://accounts.google.com/ServiceLogin?ltmpl\u003dmobile\u0026service\u003dyoutube\u0026uilel\u003d3\u0026passive\u003dtrue\u0026continue\u003dhttps%3A%2F%2Fm.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Dm%26hl%3Dit%26next%3Dhttps%253A%252F%252Fm.youtube.com%252Fwatch%253Fv%253Dk801osUdBxI%2526persist_app%253D1%2526app%253Dm%26feature%3Dmobile%26noapp%3D1\u0026hl\u003dit","WEB_PLAYER_CONTEXT_CONFIGS":{"WEB_PLAYER_CONTEXT_CONFIG_ID_MWEB_WATCH":{"transparentBackground":true,"rootElementId":"movie_player","jsUrl":"/s/player/854a788e/player-plasma-ias-phone-it_IT.vflset/base.js","cssUrl":"/s/player/854a788e/mweb.css","contextId":"WEB_PLAYER_CONTEXT_CONFIG_ID_MWEB_WATCH","contentRegion":"IT","hl":"it_IT","hostLanguage":"it","playerStyle":"blazer","innertubeApiKey":"AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8","innertubeApiVersion":"v1","innertubeContextClientVersion":"2.20260805.01.00","controlsType":0,"device":{"brand":"","model":"","p
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 17:42:46
+
+args: url=https://www.youtube-nocookie.com/embed/k801osUdBxI
+result: <!DOCTYPE html><html lang="it" dir="ltr" data-cast-api-enabled="true"><head><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><script nonce="PTYQaNkOBuo-se6VkexlCg">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><style name="www-roboto" nonce="Z9xsnqvQwwTw-g8Zy-sxqw">@font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf)format('truetype');}@font-face{font-family:'Roboto';font-style:normal;font-weight:500;font-stretch:normal;src:url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf)format('truetype');}</style><script name="www-roboto" nonce="PTYQaNkOBuo-se6VkexlCg">if (document.fonts && document.fonts.load) {document.fonts.load("400 10pt Roboto", "I"); document.fonts.load("500 10pt Roboto", "I");}</script><link rel="stylesheet" href="/s/player/854a788e/www-player.css" name="www-player" nonce="Z9xsnqvQwwTw-g8Zy-sxqw"><link rel="stylesheet" href="/s/_/ytembeds/_/ss/k=ytembeds.base.HJ7_onVj1K4.L.X.O/am=AAAAgA/d=1/rs=AGKMywGFo4M25SbrZEg2JqtNm8-9suXS-A/m=root,base" name="embed-ui" nonce="Z9xsnqvQwwTw-g8Zy-sxqw"><style nonce="Z9xsnqvQwwTw-g8Zy-sxqw">html {overflow: hidden;}body {font: 12px Roboto, Arial, sans-serif; background-color: #000; color: #fff; height: 100%; width: 100%; overflow: hidden; position: absolute; margin: 0; padding: 0;}#player {width: 100%; height: 100%;}h1 {text-align: center; color: #fff;}h3 {margin-top: 6px; margin-bottom: 3px;}.player-unavailable {position: absolute; top: 0; left: 0; right: 0; bottom: 0; padding: 25px; font-size: 13px; background: url(/img/meh7.png) 50% 65% no-repeat;}.player-unavailable .message {text-align: left; margin: 0 -5px 15px; padding: 0 5px 14px; border-bottom: 1px solid #888; font-size: 19px; font-weight: normal;}.player-unavailable a {color: #167ac6; text-decoration: none;}</style><script nonce="PTYQaNkOBuo-se6VkexlCg">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="PTYQaNkOBuo-se6VkexlCg">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+ytcfg.set({"CLIENT_CANARY_STATE":"none","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","EVENT_ID":"dat0arfcKobxq7YP6MP3sAg","EXPERIMENT_FLAGS":{"ab_det_apm":true,"ab_det_el_h":true,"ab_det_sb_lo":true,"ab_fk_sk_cl":true,"action_companion_center_align_description":true,"allow_skip_networkless":true,"always_send_and_write":true,"att_web_record_metrics":true,"attmusi":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"config_age_report_killswitch":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"deprecate_pair_servlet_enabled":true,"desktop_sparkles_light_cta_button":true,"disable_child_node_auto_formatted_strings":true,"disable_log_to_visitor_layer":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"embeds_desktoff_nonmobile_eligible":true,"embeds_desktoff_nonmobile_enabled":true,"embeds_desktoff_save_user_volume":true,"embeds_desktop_enable_volume_slider":true,"embeds_enable_channel_subscribe_deprecation":true,"embeds_enable_delay_controls_hide":true,"embeds_enable_eid_enforcement_for_youtube":true,"embeds_enable_emc3ds_pfp":true,"embeds_muted_autoplay_sound_fix":true,"embeds_web_updated_shorts_definition_fix":true,"enable_a11y_focus_fix_for_mac_panel_on_desktop":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_attention_logging_measure_on_shown":true,"enable_au_u16_verify_age_page":true,"enable_automotive_form_factor_check":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_docked_chat_messages":true,"enable_drop_shadow_experiment":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_is_extended_monitoring":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_m0_logging_fixes":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mini_guide_downloads_item":true,"enable_mixed_direction_formatted_strings":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_network_request_logging_on_game_events":true,"enable_new_paid_product_placement":true,"enable_open_in_new_tab_icon_for_short_dr_for_desktop_search":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_ptc_home_location_on_web":true,"enable_pv_screen_modern_text":true,"enable_rta_manager":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_effect_pivot_url":true,"enable_shorts_new_carousel":true,"enable_skip_ad_guidance_prompt":true,"enable_skippable_ads_for_unplugged_ad_pod":true,"enable_smearing_expansion_dai":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_shorts_audio_track":true,"enable_web_tiered_gel":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"hide_channel_creation_title_for_mweb":true,"high_ccv_client_side_caching_h5":true,"html5_force_debug_data_for_client_tmp_logs":true,"html5_log_trigger_events_with_debug_data":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"json_condensed_response":true,"kevlar_filter_unknown_source":true,"kevlar_gel_error_routing":true,"kevlar_trim_player_behavior":true,"kevlar_watch_cinematics":true,"limit_ytcsi_debug_array_size":true,"live_chat_enable_rta_manager":true,"log_click_with_layer_from_element_in_command_handler":true,"maw_enable_network_machine":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"mweb_account_linking_noapp":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_toast_use_wiz_reactive_render":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_carve_out_terms_pages":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_enable_long_press_speedup":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_delhi_player":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"networkless_logging":true,"no_client_ve_attach_unless_shown":true,"pageid_as_header_web":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_use_player_api_context":true,"player_controls_volume_controls_use_player_props":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"qoe_send_and_write":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"roscas":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"shell_load_gcf":true,"shorten_initial_gel_batch_timeout":true,"shorts_enable_reel_carousel":true,"should_use_yt_voice_endpoint_in_kaios":true,"smarter_ve_dedupping":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_api_url":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_button_or_anchor_list_item":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_comment_panel_easy_expand":true,"web_csi_action_sampling_enabled":true,"web_dedupe_ve_grafting":true,"web_disable_backdrop_filter":true,"web_disable_chip_view_model_mutation":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_ask_disclaimer_update":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_lazy_css":true,"web_enable_thumbnail_overlay_alignment":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_hide_your_data_on_automotive":true,"web_imp_enable_csi_start_tick":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_non_navigating_atag":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_updated_entrypoint":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_remove_snackbar_actions":true,"web_section_list_renderer_wrapped_contents":true,"web_shorts_audio_track_picker":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_wn_shelf_header_tuning":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_watch_controls_state_signals":true,"webfe_mweb_watch_microdata":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"wug_networking_gzip_request":true,"H5_async_logging_delay_ms":30000.0,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_opacity":0.4,"log_window_onerror_fraction":0.1,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_system_health_fraction":0.01,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":500,"autoplay_pause_by_lact_sec":0,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"embeds_widget_poll_interval_ms":0,"endemic_high_ccv_smearing_max_window_seconds":60,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":60000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"html5_embeds_seek_on_video_frame_stall_delay_ms":1000,"initial_gel_batch_timeout":2000,"max_body_size_to_compress":500000,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":5000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"play_ping_interval_ms":10000,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"web_ai_search_rollout_version":1,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":10000,"web_logging_max_batch":100,"web_max_tracing_events":50,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_tracing_session_replay":0,"wil_icon_max_concurrent_fetches":9999,"ytcsi_debug_max_size":100,"ytidb_remake_db_retries":1,"ytidb_reopen_db_retries":0,"WebClientReleaseProcessCritical__youtube_embeds_client_version_override":"","WebClientReleaseProcessCritical__youtube_embeds_web_client_version_override":"","debug_forced_internalcountrycode":"","enable_web_media_service":"DISABLED","il_payload_scraping":"","live_chat_unicode_emoji_json_url":"https://www.gstatic.com/youtube/img/emojis/emojis-svg-9.json","mweb_deep_link_feature_tag_suffix":"51831615","mweb_enable_shorts_innertube_player_prefetch_trigger":"NONE","mweb_fp_dpad":"home,search,browse,channel,create_channel,experiments,settings,trending,oops,404,paid_memberships,sponsorship,premium,shorts","mweb_fp_dpad_linear_navigation":"","mweb_fp_dpad_linear_navigation_visitor":"","mweb_fp_dpad_visitor":"","mweb_preload_video_by_player_vars":"","place_pivot_triggering_container_alternate":"","place_pivot_triggering_counterfactual_container_alternate":"","service_worker_push_force_notification_prompt_tag":"1","service_worker_scope":"/","suggest_exp_str":"","web_client_version_override":"","endemic_high_ccv_smearing_allowed_video_ids":["OJlwIdoFz9A","ArKbAx1K-2U","m_dhMSvUCIc","C1DhpJ07ZuE","Nq2wYlWFucg","JC7f3EUDaqw","vr3XyVCR4T0","gCNeDWCI0vo","kBTudm4geMs","FxsfVX6B1Mk","ylYJSBUgaMA","VWhQ6xspnSc","RHUauMcYlX0","cb12KmMMDJA","WJxEj_hrpSg","euhY-tmg9x8","TlIVI2EW7R0","MINfvOX4BzI","yHmPWzkhcZ8","p3w1vO9Xv24","VlaCnp1fxI8","-OfA04BD4GA","1odY3IYsNno","wiTTrVqRVDw","Dfm2rB-nQ9Y","Qm1Ftz8lVnI","9itAxq_SGDM","yFI3wpXy4zA","Py5JYZXJvzo","b4tE5aKhtlg","5JDxjsAVaGk","eUmfGPazuEM","W8nThq62Vb4","VLjvS3uflXc","BfdLKvJBM_c","weLXdwVjSxs","2Ja-uPOkz7I","A9QBVFEYxOQ","k-ZFQkkHUfc","wuu0D20AZqI","_HviSyC7zSU","__xOz_Q3qR4","w2sB87jLE1I","8rTTEMdMh8Q","-k6mpgmxerU","97cknrJyLWg","2FItVyxLNNc","otnxfcsGE-Y","s9xL1DpBsfQ","wfAGBVgUrro","nXH6TxQ-si8","WiI1Xg_nEu8","3flasGVUrCA","eDY_He92lcU","a47ckXKZjxI","I6WRXeKZK64","T9J5DqP2DKw","Ktk_I0pUpG8","eQ2czGqOCPg","hLmU49hmZ4c","7f7MgaME7Sc","QB5BNdBFujE","AGhtMU_fi70","p2RaQURRAwA","mz__EMYpWPw","6jhLuSQVIxU","rC83v_uuIqo","6DaGdJR_eLg","cm43uXjfvZY","Y1JsPpm2bmQ","z097jPyKeeo","TYVZWUTjkx0","VHaAvenfTDk","tv9OU_5Q0pQ","6oKCvzm6Hmg","BEFUERhT0n0","uTN-eu0-OXE","hbaprhR7zTo","2CV0V-oMNFM","u8dSOKoNJp0","H8MqqwmFsxY","IskkmNPJdUk","X9H_EzpDGXQ"],"kevlar_command_handler_command_banlist":[],"mini_app_ids_without_game_ready":["UgkxHHtsak1SC8mRGHMZewc4HzeAY3yhPPmJ","Ugkx7OgzFqE6z_5Mtf4YsotGfQNII1DF_RBm"],"web_op_signal_type_banlist":[],"web_tracing_enabled_spans":["event","command"]},"GAPI_HINT_PARAMS":"m;/_/scs/abc-static/_/js/k\u003dgapi.gapi.en.54_HDveOtkQ.O/d\u003d1/rs\u003dAHpOoo9QufOdPYTRkbTJadTW6smsxlWLMw/m\u003d__features__","GAPI_HOST":"https://apis.google.com","GAPI_LOCALE":"it_IT","GL":"IT","HL":"it","HTML_DIR":"ltr","HTML_LANG":"it-IT","INNERTUBE_API_KEY":"AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8","INNERTUBE_API_VERSION":"v1","INNERTUBE_CLIENT_NAME":"WEB_EMBEDDED_PLAYER","INNERTUBE_CLIENT_VERSION":"2.20260805.01.00","INNERTUBE_CONTEXT":{"client":{"hl":"it","gl":"IT","remoteHost":"151.71.189.101","deviceMake":"","deviceModel":"","visitorData":"CgtoTGxjZXlaVl9sdyj11tLTBjIoCgJJVBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgJ2LfAgrcAjIwLllUPWJFaVhrZ3JadWR1ZzdjejVnZE9xSHoxSWtDbVdjZWx3RExIM1BTUW85bjlETU9ZTFcxNFlicFc0MTRUVVNKVjRyZlk4OVFKaFFWamtBQVR2OVh1MUNVcVJmVWtEV09NQ3JCWWtBNnpIUW52cmYyYzVDclpGNlR4NjJlQll1eWVNUmhmNUN5VDBteHhXZ3NkZmt3RDNxaHd0VE9USTctZThSeEd4VmZpRDFrX1NtYldJQ3FIR2hDTjg3Z01ZLV9FcjlMRldyZ0JJX1VQQWlLTFVXLVdTcEtqb3JlejdlbndmOGt1YXNKbXh5UUh3eEVTVzJrVE9WY21CcHRTYTRSX3dOZllOS29hcl93Nk5td0FwMlByOG1GQU9NRTNjRWlPUk4wTkVMWTNyZF8zdHBYMGp0U2tnNk01TW9HR016TmtqbWw4VHR5bHJ4M1gtdGt6RXBybFNDZw%3D%3D","userAgent":"RalfAI/1.0,gzip(gfe)","clientName":"WEB_EMBEDDED_PLAYER","clientVersion":"2.20260805.01.00","osVersion":"","originalUrl":"https://www.youtube-nocookie.com/embed/k801osUdBxI","platform":"DESKTOP","clientFormFactor":"UNKNOWN_FORM_FACTOR","configInfo":{"appInstallData":"CPXW0tMGEMn2gBMQi_fPHBC-hNEcEM2IuCIQtrWAExD299EcENr3zhwQt_iAExC9mbAFEMzfrgUQnYa4IhCBzc4cEIeszhwQibDOHBDKk9IcEK7WzxwQwY_QHBCe0LAFEOC30RwQ8szRHBD8ss4cEKSp0RwQ9quwBRCvmdIcEJ_PgBMQvbauBRDn69EcEIiQ0RwQ98SAExDp-NEcEMr7gBMQvYqwBRC58NEcEN68zhwQ4YKAExCkodIcEPGcsAUQvKTQHBCZjbEFEPyL0hwQpI7SHBCDh7giELjkzhwQioe4IhAAEIbhgBMQ8bTQHBDw3tEcEI710RwQ9enRHCpkQ0FNU1JSVkctWnEtRExpVUVwUUNuQTc1Rlo0RjRCYU0wQS16Qy1RRzF3SUEtYl9wQ3pLZ3JBUURrSzRELXlhMjVBYmtoUmVjNWdTSVhOblZCZDBzNVViVnJ1OGUyd1lkQnc9PTAA"},"deviceExperimentId":"ChxOelkzTURrME5EVTROVE00TlRrMk9ERXpOdz09EPXW0tMGGPXW0tMG","rolloutToken":"CJHL7IKC56jvzwEQgYOT6quMlgMYgYOT6quMlgM%3D"},"user":{"lockedSafetyMode":false},"request":{"useSsl":true},"clickTracking":{"clickTrackingParams":"IhMI9+qS6quMlgMVhvjKAB3o4R2G"},"thirdParty":{"embeddedPlayerContext":{"embeddedPlayerEncryptedContext":"ACmblBWMRxXgmwP7wCVU47xkqincB_Tj9Y7xIJjKiAsCC1jS6eir7nawQitFL7HgSgbpl1BBkuzGO17bMfkOvXH6YF8","ancestorOriginsSupported":false}}},"INNERTUBE_CONTEXT_CLIENT_NAME":56,"INNERTUBE_CONTEXT_CLIENT_VERSION":"2.20260805.01.00","INNERTUBE_CONTEXT_GL":"IT","INNERTUBE_CONTEXT_HL":"it","LATEST_ECATCHER_SERVICE_TRACKING_PARAMS":{"client.name":"WEB_EMBEDDED_PLAYER","client.jsfeat":"es5"},"LOGGED_IN":false,"PAGE_BUILD_LABEL":"youtube.embeds.web_20260805_01_RC00","PAGE_CL":959481687,"SERVER_NAME":"WebFE","VISITOR_DATA":"CgtoTGxjZXlaVl9sdyj11tLTBjIoCgJJVBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgJ2LfAgrcAjIwLllUPWJFaVhrZ3JadWR1ZzdjejVnZE9xSHoxSWtDbVdjZWx3RExIM1BTUW85bjlETU9ZTFcxNFlicFc0MTRUVVNKVjRyZlk4OVFKaFFWamtBQVR2OVh1MUNVcVJmVWtEV09NQ3JCWWtBNnpIUW52cmYyYzVDclpGNlR4NjJlQll1eWVNUmhmNUN5VDBteHhXZ3NkZmt3RDNxaHd0VE9USTctZThSeEd4VmZpRDFrX1NtYldJQ3FIR2hDTjg3Z01ZLV9FcjlMRldyZ0JJX1VQQWlLTFVXLVdTcEtqb3JlejdlbndmOGt1YXNKbXh5UUh3eEVTVzJrVE9WY21CcHRTYTRSX3dOZllOS29hcl93Nk5td0FwMlByOG1GQU9NRTNjRWlPUk4wTkVMWTNyZF8zdHBYMGp0U2tnNk01TW9HR016TmtqbWw4VHR5bHJ4M1gtdGt6RXBybFNDZw%3D%3D","WEB_PLAYER_CONTEXT_CONFIGS":{"WEB_PLAYER_CONTEXT_CONFIG_ID_EMBEDDED_PLAYER":{"rootElementId":"movie_player","jsUrl":"/s/player/854a788e/player_embed.vflset/it_IT/base.js","cssUrl":"/s/player/854a788e/www-player.css","contextId":"WEB_PLAYER_CONTEXT_CONFIG_ID_EMBEDDED_PLAYER","eventLabel":"embedded","contentRegion":"IT","hl":"it_IT","hostLanguage":"it","innertubeApiKey":"AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8","innertubeApiVersion":"v1","innertubeContextClientVersion":"2.20260805.01.00","device":{"brand":"","model":"","platform":"DESKTOP","interfaceName":"WEB_EMBEDDED_PLAYER","interfaceVersion":"2.20260805.01.00"},"serializedExperimentIds":"24004644,51063643,51098299,51222973,51340662,51349914,51353393,51366423,51389629,51458177,51490331,51493208,51505436,51530495,51534669,51565115,51583821,51605258,51609829,51622844,51638932,51648336,51672162,51681662,51683502,51729217,51742830,51778340,51798928,51803586,51833241,51842422,51857838,51887880,51895404,51895771,51901437,51902605,51902977,51910736,51927188,51939703,51945056,51954922,51956518,51957446,51959694,51959809,51959967,51968203,51971776,51973819,51983367,51984827,51985306,51985580,51989940,51993866,52002806,52012522,52013931,52016136,52020031,52023333,52026585,52027099,52027751,52027753,52035644,52040383,52041128,52043227,52046519,52047147,52047685,52047688,52047691,52063678,52064135,52065018,52065590,52075922,52079162,52079163,52092087,52096507,52096927,52101566,52104784,52105544,52106640,52114523","serializedExperimentFlags":"H5_async_logging_delay_ms\u003d30000.0\u0026a11y_h5_associate_survey_question\u003dtrue\u0026ab_det_apm\u003dtrue\u0026ab_det_el_h\u003dtrue\u0026ab_det_sb_lo\u003dtrue\u0026ab_fk_sk_cl\u003dtrue\u0026action_companion_center_align_description\u003dtrue\u0026ad_pod_disable_companion_persist_ads_quality\u003dtrue\u0026allow_autohide_on_paused_videos\u003dtrue\u0026allow_drm_override\u003dtrue\u0026allow_live_autoplay\u003dtrue\u0026allow_poltergust_autoplay\u003dtrue\u0026allow_skip_networkless\u003dtrue\u0026allow_vp9_1080p_mq_enc\u003dtrue\u0026always_cache_redirect_endpoint\u003dtrue\u0026always_send_and_write\u003dtrue\u0026annotation_module_vast_cards_load_logging_fraction\u003d0.0\u0026assign_drm_family_by_format\u003dtrue\u0026att_web_record_metrics\u003dtrue\u0026attach_experiment_propagation_context_to_config\u003dtrue\u0026attmusi\u003dtrue\u0026autoplay_time\u003d10000\u0026autoplay_time_for_fullscreen\u003d-1\u0026autoplay_time_for_music_content\u003d-1\u0026bg_vm_reinit_threshold\u003d7200000\u0026block_tvhtml5_simply_embedded\u003dtrue\u0026blocked_packages_for_sps\u003d[]\u0026botguard_async_snapshot_timeout_ms\u003d3000\u0026bypass_license_check_for_inline_muted\u003dtrue\u0026captions_url_add_ei\u003dtrue\u0026check_navigator_accuracy_timeout_ms\u003d0\u0026check_playability_status_in_fillers\u003dtrue\u0026client_ui_enable_multi_track_audio_on_web_embedded_player\u003dtrue\u0026compression_disable_point\u003d10\u0026cow_optimize_idom_compat\u003dtrue\u0026csi_on_gel\u003dtrue\u0026custom_active_view_tos_timeout_ms\u003d3600000\u0026dash_manifest_version\u003d5\u0026debug_bandaid_hostname\u003d\u0026debug_bandaid_port\u003d0\u0026debug_sherlog_username\u003d\u0026dedupping_server_ve\u003dtrue\u0026delhi_fast_follow_autonav_toggle\u003dtrue\u0026delhi_modern_player_default_thumbnail_percentage\u003d0.0\u0026delhi_modern_player_faster_autohide_delay_ms\u003d2000\u0026delhi_modern_player_pause_thumbnail_percentage\u003d0.6\u0026delhi_modern_web_player_blending_mode\u003d\u0026delhi_modern_web_player_disable_frosted_glass\u003dtrue\u0026delhi_modern_web_player_horizontal_volume_controls\u003dtrue\u0026delhi_modern_web_player_lhs_volume_controls\u003dtrue\u0026delhi_modern_web_player_responsive_compact_controls_threshold\u003d0\u0026deprecate_captions_track_count_display\u003dtrue\u0026deprecate_delay_ping\u003dtrue\u0026deprecate_pair_servlet_enabled\u003dtrue\u0026desktop_sparkles_light_cta_button\u003dtrue\u0026disable_av1_setting\u003dtrue\u0026disable_child_node_auto_formatted_strings\u003dtrue\u0026disable_lifa_in_2k_4k\u003dtrue\u0026disable_log_to_visitor_layer\u003dtrue\u0026disable_pacf_logging_for_memory_limited_tv\u003dtrue\u0026disable_reduced_fullscreen_autoplay_countdown_for_minors\u003dtrue\u0026disable_reel_item_watch_format_filtering\u003dtrue\u0026disable_touch_events_on_skip_button\u003dtrue\u0026duration_before_pause_ad_break_ms_for_system_pause\u003d5000\u0026edge_encryption_fill_primary_key_version\u003dtrue\u0026embeds_desktoff_enable_ads_top_bar\u003dtrue\u0026embeds_desktop_enable_volume_slider\u003dtrue\u0026embeds_enable_channel_subscribe_deprecation\u003dtrue\u0026embeds_enable_embed_config_for_muted_autoplay\u003dtrue\u0026embeds_enable_innertube_store\u003dtrue\u0026embeds_enable_move_set_center_crop_to_public\u003dtrue\u0026embeds_enable_per_video_embed_config\u003dtrue\u0026embeds_web_lite_mode\u003d1\u0026enable_a11y_focus_fix_for_mac_panel_on_desktop\u003dtrue\u0026enable_abandon_ping_for_ssdai\u003dtrue\u0026enable_access_code_service_rpc\u003dtrue\u0026enable_aci_on_lr_feeds\u003dtrue\u0026enable_active_view_display_ad_renderer_web_home\u003dtrue\u0026enable_active_view_lr_shorts_video\u003dtrue\u0026enable_active_view_web_shorts_video\u003dtrue\u0026enable_ad_cpn_macro_substitution_for_click_pings\u003dtrue\u0026enable_ad_disclosure_banner_a11y_fix\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_image_web\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_image_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_no_button_web\u003dtrue\u0026enable_ai_disclosure_for_compact_landscape_no_button_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_text_image_no_button_web\u003dtrue\u0026enable_ai_disclosure_for_text_image_no_button_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_top_landscape_image_web\u003dtrue\u0026enable_ai_disclosure_for_top_landscape_image_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_billboard_buttoned_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_buttoned_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_carousel_button_group_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_compact_web_innertube\u003dtrue\u0026enable_ai_disclosure_for_video_display_full_web\u003dtrue\u0026enable_ai_disclosure_for_video_display_full_web_innertube\u003dtrue\u0026enable_antiscraping_web_player_expired\u003dtrue\u0026enable_app_promo_endcap_eml_on_tablet\u003dtrue\u0026enable_attention_logging_measure_on_shown\u003dtrue\u0026enable_au_u16_verify_age_page\u003dtrue\u0026enable_automotive_form_factor_check\u003dtrue\u0026enable_av1_for_ytv_live\u003dtrue\u0026enable_batched_cross_device_pings_in_gel_fanout\u003dtrue\u0026enable_capability_format_filter_in_watch_server\u003dtrue\u0026enable_cast_for_web_unplugged\u003dtrue\u0026enable_centered_caption_for_tvfilm_video\u003dtrue\u0026enable_cipher_for_manifest_urls\u003dtrue\u0026enable_cleanup_masthead_autoplay_hack_fix\u003dtrue\u0026enable_client_page_id_header_for_first_party_pings\u003dtrue\u0026enable_client_sli_logging\u003dtrue\u0026enable_client_ve_spec\u003dtrue\u0026enable_cta_banner_on_unplugged_lr\u003dtrue\u0026enable_custom_playhead_parsing\u003dtrue\u0026enable_custom_scrubber_v2\u003dtrue\u0026enable_dai_sdf_h5_preroll\u003dtrue\u0026enable_datasync_id_header_in_web_vss_pings\u003dtrue\u0026enable_default_mono_cta_migration_web_client\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_android\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_ios\u003dtrue\u0026enable_endemic_high_ccv_smearing_h5\u003dtrue\u0026enable_entity_store_from_dependency_injection\u003dtrue\u0026enable_error_corrections_infocard_web_client\u003dtrue\u0026enable_error_corrections_infocards_icon_web\u003dtrue\u0026enable_get_reminder_button_on_web\u003dtrue\u0026enable_inline_muted_playback_on_web_search\u003dtrue\u0026enable_inline_muted_playback_on_web_search_for_vdc\u003dtrue\u0026enable_inline_muted_playback_on_web_search_for_vdcb\u003dtrue\u0026enable_is_extended_monitoring\u003dtrue\u0026enable_ltc_param_fetch_from_innertube\u003dtrue\u0026enable_mixed_direction_formatted_strings\u003dtrue\u0026enable_modern_skip_button_on_web\u003dtrue\u0026enable_mweb_audio_track_picker\u003dtrue\u0026enable_mweb_keyboard_shortcuts\u003dtrue\u0026enable_new_paid_product_placement\u003dtrue\u0026enable_open_in_new_tab_icon_for_short_dr_for_desktop_search\u003dtrue\u0026enable_out_of_stock_text_all_surfaces\u003dtrue\u0026enable_paid_content_overlay_bugfix\u003dtrue\u0026enable_pause_ads_on_ytv_html5\u003dtrue\u0026enable_player_captions_persistence_state_machine\u003dtrue\u0026enable_po_decoration_of_forced_tracks\u003dtrue\u0026enable_policy_based_hqa_filter_in_watch_server\u003dtrue\u0026enable_progres_commands_lr_feeds\u003dtrue\u0026enable_progress_commands_el_dai\u003dtrue\u0026enable_progress_commands_lr_shorts\u003dtrue\u0026enable_publishing_region_param_in_sus\u003dtrue\u0026enable_pv_screen_modern_text\u003dtrue\u0026enable_rpr_token_on_ltl_lookup\u003dtrue\u0026enable_screen_manager_layer_separation\u003dtrue\u0026enable_sdf_companion_h5\u003dtrue\u0026enable_sdf_dai_h5_midroll\u003dtrue\u0026enable_sdf_h5_endemic_mid_post_roll\u003dtrue\u0026enable_sdf_on_h5_unplugged_vod_midroll\u003dtrue\u0026enable_sdf_shorts_player_bytes_h5\u003dtrue\u0026enable_server_driven_abr\u003dtrue\u0026enable_server_driven_abr_for_backgroundable\u003dtrue\u0026enable_server_driven_abr_url_generation\u003dtrue\u0026enable_server_driven_readahead\u003dtrue\u0026enable_skip_ad_guidance_prompt\u003dtrue\u0026enable_skip_to_next_messaging\u003dtrue\u0026enable_skippable_ads_for_unplugged_ad_pod\u003dtrue\u0026enable_smart_skip_player_controls_shown_on_web\u003dtrue\u0026enable_smart_skip_player_controls_shown_on_web_increased_triggering_sensitivity\u003dtrue\u0026enable_smart_skip_speedmaster_on_web\u003dtrue\u0026enable_smearing_expansion_dai\u003dtrue\u0026enable_split_screen_ad_baseline_experience_endemic_live_h5\u003dtrue\u0026enable_subfragmented_caption_filtering\u003dtrue\u0026enable_to_call_playready_backend_directly\u003dtrue\u0026enable_unified_action_endcap_on_web\u003dtrue\u0026enable_venom_notification_cache\u003dtrue\u0026enable_video_display_compact_button_group_for_desktop_search\u003dtrue\u0026enable_voice_boost_feature\u003dtrue\u0026enable_vp9_appletv5_on_server\u003dtrue\u0026enable_web_delhi_icons\u003dtrue\u0026enable_web_home_top_landscape_image_layout_level_click\u003dtrue\u0026enable_web_media_session_metadata_fix\u003dtrue\u0026enable_web_premium_varispeed_upsell\u003dtrue\u0026enable_web_shorts_audio_track\u003dtrue\u0026enable_web_tiered_gel\u003dtrue\u0026enable_wiz_queue_effect_and_on_init_initial_runs\u003dtrue\u0026enable_yt_ata_iframe_authuser\u003dtrue\u0026enable_ytv_csdai_vp9\u003dtrue\u0026endemic_high_ccv_smearing_allowed_video_ids\u003d[OJlwIdoFz9A, ArKbAx1K-2U, m_dhMSvUCIc, C1DhpJ07ZuE, Nq2wYlWFucg, JC7f3EUDaqw, vr3XyVCR4T0, gCNeDWCI0vo, kBTudm4geMs, FxsfVX6B1Mk, ylYJSBUgaMA, VWhQ6xspnSc, RHUauMcYlX0, cb12KmMMDJA, WJxEj_hrpSg, euhY-tmg9x8, TlIVI2EW7R0, MINfvOX4BzI, yHmPWzkhcZ8, p3w1vO9Xv24, VlaCnp1fxI8, -OfA04BD4GA, 1odY3IYsNno, wiTTrVqRVDw, Dfm2rB-nQ9Y, Qm1Ftz8lVnI, 9itAxq_SGDM, yFI3wpXy4zA, Py5JYZXJvzo, b4tE5aKhtlg, 5JDxjsAVaGk, eUmfGPazuEM, W8nThq62Vb4, VLjvS3uflXc, BfdLKvJBM_c, weLXdwVjSxs, 2Ja-uPOkz7I, A9QBVFEYxOQ, k-ZFQkkHUfc, wuu0D20AZqI, _HviSyC7zSU, __xOz_Q3qR4, w2sB87jLE1I, 8rTTEMdMh8Q, -k6mpgmxerU, 97cknrJyLWg, 2FItVyxLNNc, otnxfcsGE-Y, s9xL1DpBsfQ, wfAGBVgUrro, nXH6TxQ-si8, WiI1Xg_nEu8, 3flasGVUrCA, eDY_He92lcU, a47ckXKZjxI, I6WRXeKZK64, T9J5DqP2DKw, Ktk_I0pUpG8, eQ2czGqOCPg, hLmU49hmZ4c, 7f7MgaME7Sc, QB5BNdBFujE, AGhtMU_fi70, p2RaQURRAwA, mz__EMYpWPw, 6jhLuSQVIxU, rC83v_uuIqo, 6DaGdJR_eLg, cm43uXjfvZY, Y1JsPpm2bmQ, z097jPyKeeo, TYVZWUTjkx0, VHaAvenfTDk, tv9OU_5Q0pQ, 6oKCvzm6Hmg, BEFUERhT0n0, uTN-eu0-OXE, hbaprhR7zTo, 2CV0V-oMNFM, u8dSOKoNJp0, H8MqqwmFsxY, IskkmNPJdUk, X9H_EzpDGXQ]\u0026endemic_high_ccv_smearing_max_window_seconds\u003d60\u0026expand_mediatek_denylist_to_all_live_vp9_in_backend_experiment\u003d[]\u0026export_networkless_options\u003dtrue\u0026export_player_version_to_ytconfig\u003dtrue\u0026fill_ads_ustreamer_config\u003dtrue\u0026fill_live_request_config_in_ustreamer_config\u003dtrue\u0026fill_single_video_with_notify_to_lasr\u003dtrue\u0026filter_vb_without_non_vb_equivalents\u003dtrue\u0026filter_vp9_for_live_dai\u003dtrue\u0026fix_ad_miniplayer_controls_rendering\u003dtrue\u0026fix_ads_tracking_for_swf_config_deprecation_mweb\u003dtrue\u0026fix_h5_toggle_button_a11y\u003dtrue\u0026fix_survey_color_contrast_on_destop\u003dtrue\u0026fresca_polling_delay_override\u003d0\u0026gab_return_sabr_ssdai_config\u003dtrue\u0026gel_min_batch_size\u003d3\u0026gel_queue_timeout_max_ms\u003d60000\u0026gvi_channel_client_screen\u003dtrue\u0026h5_companion_enable_adcpn_macro_substitution_for_click_pings\u003dtrue\u0026h5_enable_ad_mbs\u003dtrue\u0026h5_fetch_ad_pings_initial_delay_ms\u003d0\u0026h5_fetch_ad_pings_max_retries\u003d0\u0026h5_inplayer_enable_adcpn_macro_substitution_for_click_pings\u003dtrue\u0026h5_reset_cache_and_filter_before_update_masthead\u003dtrue\u0026h5_zero_duration_cue_range_for_dibs\u003dtrue\u0026hfr_dropped_framerate_fallback_threshold\u003d0\u0026high_ccv_client_side_caching_h5\u003dtrue\u0026hls_use_new_codecs_string_api\u003dtrue\u0026html5_ad_timeout_ms\u003d0\u0026html5_adaptation_step_count\u003d0\u0026html5_ads_preroll_lock_timeout_delay_ms\u003d15000\u0026html5_allow_multiview_tile_preload\u003dtrue\u0026html5_allow_preloading_with_idle_only_network_for_sabr\u003dtrue\u0026html5_allow_video_keyframe_without_audio\u003dtrue\u0026html5_apply_constraints_in_client_for_sabr\u003dtrue\u0026html5_apply_min_failures\u003dtrue\u0026html5_apply_start_time_within_ads_for_ssdai_transitions\u003dtrue\u0026html5_atr_disable_force_fallback\u003dtrue\u0026html5_att_playback_timeout_ms\u003d30000\u0026html5_attach_num_random_bytes_to_bandaid\u003d0\u0026html5_attach_po_token_to_bandaid\u003dtrue\u0026html5_autonav_cap_idle_secs\u003d0\u0026html5_autonav_quality_cap\u003d720\u0026html5_autoplay_default_quality_cap\u003d0\u0026html5_auxiliary_estimate_weight\u003d0.0\u0026html5_av1_ordinal_cap\u003d0\u0026html5_bandaid_attach_content_po_token\u003dtrue\u0026html5_block_pip_safari_delay\u003d0\u0026html5_bypass_contention_secs\u003d0.0\u0026html5_byterate_soft_cap\u003d0\u0026html5_check_for_idle_network_interval_ms\u003d1000\u0026html5_chipset_soft_cap\u003d8192\u0026html5_clamp_invalid_seek_to_min_seekable_time\u003dtrue\u0026html5_consume_all_buffered_bytes_one_poll\u003dtrue\u0026html5_continuous_goodput_probe_interval_ms\u003d0\u0026html5_d6de4_cloud_project_number\u003d868618676952\u0026html5_debug_data_log_probability\u003d0.0\u0026html5_decode_to_texture_cap\u003dtrue\u0026html5_default_ad_gain\u003d0.5\u0026html5_default_av1_threshold\u003d0\u0026html5_default_quality_cap\u003d0\u0026html5_defer_fetch_att_ms\u003d0\u0026html5_delayed_retry_count\u003d1\u0026html5_delayed_retry_delay_ms\u003d5000\u0026html5_deprecate_adservice\u003dtrue\u0026html5_deprecate_manifestful_fallback\u003dtrue\u0026html5_deprecate_video_tag_pool\u003dtrue\u0026html5_desktop_vr180_allow_panning\u003dtrue\u0026html5_df_downgrade_thresh\u003d0.6\u0026html5_disable_bandwidth_cofactors_for_sabr_live\u003dtrue\u0026html5_disable_client_autonav_cap_for_onesie\u003dtrue\u0026html5_disable_loop_range_for_shorts_ads\u003dtrue\u0026html5_disable_non_contiguous\u003dtrue\u0026html5_disable_peak_shave_for_onesie\u003dtrue\u0026html5_disable_ustreamer_constraint_for_sabr\u003dtrue\u0026html5_disable_web_safari_dai\u003dtrue\u0026html5_displayed_frame_rate_downgrade_threshold\u003d45\u0026html5_drm_byterate_soft_cap\u003d0\u0026html5_drm_check_all_key_error_states\u003dtrue\u0026html5_drm_cpi_license_key\u003dtrue\u0026html5_drm_live_byterate_soft_cap\u003d0\u0026html5_early_media_for_sharper_shorts\u003dtrue\u0026html5_embeds_seek_on_video_frame_stall_delay_ms\u003d1000\u0026html5_enable_ac3\u003dtrue\u0026html5_enable_audio_track_stickiness\u003dtrue\u0026html5_enable_audio_track_stickiness_phase_two\u003dtrue\u0026html5_enable_caption_changes_for_mosaic\u003dtrue\u0026html5_enable_composite_embargo\u003dtrue\u0026html5_enable_d6de4\u003dtrue\u0026html5_enable_d6de4_cold_start_and_error\u003dtrue\u0026html5_enable_drc\u003dtrue\u0026html5_enable_drc_toggle_api\u003dtrue\u0026html5_enable_eac3\u003dtrue\u0026html5_enable_embedded_player_visibility_signals\u003dtrue\u0026html5_enable_encrypted_av1\u003dtrue\u0026html5_enable_oduc\u003dtrue\u0026html5_enable_sabr_format_selection\u003dtrue\u0026html5_enable_sabr_from_watch_server\u003dtrue\u0026html5_enable_sabr_host_fallback\u003dtrue\u0026html5_enable_sabr_on_yt_embeds\u003dtrue\u0026html5_enable_sabr_vod_streaming_xhr\u003dtrue\u0026html5_enable_server_driven_request_cancellation\u003dtrue\u0026html5_enable_sps_retry_backoff_metadata_requests\u003dtrue\u0026html5_enable_ssdai_transition_with_only_enter_cuerange\u003dtrue\u0026html5_enable_triggering_cuepoint_for_slot\u003dtrue\u0026html5_enable_tvos_dash\u003dtrue\u0026html5_enable_tvos_encrypted_vp9\u003dtrue\u0026html5_encourage_array_coalescing\u003dtrue\u0026html5_fill_default_mosaic_audio_track_id\u003dtrue\u0026html5_fixed_media_duration_for_request\u003d0\u0026html5_flush_index_on_updated_timestamp_offset\u003dtrue\u0026html5_force_debug_data_for_client_tmp_logs\u003dtrue\u0026html5_force_sabr_from_watch_server_for_dfss\u003dtrue\u0026html5_forward_click_tracking_params_on_reload\u003dtrue\u0026html5_gapless_ad_autoplay_on_video_to_ad_only\u003dtrue\u0026html5_gapless_ended_transition_buffer_ms\u003d200\u0026html5_gapless_handoff_close_end_long_rebuffer_cfl\u003dtrue\u0026html5_gapless_handoff_close_end_long_rebuffer_delay_ms\u003d0\u0026html5_gapless_loop_seek_offset_in_milli\u003d0\u0026html5_gapless_slow_seek_cfl\u003dtrue\u0026html5_gapless_slow_seek_delay_ms\u003d0\u0026html5_gapless_slow_start_delay_ms\u003d0\u0026html5_generate_content_po_token\u003dtrue\u0026html5_generate_session_po_token\u003dtrue\u0026html5_gl_fps_threshold\u003d0\u0026html5_hard_cap_max_vertical_resolution_for_shorts\u003d0\u0026html5_hdcp_probing_stream_url\u003d\u0026html5_head_miss_secs\u003d0.0\u0026html5_hfr_quality_cap\u003d0\u0026html5_high_res_logging_percent\u003d0.01\u0026html5_high_res_seek_logging\u003dtrue\u0026html5_hopeless_secs\u003d0\u0026html5_huli_ssdai_use_playback_state\u003dtrue\u0026html5_idle_rate_limit_ms\u003d0\u0026html5_ignore_partial_segment_from_live_readahead\u003dtrue\u0026html5_ignore_sabrseek_during_adskip\u003dtrue\u0026html5_innertube_heartbeats_for_fairplay\u003dtrue\u0026html5_innertube_heartbeats_for_widevine\u003dtrue\u0026html5_jumbo_mobile_subsegment_readahead_target\u003d3.0\u0026html5_jumbo_ull_nonstreaming_mffa_ms\u003d4000\u0026html5_jumbo_ull_subsegment_readahead_target\u003d1.3\u0026html5_kabuki_drm_live_51_default_off\u003dtrue\u0026html5_license_constraint_delay\u003d5000\u0026html5_live_abr_head_miss_fraction\u003d0.0\u0026html5_live_abr_repredict_fraction\u003d0.0\u0026html5_live_chunk_readahead_proxima_override\u003d0\u0026html5_live_low_latency_bandwidth_window\u003d0.0\u0026html5_live_normal_latency_bandwidth_window\u003d0.0\u0026html5_live_quality_cap\u003d0\u0026html5_live_ultra_low_latency_bandwidth_window\u003d0.0\u0026html5_liveness_drift_chunk_override\u003d0\u0026html5_liveness_drift_proxima_override\u003d0\u0026html5_log_audio_abr\u003dtrue\u0026html5_log_experiment_id_from_player_response_to_ctmp\u003d\u0026html5_log_first_ssdai_requests_killswitch\u003dtrue\u0026html5_log_rebuffer_events\u003d5\u0026html5_log_sabr_malformed_config_proto_shared\u003dtrue\u0026html5_log_trigger_events_with_debug_data\u003dtrue\u0026html5_log_vss_extra_lr_cparams_freq\u003d\u0026html5_long_rebuffer_jiggle_cmt_delay_ms\u003d0\u0026html5_long_rebuffer_threshold_ms\u003d30000\u0026html5_manifestless_vp9_otf\u003dtrue\u0026html5_max_buffer_health_for_downgrade_prop\u003d0.0\u0026html5_max_buffer_health_for_downgrade_secs\u003d0.0\u0026html5_max_byterate\u003d0\u0026html5_max_discontinuity_rewrite_count\u003d0\u0026html5_max_drift_per_track_secs\u003d0.0\u0026html5_max_headm_for_streaming_xhr\u003d0\u0026html5_max_live_dvr_window_plus_margin_secs\u003d46800.0\u0026html5_max_quality_sel_upgrade\u003d0\u0026html5_max_redirect_response_length\u003d8192\u0026html5_max_selectable_quality_ordinal\u003d0\u0026html5_max_vertical_resolution\u003d0\u0026html5_maximum_readahead_seconds\u003d0.0\u0026html5_media_fullscreen\u003dtrue\u0026html5_media_time_weight_prop\u003d0.0\u0026html5_mfc_max_queue_length\u003d1\u0026html5_mfc_min_buffer_health\u003d0\u0026html5_mfc_secs_left_to_start_preload\u003d0\u0026html5_min_failures_to_delay_retry\u003d3\u0026html5_min_media_duration_for_append_prop\u003d0.0\u0026html5_min_media_duration_for_cabr_slice\u003d0.01\u0026html5_min_playback_advance_for_steady_state_secs\u003d0\u0026html5_min_quality_ordinal\u003d0\u0026html5_min_readbehind_cap_secs\u003d60\u0026html5_min_readbehind_secs\u003d0\u0026html5_min_seconds_between_format_selections\u003d0.0\u0026html5_min_selectable_quality_ordinal\u003d0\u0026html5_min_startup_buffered_media_duration_for_live_secs\u003d0.0\u0026html5_min_startup_buffered_media_duration_secs\u003d1.2\u0026html5_min_startup_duration_live_secs\u003d0.25\u0026html5_min_underrun_buffered_pre_steady_state_ms\u003d0\u0026html5_min_upgrade_health_secs\u003d0.0\u0026html5_minimum_readahead_seconds\u003d0.0\u0026html5_mock_content_binding_for_session_token\u003d\u0026html5_move_disable_airplay\u003dtrue\u0026html5_no_placeholder_rollbacks\u003dtrue\u0026html5_non_onesie_attach_po_token\u003dtrue\u0026html5_offline_download_timeout_retry_limit\u003d4\u0026html5_offline_failure_retry_limit\u003d2\u0026html5_offline_playback_position_sync\u003dtrue\u0026html5_off
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — AI.Ask — 17:43:23
+
+args: prompt=Trova il titolo reale del film YouTube https://www.youtube.com/watch?v=k801osUdBxI del canale Kutsokon Film, titolo italiano generico «Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario | Film di fantascienza». Il link è noto anche con &t=17s. Devi evitare supposizioni: cerca associazioni esatte, eventuale descrizione, thumbnail o dati indicizzati. Rispondi con titolo, anno, cast e grado di certezza; se non determinabile dichiaralo.
+result: Non determinabile con certezza dai dati forniti.
+
+- **Titolo reale:** non verificabile  
+- **Anno:** non verificabile  
+- **Cast:** non verificabile  
+- **Grado di certezza:** **molto basso / insufficiente**
+
+Il titolo italiano è promozionale e non contiene elementi identificativi; l’aggiunta `&t=17s` indica soltanto il punto di avvio e non aggiunge metadati. Senza poter riscontrare la descrizione, i fotogrammi iniziali o la thumbnail del video `k801osUdBxI`, associare uno dei numerosi film di fantascienza degli anni ’50 — per esempio *Plan 9 from Outer Space* o altri titoli di pubblico dominio — sarebbe una supposizione. Non attribuisco quindi titolo, anno o cast non verificati.
+
+---
+
+### TOOL — FileSystem.WriteFile — 17:43:48
+
+args: relativePath=src/js/FilmRepository.js, content=export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI']
+    ];
+    const newIds = new Set(['k801osUdBxI']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+result: OK — written src/js/FilmRepository.js (6949 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 17:44:04
+
+args: relativePath=docs/CATALOGO.md, content=# Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **6 agosto 2026** · **58 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo inserimento è il video **Film cult di fantascienza degli anni '50**, pubblicato con un titolo promozionale che non dichiara il titolo originale né gli interpreti.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+result: OK — written docs/CATALOGO.md (5855 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 17:44:19
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 6 agosto 2026 — secondo aggiornamento
+
+#### Nuovo video dal canale Kutsokon Film
+
+- Corretto il dominio ricevuto da `youtube.co` a `youtube.com`.
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `https://www.youtube.com/watch?v=k801osUdBxI`, pubblicato da **Kutsokon Film**.
+- Il titolo promozionale del video non dichiara il titolo originale, l'anno preciso o gli interpreti; per evitare attribuzioni arbitrarie è stato catalogato come **Film cult di fantascienza degli anni '50**, con metadati non identificati.
+- Il record è stato aggiunto in fondo ed è l'unica **Novità** del lotto corrente.
+- Catalogo aggiornato da **57 a 58 titoli**.
+
+### 6 agosto 2026
+
+#### Importazione dal file `newfilms`
+
+- Letti 18 URL, corrispondenti a 16 ID YouTube unici; rimossi due duplicati interni al file.
+- Aggiunti 10 titoli: **Gamera vs. Guiron** (1969), **Superargo and the Faceless Giants** (1968), **Adventures of Captain Marvel** (1941), **Fire Maidens from Outer Space** (1956), **Cyborg 2087** (1966), **Buck Rogers** (1939), **Mission Mars** (1968), **Earth vs. the Flying Saucers** (1956), **Captain Video: Master of the Stratosphere** (1951) e **Destination Moon** (1950).
+- Sostituite le copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom** con i nuovi video; i record sono stati spostati in fondo nel rispetto dell'ordine d'inserimento.
+- Non catalogati tre link non pertinenti come film completi: **The Chantays — Pipeline** (brano musicale), **Batman Chapter 1** (singolo capitolo di un serial già presente integralmente) e **William Powell — Classic Film Marathon** (raccolta non identificata come singolo film sci-fi).
+- Tutti i 13 record aggiunti o aggiornati costituiscono l'unico lotto **Novità**.
+- Catalogo aggiornato da **47 a 57 titoli**.
+
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+result: OK — written log.md (6136 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:44:24
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
+    // A ogni importazione, impostare isNew=false sui precedenti e isNew=true solo sui nuovi.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['The Day the Sky Exploded',1958,'Catastrofico','Paul Hubschmid, Madeleine Fischer','E5-ddFsICpQ'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI']
+    ];
+    const newIds = new Set(['k801osUdBxI']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:44:24
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+
+Ultimo aggiornamento: **6 agosto 2026** · **58 titoli**.
+
+## Anni 1930
+
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+
+## Anni 1960
+
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo inserimento è il video **Film cult di fantascienza degli anni '50**, pubblicato con un titolo promozionale che non dichiara il titolo originale né gli interpreti.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 17:44:24
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri devono essere aggiunti in cima alla sezione **Cronologia**.
+
+## Cronologia
+
+### 6 agosto 2026 — secondo aggiornamento
+
+#### Nuovo video dal canale Kutsokon Film
+
+- Corretto il dominio ricevuto da `youtube.co` a `youtube.com`.
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `https://www.youtube.com/watch?v=k801osUdBxI`, pubblicato da **Kutsokon Film**.
+- Il titolo promozionale del video non dichiara il titolo originale, l'anno preciso o gli interpreti; per evitare attribuzioni arbitrarie è stato catalogato come **Film cult di fantascienza degli anni '50**, con metadati non identificati.
+- Il record è stato aggiunto in fondo ed è l'unica **Novità** del lotto corrente.
+- Catalogo aggiornato da **57 a 58 titoli**.
+
+### 6 agosto 2026
+
+#### Importazione dal file `newfilms`
+
+- Letti 18 URL, corrispondenti a 16 ID YouTube unici; rimossi due duplicati interni al file.
+- Aggiunti 10 titoli: **Gamera vs. Guiron** (1969), **Superargo and the Faceless Giants** (1968), **Adventures of Captain Marvel** (1941), **Fire Maidens from Outer Space** (1956), **Cyborg 2087** (1966), **Buck Rogers** (1939), **Mission Mars** (1968), **Earth vs. the Flying Saucers** (1956), **Captain Video: Master of the Stratosphere** (1951) e **Destination Moon** (1950).
+- Sostituite le copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom** con i nuovi video; i record sono stati spostati in fondo nel rispetto dell'ordine d'inserimento.
+- Non catalogati tre link non pertinenti come film completi: **The Chantays — Pipeline** (brano musicale), **Batman Chapter 1** (singolo capitolo di un serial già presente integralmente) e **William Powell — Classic Film Marathon** (raccolta non identificata come singolo film sci-fi).
+- Tutti i 13 record aggiunti o aggiornati costituiscono l'unico lotto **Novità**.
+- Catalogo aggiornato da **47 a 57 titoli**.
+
+### 5 agosto 2026 — secondo aggiornamento
+
+#### Nuovi serial e sostituzione video
+
+- Sostituito il precedente video di **Kronos** (1957) con la nuova copia restaurata `https://www.youtube.com/watch?v=G2TyAvCx_8s`; il record aggiornato è stato spostato in fondo.
+- Aggiunto **Secret Agent X-9** (1945): `https://www.youtube.com/watch?v=fhyMqb8ahlM`.
+- Aggiunto **The Green Hornet** (1940): `https://www.youtube.com/watch?v=8Hy6iFOwBes`.
+- Aggiunto **The Phantom** (1943): `https://www.youtube.com/watch?v=UJBAO42VPak`.
+- Verificato **Flight to Mars** (`iqYpk5zGUxk`): era già presente con lo stesso ID, quindi non è stato duplicato.
+- Normalizzati cinque URL con refusi nei domini o nei percorsi e rimossi i timestamp non necessari.
+- Impostati come **Novità** Kronos e i tre serial del lotto corrente.
+- Catalogo aggiornato da **44 a 47 titoli**: tre nuovi contenuti, una sostituzione e un duplicato ignorato.
+
+### 5 agosto 2026
+
+#### Nuovo lotto di film
+
+- Aggiunto **Voyage to the Planet of Prehistoric Women** (1968): `https://www.youtube.com/watch?v=GaTrckJ0jBU`.
+- Sostituito il precedente video di **Project Moonbase** (1953) con `https://www.youtube.com/watch?v=i0PH4O6RcA8`; il record aggiornato è stato spostato in fondo secondo la convenzione sull'ordine di inserimento.
+- Aggiunto **The Alpha Incident** (1978): `https://www.youtube.com/watch?v=8P63B6SpWZo`.
+- Corretti i tre URL malformati o non sicuri ricevuti (`https:/`, `http://` e `youtube.comwatch`).
+- Non inserito l'ID `UEJmIqs5OY`: YouTube oEmbed restituisce `400 Bad Request`, quindi il film non è identificabile né verificabile come video pubblico.
+- Impostati come **Novità** soltanto i tre record verificati del lotto corrente.
+- Catalogo aggiornato da **42 a 44 titoli** (due nuovi film e una sostituzione).
+
+### 4 agosto 2026
+
+#### Identità e collegamenti
+
+- Aggiunto in testa alle pagine il collegamento responsive **marcoparenzan.it** verso `https://www.marcoparenzan.it`.
+- Aggiornati i crediti nel footer: il nome **Marco Parenzan** ora rimanda al sito personale anziché a LinkedIn.
+- Centralizzata la gestione di questi riferimenti nella classe `MarcoParenzanLink`.
+
+### 3 agosto 2026
+
+#### Interfaccia e pagine editoriali
+
+- Creato il menu desktop **I preferiti di Marco** e una pagina indice responsive per mobile.
+- Aggiunto **Pattuglia Spaziale / Raumpatrouille Orion (1966)** ai preferiti, con pagina dedicata e tutte le sette puntate.
+- Verificati tramite il feed pubblico del canale `@zorzimNZ` gli ID diretti di tutte le puntate a colori con audio italiano; aggiunta la playlist completa `PL2w70Djl1hbRg-8coDUBDNv8Y_5vv2VzW`.
+- Creata la pagina **Canali YouTube**, che raggruppa i titoli per publisher tramite oEmbed.
+- Aggiornato il profilo LinkedIn e completata una revisione responsive per smartphone.
+- Mitigato YouTube Error 153 e aggiunto il fallback **Apri su YouTube**.
+- Aggiunti riferimenti a RalfAI e alle Issue GitHub.
+- Organizzate Novità, In evidenza e Catalogo in schede; resa fissa la navigazione.
+
+#### Manutenzione del catalogo
+
+- Ripristinato **Meteor** con il nuovo collegamento e inserito in fondo come novità.
+- Rimossi i video segnalati come privati o non disponibili.
+- Aggiornato il catalogo a **42 titoli** e creato `docs/CATALOGO.md`.
+
+#### Pagina “Il pianeta proibito”
+
+- Creata la pagina con scheda tecnica, trama, cast, approfondimento sui Krell, locandina locale e gallery di 10 immagini con zoom.
+
+#### Documentazione
+
+- Aggiornati README, log e workflow; aggiunti documenti su catalogo, canali e puntate di Orion.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
+- Inseriti nome e crediti di Marco Parenzan.
+
+## Convenzione per i prossimi aggiornamenti
+
+Ogni modifica significativa deve registrare data, titoli aggiunti/sostituiti/rimossi, variazioni editoriali, modifiche funzionali o grafiche, documentazione e nuovo totale dei film quando cambia.
+
+La procedura completa è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+
+---
+
+### TOOL — StaticServer.Start — 17:44:29
+
+args: port=0
+result: http://127.0.0.1:51750
+
+---
+
+### AGENT — 17:44:34
+
+Correggo il dominio da `youtube.co` a `youtube.com`, verifico il video e controllo che non sia già nel catalogo. Se valido, lo aggiungo in fondo al repository come unica “Novità” del nuovo lotto e aggiorno catalogo cronologico e log.
+Il video è pubblico e oEmbed conferma anche l’incorporamento, ma il canale usa un titolo promozionale che non dichiara l’opera; le fonti accessibili non permettono di ricavare titolo, anno e cast senza fare supposizioni. Lo inserisco quindi in modo trasparente come **“Film cult di fantascienza degli anni ’50”**, con metadati segnalati come non identificati, evitando di attribuirlo arbitrariamente a un film preciso.
+Aggiunto il video:
+
+**https://www.youtube.com/watch?v=k801osUdBxI**
+
+- Dominio corretto da `youtube.co` a `youtube.com`
+- Video pubblico e incorporabile, pubblicato da **Kutsokon Film**
+- Inserito in fondo come unica **Novità**
+- Catalogo aggiornato a **58 titoli**
+
+Poiché il titolo YouTube è promozionale e non indica l’opera reale, è stato temporaneamente registrato come **“Film cult di fantascienza degli anni ’50”**, senza inventare anno preciso e interpreti.
+
+Aggiornati `FilmRepository.js`, `docs/CATALOGO.md` e `log.md`.
+
+**Anteprima:** http://127.0.0.1:51750/
+
+---
+

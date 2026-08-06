@@ -7,7 +7,6 @@
       ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
       ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
       ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
-      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','zrL1z1uZ1cQ'],
       ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
       ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
       ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
@@ -24,7 +23,6 @@
       ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
       ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
       ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
-      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FEhUitAddYs'],
       ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
       ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
       ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
@@ -49,9 +47,22 @@
       ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
       ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
       ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
-      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','UJBAO42VPak']
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI']
     ];
-    const newIds = new Set(['G2TyAvCx_8s','fhyMqb8ahlM','8Hy6iFOwBes','UJBAO42VPak']);
+    const newIds = new Set(['k801osUdBxI']);
     const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
     return rows.map(([title,year,genres,cast,videoId], index) => ({
       id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,

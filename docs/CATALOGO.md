@@ -2,31 +2,38 @@
 
 Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
 
-Ultimo aggiornamento: **5 agosto 2026** · **47 titoli**.
+Ultimo aggiornamento: **6 agosto 2026** · **58 titoli**.
 
 ## Anni 1930
 
 - **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
 
 ## Anni 1940
 
 - **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
 - **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
 - **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
-- **1943 — [The Phantom](https://www.youtube.com/watch?v=UJBAO42VPak)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
 - **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
 - **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
 
 ## Anni 1950
 
-- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=zrL1z1uZ1cQ)**
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
 - **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
 - **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
 - **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
 - **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
 - **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
 - **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
 - **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
 - **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
 - **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
 - **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
@@ -41,17 +48,21 @@ Ultimo aggiornamento: **5 agosto 2026** · **47 titoli**.
 
 - **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
 - **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
-- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FEhUitAddYs)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
 - **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
 - **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
 - **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
 - **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
 - **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
 - **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
 - **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
 - **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
 - **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
 - **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
 
 ## Anni 1970
 
@@ -79,7 +90,7 @@ Ultimo aggiornamento: **5 agosto 2026** · **47 titoli**.
 
 ## Nota sull'ordine di inserimento
 
-Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo lotto comprende il nuovo collegamento di **Kronos**, **Secret Agent X-9**, **The Green Hornet** e **The Phantom**. Il link ricevuto per **Flight to Mars** era già presente e non è stato duplicato.
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo inserimento è il video **Film cult di fantascienza degli anni '50**, pubblicato con un titolo promozionale che non dichiara il titolo originale né gli interpreti.
 
 ## Diritti
 

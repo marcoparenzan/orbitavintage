@@ -4,6 +4,27 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 6 agosto 2026 — secondo aggiornamento
+
+#### Nuovo video dal canale Kutsokon Film
+
+- Corretto il dominio ricevuto da `youtube.co` a `youtube.com`.
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `https://www.youtube.com/watch?v=k801osUdBxI`, pubblicato da **Kutsokon Film**.
+- Il titolo promozionale del video non dichiara il titolo originale, l'anno preciso o gli interpreti; per evitare attribuzioni arbitrarie è stato catalogato come **Film cult di fantascienza degli anni '50**, con metadati non identificati.
+- Il record è stato aggiunto in fondo ed è l'unica **Novità** del lotto corrente.
+- Catalogo aggiornato da **57 a 58 titoli**.
+
+### 6 agosto 2026
+
+#### Importazione dal file `newfilms`
+
+- Letti 18 URL, corrispondenti a 16 ID YouTube unici; rimossi due duplicati interni al file.
+- Aggiunti 10 titoli: **Gamera vs. Guiron** (1969), **Superargo and the Faceless Giants** (1968), **Adventures of Captain Marvel** (1941), **Fire Maidens from Outer Space** (1956), **Cyborg 2087** (1966), **Buck Rogers** (1939), **Mission Mars** (1968), **Earth vs. the Flying Saucers** (1956), **Captain Video: Master of the Stratosphere** (1951) e **Destination Moon** (1950).
+- Sostituite le copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom** con i nuovi video; i record sono stati spostati in fondo nel rispetto dell'ordine d'inserimento.
+- Non catalogati tre link non pertinenti come film completi: **The Chantays — Pipeline** (brano musicale), **Batman Chapter 1** (singolo capitolo di un serial già presente integralmente) e **William Powell — Classic Film Marathon** (raccolta non identificata come singolo film sci-fi).
+- Tutti i 13 record aggiunti o aggiornati costituiscono l'unico lotto **Novità**.
+- Catalogo aggiornato da **47 a 57 titoli**.
+
 ### 5 agosto 2026 — secondo aggiornamento
 
 #### Nuovi serial e sostituzione video

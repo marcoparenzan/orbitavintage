@@ -8,3 +8,9 @@
 
 3. **Richiesta:** "fai partire il web"
    **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+4. **Richiesta:** "Nel file newfilms. ci sono nuovi film da aggiungere+"
+   **Intervento previsto:** individuare e leggere il file `newfilms`, verificare i link e i duplicati, aggiungere i film validi in fondo al repository come unico lotto Novità e sincronizzare catalogo e log.
+
+5. **Richiesta:** "Aggiungi questo https://www.youtube.co/watch?v=k801osUdBxI"
+   **Intervento previsto:** correggere il dominio YouTube, identificare e verificare il video, aggiungerlo in fondo come unico titolo Novità se valido e sincronizzare catalogo e log.
