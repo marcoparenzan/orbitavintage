@@ -4,6 +4,26 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 8 agosto 2026 — secondo aggiornamento
+
+#### Nuova copia italiana di un film esistente
+
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile **La morte viene dallo spazio** (1958), pubblicato dal canale **Hollywood Cinex**: `https://www.youtube.com/watch?v=yc8AjjOQ_3E`.
+- Identificato come titolo italiano di **The Day the Sky Exploded**, già presente nel catalogo: la vecchia copia è stata sostituita senza creare un duplicato.
+- Il record aggiornato è stato inserito in fondo al repository con titolo italiano.
+- Su richiesta, il precedente ID marcato Novità (`k801osUdBxI`) è stato conservato e il nuovo ID è stato aggiunto: la sezione Novità contiene ora entrambi.
+- Il totale resta di **58 titoli**.
+
+### 8 agosto 2026
+
+#### Verifica di due collegamenti non validi
+
+- Normalizzati i domini e i percorsi dei due URL ricevuti, ricavando i candidati `https://www.youtube.com/watch?v=oatidpzLWI` e `https://www.youtube.com/watch?v=ACCdklsU4`.
+- Rimosso dal primo URL il contesto di playlist, non necessario per il catalogo.
+- Entrambi i candidati sono incompleti: gli ID forniti contengono rispettivamente 10 e 9 caratteri anziché i consueti 11 di un video YouTube.
+- YouTube oEmbed restituisce `400 Bad Request` per entrambi; nessun film è stato aggiunto e il catalogo resta a **58 titoli**.
+- Il lotto “Novità” precedente rimane invariato.
+
 ### 6 agosto 2026 — secondo aggiornamento
 
 #### Nuovo video dal canale Kutsokon Film

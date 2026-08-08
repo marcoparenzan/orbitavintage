@@ -14,3 +14,9 @@
 
 5. **Richiesta:** "Aggiungi questo https://www.youtube.co/watch?v=k801osUdBxI"
    **Intervento previsto:** correggere il dominio YouTube, identificare e verificare il video, aggiungerlo in fondo come unico titolo Novità se valido e sincronizzare catalogo e log.
+
+6. **Richiesta:** "Puoi aggiungere? htps://www.youtube.com/watch?v=oatidpzLWI&list=PLb3T98jckitA2gZwW8Q3awTfQSg9mRVI&index=3, htps://www.youube.cm/wac?v=ACCdklsU4"
+   **Intervento previsto:** correggere i due URL malformati, verificare identità, disponibilità e duplicati dei video, aggiungere in fondo i film validi come nuovo lotto Novità e sincronizzare catalogo e changelog.
+
+7. **Richiesta:** "Aggiungi anche questo...https://www.youtube.com/watch?v=yc8AjjOQ_3E ma aggiungi ai new che ci sono, non spostarli"
+   **Intervento previsto:** verificare il video e i duplicati, aggiungerlo in fondo al repository e sommarlo agli ID già marcati Novità senza rimuovere o spostare quelli esistenti; sincronizzare catalogo e log.

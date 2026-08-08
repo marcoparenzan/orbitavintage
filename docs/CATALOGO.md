@@ -2,7 +2,7 @@
 
 Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
 
-Ultimo aggiornamento: **6 agosto 2026** · **58 titoli**.
+Ultimo aggiornamento: **8 agosto 2026** · **58 titoli**.
 
 ## Anni 1930
 
@@ -37,7 +37,7 @@ Ultimo aggiornamento: **6 agosto 2026** · **58 titoli**.
 - **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
 - **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
 - **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
-- **1958 — [The Day the Sky Exploded](https://www.youtube.com/watch?v=E5-ddFsICpQ)**
+- **1958 — [La morte viene dallo spazio](https://www.youtube.com/watch?v=yc8AjjOQ_3E)**
 - **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
 - **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
 - **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
@@ -90,7 +90,7 @@ Ultimo aggiornamento: **6 agosto 2026** · **58 titoli**.
 
 ## Nota sull'ordine di inserimento
 
-Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo inserimento è il video **Film cult di fantascienza degli anni '50**, pubblicato con un titolo promozionale che non dichiara il titolo originale né gli interpreti.
+Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo inserimento è **La morte viene dallo spazio**; per questo aggiornamento è stato aggiunto alle Novità già esistenti senza rimuoverle.
 
 ## Diritti
 
