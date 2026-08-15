@@ -1,16 +1,14 @@
 ﻿# Catalogo cronologico — Orbita Vintage
 
-Elenco dei film e dei contenuti presenti in **Orbita Vintage**, ordinati per anno dell'opera. I collegamenti portano ai video pubblicati su YouTube; disponibilità, incorporamento e visibilità possono cambiare nel tempo per decisione dei rispettivi canali o titolari.
+Elenco dei **59 film e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
 
-Ultimo aggiornamento: **8 agosto 2026** · **58 titoli**.
+Ultimo aggiornamento: **15 agosto 2026**.
 
 ## Anni 1930
-
 - **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
 - **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
 
 ## Anni 1940
-
 - **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
 - **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
 - **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
@@ -20,7 +18,6 @@ Ultimo aggiornamento: **8 agosto 2026** · **58 titoli**.
 - **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
 
 ## Anni 1950
-
 - **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
 - **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
 - **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
@@ -45,7 +42,6 @@ Ultimo aggiornamento: **8 agosto 2026** · **58 titoli**.
 - **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
 
 ## Anni 1960
-
 - **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
 - **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
 - **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
@@ -65,23 +61,20 @@ Ultimo aggiornamento: **8 agosto 2026** · **58 titoli**.
 - **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
 
 ## Anni 1970
-
 - **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
 - **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
 - **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
 
 ## Anni 1980
-
 - **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
 - **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
 - **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
 
 ## Anni 1990
-
 - **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
 
 ## Anni 2000 e successivi
-
 - **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
 - **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
 - **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
@@ -90,7 +83,7 @@ Ultimo aggiornamento: **8 agosto 2026** · **58 titoli**.
 
 ## Nota sull'ordine di inserimento
 
-Questo documento usa l'anno del film. Nel sito, invece, l'ordine di inserimento è determinato dalla posizione fisica in `src/js/FilmRepository.js`: ogni titolo nuovo o con link sostituito viene aggiunto in fondo. L'ultimo inserimento è **La morte viene dallo spazio**; per questo aggiornamento è stato aggiunto alle Novità già esistenti senza rimuoverle.
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento è invece quello fisico di `src/js/FilmRepository.js`: ogni nuova opera viene aggiunta in fondo. L'ultimo inserimento è **Giochi stellari (The Last Starfighter)**; è stato aggiunto alle Novità già presenti.
 
 ## Diritti
 

@@ -20,3 +20,6 @@
 
 7. **Richiesta:** "Aggiungi anche questo...https://www.youtube.com/watch?v=yc8AjjOQ_3E ma aggiungi ai new che ci sono, non spostarli"
    **Intervento previsto:** verificare il video e i duplicati, aggiungerlo in fondo al repository e sommarlo agli ID già marcati Novità senza rimuovere o spostare quelli esistenti; sincronizzare catalogo e log.
+
+8. **Richiesta:** "Due nuovi film...in realtà lo stesso solo che sono lo stesso film, in taliano e in inglese: htps://www.youtube.com/watch?v=_pOuA7NTNj8 https://www.outube.com/watch?v=zDz2y97-CVk&t=4141s"
+   **Intervento previsto:** correggere entrambi gli URL, identificare il film e le due versioni linguistiche, modellarle come un’unica opera con due collegamenti video, preservare le Novità correnti e aggiornare catalogo e log.

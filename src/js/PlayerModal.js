@@ -38,9 +38,10 @@
     });
     if (validOrigin) parameters.set('origin', validOrigin);
 
-    this.title.textContent = `${film.title} · ${film.year}`;
+    const language = film.selectedVersion ? ` · ${film.selectedVersion}` : '';
+    this.title.textContent = `${film.title} · ${film.year}${language}`;
     this.fallback.href = film.youtube;
-    this.fallback.setAttribute('aria-label', `Apri ${film.title} su YouTube`);
+    this.fallback.setAttribute('aria-label', `Apri ${film.title}${language} su YouTube`);
     this.frame.src = `https://www.youtube.com/embed/${encodeURIComponent(film.videoId)}?${parameters}`;
     this.dialog.showModal();
   }

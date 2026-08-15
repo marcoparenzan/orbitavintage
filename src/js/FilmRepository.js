@@ -2,6 +2,7 @@
   getAll() {
     // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
     // Di norma newIds contiene un solo lotto; su richiesta può essere esteso senza rimuovere le novità correnti.
+    // Il sesto campo opzionale contiene versioni linguistiche alternative della stessa opera.
     const rows = [
       ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
       ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
@@ -60,12 +61,17 @@
       ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
       ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw'],
       ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI'],
-      ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E']
+      ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E'],
+      ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
+        { label: 'Italiano', videoId: 'zDz2y97-CVk' },
+        { label: 'English', videoId: '_pOuA7NTNj8' }
+      ]]
     ];
-    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E']);
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk']);
     const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
-    return rows.map(([title,year,genres,cast,videoId], index) => ({
+    return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
       id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      versions: versions || [{ label: 'Video', videoId }],
       added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
       youtube: `https://www.youtube.com/watch?v=${videoId}`,
       wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
