@@ -23,3 +23,12 @@
 
 8. **Richiesta:** "Due nuovi film...in realtà lo stesso solo che sono lo stesso film, in taliano e in inglese: htps://www.youtube.com/watch?v=_pOuA7NTNj8 https://www.outube.com/watch?v=zDz2y97-CVk&t=4141s"
    **Intervento previsto:** correggere entrambi gli URL, identificare il film e le due versioni linguistiche, modellarle come un’unica opera con due collegamenti video, preservare le Novità correnti e aggiornare catalogo e log.
+
+9. **Richiesta:** "Aggiungi questi film: https://www.youtube.com/watch?v=QHuG2RCvfo, https://www.youtube.comwatch?v=o4RwpqwCAps, https:/www.youtube.com/watch?v=PcfYBl_nn0&list=PL0e0v1z2u91z1rHNrYAF7zvMm1sFkils, htps://www.youtube.cm/watch?v=ckB0SPLd7o, htts://ww.youtub.com/watc?=9ru5d0oWaY"
+   **Intervento previsto:** normalizzare i cinque URL dai rispettivi ID, verificare disponibilità, metadati e duplicati, aggiungere in fondo i film validi preservando le Novità correnti e sincronizzare repository, catalogo e log.
+
+10. **Richiesta:** "https://www.youtube.com/watch?v=9ru5d0oWRaY, https://ww.youtube.com/watch?v=cHkB0PLd7o, http://www.youtube.com/wach?v=4uzBZSM1t-s, https://ww.youtube.com/watch?v=o4RwpqwCAps, https://www.youtub.com/watch?v=QHu6G2RCvfo"
+    **Intervento previsto:** correggere domini e percorso dei cinque URL, verificare metadati e duplicati, aggiungere in fondo i nuovi film validi mantenendo le Novità esistenti e sincronizzare catalogo e log.
+
+11. **Richiesta:** "cHkB0SPLd7o War Games"
+    **Intervento previsto:** verificare l’ID YouTube corretto e l’identità del film WarGames, aggiungerlo in fondo al repository mantenendo le Novità correnti e sincronizzare catalogo cronologico e log.

@@ -4,61 +4,63 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 24 agosto 2026 — WarGames
+
+- Verificato l'ID completo `cHkB0SPLd7o`: YouTube oEmbed lo identifica come **WarGames** (1983), pubblicato da YouTube Movies.
+- Aggiunto in fondo con Matthew Broderick e Ally Sheedy e mantenute tutte le Novità precedenti.
+- Segnalato nel catalogo che disponibilità e condizioni di visione possono variare per paese e account.
+- Catalogo aggiornato da **62 a 63 opere**.
+
+### 24 agosto 2026 — Cat-Women, Captain Scarlet e Viaggio al centro del tempo
+
+- Aggiunti **Cat-Women of the Moon** (1953) e **Captain Scarlet: Point 783** (1967).
+- Sostituita la precedente copia di **Journey to the Center of Time** con **Viaggio al centro del tempo**.
+- `Outpost In Space` era già presente; l'ID incompleto `cHkB0PLd7o` non era stato aggiunto.
+- Catalogo aggiornato da **60 a 62 opere**.
+
+### 24 agosto 2026 — Outpost In Space
+
+- Aggiunto **Outpost In Space** (1959); non aggiunti quattro ID incompleti.
+- Catalogo aggiornato da **59 a 60 opere**.
+
 ### 15 agosto 2026 — Giochi stellari in due lingue
 
-- Corretti gli URL ricevuti e verificati entrambi i video con YouTube oEmbed.
-- Aggiunta una sola opera, **Giochi stellari (The Last Starfighter)** (1984), in fondo al repository.
-- Collegate due versioni alla medesima scheda: [Italiano](https://www.youtube.com/watch?v=zDz2y97-CVk), canale SUPER TV 80, e [English](https://www.youtube.com/watch?v=_pOuA7NTNj8), canale Betelgeuse1209.
-- Aggiunti alla scheda i pulsanti lingua; player e fallback YouTube seguono la versione selezionata.
-- Conservate le Novità esistenti e aggiunto il nuovo film al gruppo, come richiesto.
+- Aggiunto **Giochi stellari (The Last Starfighter)** (1984) con versioni italiana e inglese.
 - Catalogo aggiornato da **58 a 59 opere**.
 
 ### 8 agosto 2026 — La morte viene dallo spazio
 
-- Verificata la copia italiana pubblica `yc8AjjOQ_3E`, titolo italiano di **The Day the Sky Exploded** (1958).
-- Sostituita la vecchia copia senza duplicare l'opera e mantenuta anche la Novità precedente.
-- Totale invariato a **58 titoli**.
+- Sostituita la vecchia copia di **The Day the Sky Exploded** con **La morte viene dallo spazio**. Totale invariato a **58 titoli**.
 
-### 8 agosto 2026 — link incompleti
+### 8 agosto 2026 — Link incompleti
 
-- Verificati `oatidpzLWI` e `ACCdklsU4`: ID YouTube incompleti e non aggiunti.
+- Verificati `oatidpzLWI` e `ACCdklsU4`: non aggiunti.
 
-### 6 agosto 2026 — film non identificato
+### 6 agosto 2026 — Film non identificato e importazione
 
-- Aggiunto in fondo `k801osUdBxI`, pubblicato da Kutsokon Film, come **Film cult di fantascienza degli anni '50** perché il titolo promozionale non identifica l'opera.
+- Aggiunto un film non identificato (`k801osUdBxI`).
+- Importati 10 titoli da `newfilms` e aggiornate tre copie.
 - Catalogo portato a **58 titoli**.
 
-### 6 agosto 2026 — importazione `newfilms`
+### 5 agosto 2026 — Nuovi serial e film
 
-- Aggiunti 10 titoli: **Gamera vs. Guiron**, **Superargo and the Faceless Giants**, **Adventures of Captain Marvel**, **Fire Maidens from Outer Space**, **Cyborg 2087**, **Buck Rogers**, **Mission Mars**, **Earth vs. the Flying Saucers**, **Captain Video** e **Destination Moon**.
-- Aggiornate le copie di **Rocketship X-M**, **Battle of the Worlds** e **The Phantom**.
-- Esclusi un brano musicale, un singolo capitolo di Batman e una maratona non identificabile come singola opera.
-- Catalogo portato da 47 a **57 titoli**.
+- Aggiunti serial e film; aggiornate le copie di **Kronos** e **Project Moonbase**.
+- Catalogo portato a **47 titoli**.
 
-### 5 agosto 2026 — nuovi serial e film
+### 4 agosto 2026 — Identità e collegamenti
 
-- Aggiunti **Secret Agent X-9**, **The Green Hornet** e **The Phantom**; sostituita la copia di **Kronos**. **Flight to Mars** non è stato duplicato.
-- Aggiunti **Voyage to the Planet of Prehistoric Women** e **The Alpha Incident**; aggiornata la copia di **Project Moonbase**.
-- Il candidato `UEJmIqs5OY` non è stato inserito perché non verificabile.
-- Catalogo portato progressivamente da 42 a **47 titoli**.
+- Aggiunto `marcoparenzan.it` nell'intestazione e aggiornati i crediti.
 
-### 4 agosto 2026 — identità e collegamenti
+### 3 agosto 2026 — Interfaccia e pagine editoriali
 
-- Aggiunto `marcoparenzan.it` nell'intestazione e aggiornati i crediti nel footer.
-
-### 3 agosto 2026 — interfaccia e pagine editoriali
-
-- Creati menu **I preferiti di Marco**, pagina di **Pattuglia Spaziale / Raumpatrouille Orion** con sette episodi, pagina **Canali YouTube** e pagina **Il pianeta proibito** con gallery e approfondimento sui Krell.
+- Creati menu **I preferiti di Marco**, dossier su **Pattuglia Spaziale**, pagina **Canali YouTube** e pagina **Il pianeta proibito**.
 - Resa fissa la navigazione, organizzata la homepage in tab e completata la revisione mobile.
-- Mitigato YouTube Error 153 con referrer policy e fallback **Apri su YouTube**.
-- Aggiunti collegamenti a GitHub, Issue, RalfAI, LinkedIn e sito personale.
-- Ripristinato **Meteor**, rimossi video privati e creati catalogo Markdown e workflow persistente.
+- Mitigato YouTube Error 153 e aggiunti collegamenti a GitHub, Issue, RalfAI e sito personale.
 
 ### Prima versione del progetto
 
 - Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
-- Implementati ricerca, filtri, ordinamento, anteprime, player, link Wikipedia/IMDb e caricamento progressivo.
-- Inseriti nome e crediti di Marco Parenzan.
+- Implementati ricerca, filtri, ordinamento, anteprime, player e link Wikipedia/IMDb.
 
 ## Procedura
 

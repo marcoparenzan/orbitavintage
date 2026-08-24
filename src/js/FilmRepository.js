@@ -1,8 +1,6 @@
 ﻿export class FilmRepository {
   getAll() {
-    // L'ordine fisico di queste righe è l'ordine di inserimento: aggiungere sempre in fondo.
-    // Di norma newIds contiene un solo lotto; su richiesta può essere esteso senza rimuovere le novità correnti.
-    // Il sesto campo opzionale contiene versioni linguistiche alternative della stessa opera.
+    // L'ordine fisico è l'ordine di inserimento: aggiungere sempre in fondo.
     const rows = [
       ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
       ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
@@ -29,7 +27,6 @@
       ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
       ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
       ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
-      ['Journey to the Center of Time',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','-dtJf2yW-e0'],
       ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
       ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
       ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
@@ -65,9 +62,14 @@
       ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
         { label: 'Italiano', videoId: 'zDz2y97-CVk' },
         { label: 'English', videoId: '_pOuA7NTNj8' }
-      ]]
+      ]],
+      ['Outpost In Space',1959,'Serie TV, Avventura spaziale','Interpreti non dichiarati','o4RwpqwCAps'],
+      ['Cat-Women of the Moon',1953,'Fantascienza, Avventura','Sonny Tufts, Victor Jory','9ru5d0oWRaY'],
+      ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
+      ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
+      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o']
     ];
-    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk']);
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o']);
     const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
     return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
       id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,

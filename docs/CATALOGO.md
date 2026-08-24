@@ -1,8 +1,8 @@
 ﻿# Catalogo cronologico — Orbita Vintage
 
-Elenco dei **59 film e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+Elenco delle **63 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
 
-Ultimo aggiornamento: **15 agosto 2026**.
+Ultimo aggiornamento: **24 agosto 2026**.
 
 ## Anni 1930
 - **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
@@ -26,8 +26,9 @@ Ultimo aggiornamento: **15 agosto 2026**.
 - **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
 - **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
 - **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
-- **1953 — [Commando Cody: Sky Marshal of the Universe](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Commando Cody](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
 - **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1953 — [Cat-Women of the Moon](https://www.youtube.com/watch?v=9ru5d0oWRaY)**
 - **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
 - **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
 - **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
@@ -40,6 +41,7 @@ Ultimo aggiornamento: **15 agosto 2026**.
 - **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
 - **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
 - **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+- **1959 — [Outpost In Space](https://www.youtube.com/watch?v=o4RwpqwCAps)**
 
 ## Anni 1960
 - **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
@@ -52,8 +54,9 @@ Ultimo aggiornamento: **15 agosto 2026**.
 - **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
 - **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
 - **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
-- **1967 — [Journey to the Center of Time](https://www.youtube.com/watch?v=-dtJf2yW-e0)**
+- **1967 — [Viaggio al centro del tempo](https://www.youtube.com/watch?v=QHu6G2RCvfo)**
 - **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1967 — [Captain Scarlet: Point 783](https://www.youtube.com/watch?v=4uzBZSM1t-s)**
 - **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
 - **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
 - **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
@@ -68,6 +71,7 @@ Ultimo aggiornamento: **15 agosto 2026**.
 ## Anni 1980
 - **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
 - **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1983 — [WarGames](https://www.youtube.com/watch?v=cHkB0SPLd7o)** *(YouTube Movies; disponibilità e condizioni possono variare)*
 - **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
 - **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
 
@@ -83,7 +87,7 @@ Ultimo aggiornamento: **15 agosto 2026**.
 
 ## Nota sull'ordine di inserimento
 
-Il documento è ordinato per anno. Nel sito l'ordine di inserimento è invece quello fisico di `src/js/FilmRepository.js`: ogni nuova opera viene aggiunta in fondo. L'ultimo inserimento è **Giochi stellari (The Last Starfighter)**; è stato aggiunto alle Novità già presenti.
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. L'ultimo inserimento è **WarGames**; è stato aggiunto alle Novità esistenti.
 
 ## Diritti
 
