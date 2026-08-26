@@ -32,3 +32,6 @@
 
 11. **Richiesta:** "cHkB0SPLd7o War Games"
     **Intervento previsto:** verificare l’ID YouTube corretto e l’identità del film WarGames, aggiungerlo in fondo al repository mantenendo le Novità correnti e sincronizzare catalogo cronologico e log.
+
+12. **Richiesta:** "Puoi aggiungere questo film? https://www.youtube.com/watch?v=7qnXIgPwNEo"
+    **Intervento previsto:** verificare video, metadati e duplicati, aggiungere il film in fondo al repository e alle Novità correnti, quindi sincronizzare catalogo e log.

@@ -67,9 +67,10 @@
       ['Cat-Women of the Moon',1953,'Fantascienza, Avventura','Sonny Tufts, Victor Jory','9ru5d0oWRaY'],
       ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
       ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
-      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o']
+      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o'],
+      ['Cosmo 2000 - Battaglie negli spazi stellari',1978,'Fantascienza, Azione','John Richardson, Yanti Somer','7qnXIgPwNEo']
     ];
-    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o']);
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo']);
     const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
     return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
       id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,

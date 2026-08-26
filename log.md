@@ -4,6 +4,13 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 26 agosto 2026 — Cosmo 2000
+
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `7qnXIgPwNEo`, pubblicato da **Artflix - Film Classici**.
+- Aggiunto in fondo **Cosmo 2000 - Battaglie negli spazi stellari** (1978), diretto da Alfonso Brescia, con John Richardson e Yanti Somer.
+- Mantenute tutte le Novità correnti e aggiunto il nuovo film al gruppo.
+- Catalogo aggiornato da **63 a 64 opere**.
+
 ### 24 agosto 2026 — WarGames
 
 - Verificato l'ID completo `cHkB0SPLd7o`: YouTube oEmbed lo identifica come **WarGames** (1983), pubblicato da YouTube Movies.

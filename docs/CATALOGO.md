@@ -1,8 +1,8 @@
 ﻿# Catalogo cronologico — Orbita Vintage
 
-Elenco delle **63 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+Elenco delle **64 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
 
-Ultimo aggiornamento: **24 agosto 2026**.
+Ultimo aggiornamento: **26 agosto 2026**.
 
 ## Anni 1930
 - **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
@@ -66,6 +66,7 @@ Ultimo aggiornamento: **24 agosto 2026**.
 ## Anni 1970
 - **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
 - **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1978 — [Cosmo 2000 - Battaglie negli spazi stellari](https://www.youtube.com/watch?v=7qnXIgPwNEo)**
 - **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
 
 ## Anni 1980
@@ -87,7 +88,7 @@ Ultimo aggiornamento: **24 agosto 2026**.
 
 ## Nota sull'ordine di inserimento
 
-Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. L'ultimo inserimento è **WarGames**; è stato aggiunto alle Novità esistenti.
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. L'ultimo inserimento è **Cosmo 2000 - Battaglie negli spazi stellari**; è stato aggiunto alle Novità esistenti.
 
 ## Diritti
 

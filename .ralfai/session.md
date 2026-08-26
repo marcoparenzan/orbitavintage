@@ -38237,3 +38237,1763 @@ Il video appartiene a **YouTube Movies**, quindi disponibilità, acquisto o nole
 
 ---
 
+### USER — 18:01:44
+
+Puoi aggiungere questo film?
+https://www.youtube.com/watch?v=7qnXIgPwNEo
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:01:48
+
+args: relativePath=PROMPTS.md
+result: # Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+4. **Richiesta:** "Nel file newfilms. ci sono nuovi film da aggiungere+"
+   **Intervento previsto:** individuare e leggere il file `newfilms`, verificare i link e i duplicati, aggiungere i film validi in fondo al repository come unico lotto Novità e sincronizzare catalogo e log.
+
+5. **Richiesta:** "Aggiungi questo https://www.youtube.co/watch?v=k801osUdBxI"
+   **Intervento previsto:** correggere il dominio YouTube, identificare e verificare il video, aggiungerlo in fondo come unico titolo Novità se valido e sincronizzare catalogo e log.
+
+6. **Richiesta:** "Puoi aggiungere? htps://www.youtube.com/watch?v=oatidpzLWI&list=PLb3T98jckitA2gZwW8Q3awTfQSg9mRVI&index=3, htps://www.youube.cm/wac?v=ACCdklsU4"
+   **Intervento previsto:** correggere i due URL malformati, verificare identità, disponibilità e duplicati dei video, aggiungere in fondo i film validi come nuovo lotto Novità e sincronizzare catalogo e changelog.
+
+7. **Richiesta:** "Aggiungi anche questo...https://www.youtube.com/watch?v=yc8AjjOQ_3E ma aggiungi ai new che ci sono, non spostarli"
+   **Intervento previsto:** verificare il video e i duplicati, aggiungerlo in fondo al repository e sommarlo agli ID già marcati Novità senza rimuovere o spostare quelli esistenti; sincronizzare catalogo e log.
+
+8. **Richiesta:** "Due nuovi film...in realtà lo stesso solo che sono lo stesso film, in taliano e in inglese: htps://www.youtube.com/watch?v=_pOuA7NTNj8 https://www.outube.com/watch?v=zDz2y97-CVk&t=4141s"
+   **Intervento previsto:** correggere entrambi gli URL, identificare il film e le due versioni linguistiche, modellarle come un’unica opera con due collegamenti video, preservare le Novità correnti e aggiornare catalogo e log.
+
+9. **Richiesta:** "Aggiungi questi film: https://www.youtube.com/watch?v=QHuG2RCvfo, https://www.youtube.comwatch?v=o4RwpqwCAps, https:/www.youtube.com/watch?v=PcfYBl_nn0&list=PL0e0v1z2u91z1rHNrYAF7zvMm1sFkils, htps://www.youtube.cm/watch?v=ckB0SPLd7o, htts://ww.youtub.com/watc?=9ru5d0oWaY"
+   **Intervento previsto:** normalizzare i cinque URL dai rispettivi ID, verificare disponibilità, metadati e duplicati, aggiungere in fondo i film validi preservando le Novità correnti e sincronizzare repository, catalogo e log.
+
+10. **Richiesta:** "https://www.youtube.com/watch?v=9ru5d0oWRaY, https://ww.youtube.com/watch?v=cHkB0PLd7o, http://www.youtube.com/wach?v=4uzBZSM1t-s, https://ww.youtube.com/watch?v=o4RwpqwCAps, https://www.youtub.com/watch?v=QHu6G2RCvfo"
+    **Intervento previsto:** correggere domini e percorso dei cinque URL, verificare metadati e duplicati, aggiungere in fondo i nuovi film validi mantenendo le Novità esistenti e sincronizzare catalogo e log.
+
+11. **Richiesta:** "cHkB0SPLd7o War Games"
+    **Intervento previsto:** verificare l’ID YouTube corretto e l’identità del film WarGames, aggiungerlo in fondo al repository mantenendo le Novità correnti e sincronizzare catalogo cronologico e log.
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 18:01:59
+
+args: relativePath=PROMPTS.md, content=# Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+4. **Richiesta:** "Nel file newfilms. ci sono nuovi film da aggiungere+"
+   **Intervento previsto:** individuare e leggere il file `newfilms`, verificare i link e i duplicati, aggiungere i film validi in fondo al repository come unico lotto Novità e sincronizzare catalogo e log.
+
+5. **Richiesta:** "Aggiungi questo https://www.youtube.co/watch?v=k801osUdBxI"
+   **Intervento previsto:** correggere il dominio YouTube, identificare e verificare il video, aggiungerlo in fondo come unico titolo Novità se valido e sincronizzare catalogo e log.
+
+6. **Richiesta:** "Puoi aggiungere? htps://www.youtube.com/watch?v=oatidpzLWI&list=PLb3T98jckitA2gZwW8Q3awTfQSg9mRVI&index=3, htps://www.youube.cm/wac?v=ACCdklsU4"
+   **Intervento previsto:** correggere i due URL malformati, verificare identità, disponibilità e duplicati dei video, aggiungere in fondo i film validi come nuovo lotto Novità e sincronizzare catalogo e changelog.
+
+7. **Richiesta:** "Aggiungi anche questo...https://www.youtube.com/watch?v=yc8AjjOQ_3E ma aggiungi ai new che ci sono, non spostarli"
+   **Intervento previsto:** verificare il video e i duplicati, aggiungerlo in fondo al repository e sommarlo agli ID già marcati Novità senza rimuovere o spostare quelli esistenti; sincronizzare catalogo e log.
+
+8. **Richiesta:** "Due nuovi film...in realtà lo stesso solo che sono lo stesso film, in taliano e in inglese: htps://www.youtube.com/watch?v=_pOuA7NTNj8 https://www.outube.com/watch?v=zDz2y97-CVk&t=4141s"
+   **Intervento previsto:** correggere entrambi gli URL, identificare il film e le due versioni linguistiche, modellarle come un’unica opera con due collegamenti video, preservare le Novità correnti e aggiornare catalogo e log.
+
+9. **Richiesta:** "Aggiungi questi film: https://www.youtube.com/watch?v=QHuG2RCvfo, https://www.youtube.comwatch?v=o4RwpqwCAps, https:/www.youtube.com/watch?v=PcfYBl_nn0&list=PL0e0v1z2u91z1rHNrYAF7zvMm1sFkils, htps://www.youtube.cm/watch?v=ckB0SPLd7o, htts://ww.youtub.com/watc?=9ru5d0oWaY"
+   **Intervento previsto:** normalizzare i cinque URL dai rispettivi ID, verificare disponibilità, metadati e duplicati, aggiungere in fondo i film validi preservando le Novità correnti e sincronizzare repository, catalogo e log.
+
+10. **Richiesta:** "https://www.youtube.com/watch?v=9ru5d0oWRaY, https://ww.youtube.com/watch?v=cHkB0PLd7o, http://www.youtube.com/wach?v=4uzBZSM1t-s, https://ww.youtube.com/watch?v=o4RwpqwCAps, https://www.youtub.com/watch?v=QHu6G2RCvfo"
+    **Intervento previsto:** correggere domini e percorso dei cinque URL, verificare metadati e duplicati, aggiungere in fondo i nuovi film validi mantenendo le Novità esistenti e sincronizzare catalogo e log.
+
+11. **Richiesta:** "cHkB0SPLd7o War Games"
+    **Intervento previsto:** verificare l’ID YouTube corretto e l’identità del film WarGames, aggiungerlo in fondo al repository mantenendo le Novità correnti e sincronizzare catalogo cronologico e log.
+
+12. **Richiesta:** "Puoi aggiungere questo film? https://www.youtube.com/watch?v=7qnXIgPwNEo"
+    **Intervento previsto:** verificare video, metadati e duplicati, aggiungere il film in fondo al repository e alle Novità correnti, quindi sincronizzare catalogo e log.
+
+result: OK — written PROMPTS.md (4225 chars)
+
+---
+
+### TOOL — FileSystem.ListFiles — 18:02:02
+
+args: subdirectory=
+result: [DIR]  .git
+[FILE] .git\COMMIT_EDITMSG
+[FILE] .git\config
+[FILE] .git\description
+[FILE] .git\FETCH_HEAD
+[FILE] .git\HEAD
+[DIR]  .git\hooks
+[FILE] .git\hooks\applypatch-msg.sample
+[FILE] .git\hooks\commit-msg.sample
+[FILE] .git\hooks\fsmonitor-watchman.sample
+[FILE] .git\hooks\post-update.sample
+[FILE] .git\hooks\pre-applypatch.sample
+[FILE] .git\hooks\pre-commit.sample
+[FILE] .git\hooks\pre-merge-commit.sample
+[FILE] .git\hooks\pre-push.sample
+[FILE] .git\hooks\pre-rebase.sample
+[FILE] .git\hooks\pre-receive.sample
+[FILE] .git\hooks\prepare-commit-msg.sample
+[FILE] .git\hooks\push-to-checkout.sample
+[FILE] .git\hooks\sendemail-validate.sample
+[FILE] .git\hooks\update.sample
+[FILE] .git\index
+[DIR]  .git\info
+[FILE] .git\info\exclude
+[DIR]  .git\logs
+[FILE] .git\logs\HEAD
+[DIR]  .git\logs\refs
+[DIR]  .git\logs\refs\heads
+[FILE] .git\logs\refs\heads\main
+[DIR]  .git\logs\refs\remotes
+[DIR]  .git\logs\refs\remotes\origin
+[FILE] .git\logs\refs\remotes\origin\HEAD
+[FILE] .git\logs\refs\remotes\origin\main
+[DIR]  .git\objects
+[DIR]  .git\objects\01
+[FILE] .git\objects\01\00c0d553d29e7408183c2f1b9c844aba81f687
+[FILE] .git\objects\01\8fbe2d94cbf5c7e61d49fa352ebd5553e5ffcc
+[DIR]  .git\objects\02
+[FILE] .git\objects\02\54db4ac6ff202c67459a330949756113e42233
+[DIR]  .git\objects\03
+[FILE] .git\objects\03\3538c8de1b1559c3665ef20855b04dacf38f0f
+[FILE] .git\objects\03\b98db59437ec70096da2ec06da88c2eb15c1e3
+[DIR]  .git\objects\04
+[FILE] .git\objects\04\bbd5cb9d961083b6a09d0a3d8ea14506b5893f
+[FILE] .git\objects\04\d3f1af1a3765bab2dd1db490ede503d7cfc7db
+[DIR]  .git\objects\05
+[FILE] .git\objects\05\861ec6b82fa4594842380868bcb5a53429a391
+[FILE] .git\objects\05\b2c9d19d6fe7195931303c384ef037097d90f5
+[DIR]  .git\objects\06
+[FILE] .git\objects\06\c5f9ef72c8c27c5c4be074d308c6225820c987
+[DIR]  .git\objects\09
+[FILE] .git\objects\09\c251b627039b388dccf93cc8819939071127ca
+[DIR]  .git\objects\0c
+[FILE] .git\objects\0c\1717df412deb7be09079383e5448a47b4bb537
+[FILE] .git\objects\0c\8153fd7754d978b8b842bd2fafc924f1bed40a
+[FILE] .git\objects\0c\a7a8ff4a48c20ba0cdfd469d5843e292151d7e
+[DIR]  .git\objects\0d
+[FILE] .git\objects\0d\36f33ea084850a05c3f81bf516397245ea3779
+[FILE] .git\objects\0d\59d06d3255f5fcad51751fbb3123f7be6816a7
+[DIR]  .git\objects\0e
+[FILE] .git\objects\0e\255d60ee9a90dfffc71f8031201b2e85dde3f3
+[DIR]  .git\objects\11
+[FILE] .git\objects\11\faeb0e016e702d126bae225de8c1893097e2f6
+[DIR]  .git\objects\12
+[FILE] .git\objects\12\cac6647afd3bbd4d082a680732b83a12f3c163
+[DIR]  .git\objects\13
+[FILE] .git\objects\13\1e6fa66eef3c65b3694dd357bcc525ffcaa827
+[DIR]  .git\objects\14
+[FILE] .git\objects\14\92bdf9dc669f42b11dc3034c343c9aa6e7df3f
+[FILE] .git\objects\14\fa28bfd98ba1359ce6702cccdab8d91c7c4e2e
+[DIR]  .git\objects\16
+[FILE] .git\objects\16\d4650986b792629d563e83ab2e8a5ba2af70ff
+[FILE] .git\objects\16\ee9c5a5d1c283442a017bb7c7523ef0c6c2b76
+[FILE] .git\objects\16\ef5c0d14506da3c499fd70c19dfff4f9174909
+[DIR]  .git\objects\18
+[FILE] .git\objects\18\12e35532d34f766d052323115f1d998434c291
+[DIR]  .git\objects\1a
+[FILE] .git\objects\1a\5a17cc1dd40f445dce49e4b51df802ca89c811
+[FILE] .git\objects\1a\c3da312e387aab0be96ea5638b0fadd831bf81
+[FILE] .git\objects\1a\d5db200294227aa2fac9d9cfeeb35c4cb1b12c
+[DIR]  .git\objects\1b
+[FILE] .git\objects\1b\764658c58b64dacb1a5cbcf79019204e188d6c
+[DIR]  .git\objects\1d
+[FILE] .git\objects\1d\288d5cf5252c4cdd3982191eba16024d6a74b3
+[DIR]  .git\objects\1e
+[FILE] .git\objects\1e\d90f50807e28cd9948c7aa3b28a0300af3e77e
+[DIR]  .git\objects\20
+[FILE] .git\objects\20\29d0a18d46dbe66ed47ad7fd6a81b592973338
+[FILE] .git\objects\20\5c015361d9fbb95655e4ff02a0e052aa1e66b2
+[DIR]  .git\objects\21
+[FILE] .git\objects\21\55e5115c9d58f4906b9c5a0813bd7a82a4acd9
+[DIR]  .git\objects\23
+[FILE] .git\objects\23\00c84df3ac78ca0de1bc03c4a3bd33d05b773f
+[FILE] .git\objects\23\3557f9c89e8a99843741e4e4b548c6fdc18604
+[DIR]  .git\objects\24
+[FILE] .git\objects\24\1802103dc3c5f3eedc579d89af7ed0b796f8f7
+[DIR]  .git\objects\25
+[FILE] .git\objects\25\43f8bcd4b73dff243ce5dd91df66ea526e9af4
+[DIR]  .git\objects\26
+[FILE] .git\objects\26\62c18ba0b2dd9400bb8c60523e66c38c68244a
+[DIR]  .git\objects\27
+[FILE] .git\objects\27\0982d69ec9fdb39e3b424fc45a38f4de7cd0c3
+[FILE] .git\objects\27\0e7767e7af189b93792041c12630bb73dcba9d
+[FILE] .git\objects\27\ca6bbb523551795abce2d4ed36e708d24bdfbc
+[FILE] .git\objects\27\fea9fad84355840dfb884c179cca3da20db583
+[DIR]  .git\objects\28
+[FILE] .git\objects\28\3e01db55f69e7c2d420894d0c61abcaf3a8855
+[DIR]  .git\objects\2b
+[FILE] .git\objects\2b\5d86e7e46c7e20113dcaab2f7c15e4394b477c
+[FILE] .git\objects\2b\815c204e7c2dd3b106ee379fd9ca928b5dacac
+[DIR]  .git\objects\2c
+[FILE] .git\objects\2c\b71f590e4e6185035f0c8b6b85301171588fb0
+[DIR]  .git\objects\2e
+[FILE] .git\objects\2e\2bc6f21ad51bd65fd195afff33f01683c21c73
+[FILE] .git\objects\2e\2fa5c90f81fb1416553f12f45e1af433b7a8ac
+[FILE] .git\objects\2e\5369d83a183f012eaae87b8b1ff343dee27da5
+[FILE] .git\objects\2e\8c953eec8c71815677f3bf96227d48b77e44fa
+[FILE] .git\objects\2e\b015390c8f42e0b550f7c15d1305e41df293cf
+[DIR]  .git\objects\30
+[FILE] .git\objects\30\17b92e45cd105ab7d2f00d2d4a7a68f5757c03
+[DIR]  .git\objects\32
+[FILE] .git\objects\32\b6dc61e53ea908b65ae951189f77d73c1e9b45
+[FILE] .git\objects\32\dfd43a6e8b1cd0f36547449bd75b8702ea6645
+[DIR]  .git\objects\33
+[FILE] .git\objects\33\54942211a126fd9f27d786f1e40f95e6a3ab19
+[FILE] .git\objects\33\e302f00bb7801f69a158132e6ce012d56c5555
+[DIR]  .git\objects\35
+[FILE] .git\objects\35\ba91c0690f2da02cf98f0006c321776d51061d
+[FILE] .git\objects\35\f50af5dbd2842fa7e3405f8adef125c4e5c17b
+[DIR]  .git\objects\36
+[FILE] .git\objects\36\1f5bd4c50da5a86859bfd2ef3f71a12c597ee3
+[FILE] .git\objects\36\b3f0e1c68d280654b9420b4b9b5d2f23c01b50
+[DIR]  .git\objects\37
+[FILE] .git\objects\37\3ce1e8110e9d59732038f2aaf53e025e68379a
+[DIR]  .git\objects\39
+[FILE] .git\objects\39\571d0ec5eb80711f44e3abd7601a383d67509b
+[DIR]  .git\objects\3a
+[FILE] .git\objects\3a\97f0db52bcccd2f0ce8ae61c66d7fe6f251549
+[FILE] .git\objects\3a\c09a0765c296619c63f9548be72ca273963d1c
+[FILE] .git\objects\3a\f544ceac764860aa6c594517bc87b2dc96b651
+[DIR]  .git\objects\3d
+[FILE] .git\objects\3d\bc9efe2bcfa3b40466454bfb37dbeb84fb881b
+[DIR]  .git\objects\3f
+[FILE] .git\objects\3f\d277fc11de096ecae99d736c811411b3692952
+[DIR]  .git\objects\40
+[FILE] .git\objects\40\0f252c52633116405890393f86eaf0178c51d4
+[FILE] .git\objects\40\4b28c2839ff53e806cb4283a61613f4234cf70
+[FILE] .git\objects\40\c1f9fa525cc7b41efcd024dd3b3cc42faaeae8
+[DIR]  .git\objects\41
+[FILE] .git\objects\41\563569fe473b8d699ea5f9b73c19345be65079
+[DIR]  .git\objects\42
+[FILE] .git\objects\42\8f7c0c18be79be1227505954b597d91c5be574
+[FILE] .git\objects\42\cfe622d0d5a9a22be1108da025edfa8ba5e8ad
+[DIR]  .git\objects\43
+[FILE] .git\objects\43\983153c1cc7351cefdb3843eb8ddb1b6645990
+[FILE] .git\objects\43\c16c49afcf8332de02fd3335019c11a9270856
+[DIR]  .git\objects\46
+[FILE] .git\objects\46\49b074a7716a577fab1aa72a1d3dc56a089282
+[DIR]  .git\objects\49
+[FILE] .git\objects\49\6a9bab0fccb34130839f9b3de7f0108b61211c
+[FILE] .git\objects\49\a5c5e84eb356b28e0ab1c500c26f0e6945bf43
+[FILE] .git\objects\49\fcdc23bb00075ca72300088152a0d79346b0ce
+[DIR]  .git\objects\4c
+[FILE] .git\objects\4c\898b18c48b7d8952c9fa797e336d04d4ba8283
+[DIR]  .git\objects\4d
+[FILE] .git\objects\4d\73a440eb3f2ac9760ec0ba67bd10fb3c53546d
+[FILE] .git\objects\4d\a0de782f88d12531f1d927b91921b09dd8313c
+[DIR]  .git\objects\4f
+[FILE] .git\objects\4f\29e9ff61c4f8849dffa9a0fb80e673999455dd
+[DIR]  .git\objects\51
+[FILE] .git\objects\51\126eb8a1802f39b2a4981de805102de18b8d3f
+[FILE] .git\objects\51\73951aade062e8512425ad5c5130f65bd6c7fa
+[DIR]  .git\objects\55
+[FILE] .git\objects\55\5cc0d51f420f469f2256ceea84e41f118338cc
+[DIR]  .git\objects\56
+[FILE] .git\objects\56\f1cd07c7bd9534111077bf701e12b49f4ad70e
+[DIR]  .git\objects\58
+[FILE] .git\objects\58\745d4a3e6a1ffdb525f1d36b7d7963b30757fb
+[DIR]  .git\objects\59
+[FILE] .git\objects\59\43648c4e3dc2d9b51dbfcf610113de614b819e
+[FILE] .git\objects\59\71e2364e986f668f8539ed37f64d1672a3e481
+[FILE] .git\objects\59\ad9ee28978d17a51773d39ff4b42cb79ea3076
+[FILE] .git\objects\59\c17f7136cb9be1d7b73181892a8f931fc30a7d
+[DIR]  .git\objects\5a
+[FILE] .git\objects\5a\60417fe9016048d62b6e547b42453c3fa0f069
+[FILE] .git\objects\5a\a9564d4242064196ee96ec0e97a3b6bc8160a4
+[DIR]  .git\objects\5b
+[FILE] .git\objects\5b\0e0011759ff77c971901b3c9e709b932aee805
+[FILE] .git\objects\5b\22c4f2c82d8768dfcdd28980a31d623a481adc
+[DIR]  .git\objects\5c
+[FILE] .git\objects\5c\f52b481ee9f81fbb619ed81e7ab73fb03875fc
+[DIR]  .git\objects\5e
+[FILE] .git\objects\5e\d19aba49f77e0275514b9e0ecac727af8bce22
+[DIR]  .git\objects\5f
+[FILE] .git\objects\5f\7d5ebcedaf8c824409577cb71bb2beab670656
+[FILE] .git\objects\5f\a3fad0a41afab54cb5ec2ac0594b975c80776f
+[DIR]  .git\objects\60
+[FILE] .git\objects\60\4da7da6d9db1624e0c66d8cd41e5611aa3464f
+[FILE] .git\objects\60\d5b83f564903824f3ae86f964ece5978eb75eb
+[DIR]  .git\objects\61
+[FILE] .git\objects\61\31a693e6896b3a864529350c2a156676bc2032
+[DIR]  .git\objects\63
+[FILE] .git\objects\63\8d835665b83f9306b28044ad354e73a6b26492
+[DIR]  .git\objects\64
+[FILE] .git\objects\64\5d17fe5266ba01d5433c9d8e983665ace7197f
+[DIR]  .git\objects\65
+[FILE] .git\objects\65\2e0faa8a9389f8d9c5aabe23a7820c3ed21c60
+[DIR]  .git\objects\66
+[FILE] .git\objects\66\0de3fa693ebde5375c3dcd99f1b7396babba2a
+[FILE] .git\objects\66\7b3d4f068eb48fbd1c0bd639722fbb6976253b
+[DIR]  .git\objects\67
+[FILE] .git\objects\67\7d4f7a5511aabbdbe46eba84ee2e77b833341b
+[DIR]  .git\objects\68
+[FILE] .git\objects\68\c8072c2bf41f507222d62b7c01a0d6f04b5b1e
+[DIR]  .git\objects\69
+[FILE] .git\objects\69\88ebb9bf38172bfe2608df2a47020426acb5ff
+[DIR]  .git\objects\6a
+[FILE] .git\objects\6a\739c3a625c7718ce3d2ed782e48a3a9330515c
+[DIR]  .git\objects\6b
+[FILE] .git\objects\6b\26410a660ccc601e53a5a15cd06af76e6f07ee
+[DIR]  .git\objects\6c
+[FILE] .git\objects\6c\320d17bd4d6fabaa2de9e19308a122025f1335
+[DIR]  .git\objects\6d
+[FILE] .git\objects\6d\026b3295f2b1b07a6d404cdf6be9427f182741
+[FILE] .git\objects\6d\c2cc7b3f5d53456b85783f591ccb69bddfcfdd
+[DIR]  .git\objects\70
+[FILE] .git\objects\70\dbf34b6d6fd41e4d4e06d23ea9cbfba30f8dae
+[DIR]  .git\objects\71
+[FILE] .git\objects\71\463e7677e341e3c4fa246afa1b689a956cfad2
+[FILE] .git\objects\71\a51e4f5008ff1653f184d86d2d8aca9a1604bd
+[DIR]  .git\objects\73
+[FILE] .git\objects\73\400e1fad2f4f412d0443111778700f9294887d
+[FILE] .git\objects\73\d21e9a957f9fa3f889c059b4d00078705a6a1e
+[DIR]  .git\objects\74
+[FILE] .git\objects\74\1f529a6b2e1b208735d139f8d91e0785c2e891
+[DIR]  .git\objects\7a
+[FILE] .git\objects\7a\d7c7b6d20d2e8119e027ef0aca0f452ee52ebd
+[FILE] .git\objects\7a\eefd854f0a886adf186291d4fdf0b9874a2f90
+[DIR]  .git\objects\7b
+[FILE] .git\objects\7b\c9597bc054a048dc1d17d3eeb3b9f623374ed4
+[FILE] .git\objects\7b\ff322e3d8bb9943bd5c7787898a9dcd2c1b2cf
+[DIR]  .git\objects\7c
+[FILE] .git\objects\7c\ce10ec82cee4bd8a1c40f10718a5b6709900af
+[DIR]  .git\objects\7d
+[FILE] .git\objects\7d\57f838200875f2f720555fa2dbab6338201724
+[FILE] .git\objects\7d\ec4d917353c88a80d9afb4a6a9ca7173eb778c
+[DIR]  .git\objects\7e
+[FILE] .git\objects\7e\1d7ad980367a59ce1753cef7b379d14288c8fa
+[FILE] .git\objects\7e\f8844b5cfca09e6edf32f1534b6298c08bdb7a
+[DIR]  .git\objects\81
+[FILE] .git\objects\81\926aa4d8eb6e417362205a8592dda4621642bf
+[FILE] .git\objects\81\a42527bd58a4fef7a32dc0224edddb83881031
+[DIR]  .git\objects\82
+[FILE] .git\objects\82\4c239fd79bd293026519cd38f835d22075a904
+[DIR]  .git\objects\83
+[FILE] .git\objects\83\6ac70542546554e0d7fbdcad40418ac1e3465f
+[FILE] .git\objects\83\75dc7b267986bc9efb68fada44cd4913f47f7f
+[DIR]  .git\objects\86
+[FILE] .git\objects\86\4598bc92873737675c1cc226a1ad1109772227
+[DIR]  .git\objects\87
+[FILE] .git\objects\87\1d67da1950466be288ca73a8ce5e27ac5a28cf
+[DIR]  .git\objects\88
+[FILE] .git\objects\88\2621bdfd4a74b56d43ecd749caf402dd2e7f23
+[DIR]  .git\objects\89
+[FILE] .git\objects\89\ecbafb06b47bba156374c4bc314f889520ff53
+[DIR]  .git\objects\8a
+[FILE] .git\objects\8a\0bcdadad3741b1af6fb4e40a4bdb6291937b3d
+[DIR]  .git\objects\8b
+[FILE] .git\objects\8b\0a2f1edc33cd11a960fcec66b2a6f25e2031f0
+[FILE] .git\objects\8b\5de22ae0502d9b7a807fb0062e058a9f2f2b6b
+[DIR]  .git\objects\8f
+[FILE] .git\objects\8f\53ca2a50afdab6ca3b3134cc257ca5f8c52ee4
+[FILE] .git\objects\8f\cf27f2d2d20aa7885f4db529dba68ee0885ba2
+[DIR]  .git\objects\90
+[FILE] .git\objects\90\f96c64045db8e9eda3b4fd9e95d06ae5fb184a
+[DIR]  .git\objects\91
+[FILE] .git\objects\91\d33bc97238c1978ba21120495197c319f16b7e
+[DIR]  .git\objects\93
+[FILE] .git\objects\93\597259596c1a73ed043bf64e440ceae917506c
+[FILE] .git\objects\93\ca015d6034aa107e80b73d128d5973a2f83260
+[DIR]  .git\objects\94
+[FILE] .git\objects\94\cab20e665a1389cf23713ad57826d39d89be3e
+[DIR]  .git\objects\95
+[FILE] .git\objects\95\670280e5609613afb4e25c221607f0f9742169
+[DIR]  .git\objects\96
+[FILE] .git\objects\96\47ce729b6e4c5043b8cc50c4f9fcff2a128e80
+[FILE] .git\objects\96\57df5043fcbc03f7a86c2d58c5a23cb5a60020
+[FILE] .git\objects\96\fb383a6b4fd266022f93d2f7a8d5cda9ec773c
+[DIR]  .git\objects\99
+[FILE] .git\objects\99\2fe932f04ca092b6bf282fb45bce5b20c84ca1
+[DIR]  .git\objects\9d
+[FILE] .git\objects\9d\beacc2e061d9ebddad2fb6dea2ee2a3c5b58cf
+[DIR]  .git\objects\a0
+[FILE] .git\objects\a0\820439896206c3bc9bc2e99dd0666b85d014c1
+[DIR]  .git\objects\a1
+[FILE] .git\objects\a1\89ee4dd8516d9ba6a16f448d198055b305fea9
+[FILE] .git\objects\a1\b8df99adb0285c86ba59fee480d457e6b60923
+[FILE] .git\objects\a1\baed72c817b07e487237d218cf25373917203a
+[DIR]  .git\objects\a2
+[FILE] .git\objects\a2\2bc1ac48c0b732619b6ce0468e6dd6120ad745
+[FILE] .git\objects\a2\e8102f109108dd56ce7518bd746935f28d8324
+[DIR]  .git\objects\a3
+[FILE] .git\objects\a3\eade0701bbfa090171f5098ca9eb9f35a51f86
+[FILE] .git\objects\a3\ee2ea84d79590f0ab367ba0bbdaace37e56b3d
+[DIR]  .git\objects\a4
+[FILE] .git\objects\a4\a2ec8c3cf5ff502c77bbc66f6087b20c5e74c6
+[FILE] .git\objects\a4\a7fc48d32be6e1b6d1907dbc218b2994f64132
+[DIR]  .git\objects\a7
+[FILE] .git\objects\a7\5108d8d8eac0bc0493a3e2ea7ea17dd9bf1fd5
+[DIR]  .git\objects\a8
+[FILE] .git\objects\a8\3d2156ff444a2fdfb5308b281361173d04a690
+[DIR]  .git\objects\a9
+[FILE] .git\objects\a9\07a1b0054d5e92a6b47fede68276c2258f299e
+[DIR]  .git\objects\aa
+[FILE] .git\objects\aa\4750cdb8e4607d3483cd69f3b6dd6a3b629141
+[FILE] .git\objects\aa\69041b68892c418a8df1a7e847338b6bb8db14
+[DIR]  .git\objects\ab
+[FILE] .git\objects\ab\b31b40bbe56fd84dae274daceb967fd4b1c0f0
+[DIR]  .git\objects\ac
+[FILE] .git\objects\ac\7a4a7975e351b5373dcb46f2ce59c927e809b3
+[DIR]  .git\objects\ad
+[FILE] .git\objects\ad\7e4035e0a9db6279aa4320c3b0e81bd0ce941e
+[DIR]  .git\objects\ae
+[FILE] .git\objects\ae\d80a876a39eba4b3b8a06e7349ff43ad143b46
+[DIR]  .git\objects\b0
+[FILE] .git\objects\b0\18d3a0e0e92b1836e586cb6d760864774e8c79
+[FILE] .git\objects\b0\3c3bd7178c482c650133c1f9db1e719a7a8b1f
+[FILE] .git\objects\b0\9d337f106bb6f0f6a0c3f98c221240711f019d
+[DIR]  .git\objects\b3
+[FILE] .git\objects\b3\41b8ecb6a91939e8adabf09e819102404e9873
+[FILE] .git\objects\b3\f77d2a64a6ce866ddc4d7bb99c53d6f0fb90c9
+[DIR]  .git\objects\b4
+[FILE] .git\objects\b4\fb3d7207f3df5e041e2faf232c1eec38da7dcf
+[DIR]  .git\objects\b5
+[FILE] .git\objects\b5\fc3e807cb967d7dfe798591da5c84ac3cdcac6
+[DIR]  .git\objects\ba
+[FILE] .git\objects\ba\02e914b05aeca9d0c30f4b449c2f9958a53dcd
+[DIR]  .git\objects\bb
+[FILE] .git\objects\bb\21417dd0270376548f0a5b3134634edefd822a
+[DIR]  .git\objects\bc
+[FILE] .git\objects\bc\162e142aa8e5a57b395aef3ac9aa5845d5072d
+[DIR]  .git\objects\be
+[FILE] .git\objects\be\93a354d8c97237a7866503c288b4128031168c
+[DIR]  .git\objects\bf
+[FILE] .git\objects\bf\bf33a0c7a8874e25dd980396966d0abc8108ef
+[DIR]  .git\objects\c0
+[FILE] .git\objects\c0\a451bedeb0f24b4b608d7649a56bbe6a83a9c0
+[DIR]  .git\objects\c1
+[FILE] .git\objects\c1\5034fb8e00a63297794b352f9bd9c47488b26f
+[DIR]  .git\objects\c3
+[FILE] .git\objects\c3\53d48f1d0ddbe039ed02b085b6a9c4858365ca
+[FILE] .git\objects\c3\91c1a453a4cd492cfc5db3a76beffb7fe271e1
+[DIR]  .git\objects\c4
+[FILE] .git\objects\c4\24c43dcf082d0c38bc9f4b329b18c0bd895f9d
+[FILE] .git\objects\c4\f75a3e93c23b59048b152106ee6f5c357b7420
+[DIR]  .git\objects\c7
+[FILE] .git\objects\c7\27d7331aa38dc1d7e902ee78a9c45ac68742f3
+[DIR]  .git\objects\c8
+[FILE] .git\objects\c8\4c3179aec233f7f6d72ab0dbe92a3524f92029
+[DIR]  .git\objects\c9
+[FILE] .git\objects\c9\41a5a846a47ff81e92622ee3adff5d333e7663
+[DIR]  .git\objects\ca
+[FILE] .git\objects\ca\53be77d95de897f2701879f08b97844f20d504
+[DIR]  .git\objects\cc
+[FILE] .git\objects\cc\1a0ef4f94f1c3d822c4ed716e1042a2f58cef1
+[FILE] .git\objects\cc\84f0ca05cb0efeae95d257c9d3ee6f7513f98f
+[DIR]  .git\objects\cd
+[FILE] .git\objects\cd\1ebc0ae2d7425888e27bd199e4ba9cdea5bf30
+[DIR]  .git\objects\ce
+[FILE] .git\objects\ce\6140333e79f0b1ca14aa065a3d3449da277b5b
+[DIR]  .git\objects\cf
+[FILE] .git\objects\cf\7ccf48731f19f174bccb0957ffa8fdd855b4dc
+[DIR]  .git\objects\d0
+[FILE] .git\objects\d0\20691f4861a57cfaf71bc02e1c74a5da4a3b3c
+[FILE] .git\objects\d0\8c0c6b8e54f26c178175122f5e9dbf9f14a949
+[DIR]  .git\objects\d1
+[FILE] .git\objects\d1\d69dc0583b9c37b85501e3a38091a84d8d3e4a
+[DIR]  .git\objects\d3
+[FILE] .git\objects\d3\d8f6b45d096bbe6ab0417c37c8b60beeef67d2
+[DIR]  .git\objects\d4
+[FILE] .git\objects\d4\f8b9894b6e5207a86f5c7ba51adf1aa1ce8546
+[DIR]  .git\objects\d5
+[FILE] .git\objects\d5\260dc635e9977a335c39cbeaec78a64276dd47
+[FILE] .git\objects\d5\31fbc178938200f7498775388b381db49516c3
+[FILE] .git\objects\d5\4d63a941898a5cb73c1cd8f793eea6c08e4ffb
+[FILE] .git\objects\d5\7d6fdcca8db2012548c50f9c0a41ee040d3f34
+[DIR]  .git\objects\d7
+[FILE] .git\objects\d7\7be9c7cb06071b9c5fc9876da42e20a897c874
+[DIR]  .git\objects\d8
+[FILE] .git\objects\d8\e2cbe004eed84920a5287e47b889077466d26d
+[DIR]  .git\objects\d9
+[FILE] .git\objects\d9\c11a39b5e2f0fe17dd1a3480cabc1f966d4931
+[DIR]  .git\objects\da
+[FILE] .git\objects\da\48d75aae865367503d5395f8f3d7d38dd0a4e7
+[DIR]  .git\objects\de
+[FILE] .git\objects\de\510716e35e25b0e8ed67c9408d93cb030a5ddc
+[FILE] .git\objects\de\9eda44a5f2bfaea9f38353e5ca0eedd5f5f6a6
+[DIR]  .git\objects\df
+[FILE] .git\objects\df\5252e7992f1801bb3b96f350be2c48a47b5f20
+[FILE] .git\objects\df\ad3d083c8274a451b485c856c61b1fea6a67e7
+[DIR]  .git\objects\e1
+[FILE] .git\objects\e1\03b988f4fcc88a7760632dc7f5a126659052f7
+[FILE] .git\objects\e1\40b4d84b5b60f42f2144b89b0f7f6933756595
+[DIR]  .git\objects\e2
+[FILE] .git\objects\e2\21d445c92725d7fa4971112169abcc9e575c88
+[DIR]  .git\objects\e3
+[FILE] .git\objects\e3\878480dc97e69c8466f37a0027e664602800de
+[DIR]  .git\objects\e4
+[FILE] .git\objects\e4\90cf4445bd8082a86ede1ba7a4d3f812ab0da9
+[DIR]  .git\objects\e5
+[FILE] .git\objects\e5\0b71a1661a47da9bf3e413012851be1402207c
+[FILE] .git\objects\e5\9115176e3c0155bca58a7fdc0883577c4df94d
+[DIR]  .git\objects\e6
+[FILE] .git\objects\e6\71378a630ad2573f23c8548916909dc416eac6
+[DIR]  .git\objects\e9
+[FILE] .git\objects\e9\6d12f63dfd5ea4312df72f4870422c3c3a13a9
+[FILE] .git\objects\e9\c00ca2ea8a47274455c38d12238904d10cff3e
+[DIR]  .git\objects\ea
+[FILE] .git\objects\ea\7f480b6de008e3cf75cc981fb50bdc41cfeb21
+[DIR]  .git\objects\ec
+[FILE] .git\objects\ec\0544a9563f59de44fd0f4468d7cc92887576f3
+[DIR]  .git\objects\ed
+[FILE] .git\objects\ed\77059395fd70a801d48c47f9b975909d361234
+[FILE] .git\objects\ed\f32e38d95472e79b1ba044776004d7660df113
+[DIR]  .git\objects\ee
+[FILE] .git\objects\ee\b5a031c2cece1550cb1e345cffbd3338d7dfef
+[FILE] .git\objects\ee\d75be5aed03e129aa062877a25138765331b86
+[DIR]  .git\objects\f0
+[FILE] .git\objects\f0\8c970f29a839e8c6cf113d320a96179f92ff74
+[DIR]  .git\objects\f1
+[FILE] .git\objects\f1\13a5df36cc1b3546a9d394f98ee05e0aee0c3b
+[FILE] .git\objects\f1\a67a6b63da77d6103581338ae7b3cf28f42673
+[DIR]  .git\objects\f4
+[FILE] .git\objects\f4\7203161bea0d2f55e733c43edf08c9c5c7ee3d
+[FILE] .git\objects\f4\b0eedc2b346ba91537d5d63f029df39eeb7e1d
+[DIR]  .git\objects\f7
+[FILE] .git\objects\f7\954178bc67f9c4f6bdfb9d4a1c088c822ec53b
+[FILE] .git\objects\f7\c5c15e87136128ce16d071eca443dcfbf3507c
+[DIR]  .git\objects\f8
+[FILE] .git\objects\f8\a5459dbb593506c1f0b6a9879df7a66915b90d
+[FILE] .git\objects\f8\f7c9578b16224fcecc96f926462c2d53f1c128
+[DIR]  .git\objects\fa
+[FILE] .git\objects\fa\a894e525940787ee99a2af523e20e015e58798
+[FILE] .git\objects\fa\f12cce2550ec20fbd48cbb0188cb4ae096bb52
+[DIR]  .git\objects\fc
+[FILE] .git\objects\fc\c0058dd07cbcd6ab52c40341b7671b9567200f
+[DIR]  .git\objects\fd
+[FILE] .git\objects\fd\2b99779ca99672bc5f7209741a36811ccf61c2
+[DIR]  .git\objects\ff
+[FILE] .git\objects\ff\b1a628d0aacaa82f99edcb08bef616e4c3e376
+[FILE] .git\objects\ff\f705c6a17f0f746d8cb03f36b8a51cda05703b
+[DIR]  .git\objects\info
+[DIR]  .git\objects\pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.idx
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.rev
+[FILE] .git\ORIG_HEAD
+[FILE] .git\packed-refs
+[DIR]  .git\refs
+[DIR]  .git\refs\heads
+[FILE] .git\refs\heads\main
+[DIR]  .git\refs\remotes
+[DIR]  .git\refs\remotes\origin
+[FILE] .git\refs\remotes\origin\HEAD
+[FILE] .git\refs\remotes\origin\main
+[DIR]  .git\refs\tags
+[DIR]  .github
+[DIR]  .github\workflows
+[FILE] .github\workflows\azure-static-web-apps-polite-forest-01433bd03.yml
+[FILE] .gitignore
+[DIR]  .ralfai
+[FILE] .ralfai\config.yaml
+[FILE] .ralfai\session.md
+[DIR]  docs
+[FILE] docs\CANALI.md
+[FILE] docs\CATALOGO.md
+[FILE] docs\ORION.md
+[FILE] docs\README.md
+[FILE] docs\UPDATE_WORKFLOW.md
+[FILE] LICENSE
+[DIR]  links
+[DIR]  links\__toadd__
+[FILE] links\(1) THEY CAME FROM BEYOND SPACE 🎬 Exclusive Full Sci-Fi Movie Premiere 🎬 English HD 2022 - YouTube.url
+[FILE] links\(1063) Leonard Nimoy’s Classic Sci-Fi Debut! - Zombies of the Stratosphere (1952) FULL MOVIE HD - YouTube.url
+[FILE] links\(1063) Tobor the Great 1954 Sci-Fi (colorized) - YouTube.url
+[FILE] links\(13) ITV Retro - YouTube.url
+[FILE] links\(1699) Meteor - Film Fantascienza Di Sean Connery Doppiato In Italiano - YouTube.url
+[FILE] links\(1717) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(1953) Frankenstein Meets the Space Monster (1965) - The Most Outrageous B-Movie Concept Ever Attempted- - YouTube.url
+[FILE] links\(1953) NEW HD RESTORATION 🍕Flight to Mars (1951) 🍕SCI-FI CLASSIC 🍕CAMERON MITCHELL🍕 FULL MOVIE - YouTube.url
+[FILE] links\(1960) Space： Above and Beyond 1995 E01&E02 Pilot Full Episode - YouTube.url
+[FILE] links\(2173) Viaggio Al Centro Del Tempo (1967) - YouTube.url
+[FILE] links\(2598) SPACEWALKER- IL TEMPO DEI PRIMI - Dai Produttori di Apollo 13 - Film Completo in Italiano - YouTube.url
+[FILE] links\(2615) Space-Age Sci-Fi - The Phantom Planet (Adventure, 1961) by William Marshall - Colorized Movie - YouTube.url
+[FILE] links\(2628) Battle of the Worlds (1961 Sci-Fi) An armed meteor is sent to destroy Earth... in 4K - YouTube.url
+[FILE] links\(2628) First Spaceship on Venus (1960 Sci-Fi) You are there... on man's most incredible journey! 4K - YouTube.url
+[FILE] links\(2628) The Atomic Brain (Sci-Fi, 1963) The Ultimate Experiment in Terror! Colorized HD Quality - YouTube.url
+[FILE] links\(2628) The Shape of Things to Come (1936 Sci-Fi) Directed by William Cameron Menzies - YouTube.url
+[FILE] links\(2628) Vincent Price - The Last Man on Earth (1964) Horror Movie directed by Ubaldo Ragona - Colorized - YouTube.url
+[FILE] links\(2631) The Aztec Mummy Against the Humanoid Robot 1958 (Horror, Sci-Fi) Directed by Rafael Portillo - YouTube.url
+[FILE] links\(2645) Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\(2658) Le avventure dell'astronave Orion 01 Aggressione dal Cosmo - YouTube.url
+[FILE] links\(2658) The Cosmic Man (1959) John Carradine, Bruce Bennett, Angela Greene - Sci-Fi Movie - YouTube.url
+[FILE] links\(2658) Thunderbirds Ep.4 - Terror in New York City - Full Episode - HD Remastered - YouTube.url
+[FILE] links\(2671) Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\(2682) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2682) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2682) Fire and Chaos Consume the Earth - SOLAR IMPACT - Sci-Fi, Action - Full Movie - YouTube.url
+[FILE] links\(2682) FIRST SPACESHIP ON VENUS (1960) - Full Movie - Space Sci-Fi Classic - YouTube.url
+[FILE] links\(2682) PHANTOM FROM SPACE (1953) - Full Movie - Sci-fi Horror Classic - YouTube.url
+[FILE] links\(2704) Battle Beyond the Sun 1959 (Adventure, Sci-Fi) Roger Corman - Movie - YouTube.url
+[FILE] links\(2704) Battle In Outer Space (1959 Sci-Fi) Space Wages War on Earth! Directed by Ishiro Honda - YouTube.url
+[FILE] links\(2704) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2704) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(2704) Roger Corman - The Wasp Woman (1959) Susan Cabot - Horror, Sci-Fi - Full Movie, Subtitles - YouTube.url
+[FILE] links\(2704) War of the Satellites (Horror, 1958) Dick Miller, Susan Cabot, Richard Devon - Movie - YouTube.url
+[FILE] links\(2723) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(2738) KRONOS (1957) – The Giant Alien Machine That Eats Energy - Full Sci-Fi Movie - YouTube.url
+[FILE] links\(2738) Roger Corman - War of the Satellites 1958 (Thriller, Sci-Fi) Colorized Movie - YouTube.url
+[FILE] links\(2750) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2750) Creature from Galaxy 27 (1958) Alien Horror - Directed by Bernard L. Kowalski + Commentary - YouTube.url
+[FILE] links\(2750) Post World War II Sci-Fi - The Day The Earth Stood Still - Full Movie - YouTube.url
+[FILE] links\(2771) Earth vs the Flying Saucers 1956 Film in English, Hugh Marlowe, Joan Taylor, Donald Curtis - YouTube.url
+[FILE] links\(2771) HEINLEIN'S EARLY SCIENCE FICTION MOVIES - Destination Moon & Project Moon Base. - YouTube.url
+[FILE] links\(2771) ROCKETSHIP X-M 🎬 Exclusive Full Adventure Sci-Fi Movie Premiere 🎬 English HD 2025 - YouTube.url
+[FILE] links\(2771) Target Earth 1954 Film in English, Richard Denning, Kathleen Crowley, Virginia Grey - YouTube.url
+[FILE] links\(2771) THE BLOB 1958 starring Steve McQueen - YouTube.url
+[FILE] links\(3) Meteor - Film Catastrofico Doppiato In Italiano! - YouTube.url
+[FILE] links\(30) The Day the Sky Exploded (Sci-Fi, 1958) Paul Hubschmid, Madeleine Fischer - Movie, Subtitles - YouTube.url
+[FILE] links\(31) It Will Steal Your Body! The Brain from Planet Arous (1957, Sci-Fi) Directed by Nathan Juran - YouTube.url
+[FILE] links\(333) 🚀 Earth Star Voyager (1988) – Full Movie - Sci-Fi Adventure Classic 🌌 - YouTube.url
+[FILE] links\(39) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(433) A 1960s Space Masterpiece- THE PHANTOM PLANET (Full Classic Film) - YouTube.url
+[FILE] links\(507) Battle Beyond the Stars - 1980 - George Peppard - Classic Sci-Fi Movie - YouTube.url
+[FILE] links\(521) DESTINATION MOON - The First Great Space Adventure - Full Free Sci-Fi Movie - YouTube.url
+[FILE] links\(536) Saturn 3 - 1980 - Kirk Douglas - Full Movie - YouTube.url
+[FILE] links\(577) 1966 - Terence Young's Triple Cross - MASTER-CRIMINAL! SUPER-SPY! AND ALL TRUE! - YouTube.url
+[FILE] links\(577) BALLE SPAZIALI e l’accordo SEGRETO con GEORGE LUCAS - YouTube.url
+[FILE] links\(577) IL MOSTRO DELL'ASTRONAVE - Film Completo in Italiano - Horror - YouTube.url
+[FILE] links\(577) ITA - HD - Segnali dal futuro - Knowing - con Nicolas Cage - Fantascienza - YouTube.url
+[FILE] links\(581) La 'cosa' da un altro mondo - Horror - Fantascienza - HD - Film completo in italiano - YouTube.url
+[FILE] links\(581) Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario - Film di fantascienza - YouTube.url
+[FILE] links\(582) Capricorn One 1978 ITALIA ( Film Completo HD ) - YouTube.url
+[FILE] links\(582) I Conquistatori Della Luna (Fantascienza 1952) - YouTube.url
+[FILE] links\(582) L' Isola Sconosciuta (Fantascienza 1948) - YouTube.url
+[FILE] links\(582) Pattuglia Spaziale - Episodio 4 - I disertori - YouTube.url
+[FILE] links\(582) Peter Thomas und die Raumpatrouille - YouTube.url
+[FILE] links\(582) Una Missione negli Abissi Risveglia una Creatura Mostruosa - Film d'Avventura Completo in Italiano - YouTube.url
+[FILE] links\(706) I magnifici sette nello spazio - 1980 - Film completo in italiano - YouTube.url
+[FILE] links\(800) The Champions - TV Series (1968-1969) Ep. 26 - Full Circle (Enhanced and Upscaled to 1080p) - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Deadly Invasion🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Thing From Inner Space🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(867) BATMAN (1943) - 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(867) WAR OF THE SATELLITES (1958) - B&W 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚 🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(900) NEW 4K RESTORATION🍕 Gorgo (1961) FULL 4K SPECIAL EDITION - YouTube.url
+[FILE] links\(901) Spacecraft Heist Sparks A Spy’s Romantic Adventure - FREE MOVIE - YouTube.url
+[FILE] links\(901) Twilight Zone Cool Space Car - YouTube.url
+[FILE] links\(94) Atomic-Age Adventure- Missile to the Moon (1958) Directed by Richard E. Cunha - YouTube.url
+[FILE] links\(943) Earth vs. the Flying Saucers — From Beyond The Stars… They Attack! - The Best Classic Films #1080p - YouTube.url
+[FILE] links\13 Best Sci-Fi Films of the 1960s That Everyone Overlooked - YouTube.url
+[FILE] links\15 Greatest Sci-Fi Movies Ever Made In 1960s That Are Still Incredible Today - YouTube.url
+[FILE] links\15 Sci-Fi Movies From the '50s That Still Hold Up Today - YouTube.url
+[FILE] links\Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\Flash Gordon Conquers the Universe (1940) Sci-Fi, Adventure - 12 Chapters - TV Serial Marathon - YouTube.url
+[FILE] links\Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\Missile to the Moon 1958 - Sci-Fi, Drama - Richard Travis, Cathy Downs, K.T. Stevens - Subtitles - YouTube.url
+[FILE] log.md
+[FILE] newfilms
+[FILE] PROMPTS.md
+[FILE] README.md
+[DIR]  src
+[DIR]  src\assets
+[DIR]  src\assets\forbiddenplanet
+[FILE] src\assets\forbiddenplanet\5f09ba4e46d6141a95c9ebc1_Forbidden_Planet_Krell_lab_SMALL.jpeg
+[FILE] src\assets\forbiddenplanet\5f09ba4ece6fe3d7fe3d79aa_Forbidden_Planet_Krell_MachinebestC.png
+[FILE] src\assets\forbiddenplanet\image-w1280.webp
+[FILE] src\assets\forbiddenplanet\images (1).jpg
+[FILE] src\assets\forbiddenplanet\images (2).jpg
+[FILE] src\assets\forbiddenplanet\images (3).jpg
+[FILE] src\assets\forbiddenplanet\images.jpg
+[FILE] src\assets\forbiddenplanet\qd2e2HirVELvSKukcphg6n.jpg
+[FILE] src\assets\forbiddenplanet\s-l400.jpg
+[FILE] src\assets\forbiddenplanet\u148.jpg
+[FILE] src\assets\Forbiddenplanetposter.jpg
+[FILE] src\canali-youtube.html
+[FILE] src\il-pianeta-proibito.html
+[FILE] src\index.html
+[DIR]  src\js
+[FILE] src\js\Catalog.js
+[FILE] src\js\ChannelDirectory.js
+[FILE] src\js\channels.js
+[FILE] src\js\favorite.js
+[FILE] src\js\FavoriteFilmPage.js
+[FILE] src\js\FavoriteLink.js
+[FILE] src\js\FavoriteMenu.js
+[FILE] src\js\favorites.js
+[FILE] src\js\FilmCard.js
+[FILE] src\js\FilmRepository.js
+[FILE] src\js\FilmShelf.js
+[FILE] src\js\ForbiddenPlanetGallery.js
+[FILE] src\js\HomeTabs.js
+[FILE] src\js\IssueInvitation.js
+[FILE] src\js\KrellCivilization.js
+[FILE] src\js\LinkedInProfile.js
+[FILE] src\js\main.js
+[FILE] src\js\MarcoParenzanLink.js
+[FILE] src\js\orion.js
+[FILE] src\js\OrionEpisodeRepository.js
+[FILE] src\js\OrionSeriesPage.js
+[FILE] src\js\PlayerModal.js
+[FILE] src\js\PosterArtwork.js
+[FILE] src\js\RalfAILink.js
+[FILE] src\js\ResponsiveLayout.js
+[FILE] src\js\StickyHeader.js
+[FILE] src\js\YouTubeChannel.js
+[FILE] src\preferiti.html
+[FILE] src\raumpatrouille-orion.html
+
+---
+
+### TOOL — Web.FetchUrl — 18:02:03
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=7qnXIgPwNEo&format=json
+result: {"title":"Cosmo 2000 - Battaglie negli spazi stellari | 1978 | Film completo in italiano","author_name":"Artflix - Film Classici","author_url":"https://www.youtube.com/@ArtflixFilmClassici","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/7qnXIgPwNEo/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/7qnXIgPwNEo?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022Cosmo 2000 - Battaglie negli spazi stellari | 1978 | Film completo in italiano\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:02:03
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico è l'ordine di inserimento: aggiungere sempre in fondo.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI'],
+      ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E'],
+      ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
+        { label: 'Italiano', videoId: 'zDz2y97-CVk' },
+        { label: 'English', videoId: '_pOuA7NTNj8' }
+      ]],
+      ['Outpost In Space',1959,'Serie TV, Avventura spaziale','Interpreti non dichiarati','o4RwpqwCAps'],
+      ['Cat-Women of the Moon',1953,'Fantascienza, Avventura','Sonny Tufts, Victor Jory','9ru5d0oWRaY'],
+      ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
+      ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
+      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o']
+    ];
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      versions: versions || [{ label: 'Video', videoId }],
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:02:03
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco delle **63 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+
+Ultimo aggiornamento: **24 agosto 2026**.
+
+## Anni 1930
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1953 — [Cat-Women of the Moon](https://www.youtube.com/watch?v=9ru5d0oWRaY)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [La morte viene dallo spazio](https://www.youtube.com/watch?v=yc8AjjOQ_3E)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+- **1959 — [Outpost In Space](https://www.youtube.com/watch?v=o4RwpqwCAps)**
+
+## Anni 1960
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Viaggio al centro del tempo](https://www.youtube.com/watch?v=QHu6G2RCvfo)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1967 — [Captain Scarlet: Point 783](https://www.youtube.com/watch?v=4uzBZSM1t-s)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1983 — [WarGames](https://www.youtube.com/watch?v=cHkB0SPLd7o)** *(YouTube Movies; disponibilità e condizioni possono variare)*
+- **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. L'ultimo inserimento è **WarGames**; è stato aggiunto alle Novità esistenti.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:02:03
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri vanno aggiunti in cima alla cronologia.
+
+## Cronologia
+
+### 24 agosto 2026 — WarGames
+
+- Verificato l'ID completo `cHkB0SPLd7o`: YouTube oEmbed lo identifica come **WarGames** (1983), pubblicato da YouTube Movies.
+- Aggiunto in fondo con Matthew Broderick e Ally Sheedy e mantenute tutte le Novità precedenti.
+- Segnalato nel catalogo che disponibilità e condizioni di visione possono variare per paese e account.
+- Catalogo aggiornato da **62 a 63 opere**.
+
+### 24 agosto 2026 — Cat-Women, Captain Scarlet e Viaggio al centro del tempo
+
+- Aggiunti **Cat-Women of the Moon** (1953) e **Captain Scarlet: Point 783** (1967).
+- Sostituita la precedente copia di **Journey to the Center of Time** con **Viaggio al centro del tempo**.
+- `Outpost In Space` era già presente; l'ID incompleto `cHkB0PLd7o` non era stato aggiunto.
+- Catalogo aggiornato da **60 a 62 opere**.
+
+### 24 agosto 2026 — Outpost In Space
+
+- Aggiunto **Outpost In Space** (1959); non aggiunti quattro ID incompleti.
+- Catalogo aggiornato da **59 a 60 opere**.
+
+### 15 agosto 2026 — Giochi stellari in due lingue
+
+- Aggiunto **Giochi stellari (The Last Starfighter)** (1984) con versioni italiana e inglese.
+- Catalogo aggiornato da **58 a 59 opere**.
+
+### 8 agosto 2026 — La morte viene dallo spazio
+
+- Sostituita la vecchia copia di **The Day the Sky Exploded** con **La morte viene dallo spazio**. Totale invariato a **58 titoli**.
+
+### 8 agosto 2026 — Link incompleti
+
+- Verificati `oatidpzLWI` e `ACCdklsU4`: non aggiunti.
+
+### 6 agosto 2026 — Film non identificato e importazione
+
+- Aggiunto un film non identificato (`k801osUdBxI`).
+- Importati 10 titoli da `newfilms` e aggiornate tre copie.
+- Catalogo portato a **58 titoli**.
+
+### 5 agosto 2026 — Nuovi serial e film
+
+- Aggiunti serial e film; aggiornate le copie di **Kronos** e **Project Moonbase**.
+- Catalogo portato a **47 titoli**.
+
+### 4 agosto 2026 — Identità e collegamenti
+
+- Aggiunto `marcoparenzan.it` nell'intestazione e aggiornati i crediti.
+
+### 3 agosto 2026 — Interfaccia e pagine editoriali
+
+- Creati menu **I preferiti di Marco**, dossier su **Pattuglia Spaziale**, pagina **Canali YouTube** e pagina **Il pianeta proibito**.
+- Resa fissa la navigazione, organizzata la homepage in tab e completata la revisione mobile.
+- Mitigato YouTube Error 153 e aggiunti collegamenti a GitHub, Issue, RalfAI e sito personale.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player e link Wikipedia/IMDb.
+
+## Procedura
+
+La checklist completa per gli aggiornamenti è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:02:03
+
+args: relativePath=docs/UPDATE_WORKFLOW.md
+result: # Procedura di aggiornamento del catalogo
+
+Questa checklist è la memoria operativa persistente di Orbita Vintage. Deve essere riletta ogni volta che Marco fornisce nuovi nomi o collegamenti da aggiungere.
+
+## Regole fondamentali
+
+1. **Non riordinare fisicamente `rows`.** La posizione in `src/js/FilmRepository.js` rappresenta l'ordine storico di inserimento.
+2. **Aggiungere sempre in fondo.** Anche se un film è più vecchio degli altri, il suo nuovo record va in coda.
+3. **Un solo lotto “Novità”.** Quando arriva un nuovo lotto, tutti i precedenti smettono di essere nuovi e `newIds` deve contenere soltanto gli ID appena aggiunti.
+4. **Non inventare disponibilità.** Un video privato, rimosso, non incorporabile o dubbio va segnalato e non presentato come funzionante.
+5. **Tenere sincronizzati sito e documentazione.** `FilmRepository.js`, `docs/CATALOGO.md` e `log.md` devono descrivere lo stesso catalogo.
+
+## Checklist per ogni nuovo titolo
+
+### 1. Interpretazione e verifica
+
+- Correggere refusi evidenti nei titoli e nei protocolli URL, per esempio `htps://` → `https://`.
+- Se viene fornito un URL, estrarre e verificare l'ID YouTube.
+- Provare YouTube oEmbed quando possibile per controllare titolo, disponibilità e canale.
+- Controllare che l'ID e il titolo non siano già presenti nel repository.
+- Controllare separatamente se il proprietario consente l'incorporamento: un link funzionante non garantisce che il player embedded sia autorizzato.
+- Se il collegamento non è verificabile automaticamente, dichiararlo senza sostenere che sia sicuramente funzionante.
+
+### 2. Raccolta dei metadati
+
+Per ogni film determinare:
+
+- titolo corretto;
+- anno dell'opera;
+- uno o più generi coerenti con quelli già usati;
+- protagonisti principali;
+- ID del video YouTube;
+- eventuale scelta manuale `featured`.
+
+I collegamenti YouTube, Wikipedia e IMDb vengono derivati dal repository. Verificare comunque che le ricerche generate siano sensate.
+
+### 3. Aggiornamento di `FilmRepository.js`
+
+- Aggiungere ogni nuovo record **alla fine** dell'array `rows`.
+- Non spostare i record esistenti per anno o titolo.
+- Sostituire `newIds` con l'insieme degli ID del nuovo lotto.
+- Lasciare invariato `featuredIds`, salvo richiesta di Marco o necessità dovuta a una rimozione.
+- Se un titolo viene rimosso, cancellarlo anche da `newIds` e `featuredIds`.
+
+Formato corrente del record:
+
+```js
+['Titolo', 1956, 'Genere, Altro genere', 'Interprete, Interprete', 'youtubeId']
+```
+
+### 4. Aggiornamento del catalogo Markdown
+
+Aggiornare `docs/CATALOGO.md`:
+
+- inserire il titolo nella sezione del decennio corretto;
+- mantenere l'ordinamento per anno all'interno del documento;
+- aggiungere il link YouTube completo;
+- aggiornare data e numero totale dei titoli;
+- aggiornare la nota sull'ultimo inserimento, se necessario.
+
+Il catalogo Markdown è cronologico per anno; il repository JavaScript resta invece ordinato per inserimento.
+
+### 5. Aggiornamento del log
+
+Aggiungere in cima alla cronologia di `log.md` data, titoli aggiunti/rimossi/sostituiti, URL corretti, variazioni ai film in evidenza e nuovo totale.
+
+### 6. Controllo tecnico
+
+- Rileggere i file modificati.
+- Controllare virgole, parentesi, import/export e ID duplicati.
+- Verificare che `newIds` contenga soltanto il lotto corrente.
+- Verificare che repository e catalogo Markdown siano sincronizzati.
+- Avviare il server statico e controllare homepage, schede, ricerca e player.
+- Controllare il player anche sul dominio pubblico: YouTube Error 153 può dipendere dall'assenza del referrer o dalle policy di hosting.
+- Non impostare sul sito `Referrer-Policy: no-referrer`; il player usa `strict-origin-when-cross-origin`.
+- Conservare sempre il fallback “Apri su YouTube”, perché il proprietario può disabilitare l'incorporamento.
+
+## Rimozione o sostituzione di un video
+
+Quando Marco segnala un video privato o non funzionante:
+
+- se non esiste un'alternativa, rimuovere il titolo dal repository e dal catalogo Markdown;
+- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**;
+- aggiornare `newIds` se la sostituzione deve essere presentata come novità;
+- aggiornare `featuredIds` se conteneva il vecchio ID;
+- registrare l'operazione in `log.md`.
+
+## File da controllare sempre
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `README.md`, solo quando cambiano struttura, funzioni o istruzioni
+- `docs/README.md`, solo quando cambia il flusso operativo
+
+
+---
+
+### TOOL — Web.FetchUrl — 18:02:10
+
+args: url=https://www.youtube.com/watch?v=7qnXIgPwNEo
+result: <!DOCTYPE html><html style="font-size: 62.5%;font-family: Roboto, Arial, sans-serif;" lang="en-GB" darker-dark-theme darker-dark-theme-deprecate system-icons color-version="v2_0" typography typography-spacing><head><script data-id="_gd" nonce="B3tRnbYGFhQI2Vd4vtOQDw">window.WIZ_global_data = {"AfY8Hf":true,"FL1an":true,"HiPsbb":0,"MUE6Ne":"youtube_web","MuJWjd":true,"TSDtV":"%.@.]","UUFaWc":"%.@.null,1000,2]","cfb2h":"youtube.web-front-end-critical_20260824.08_p0","fPDxwd":[],"hsFLT":"%.@.null,10,3]","iCzhFc":false,"nQyAE":{},"oxN3nb":{"1":false,"0":false,"610401301":false,"899588437":false,"772657768":true,"513659523":false,"568333945":true,"1331761403":true,"651175828":false,"722764542":false,"748402145":false,"748402146":false,"748402147":true,"1602613185":true,"861377723":false,"861377724":false,"869336903":false,"882674507":false,"869336904":false,"869336905":false,"283953155":false,"919444824":true,"928875398":true,"683749201":false},"u4g7r":"%.@.null,1,3]","xnI9P":true,"xwAfE":true,"yFnxrf":2486};</script><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta http-equiv="origin-trial" content="ApvK67ociHgr2egd6c2ZjrfPuRs8BHcvSggogIOPQNH7GJ3cVlyJ1NOq/COCdj0+zxskqHt9HgLLETc8qqD+vwsAAABteyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJQcml2YWN5U2FuZGJveEFkc0FQSXMiLCJleHBpcnkiOjE2OTUxNjc5OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="/><meta name="apple-itunes-app" content="app-id=544007664, app-argument=https://www.youtube.com/watch?v=7qnXIgPwNEo&amp;referring_app=com.apple.mobilesafari-smartbanner, affiliate-data=ct=smart_app_banner_polymer&amp;pt=9008"><script nonce="B3tRnbYGFhQI2Vd4vtOQDw">var ytcfg={d:function(){return window.yt&&yt.config_||ytcfg.data_||(ytcfg.data_={})},get:function(k,o){return k in ytcfg.d()?ytcfg.d()[k]:o},set:function(){var a=arguments;if(a.length>1)ytcfg.d()[a[0]]=a[1];else{var k;for(k in a[0])ytcfg.d()[k]=a[0][k]}}};
+window.ytcfg.set('EMERGENCY_BASE_URL', '\/error_204?t\x3djserror\x26level\x3dERROR\x26client.name\x3d1\x26client.version\x3d2.20260824.10.00-canary_control_2.20260826.01.00');</script><script nonce="B3tRnbYGFhQI2Vd4vtOQDw">(function(){window.yterr=window.yterr||true;window.unhandledErrorMessages={};window.unhandledErrorCount=0;
+window.onerror=function(msg,url,line,columnNumber,error){var err;if(error)err=error;else{err=new Error;err.stack="";err.message=msg;err.fileName=url;err.lineNumber=line;if(!isNaN(columnNumber))err["columnNumber"]=columnNumber}var message=String(err.message);if(!err.message||message in window.unhandledErrorMessages||window.unhandledErrorCount>=5)return;window.unhandledErrorCount+=1;window.unhandledErrorMessages[message]=true;var img=new Image;window.emergencyTimeoutImg=img;img.onload=img.onerror=function(){delete window.emergencyTimeoutImg};
+var combinedLineAndColumn=err.lineNumber;if(!isNaN(err["columnNumber"]))combinedLineAndColumn=combinedLineAndColumn+(":"+err["columnNumber"]);var stack=err.stack||"";var values={"msg":message,"type":err.name,"client.params":"unhandled window error","file":err.fileName,"line":combinedLineAndColumn,"stack":stack.substr(0,500)};var thirdPartyScript=!err.fileName||err.fileName==="<anonymous>"||stack.indexOf("extension://")>=0;var replaced=stack.replace(/https:\/\/www.youtube.com\//g,"");if(replaced.match(/https?:\/\/[^/]+\//))thirdPartyScript=
+true;else if(stack.indexOf("trapProp")>=0&&stack.indexOf("trapChain")>=0)thirdPartyScript=true;else if(message.indexOf("redefine non-configurable")>=0)thirdPartyScript=true;var baseUrl=window["ytcfg"].get("EMERGENCY_BASE_URL","https://www.youtube.com/error_204?t=jserror&level=ERROR");var unsupported=message.indexOf("window.customElements is undefined")>=0;if(thirdPartyScript||unsupported)baseUrl=baseUrl.replace("level=ERROR","level=WARNING");var parts=[baseUrl];var key;for(key in values){var value=
+values[key];if(value)parts.push(key+"="+encodeURIComponent(value))}img.src=parts.join("&")};
+(function(){function _getExtendedNativePrototype(tag){var p=this._nativePrototypes[tag];if(!p){p=Object.create(this.getNativePrototype(tag));var p$=Object.getOwnPropertyNames(window["Polymer"].Base);var i=0;var n=void 0;for(;i<p$.length&&(n=p$[i]);i++)if(!window["Polymer"].BaseDescriptors[n])try{p[n]=window["Polymer"].Base[n]}catch(e){throw new Error("Error while copying property: "+n+". Tag is "+tag);}try{Object.defineProperties(p,window["Polymer"].BaseDescriptors)}catch(e){throw new Error("Polymer define property failed for "+
+Object.keys(p));}this._nativePrototypes[tag]=p}return p}function handlePolymerError(msg){window.onerror(msg,window.location.href,0,0,new Error(Array.prototype.join.call(arguments,",")))}var origPolymer=window["Polymer"];var newPolymer=function(config){if(!origPolymer._ytIntercepted&&window["Polymer"].Base){origPolymer._ytIntercepted=true;window["Polymer"].Base._getExtendedNativePrototype=_getExtendedNativePrototype;window["Polymer"].Base._error=handlePolymerError;window["Polymer"].Base._warn=handlePolymerError}return origPolymer.apply(this,
+arguments)};var origDescriptor=Object.getOwnPropertyDescriptor(window,"Polymer");Object.defineProperty(window,"Polymer",{set:function(p){if(origDescriptor&&origDescriptor.set&&origDescriptor.get){origDescriptor.set(p);origPolymer=origDescriptor.get()}else origPolymer=p;if(typeof origPolymer==="function")Object.defineProperty(window,"Polymer",{value:origPolymer,configurable:true,enumerable:true,writable:true})},get:function(){return typeof origPolymer==="function"?newPolymer:origPolymer},configurable:true,
+enumerable:true})})();}).call(this);
+</script><script nonce="B3tRnbYGFhQI2Vd4vtOQDw">window.Polymer=window.Polymer||{};window.Polymer.legacyOptimizations=true;window.Polymer.setPassiveTouchGestures=true;window.ShadyDOM={force:true,preferPerformance:true,noPatch:true};
+window.polymerSkipLoadingFontRoboto = true;window.ShadyCSS = {disableRuntime: true};</script><link rel="shortcut icon" href="https://www.youtube.com/s/desktop/257ac8fb/img/favicon.ico" type="image/x-icon"><link rel="icon" href="https://www.youtube.com/s/desktop/257ac8fb/img/favicon_32x32.png" sizes="32x32"><link rel="icon" href="https://www.youtube.com/s/desktop/257ac8fb/img/favicon_48x48.png" sizes="48x48"><link rel="icon" href="https://www.youtube.com/s/desktop/257ac8fb/img/favicon_96x96.png" sizes="96x96"><link rel="icon" href="https://www.youtube.com/s/desktop/257ac8fb/img/favicon_144x144.png" sizes="144x144"><script nonce="B3tRnbYGFhQI2Vd4vtOQDw">if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {delete Array.prototype.entries;}</script><script nonce="B3tRnbYGFhQI2Vd4vtOQDw">var ytcsi={gt:function(n){n=(n||"")+"data_";return ytcsi[n]||(ytcsi[n]={tick:{},info:{},gel:{preLoggedGelInfos:[]}})},now:window.performance&&window.performance.timing&&window.performance.now&&window.performance.timing.navigationStart?function(){return window.performance.timing.navigationStart+window.performance.now()}:function(){return(new Date).getTime()},tick:function(l,t,n){var ticks=ytcsi.gt(n).tick;var v=t||ytcsi.now();if(ticks[l]){ticks["_"+l]=ticks["_"+l]||[ticks[l]];ticks["_"+l].push(v)}ticks[l]=
+v},info:function(k,v,n){ytcsi.gt(n).info[k]=v},infoGel:function(p,n){ytcsi.gt(n).gel.preLoggedGelInfos.push(p)},setStart:function(t,n){ytcsi.tick("_start",t,n)}};
+(function(w,d){function isGecko(){if(!w.navigator)return false;try{if(w.navigator.userAgentData&&w.navigator.userAgentData.brands&&w.navigator.userAgentData.brands.length){var brands=w.navigator.userAgentData.brands;var i=0;for(;i<brands.length;i++)if(brands[i]&&brands[i].brand==="Firefox")return true;return false}}catch(e){setTimeout(function(){throw e;})}if(!w.navigator.userAgent)return false;var ua=w.navigator.userAgent;return ua.indexOf("Gecko")>0&&ua.toLowerCase().indexOf("webkit")<0&&ua.indexOf("Edge")<
+0&&ua.indexOf("Trident")<0&&ua.indexOf("MSIE")<0}ytcsi.setStart(w.performance?w.performance.timing.responseStart:null);var isPrerender=(d.visibilityState||d.webkitVisibilityState)=="prerender";var vName=!d.visibilityState&&d.webkitVisibilityState?"webkitvisibilitychange":"visibilitychange";if(isPrerender){var startTick=function(){ytcsi.setStart();d.removeEventListener(vName,startTick)};d.addEventListener(vName,startTick,false)}if(d.addEventListener)d.addEventListener(vName,function(){ytcsi.tick("vc")},
+false);if(isGecko()){var isHidden=(d.visibilityState||d.webkitVisibilityState)=="hidden";if(isHidden)ytcsi.tick("vc")}var slt=function(el,t){setTimeout(function(){var n=ytcsi.now();el.loadTime=n;if(el.slt)el.slt()},t)};w.__ytRIL=function(el){if(!el.getAttribute("data-thumb"))if(w.requestAnimationFrame)w.requestAnimationFrame(function(){slt(el,0)});else slt(el,16)}})(window,document);
+</script><script nonce="B3tRnbYGFhQI2Vd4vtOQDw">(function() {var img = new Image().src = "https://i.ytimg.com/generate_204";})();</script><script src="https://www.youtube.com/s/desktop/257ac8fb/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js" nonce="B3tRnbYGFhQI2Vd4vtOQDw"></script><script src="https://www.youtube.com/s/desktop/257ac8fb/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js" nonce="B3tRnbYGFhQI2Vd4vtOQDw"></script><script src="https://www.youtube.com/s/desktop/257ac8fb/jsbin/fetch-polyfill.vflset/fetch-polyfill.js" nonce="B3tRnbYGFhQI2Vd4vtOQDw"></script><script src="https://www.youtube.com/s/desktop/257ac8fb/jsbin/intersection-observer.min.vflset/intersection-observer.min.js" nonce="B3tRnbYGFhQI2Vd4vtOQDw"></script><script nonce="B3tRnbYGFhQI2Vd4vtOQDw">if (window.ytcsi) {window.ytcsi.tick('lpcs', null, '');}</script><script nonce="B3tRnbYGFhQI2Vd4vtOQDw">(function() {window.ytplayer={};
+ytcfg.set({"CLIENT_CANARY_STATE":"holdback","DEVICE":"ceng\u003dUSER_DEFINED\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"AA6ParfGNL_i1LsPz-64-Qw","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apm":true,"ab_det_el_h":true,"ab_fk_sk_cl":true,"action_companion_center_align_description":true,"align_ask_youtube_input_on_focus":true,"allow_skip_networkless":true,"att_web_record_metrics":true,"attmusi":true,"attmusiw":true,"bg_st_hr":true,"browse_next_continuations_migration_playlist":true,"browse_reload_continuations_migration_home":true,"c3_enable_button_impression_logging":true,"c3_watch_page_component":true,"cancel_pending_navs":true,"channel_details_shelf_resize_observer":true,"check_user_lact_at_prompt_shown_time_on_web":true,"client_respect_autoplay_switch_button_renderer":true,"client_ui_enable_multi_track_audio_on_web_embedded_player":true,"cold_missing_history":true,"compress_gel":true,"config_age_report_killswitch":true,"course_hide_playlist_panel_shuffle_and_loop_buttons":true,"cow_optimize_idom_compat":true,"csi_on_gel":true,"dedupping_server_ve":true,"defer_menus":true,"defer_overlays":true,"delay_sheet_open_killswitch":true,"delhi_modern_web_player_compact_video_actions_controls":true,"delhi_modern_web_player_disable_frosted_glass":true,"delhi_modern_web_player_icons":true,"delhi_mweb_colorful_sd":true,"delhi_mweb_colorful_sd_v2":true,"delhi_web_player_use_external_playlist_panel":true,"deprecate_pair_servlet_enabled":true,"desktop_add_to_playlist_renderer_dialog_popup":true,"desktop_delay_player_resizing":true,"desktop_enable_dmpanel_click_drag_scroll":true,"desktop_enable_dmpanel_scroll":true,"desktop_enable_dmpanel_wheel_scroll":true,"desktop_enable_entity_suggest":true,"desktop_enable_new_video_metadata":true,"desktop_enable_scrollable_suggestions_panel":true,"desktop_enable_single_suggestion_highlight":true,"desktop_enable_suggestions_panel_padding":true,"desktop_enable_visual_suggest":true,"desktop_keyboard_capture_keydown_killswitch":true,"desktop_mix_use_sampled_color_for_bottom_bar":true,"desktop_mix_use_sampled_color_for_bottom_bar_search":true,"desktop_mix_use_sampled_color_for_bottom_bar_watch_next":true,"desktop_show_ios_smart_banner":true,"desktop_sparkles_light_cta_button":true,"desktop_use_new_history_manager":true,"disable_child_node_auto_formatted_strings":true,"disable_features_for_supex":true,"disable_legacy_desktop_remote_queue":true,"disable_mention_encoded_channel_handle_in_post":true,"disable_mini_app_container_web_view_insets":true,"disable_pacf_logging_for_memory_limited_tv":true,"disable_super_chat_buy_button":true,"download_invalid_policy_error_handling":true,"embeds_desktop_enable_volume_slider":true,"enable_access_code_service_rpc":true,"enable_active_view_display_ad_renderer_web_home":true,"enable_ads_web_ep_buenos_aires_and_padding_fix":true,"enable_ai_disclosure_for_compact_landscape_image_web":true,"enable_ai_disclosure_for_compact_landscape_image_web_innertube":true,"enable_ai_disclosure_for_compact_landscape_no_button_web":true,"enable_ai_disclosure_for_compact_landscape_no_button_web_innertube":true,"enable_ai_disclosure_for_text_image_no_button_web":true,"enable_ai_disclosure_for_text_image_no_button_web_innertube":true,"enable_ai_disclosure_for_top_landscape_image_web":true,"enable_ai_disclosure_for_top_landscape_image_web_innertube":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web":true,"enable_ai_disclosure_for_video_display_billboard_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_button_group_web":true,"enable_ai_disclosure_for_video_display_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web":true,"enable_ai_disclosure_for_video_display_compact_buttoned_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web":true,"enable_ai_disclosure_for_video_display_compact_carousel_button_group_web_innertube":true,"enable_ai_disclosure_for_video_display_compact_web":true,"enable_ai_disclosure_for_video_display_compact_web_innertube":true,"enable_ai_disclosure_for_video_display_full_web":true,"enable_ai_disclosure_for_video_display_full_web_innertube":true,"enable_ai_search_innertube_m0_fixes":true,"enable_android_web_view_top_insets_bugfix":true,"enable_att_for_transcript_request_on_web_client":true,"enable_attention_logging_measure_on_shown":true,"enable_automotive_form_factor_check":true,"enable_button_behavior_reuse":true,"enable_client_only_wiz_tooltips":true,"enable_client_sli_logging":true,"enable_client_streamz_web":true,"enable_client_ve_spec":true,"enable_cloud_save_error_popup_after_retry":true,"enable_command_handler_screen_manager":true,"enable_community_page_on_desktop":true,"enable_connect_icon_update_web":true,"enable_creator_details_shelf_m2":true,"enable_custom_scrubber_v2":true,"enable_dai_sdf_h5_preroll":true,"enable_datasync_id_header_in_web_vss_pings":true,"enable_default_mono_cta_migration_web_client":true,"enable_description_content_list_support":true,"enable_desktop_amsterdam_info_panels":true,"enable_desktop_search_bigger_thumbs":true,"enable_desktop_search_bigger_thumbs_square":true,"enable_desktop_vdc_components":true,"enable_docked_chat_messages":true,"enable_embeds_new_caption_language_picker":true,"enable_endemic_high_ccv_smearing_h5":true,"enable_entity_store_from_dependency_injection":true,"enable_force_imp_autoplay_on_desktop_search":true,"enable_full_length_inline_playback_desktop_search_shorts":true,"enable_gaia_reauthentication":true,"enable_gel_log_commands":true,"enable_grid_shelf_view_model_for_desktop_shorts_grid":true,"enable_handle_search_on_channel_switcher":true,"enable_handles_account_menu_switcher":true,"enable_handles_in_mention_suggest_posts":true,"enable_hlp_client_icon_pick":true,"enable_image_poll_post_creation":true,"enable_image_quiz_post_creation":true,"enable_inline_muted_playback_on_web_search":true,"enable_inline_muted_playback_on_web_search_for_vdc":true,"enable_inline_muted_playback_on_web_search_for_vdcb":true,"enable_inline_shorts_on_wn":true,"enable_interstitial_entity_check":true,"enable_ios_webview_radio_button_responsiveness":true,"enable_lcr_emoji_fountain":true,"enable_logging_first_user_action_after_game_ready":true,"enable_ltc_param_fetch_from_innertube":true,"enable_m0_logging_fixes":true,"enable_main_app_watch_redux":true,"enable_masthead_quartile_ping_fix":true,"enable_memberships_and_purchases":true,"enable_mentions_in_reposts":true,"enable_menu_renderer_button_in_mweb_hclr":true,"enable_microformat_data":true,"enable_mini_app_command_handler_mweb_fix":true,"enable_mixed_direction_formatted_strings":true,"enable_multi_image_post_creation":true,"enable_mweb_audio_track_picker":true,"enable_mweb_keyboard_shortcuts":true,"enable_names_handles_account_switcher":true,"enable_native_bridge_view_saved_playables":true,"enable_neon_buttons":true,"enable_network_request_logging_on_game_events":true,"enable_new_channel_creation_for_id4all":true,"enable_new_paid_product_placement":true,"enable_new_shield_moderator_badge":true,"enable_on_visibility_change_commands_for_panels":true,"enable_open_yt_content":true,"enable_origin_query_parameter_bugfix":true,"enable_pause_ads_on_ytv_html5":true,"enable_payments_purchase_manager":true,"enable_pdp_icon_prefetch":true,"enable_place_pivot_page_entry_point":true,"enable_place_pivot_url":true,"enable_playable_container_save_button":true,"enable_playable_entity_save_menu_item":true,"enable_playables_builder_polling_recovery":true,"enable_player_resize_transition":true,"enable_polymer_resin":true,"enable_polymer_resin_migration":true,"enable_post_cct_links":true,"enable_post_scheduling":true,"enable_premium_voluntary_pause":true,"enable_programmed_playlist_color_sample":true,"enable_programmed_playlist_redesign":true,"enable_ptc_home_location_on_web":true,"enable_purchase_activity_in_paid_memberships":true,"enable_pv_screen_modern_text":true,"enable_quiz_creation":true,"enable_redirect_linking_for_desktop_web_client":true,"enable_reel_action_bar_view_model":true,"enable_reel_watch_sequence":true,"enable_rfa_external_links":true,"enable_rfa_rate_limits":true,"enable_screen_manager_layer_separation":true,"enable_sdf_companion_h5":true,"enable_sdf_dai_h5_midroll":true,"enable_sdf_h5_endemic_mid_post_roll":true,"enable_sdf_on_h5_unplugged_vod_midroll":true,"enable_sdf_shorts_player_bytes_h5":true,"enable_search_page_stacking_context":true,"enable_seedless_shorts_url":true,"enable_sending_unwrapped_game_audio_as_serialized_metadata":true,"enable_server_stitched_dai":true,"enable_service_ajax_csn":true,"enable_session_replay_mask_backgrounds":true,"enable_set_video_id_in_shorts_lockup_view_model":true,"enable_sfv_audio_pivot_url":true,"enable_sfv_effect_pivot_url":true,"enable_shadydom_free_scoped_node_methods":true,"enable_shadydom_free_scoped_query_methods":true,"enable_shadydom_free_scoped_readonly_properties_batch_one":true,"enable_share_panel_navigation_logging_fix_on_web":true,"enable_short_dr_for_desktop_launchable":true,"enable_shorts_grid_on_desktop_serp":true,"enable_shorts_heart_icon_in_shorts_watch_page":true,"enable_shorts_new_carousel":true,"enable_shorts_poll_stickers_web":true,"enable_show_more_button_for_desktop_shorts_grid":true,"enable_smearing_expansion_dai":true,"enable_structured_description_shorts_web_mweb":true,"enable_structured_text_list_group_parsing":true,"enable_tectonic_ad_ux_for_halftime":true,"enable_time_out_messages":true,"enable_timeline_view_modern_transcript_fe":true,"enable_topsoil_wta_for_halftime_live_infra":true,"enable_unified_cancellation_for_premium":true,"enable_unified_cancellation_for_premium_immediate_refunds":true,"enable_variable_timeout_web":true,"enable_video_display_compact_button_group_for_desktop_search":true,"enable_video_display_full_on_wn_web_expansion":true,"enable_view_pronouns_on_main_app":true,"enable_web_animated_like_fix":true,"enable_web_delhi_icons":true,"enable_web_home_top_landscape_image_layout_level_click":true,"enable_web_ketchup_hero_animation":true,"enable_web_premium_varispeed":true,"enable_web_premium_varispeed_upsell":true,"enable_web_shorts_audio_track":true,"enable_web_shorts_mention_pivot":true,"enable_web_tiered_gel":true,"enable_web_watch_fullscreen_overflow_menu_fixes":true,"enable_window_constrained_buy_flow_dialog":true,"enable_wiz_queue_effect_and_on_init_initial_runs":true,"enable_yoodle":true,"enable_youchat_latex_rendering":true,"enable_your_playables_feed_entrypoint":true,"enable_ypc_spinners":true,"enable_yt_ata_iframe_authuser":true,"enable_ytc_refunds_submit_form_signal_action":true,"enable_ytc_self_serve_refunds":true,"enable_zero_prefix_mention_suggestion_web":true,"endpoint_handler_logging_cleanup_killswitch":true,"export_networkless_options":true,"export_player_version_to_ytconfig":true,"external_fullscreen":true,"fill_single_video_with_notify_to_lasr":true,"fix_ads_tracking_for_swf_config_deprecation_mweb":true,"fix_alignment_search_desktop_text_image_ads_small_screens":true,"fix_masthead_player_on_imp":true,"fix_masthead_player_on_scroll":true,"global_spacebar_pause":true,"h5_companion_enable_adcpn_macro_substitution_for_click_pings":true,"h5_inplayer_enable_adcpn_macro_substitution_for_click_pings":true,"h5_reset_cache_and_filter_before_update_masthead":true,"handles_in_mention_suggest_posts":true,"hide_channel_creation_title_for_mweb":true,"hide_live_chat_button_when_collapsed":true,"high_ccv_client_side_caching_h5":true,"html5_log_trigger_events_with_debug_data":true,"html5_offline_playback_position_sync":true,"html5_recognize_predict_start_cue_point":true,"html5_server_stitched_dai_group":true,"html5_ssdai_enable_media_end_cue_range":true,"idb_immediate_commit":true,"il_attach_cache_limit":true,"il_use_view_model_logging_context":true,"include_autoplay_count_in_playlists":true,"increase_masthead_ad_height_web":true,"is_part_of_any_user_engagement_experiment":true,"json_condensed_response":true,"kevlar_a11y_font_fix":true,"kevlar_autonav_popup_filtering":true,"kevlar_cache_cold_load_response":true,"kevlar_cache_on_ttl_player":true,"kevlar_cancel_scheduled_comment_jobs_on_navigate":true,"kevlar_channel_trailer_multi_attach":true,"kevlar_check_current_page_on_stop_old_player":true,"kevlar_clear_duplicate_pref_cookie":true,"kevlar_clear_non_displayable_url_params":true,"kevlar_client_enable_shorts_player_bootstrap":true,"kevlar_client_side_screens":true,"kevlar_command_handler":true,"kevlar_command_handler_formatted_string":true,"kevlar_command_url":true,"kevlar_continue_playback_without_player_response":true,"kevlar_decorate_endpoint_with_onesie_config":true,"kevlar_defer_app_js":true,"kevlar_disable_background_prefetch":true,"kevlar_droppable_prefetchable_requests":true,"kevlar_early_popup_close":true,"kevlar_enable_editable_playlists":true,"kevlar_enable_reorderable_playlists":true,"kevlar_enable_shorts_prefetch_in_sequence":true,"kevlar_exit_fullscreen_leaving_watch":true,"kevlar_filter_unknown_source":true,"kevlar_flexible_menu":true,"kevlar_gel_error_routing":true,"kevlar_help_use_locale":true,"kevlar_hide_pp_url_param":true,"kevlar_hide_time_continue_url_param":true,"kevlar_home_skeleton":true,"kevlar_js_fixes":true,"kevlar_keyboard_button_focus":true,"kevlar_lazy_list_resume_for_autofill":true,"kevlar_legacy_browsers":true,"kevlar_log_updated_time_for_smart_downloads":true,"kevlar_macro_markers_keyboard_shortcut":true,"kevlar_mealbar_above_player":true,"kevlar_miniplayer_expand_top":true,"kevlar_miniplayer_play_pause_on_scrim":true,"kevlar_mix_handle_first_endpoint_different":true,"kevlar_op_infra":true,"kevlar_op_warm_pages":true,"kevlar_passive_event_listeners":true,"kevlar_playback_associated_queue":true,"kevlar_player_check_ad_state_on_stop":true,"kevlar_player_new_bootstrap_adoption":true,"kevlar_player_playlist_use_local_index":true,"kevlar_player_watch_endpoint_navigation":true,"kevlar_playlist_drag_handles":true,"kevlar_playlist_use_x_close_button":true,"kevlar_prefetch":true,"kevlar_prevent_polymer_dynamic_font_load":true,"kevlar_service_command_check":true,"kevlar_shorts_seedless_retry_initial_load":true,"kevlar_show_playlist_dl_btn":true,"kevlar_system_icons":true,"kevlar_thumbnail_fluid":true,"kevlar_touch_feedback":true,"kevlar_trim_player_behavior":true,"kevlar_tuner_should_defer_detach":true,"kevlar_typography_spacing_update":true,"kevlar_typography_update":true,"kevlar_unified_errors_init":true,"kevlar_use_response_ttl_to_invalidate_cache":true,"kevlar_use_vimio_behavior":true,"kevlar_use_wil_icons":true,"kevlar_vimio_use_shared_monitor":true,"kevlar_voice_search_use_yt_endpoint":true,"kevlar_watch_cinematics":true,"kevlar_watch_color_update":true,"kevlar_watch_flexy_comments_manager":true,"kevlar_watch_flexy_gestures_manager":true,"kevlar_watch_flexy_playlist_manager":true,"kevlar_watch_flexy_theater_manager":true,"kevlar_watch_focus_on_engagement_panels":true,"kevlar_watch_hide_comments_while_panel_open":true,"kevlar_watch_js_panel_height":true,"kevlar_watch_metadata_refresh":true,"kevlar_watch_metadata_refresh_no_old_secondary_data":true,"kevlar_watch_no_top_margin":true,"kevlar_watch_reduced_top_margin":true,"kevlar_woffle_fallback_image":true,"kevlar_woffle_log_thumbnail_failure_ve":true,"kevlar_ytb_live_badges":true,"killswitch_toggle_button_behavior_resolve_command":true,"limit_ytcsi_debug_array_size":true,"live_chat_cow_visibility_set_up":true,"live_chat_disable_send_button_in_slow_mode":true,"live_chat_enable_fast_first_poll":true,"live_chat_fix_remove_items_by_author_leak":true,"live_chat_fix_remove_items_by_author_ticker_leak":true,"live_chat_gifts_on_classic_web":true,"live_chat_gifts_on_classic_web_for_viewers":true,"live_chat_improved_visibility_style_for_web":true,"live_chat_message_renderer_fix":true,"live_chat_prune_all_participants_char_map":true,"live_chat_relocate_web_banner_update":true,"live_chat_require_space_for_autocomplete_emoji":true,"live_chat_web_debounce_context_menu_requests":true,"live_chat_web_fix_high_speed_autoscroll":true,"live_chat_web_use_emoji_manager_singleton":true,"log_click_with_layer_from_element_in_command_handler":true,"log_gel_compression_latency":true,"log_heartbeat_with_lifecycles":true,"maw_enable_network_machine":true,"maw_network_machine_raw_request":true,"mdx_enable_privacy_disclosure_ui":true,"mdx_load_cast_api_bootstrap_script":true,"medium_progress_bar_modification":true,"mobile_account_menu_refresh":true,"modernize_structured_description_playlist_lockups_v2":true,"music_on_main_open_playlist_recommended_videos_in_miniplayer":true,"mweb_allow_modern_search_suggest_behavior":true,"mweb_animated_actions":true,"mweb_app_upsell_button_direct_to_app":true,"mweb_badge_shape_defrag":true,"mweb_c3_app_promo_enable_referring_app":true,"mweb_c3_enable_adaptive_signals":true,"mweb_c3_library_page_enable_recent_shelf":true,"mweb_c3_menu_signals_render":true,"mweb_c3_remove_web_navigation_endpoint_data":true,"mweb_c3_use_canonical_from_player_response":true,"mweb_carve_out_ios_app_store_redirect":true,"mweb_cinematic_watch":true,"mweb_command_handler":true,"mweb_debug_sticky_settings":true,"mweb_delay_watch_initial_data":true,"mweb_disable_searchbar_scroll":true,"mweb_enable_click_to_play_pause":true,"mweb_enable_colorful_ai_summary":true,"mweb_enable_dynamic_double_tap_to_like":true,"mweb_enable_fine_scrubbing_for_recs":true,"mweb_enable_keto_batch_player_fullscreen":true,"mweb_enable_keto_batch_player_progress_bar":true,"mweb_enable_keto_batch_player_tooltips":true,"mweb_enable_keto_content":true,"mweb_enable_lockup_view_model_for_ucp":true,"mweb_enable_mix_panel_title_metadata":true,"mweb_enable_more_chunks":true,"mweb_enable_more_drawer":true,"mweb_enable_optional_fullscreen_landscape_locking":true,"mweb_enable_overlay_touch_manager":true,"mweb_enable_portrait_fullscreen_actions":true,"mweb_enable_premium_carve_out_fix":true,"mweb_enable_refresh_detection":true,"mweb_enable_search_imp":true,"mweb_enable_shorts_heart_new_double_tap":true,"mweb_enable_shorts_stickers":true,"mweb_enable_shorts_video_preload":true,"mweb_enable_two_line_title_on_shorts":true,"mweb_enable_varispeed_controller":true,"mweb_enable_video_loop_toggle":true,"mweb_enable_watch_feed_infinite_scroll":true,"mweb_fix_cold_load_response_actions":true,"mweb_fix_monitor_visibility_after_render":true,"mweb_force_ios_fallback_to_native_control":true,"mweb_fp_auto_fullscreen":true,"mweb_fp_enable_shorts_swipe_logging":true,"mweb_fullscreen_controls":true,"mweb_fullscreen_controls_action_buttons":true,"mweb_fullscreen_watch_system":true,"mweb_fully_reactive_cb":true,"mweb_home_reactive_shorts":true,"mweb_idom_cleanup":true,"mweb_innertube_search_command":true,"mweb_kaios_enable_autoplay_switch_view_model":true,"mweb_lang_in_html":true,"mweb_like_button_synced_with_entities":true,"mweb_logo_use_home_page_ve":true,"mweb_long_press_speedup_vibration":true,"mweb_native_control_in_faux_fullscreen_shared":true,"mweb_player_control_on_hover":true,"mweb_player_delhi_dtts":true,"mweb_player_show_previous_next_buttons_in_playlist":true,"mweb_player_skip_no_op_state_changes":true,"mweb_player_user_select_none":true,"mweb_playlist_engagement_panel":true,"mweb_progress_bar_seek_on_mouse_click":true,"mweb_propagate_player_link_clicks":true,"mweb_pull_2_full":true,"mweb_pull_2_full_enable_touch_handlers":true,"mweb_schedule_warm_watch_response":true,"mweb_search_max_width_limit":true,"mweb_searchbox_legacy_navigation":true,"mweb_see_fewer_shorts":true,"mweb_shorts_comments_panel_id_change":true,"mweb_shorts_early_continuation":true,"mweb_shorts_overlay_deprecate_kaios_layout":true,"mweb_show_sign_in_button_from_header":true,"mweb_skip_legacy_lazy":true,"mweb_to_native_upsell_cold_load_fix":true,"mweb_use_microformat_title_for_posts":true,"mweb_use_server_url_on_startup":true,"mweb_voice_search_dialog_listeners_only_when_open":true,"mweb_watch_captions_enable_auto_translate":true,"mweb_watch_captions_set_default_size":true,"mweb_watch_stop_scheduler_on_player_response":true,"mweb_watchfeed_big_thumbnails":true,"mweb_yt_searchbox":true,"network_status_banner_display_none":true,"networkless_logging":true,"offline_error_handling":true,"optimal_reading_width_comments_ep":true,"owl_pl_await":true,"pageid_as_header_web":true,"par_at_ep":true,"pdg_enable_flow_logging_for_super_chat":true,"pdg_enable_flow_logging_for_super_stickers":true,"player_bootstrap_method":true,"player_controls_autonav_fix":true,"player_controls_skip_double_signal_update":true,"player_controls_volume_controls_use_player_props":true,"player_doubletap_to_seek":true,"player_enable_playback_playlist_change":true,"polymer2_not_shady_build":true,"polymer_bad_build_labels":true,"polymer_verifiy_app_state":true,"problem_walkthrough_sd":true,"qoe_send_and_write":true,"record_app_crashed_web":true,"reels_web_use_pbs_first_shorts":true,"remove_chevron_from_ad_disclosure_banner_h5":true,"remove_masthead_channel_banner_on_refresh":true,"remove_slot_id_exited_trigger_for_dai_in_player_slot_expire":true,"rich_grid_enable_dynamic_offset":true,"roscas":true,"scf_enable_input_glow":true,"searchbox_reporting":true,"serve_pdp_at_canonical_url":true,"service_worker_enabled":true,"service_worker_push_enabled":true,"service_worker_push_home_page_prompt":true,"service_worker_push_watch_page_prompt":true,"service_worker_static_routing_exclude_embed":true,"shell_load_gcf":true,"shorts_desktop_watch_while_sdp":true,"shorts_enable_reel_carousel":true,"shorts_in_playlists_web":true,"shorts_overlay_reshuffle":true,"should_clear_video_data_on_player_cued_unstarted":true,"should_use_yt_voice_endpoint_in_kaios":true,"skip_ls_gel_retry":true,"small_avatars_for_comments":true,"small_avatars_for_comments_ep":true,"smarter_ve_dedupping":true,"sponsorships_enable_redirect_to_membership_tab_desktop":true,"start_client_gcf":true,"stop_handling_click_for_non_rendering_overlay_layout":true,"suppress_error_204_logging":true,"synced_panel_scrolling_controller":true,"tooltip_refactor_for_hotkey":true,"transport_use_scheduler":true,"use_ads_engagement_panel_desktop_footer_cta":true,"use_better_post_dismissals":true,"use_event_time_ms_header":true,"use_fifo_for_networkless":true,"use_not_now_dl_upsell_dismiss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_skip_survey_text_for_survey_skip_button_on_web_main":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_white_filled_heart_icon_in_shorts_watch_page":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,"vss_playback_use_send_and_write":true,"warm_op_csn_cleanup":true,"watch_pubsub_refactor":true,"web_adaptive_repeat_ase":true,"web_always_load_chat_support":true,"web_amsterdam_post_mvp_playlists":true,"web_animated_actions":true,"web_animated_actions_v2":true,"web_api_url":true,"web_atagconfig_pointerdown":true,"web_attention_logging_enabled":true,"web_attention_logging_export_to_gel":true,"web_attributed_string_deep_equal_bugfix":true,"web_autonav_allow_off_by_default":true,"web_badge_shape_defrag":true,"web_button_icon_size_experiment":true,"web_button_mainstage_padding":true,"web_button_or_anchor_list_item":true,"web_button_rework":true,"web_button_rework_with_live":true,"web_button_view_model_non_nullish_data":true,"web_button_vm_refactor_disabled":true,"web_c3_log_app_init_finish":true,"web_cancel_pending_navigation_on_history_back":true,"web_chat_prevent_chat_header_overflow":true,"web_comment_continuation_insert_bugfix":true,"web_comment_panel_easy_expand":true,"web_comment_threading_scroll_on_collapse":true,"web_csi_action_sampling_enabled":true,"web_csi_debug_sample_enabled":true,"web_dedupe_ve_grafting":true,"web_delay_scroll_to_top_during_transition":true,"web_delhi_colorful_sd":true,"web_delhi_comment_threads":true,"web_disable_chip_view_model_mutation":true,"web_disable_ep_scrim":true,"web_embeds_super_small_layout":true,"web_enable_ab_rsp_cl":true,"web_enable_ad_button_style_override":true,"web_enable_adaptive_appl_signal":true,"web_enable_arrow_key_navigation_in_dropdown":true,"web_enable_ask_disclaimer_update":true,"web_enable_aspect_ratio_fix":true,"web_enable_canonical_url_manager":true,"web_enable_course_icon_update":true,"web_enable_creator_chatbot_client":true,"web_enable_deeper_metadata_highlight_styling":true,"web_enable_effect_pivot_panel":true,"web_enable_entity_upsert_on_update":true,"web_enable_error_204":true,"web_enable_ghost_cards_for_chip_bar":true,"web_enable_invite_collaborators_link":true,"web_enable_keyboard_shortcut_for_timely_actions":true,"web_enable_list_item_button_menuitem":true,"web_enable_merch_item_rounding_fix":true,"web_enable_network_machine":true,"web_enable_player_creator_endscreen_manager":true,"web_enable_playlist_panel_renderer_panel_interface":true,"web_enable_rich_item_on_focus_effect":true,"web_enable_rich_item_on_focus_effect_monet":true,"web_enable_rich_item_on_focus_effect_monet_additive":true,"web_enable_safety_mode_unlock_gaia_check":true,"web_enable_shopping_timely_shelf_client":true,"web_enable_shorts_remix_handoff_ep":true,"web_enable_shorts_sequence_refactor":true,"web_enable_thumbnail_overlay_alignment":true,"web_enable_timely_actions":true,"web_enable_utc_time_in_input_composer":true,"web_enable_varispeed_panel":true,"web_enable_voting_animation":true,"web_engagement_panel_renderer_behavior":true,"web_engagement_panel_show_description":true,"web_ep_header_focus_a11y_fix":true,"web_ep_restyling":true,"web_ephemeral_companion_ads":true,"web_fix_fine_scrubbing_false_play":true,"web_fix_missing_action_buttons":true,"web_fix_reused_component_impression_logging":true,"web_fix_rolling_numbers_zoom_safari":true,"web_fix_sticky_playlist_header":true,"web_fix_sticky_playlist_header_v2":true,"web_focus_first_element_sheet":true,"web_forward_command_on_pbj":true,"web_frosted_glass":true,"web_frosted_glass_disable_watch":true,"web_fullscreen_components":true,"web_fullscreen_shorts":true,"web_fullscreen_shorts_menu_item":true,"web_gate_imp_on_long_task":true,"web_gcf_hashes_innertube":true,"web_gel_timeout_cap":true,"web_generate_att_data_for_get_transcript_request":true,"web_get_updated_metadata_fantasy_panel_continuation_params":true,"web_get_updated_metadata_send_params":true,"web_header_eu_about_these_results":true,"web_hide_watch_info_empty":true,"web_hide_your_data_on_automotive":true,"web_home_reflow_options_tuning":true,"web_horizontal_shelf_imp_thumbnail_border_rounding":true,"web_horizontal_shelf_resize_fix":true,"web_hover_effect_refactor":true,"web_image_dont_reload_same_src":true,"web_image_dont_reload_same_src_simulate_load":true,"web_imp_enable_csi_start_tick":true,"web_imp_enable_csi_timer":true,"web_imp_occlusion_tracking_enabled":true,"web_imp_stability_check_enabled":true,"web_imp_theater_bugfix":true,"web_infocards_teaser_show_logging_fix":true,"web_log_memory_total_kbytes":true,"web_log_player_watch_next_ticks":true,"web_log_reels_ticks":true,"web_manual_downloads_only_toast":true,"web_mix_long_byline_from_data":true,"web_modern_badge_shape":true,"web_modern_buttons":true,"web_modern_collections":true,"web_modern_dialogs":true,"web_modern_official_card_enable_shorts":true,"web_modern_official_card_for_events":true,"web_modern_official_card_for_music_artists":true,"web_modern_official_card_two_column_for_events":true,"web_modern_tabs":true,"web_monomer_web_component_wrapper_handle_errors":true,"web_move_autoplay_video_under_chip":true,"web_no_skip_video_on_verification_checks":true,"web_non_navigating_atag":true,"web_now_playing_badge":true,"web_official_card_concise_lockup_metadata":true,"web_official_card_hide_playlist_tracks":true,"web_official_card_mixed_content_shelf":true,"web_official_card_music_artist_description":true,"web_official_card_rich_imagery":true,"web_open_ai_support_links_external_window":true,"web_overlay_reactive_render":true,"web_parent_target_for_sheets":true,"web_persist_server_autonav_state_on_client":true,"web_playback_associated_ve":true,"web_player_autonav_use_server_provided_state":true,"web_player_enable_featured_product_banner_exclusives_on_desktop":true,"web_player_enable_featured_product_banner_promotion_text_on_desktop":true,"web_player_enable_fullscreen_feature":true,"web_player_enable_premium_hbr_in_h5_api":true,"web_player_enable_premium_hbr_playback_cap":true,"web_player_entities_middleware":true,"web_player_log_click_before_generating_ve_conversion_params":true,"web_player_move_autonav_toggle":true,"web_player_pip_logging_fix":true,"web_player_quick_action_buttons_icon_only":true,"web_player_rtr_ctrls":true,"web_player_updated_entrypoint":true,"web_player_use_new_api_for_quality_pullback":true,"web_prefetch_preload_video":true,"web_progress_bar_draggable":true,"web_propagate_visibility_to_application_state":true,"web_reels_enable_audio_pivot_in_engagement_panel":true,"web_remove_broken_subscribe_endscreen":true,"web_remove_snackbar_actions":true,"web_responsive_current":true,"web_rich_shelf_show_more_button":true,"web_scroll_to_engagement_panel_bugfix":true,"web_search_hide_key_moments":true,"web_section_list_renderer_wrapped_contents":true,"web_service_params_response_processor":true,"web_settings_menu_surface_custom_playback":true,"web_settings_use_input_slider":true,"web_shorts_2_by_3_lockups_study":true,"web_shorts_audio_track_picker":true,"web_shorts_comment_stickers":true,"web_shorts_early_continuation":true,"web_shorts_enable_remove_search_pivot_back_button":true,"web_shorts_fade_overlay":true,"web_shorts_fallback_sticker":true,"web_shorts_fill_lact":true,"web_shorts_fixed_number_of_previous_thumbnails":true,"web_shorts_panel_caching_bugfix":true,"web_shorts_prefetch_service_enabled":true,"web_shorts_scroll_top":true,"web_shorts_scrubber_bar":true,"web_shorts_shelf_on_search":true,"web_shorts_show_overlay_when_rendering_finished":true,"web_shorts_sound_metadata":true,"web_shorts_surveys":true,"web_shorts_wn_shelf_header_tuning":true,"web_skip_missing_vimio_observer":true,"web_speedmaster_spacebar_control":true,"web_streaming_watch":true,"web_structured_description_show_more":true,"web_supports_animations_api":true,"web_tabbed_page_header_remove_background_color_killswitch":true,"web_thumbnail_to_watch_transition":true,"web_timeline_view_section_list_renderer":true,"web_tokenize_button_icon_size":true,"web_tooltip_location_fix":true,"web_unified_fetch":true,"web_update_panel_visibility_logging_fix":true,"web_use_cache_for_image_fallback":true,"web_video_companion_modern_transcript":true,"web_video_preview_transparent_loading":true,"web_video_preview_use_intersection_observer":true,"web_watch_add_viewport_meta_tag":true,"web_watch_always_flexible_menu":true,"web_watch_chat_before_playlist":true,"web_watch_cinematics_preferred_reduced_motion_default_disabled":true,"web_watch_close_eps_on_fullscreen":true,"web_watch_compact_comments":true,"web_watch_controls_state_signals":true,"web_watch_eligible_to_switch_to_grid":true,"web_watch_enable_fs_squeezeback_panels":true,"web_watch_enable_learning_journey":true,"web_watch_enable_single_column_grid_view":true,"web_watch_enable_tm_esc_key":true,"web_watch_ep_enable_property_observers":true,"web_watch_fill_description_more_text":true,"web_watch_fix_ambient_mode_cutoff":true,"web_watch_fullerscreen_deprecation_ui":true,"web_watch_get_updated_metadata_manager":true,"web_watch_hero_list":true,"web_watch_hide_key_moments":true,"web_watch_item_section_renderer_related_chips_caching":true,"web_watch_metadata_visibility_logging":true,"web_watch_move_lockup_overflow_menu":true,"web_watch_move_summary_to_sd":true,"web_watch_next_secondary_results_limit_results":true,"web_watch_next_secondary_results_stamper_cleanup":true,"web_watch_next_secondary_results_stamper_cleanup_round_2":true,"web_watch_no_dividers":true,"web_watch_panel_content_match_theme":true,"web_watch_playlist_after_panels":true,"web_watch_provide_undefined_comments":true,"web_watch_rounded_player_large":true,"web_watch_stop_collapsing_replay_chat":true,"web_watch_stop_scheduler_on_player_response":true,"web_watch_theater_chat":true,"web_watch_transscript_use_parent_max_height":true,"web_watch_typography_title_headline_xs":true,"web_watch_update_panel_fix":true,"web_watch_updated_metadata_server_initial_delay":true,"web_watch_use_secondary_max_width_percent":true,"web_watch_use_sidebar_width_percentage":true,"web_watch_video_details_hide_subtitle":true,"web_watch_video_details_single_line_title":true,"web_watch_video_details_transparent_background":true,"web_yt_searchbox":true,"webfe_mweb_watch_microdata":true,"webfe_preload_attc":true,"webfe_reporting_telemetry_module_enabled":true,"webfe_use_enf_mod":true,"webfe_watch_shorts_canonical_url_fix":true,"webpo_exit_on_net_err":true,"wil_icon_render_when_idle":true,"wiz_diff_overwritable":true,"wiz_wrapper_callback_props_fix":true,"woffle_enable_download_status":true,"woffle_playlist_visitor_fix":true,"wp_lat_b":true,"wug_networking_gzip_request":true,"ww_squeezeback_killswitch":true,"youthere_supported":true,"yt_iron_overlay_click_tap_killswitch":true,"ytd_expander_use_resize_observer":true,"ytpopup_close_sibling_popups_killswitch":true,"H5_async_logging_delay_ms":30000.0,"annotation_module_vast_cards_load_logging_fraction":0.0,"app_shell_asset_log_fraction":0.01,"autoplay_pause_by_lact_sampling_fraction":0.0,"cinematic_watch_effect_letterbox_opacity":0.4,"cinematic_watch_effect_opacity":0.4,"dynamic_metadata_update_interaction_delay_period_sec":5.0,"kevlar_tuner_clamp_device_pixel_ratio":2.0,"kevlar_tuner_thumbnail_factor":1.0,"kevlar_unified_player_logging_threshold":1.0,"kevlar_watch_sidebar_width_percentage":0.275,"log_window_onerror_fraction":0.1,"polymer_property_access_logging_percent":0.0,"polymer_report_client_url_requested_rate":0.001,"polymer_report_missing_web_navigation_endpoint_rate":0.001,"prefetch_coordinator_error_logging_sampling_rate":1.0,"speedmaster_playback_rate":2.0,"web_attention_logging_scroll_throttle":500.0,"web_dead_code_detector_sampling_rate":0.0,"web_flexible_menu_logging_rate_limit":1.0,"web_load_prediction_threshold":0.3,"web_navigation_prediction_threshold":0.1,"web_pbj_log_warning_rate":0.0,"web_session_replay_sample_rate":0.02,"web_shorts_error_logging_threshold":0.001,"web_system_health_fraction":0.01,"web_watch_big_player_wide_screen_aspect_ratio":2.0,"web_watch_responsive_secondary_minimum_visible_items":2.5,"web_watch_secondary_max_width_percent":0.35,"ytidb_transaction_ended_event_rate_limit":0.02,"att_init_delay":200,"autoplay_pause_by_lact_sec":0,"autoplay_time":8000,"autoplay_time_for_fullscreen":3000,"autoplay_time_for_music_content":3000,"botguard_async_snapshot_timeout_ms":3000,"check_navigator_accuracy_timeout_ms":0,"cinematic_watch_css_filter_blur_strength":40,"cinematic_watch_fade_out_duration":500,"cinematic_watch_transition_frame_rate":15,"client_streamz_web_flush_count":100,"client_streamz_web_flush_interval_seconds":60,"close_webview_delay_ms":100,"cloud_save_game_data_rate_limit_ms":3000,"compression_disable_point":10,"custom_active_view_tos_timeout_ms":3600000,"delayed_cta_on_web_delay_milliseconds":1000,"desktop_fountain_emoji_size_px":20,"desktop_search_suggestion_tap_target":0,"desktop_suggestions_panel_row_height":44,"endemic_high_ccv_smearing_max_window_seconds":60,"exp_shorts_ads_mvp_filtering_hex_value_web":0,"external_fullscreen_button_click_threshold":2,"external_fullscreen_button_shown_threshold":10,"gel_min_batch_size":3,"gel_queue_timeout_max_ms":300000,"get_async_timeout_ms":60000,"h5_fetch_ad_pings_initial_delay_ms":0,"h5_fetch_ad_pings_max_retries":0,"html5_byterate_soft_cap":0,"initial_gel_batch_timeout":2000,"kevlar_lockup_hover_delay":32,"kevlar_mini_guide_width_threshold":791,"kevlar_persistent_guide_width_threshold":1312,"kevlar_time_caching_end_threshold":15,"kevlar_time_caching_start_threshold":15,"kevlar_tooltip_impression_cap":2,"kevlar_tuner_scheduler_soft_state_timer_ms":800,"kevlar_tuner_visibility_time_between_jobs_ms":100,"kevlar_watch_flexy_metadata_height":48,"kevlar_watch_max_player_width":1840,"kevlar_watch_page_columns_top_padding":12,"kevlar_watch_page_horizontal_margin":16,"kevlar_watch_secondary_max_width":700,"kevlar_watch_secondary_width":402,"kevlar_watch_sidebar_min_width":320,"kevlar_watch_two_column_width_threshold":1000,"live_chat_chunk_rendering":0,"live_chat_chunking_qps_threshold":-1,"live_chat_cold_load_smoothing_duration_sec":0,"live_chat_cold_load_smoothing_viewership_threshold":2000000,"max_body_size_to_compress":500000,"max_num_images_per_post_web_ui":10,"max_prefetch_window_sec_for_livestream_optimization":10,"min_prefetch_offset_sec_for_livestream_optimization":20,"mini_app_container_iframe_src_update_delay_ms":0,"multiple_preview_news_duration_time":11000,"mweb_c3_toast_duration_ms":11000,"mweb_deep_link_fallback_timeout_ms":10000,"mweb_delay_response_received_actions":100,"mweb_dwell_delay_ms":500,"mweb_fp_dpad_rate_limit_ms":0,"mweb_fp_dpad_watch_title_clamp_lines":0,"mweb_history_manager_cache_size":100,"mweb_ios_fullscreen_playback_transition_delay_ms":500,"mweb_ios_fullscreen_system_pause_epilson_ms":0,"mweb_override_response_store_expiration_ms":0,"mweb_report_form_focus_behavior":0,"mweb_shorts_early_continuation_trigger_threshold":4,"mweb_shorts_number_of_thumbnails_shown":2,"mweb_w2w_max_age_seconds":0,"mweb_watch_captions_default_size":2,"neon_dark_launch_gradient_count":0,"network_polling_interval":30000,"pbj_navigate_limit":-1,"play_ping_interval_ms":10000,"prefetch_coordinator_command_timeout_ms":60000,"prefetch_coordinator_max_inflight_requests":1,"rich_grid_default_max_items_per_row":6,"rich_grid_dynamic_offset_anchor_width":1200,"rich_grid_dynamic_offset_lower_bound":-40,"rich_grid_dynamic_offset_offset_per_100":20,"rich_grid_max_item_width":700,"rich_grid_min_item_width":310,"send_config_hash_timer":0,"service_worker_push_logged_out_prompt_watches":-1,"service_worker_push_prompt_cap":-1,"service_worker_push_prompt_delay_microseconds":3888000000000,"show_mini_app_ad_web_regular_frequency_cap_ms":240000,"show_mini_app_ad_web_rewarded_frequency_cap_ms":0,"slow_compressions_before_abandon_count":4,"speedmaster_cancellation_movement_dp":10,"speedmaster_touch_activation_ms":500,"swatcheroo_provide_all_data_delay_ms":250,"theater_mode_cookie_max_age_seconds":-1,"translate_button_style_on_web":3,"user_engagement_experiments_rate_limit_ms":86400000,"user_mention_suggestions_edu_impression_cap":10,"visibility_time_between_jobs_ms":100,"web_ai_search_rollout_version":1,"web_browse_page_transition_delay_ms":100,"web_cold_open_animation_initial_delay":2000,"web_continuation_handler_margin":0,"web_emulated_idle_callback_delay":0,"web_flexible_menu_logging_update_threshold":1000,"web_foreground_heartbeat_interval_ms":28000,"web_gel_debounce_ms":60000,"web_imp_hover_delay_ms":100,"web_imp_open_delay_ms":50,"web_live_guide_horizontal_padding":12,"web_live_guide_width":250,"web_logging_max_batch":150,"web_max_tracing_events":50,"web_page_transition_enter_fast_ms":50,"web_page_transition_enter_ms":200,"web_page_transition_exit_ms":50,"web_page_transition_wait_ms":50,"web_page_transition_watch_enter_ms":50,"web_page_transition_watch_exit_ms":50,"web_page_transition_watch_next_delay_ms":100,"web_page_transition_watch_next_enter_fast_ms":50,"web_page_transition_watch_next_enter_ms":200,"web_page_transition_watch_next_exit_ms":50,"web_page_transition_watch_next_wait_ms":50,"web_page_transition_watch_wait_ms":50,"web_rich_grid_row_margin":0,"web_session_replay_mousemove_interval":0,"web_session_replay_scroll_interval":0,"web_session_replay_send_after_timeout":0,"web_shorts_early_continuation_number_prior_to_last_short":2,"web_shorts_number_of_thumbnails_shown":5,"web_tracing_session_replay":1000,"web_watch_feed_narrow_threshold":300,"web_watch_hero_list_3_line_title_height_threshold":120,"web_watch_next_secondary_results_initial_items_count":9,"wil_icon_max_concurrent_fetches":9999,"wn_grid_max_item_width":0,"wn_grid_min_item_width":0,"yoodle_end_time_utc":0,"yoodle_start_time_utc":0,"ytcsi_debug_max_size":100,"ytidb_remake
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 18:02:10
+
+args: url=https://it.wikipedia.org/w/api.php?action=query&list=search&srsearch=Cosmo%202000%20Battaglie%20negli%20spazi%20stellari&format=json&origin=*
+result: {"batchcomplete":"","continue":{"sroffset":10,"continue":"-||"},"query":{"searchinfo":{"totalhits":30},"search":[{"ns":0,"title":"Cosmo 2000 - Battaglie negli spazi stellari","pageid":5283419,"size":5059,"wordcount":502,"snippet":"Wikipedia. Segui i suggerimenti del progetto di riferimento. <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span> \u00e8 un film fantascientifico del 1978 diretto da Alfonso","timestamp":"2026-07-02T21:46:13Z"},{"ns":0,"title":"Massimo Bonetti","pageid":1241838,"size":10205,"wordcount":1121,"snippet":"(1977) Cos\u00ec come sei, regia di Alberto Lattuada(1978) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1978) La notte di San Lorenzo","timestamp":"2026-08-26T07:43:31Z"},{"ns":0,"title":"Marco Gelardini","pageid":3688925,"size":2300,"wordcount":298,"snippet":"Non sparate sui bambini, regia di Gianni Crea (1978) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1978) Ciao cialtroni!, regia","timestamp":"2026-07-20T18:37:58Z"},{"ns":0,"title":"John Richardson (attore)","pageid":2928620,"size":6644,"wordcount":779,"snippet":"ospiti per un delitto, regia di Ferdinando Baldi (1977) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1978) Paradiso blu, regia","timestamp":"2026-07-02T21:59:35Z"},{"ns":0,"title":"Yanti Somer","pageid":3089671,"size":3906,"wordcount":446,"snippet":"(1977) La guerra dei robot, regia di Al Bradley (1978) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1978) Sette uomini d&#039;oro nello","timestamp":"2024-11-11T22:43:27Z"},{"ns":0,"title":"Aldo Canti","pageid":4523560,"size":4168,"wordcount":426,"snippet":"superpiedi quasi piatti, regia di Enzo Barboni (1977) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1978) Napoli... serenata calibro","timestamp":"2025-12-02T21:26:20Z"},{"ns":0,"title":"Gisela Hahn","pageid":1704293,"size":4268,"wordcount":549,"snippet":"Leo (1976) Le seminariste, regia di Guido Leoni (1976) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1978) Ernesto, regia di Salvatore","timestamp":"2026-04-12T18:04:10Z"},{"ns":0,"title":"Malisa Longo","pageid":3383297,"size":10987,"wordcount":1292,"snippet":"Mark colpisce ancora, regia di Stelvio Massi (1976) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1977) La calda bestia di Spilberg","timestamp":"2026-04-14T16:30:15Z"},{"ns":0,"title":"Manfred Freyberger","pageid":2917311,"size":4356,"wordcount":458,"snippet":"(1977) Tutto suo padre, regia di Maurizio Lucidi (1978) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1978) Il grande attacco, regia","timestamp":"2026-01-17T15:14:45Z"},{"ns":0,"title":"Omero Capanna","pageid":4776814,"size":5926,"wordcount":719,"snippet":"(1977) Squadra antitruffa, regia di Bruno Corbucci (1977) <span class=\"searchmatch\">Cosmo</span> <span class=\"searchmatch\">2000</span> - <span class=\"searchmatch\">Battaglie</span> <span class=\"searchmatch\">negli</span> <span class=\"searchmatch\">spazi</span> <span class=\"searchmatch\">stellari</span>, regia di Alfonso Brescia (1978) Squadra antigangsters","timestamp":"2025-11-28T13:13:05Z"}]}}
+
+---
+
+### TOOL — Web.FetchUrl — 18:02:11
+
+args: url=https://www.imdb.com/find/?q=Cosmo%202000%20Battaglie%20negli%20spazi%20stellari%201978&s=tt
+result: 
+
+---
+
+### TOOL — Web.FetchUrl — 18:02:15
+
+args: url=https://it.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Cosmo%202000%20-%20Battaglie%20negli%20spazi%20stellari&format=json&origin=*
+result: {"batchcomplete":"","query":{"pages":{"5283419":{"pageid":5283419,"ns":0,"title":"Cosmo 2000 - Battaglie negli spazi stellari","extract":"Cosmo 2000 - Battaglie negli spazi stellari \u00e8 un film fantascientifico del 1978 diretto da Alfonso Brescia. Il film \u00e8 riportato anche con il solo sottotitolo Battaglie negli spazi stellari.\n\n\n== Trama ==\nXXI secolo, base spaziale Altair. Un'astronave aliena, dopo aver distrutto un veicolo spaziale terrestre, riesce inspiegabilmente a forzare la rete di difesa satellitare approntata intorno alla Terra dagli scienziati Mike Layton e Diana Green, e si dirige verso il pianeta degli umani. Gli alieni provengono dal pianeta Gona e hanno intenzione di colonizzare la Terra.\nIl progresso tecnico indiscriminato dei goniani ha compromesso la salubrit\u00e0 del loro pianeta che \u00e8 stato abbandonato e distrutto e i loro corpi sono in pieno disfacimento. Per questo hanno bisogno di un nuovo pianeta abitabile e dei corpi umanoidi che possano ospitare le loro menti. I goniani hanno iniziato la colonizzazione della Terra gi\u00e0 da tempo e sostituito molti terrestri che, infatti, avevano sabotato il sistema di difesa satellitare e reso possibile il passaggio della nave aliena, e niente sembra poterli fermare.\nPer fortuna, dal pianeta Ganimede, arrivano due alieni che combattono i goniani nel loro peregrinare, Irk e Azar, che aiuteranno gli umani. Quest'ultimo ha le sembianze di un bellissimo fanciullo, in realt\u00e0 \u00e8 un robot creato da Irk e dotato di una micidiale arma laser. Grazie all'aiuto dei due ganimediani, al sacrificio di Azar e di molti umani e al ripristino del sistema di difesa satellitare, i goniani vengono sconfitti e i sopravvissuti si danno alla fuga.\n\n\n== Produzione ==\nI costumi, gli effetti speciali e parte del cast furono riutilizzati dai precedenti film per ridurre al minimo i costi.\nIl regista Alfonso Brescia ha dedicato al tema dello spazio tre pellicole:\n\nAnno zero - Guerra nello spazio (1977)\nLa guerra dei robot (1978)\nCosmo 2000 - Battaglie negli spazi stellari (1978)\n\n\n== Distribuzione ==\nIl film fu distribuito negli Stati Uniti col titolo Cosmos: War of the Planets. Il titolo francese \u00e8 La bataille des \u00e9toiles.\nUn titolo italiano alternativo \u00e8 Cosmo 2000 - l'invasione degli extra-corpi; il visto censura \u00e8 il n.71425 del 21-01-1978.\n\n\n== Accoglienza ==\n\n\n=== Critica ===\n\n\n== Note ==\n\n\n== Collegamenti esterni ==\n\nCosmo 2000 - Battaglie negli spazi stellari, su Archivio del Cinema Italiano, ANICA. \n(EN) Cosmo 2000 - Battaglie negli spazi stellari, su IMDb, IMDb.com. \n(EN, ES) Cosmo 2000 - Battaglie negli spazi stellari, su FilmAffinity. \n(EN) Cosmo 2000 - Battaglie negli spazi stellari, su Box Office Mojo, IMDb.com. \nBruno Lattanzi e Fabio De Angelis (a cura di), Cosmo 2000 - Battaglie negli spazi stellari, in Fantafilm."}}}}
+
+---
+
+### TOOL — Web.FetchUrl — 18:02:23
+
+args: url=https://it.wikipedia.org/w/api.php?action=parse&page=Cosmo%202000%20-%20Battaglie%20negli%20spazi%20stellari&prop=wikitext&format=json&origin=*
+result: {"parse":{"title":"Cosmo 2000 - Battaglie negli spazi stellari","pageid":5283419,"wikitext":{"*":"{{S|film di fantascienza}}\n{{Film\n|titolo = Cosmo 2000 - Battaglie negli spazi stellari\n|titolo alfabetico = Cosmo 2000 - Battaglie negli spazi stellari\n|immagine = Cosmo 2000.jpg\n|didascalia = Una sequenza del film\n|lingua originale = [[lingua italiana|Italiano]]\n|paese = [[Italia]]\n|anno uscita = 1978\n|durata = 96 min.<ref name=\"Fantafilm\" />\n|aspect ratio = \n|genere = Fantascienza\n|genere 2 = Azione\n|regista = [[Alfonso Brescia|Al Bradley]] (Alfonso Brescia)\n|soggetto = [[Giacomo Mazzocchi]], [[Massimo Lo Jacono]]\n|sceneggiatore = Giacomo Mazzocchi, Massimo Lo Jacono\n|produttore = \n|produttore esecutivo = \n|casa produzione = [[Blue Bak Film]],<ref name=\"ANICA\" /> [[Nais Film]]\n|casa distribuzione italiana = [[C.I.A. Cinematografica]]<ref name=\"ANICA\" />\n|attori = *[[John Richardson (attore)|John Richardson]]: Mike Layton\n*[[Yanti Somer]]: Diana Green\n*[[Gaetano Balistrieri]]: Vassilov\n*[[Daniele Dublino]]\n*[[West Buchanan]]\n*[[Malisa Longo]]\n*[[Walter Maestosi]]\n*[[Nicholas Barthe]]: Connolly\n*[[Jason Palance]]\n*[[Massimo Bonetti]]\n*[[Charles Borromel]]\n*[[Romeo Costantino]]\n*[[Gisela Hahn]]\n*[[Aldo Canti]]\n*[[Omero Capanna]]\n*[[Massimo Di Cecco]]\n*[[Giuseppe Fortis]]\n*[[Manfred Freyberger]]\n*[[Marco Gelardini]]\n*[[Enrico Gozzo]]\n*[[Vassili Karis]]\n*[[Raffaele Muraglia]]\n*[[Lucio Rosato]]\n*[[Ryan Paris | Fabio Roscioli]]\n*[[Detlev Weinert]]\n|doppiatori italiani = *[[Michele Kalamera]]: Mike Layton\n|fotografo = [[Silvio Fraschetti]]\n|montatore = [[Carlo Reali]]\n|effetti speciali = [[Aldo Frollini]]\n|musicista = [[Marcello Giombini]]\n|scenografo = [[Bartolomeo Scavia]] (come Mimmo Scavia), [[Adriana Bellone]]\n|costumista = [[Elena De Cupis]]\n|truccatore = [[Raul Ranieri]]\n|sfondo = \n}}\n'''''Cosmo 2000 - Battaglie negli spazi stellari''''' \u00e8 un [[cinema di fantascienza|film fantascientifico]] del [[1978]] diretto da [[Alfonso Brescia]]. Il film \u00e8 riportato anche con il solo sottotitolo '''''Battaglie negli spazi stellari'''''.<ref name=\"ANICA\" />\n\n==Trama==\nXXI secolo, base spaziale Altair. Un'astronave aliena, dopo aver distrutto un veicolo spaziale terrestre, riesce inspiegabilmente a forzare la rete di difesa satellitare approntata intorno alla Terra dagli scienziati Mike Layton e Diana Green, e si dirige verso il pianeta degli umani. Gli alieni provengono dal pianeta Gona e hanno intenzione di colonizzare la Terra.\n\nIl progresso tecnico indiscriminato dei goniani ha compromesso la salubrit\u00e0 del loro pianeta che \u00e8 stato abbandonato e distrutto e i loro corpi sono in pieno disfacimento. Per questo hanno bisogno di un nuovo pianeta abitabile e dei corpi umanoidi che possano ospitare le loro menti. I goniani hanno iniziato la colonizzazione della Terra gi\u00e0 da tempo e sostituito molti terrestri che, infatti, avevano sabotato il sistema di difesa satellitare e reso possibile il passaggio della nave aliena, e niente sembra poterli fermare.\n\nPer fortuna, dal pianeta Ganimede, arrivano due alieni che combattono i goniani nel loro peregrinare, Irk e Azar, che aiuteranno gli umani. Quest'ultimo ha le sembianze di un bellissimo fanciullo, in realt\u00e0 \u00e8 un robot creato da Irk e dotato di una micidiale arma laser. Grazie all'aiuto dei due ganimediani, al sacrificio di Azar e di molti umani e al ripristino del sistema di difesa satellitare, i goniani vengono sconfitti e i sopravvissuti si danno alla fuga.\n\n== Produzione ==\nI costumi, gli effetti speciali e parte del cast furono riutilizzati dai precedenti film per ridurre al minimo i costi.{{cn}}\n\nIl regista Alfonso Brescia ha dedicato al tema dello spazio tre pellicole:\n*''[[Anno zero - Guerra nello spazio]]'' (1977)\n*''[[La guerra dei robot]]'' (1978)\n*''Cosmo 2000 - Battaglie negli spazi stellari'' (1978)\n\n== Distribuzione ==\nIl film fu distribuito negli Stati Uniti col titolo ''Cosmos: War of the Planets''.<ref name=\"Fantafilm\" /> Il titolo francese \u00e8 ''La bataille des \u00e9toiles''.<ref name=\"ANICA\">{{Cita web |url=https://www.archiviodelcinemaitaliano.it/index.php/scheda.html?codice=CD7455 |titolo=Battaglie negli spazi stellari |sito=[[ANICA]]}}</ref>\n\nUn titolo italiano alternativo \u00e8 ''Cosmo 2000 - l'invasione degli extra-corpi'';<ref name=\"Fantafilm\" /> il visto censura \u00e8 il n.71425 del 21-01-1978.<ref name=\"ANICA\" />\n\n== Accoglienza ==\n=== Critica ===\n{{citazione|L'influenza di ''[[Guerre stellari (film)|Guerre Stellari]]'' si fa sentire anche in Italia. Dopo ''[[Anno zero - Guerra nello spazio|Anno Zero - Guerra nello spazio]]'', Alfonso Brescia torna ad improvvisarsi stratega di una guerra spaziale ricorrendo a tutte le convenzioni del genere [...]. Inevitabili intrecci sentimentali, utilizzo di super-armi dai poteri meravigliosi, immancabile lieto fine.|''Fantafilm''<ref name=\"Fantafilm\">{{fantafilm|1971b/78-23}}</ref>}}\n\n== Note ==\n<references/>\n\n==Collegamenti esterni==\n*{{Collegamenti esterni}}\n*{{fantafilm|1971b/78-23}}\n\n{{Film di Alfonso Brescia}}\n{{portale|cinema|fantascienza}}\n[[Categoria:Film d'azione fantascientifici]]\n[[Categoria:Film italiani del 1978]]\n[[Categoria:Film diretti da Alfonso Brescia]]"}}}
+
+---
+
+### TOOL — FileSystem.WriteFile — 18:02:49
+
+args: relativePath=src/js/FilmRepository.js, content=export class FilmRepository {
+  getAll() {
+    // L'ordine fisico è l'ordine di inserimento: aggiungere sempre in fondo.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI'],
+      ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E'],
+      ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
+        { label: 'Italiano', videoId: 'zDz2y97-CVk' },
+        { label: 'English', videoId: '_pOuA7NTNj8' }
+      ]],
+      ['Outpost In Space',1959,'Serie TV, Avventura spaziale','Interpreti non dichiarati','o4RwpqwCAps'],
+      ['Cat-Women of the Moon',1953,'Fantascienza, Avventura','Sonny Tufts, Victor Jory','9ru5d0oWRaY'],
+      ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
+      ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
+      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o'],
+      ['Cosmo 2000 - Battaglie negli spazi stellari',1978,'Fantascienza, Azione','John Richardson, Yanti Somer','7qnXIgPwNEo']
+    ];
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      versions: versions || [{ label: 'Video', videoId }],
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+result: OK — written src/js/FilmRepository.js (7834 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 18:03:09
+
+args: relativePath=docs/CATALOGO.md, content=# Catalogo cronologico — Orbita Vintage
+
+Elenco delle **64 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+
+Ultimo aggiornamento: **26 agosto 2026**.
+
+## Anni 1930
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1953 — [Cat-Women of the Moon](https://www.youtube.com/watch?v=9ru5d0oWRaY)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [La morte viene dallo spazio](https://www.youtube.com/watch?v=yc8AjjOQ_3E)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+- **1959 — [Outpost In Space](https://www.youtube.com/watch?v=o4RwpqwCAps)**
+
+## Anni 1960
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Viaggio al centro del tempo](https://www.youtube.com/watch?v=QHu6G2RCvfo)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1967 — [Captain Scarlet: Point 783](https://www.youtube.com/watch?v=4uzBZSM1t-s)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1978 — [Cosmo 2000 - Battaglie negli spazi stellari](https://www.youtube.com/watch?v=7qnXIgPwNEo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1983 — [WarGames](https://www.youtube.com/watch?v=cHkB0SPLd7o)** *(YouTube Movies; disponibilità e condizioni possono variare)*
+- **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. L'ultimo inserimento è **Cosmo 2000 - Battaglie negli spazi stellari**; è stato aggiunto alle Novità esistenti.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+result: OK — written docs/CATALOGO.md (6199 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 18:03:19
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri vanno aggiunti in cima alla cronologia.
+
+## Cronologia
+
+### 26 agosto 2026 — Cosmo 2000
+
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `7qnXIgPwNEo`, pubblicato da **Artflix - Film Classici**.
+- Aggiunto in fondo **Cosmo 2000 - Battaglie negli spazi stellari** (1978), diretto da Alfonso Brescia, con John Richardson e Yanti Somer.
+- Mantenute tutte le Novità correnti e aggiunto il nuovo film al gruppo.
+- Catalogo aggiornato da **63 a 64 opere**.
+
+### 24 agosto 2026 — WarGames
+
+- Verificato l'ID completo `cHkB0SPLd7o`: YouTube oEmbed lo identifica come **WarGames** (1983), pubblicato da YouTube Movies.
+- Aggiunto in fondo con Matthew Broderick e Ally Sheedy e mantenute tutte le Novità precedenti.
+- Segnalato nel catalogo che disponibilità e condizioni di visione possono variare per paese e account.
+- Catalogo aggiornato da **62 a 63 opere**.
+
+### 24 agosto 2026 — Cat-Women, Captain Scarlet e Viaggio al centro del tempo
+
+- Aggiunti **Cat-Women of the Moon** (1953) e **Captain Scarlet: Point 783** (1967).
+- Sostituita la precedente copia di **Journey to the Center of Time** con **Viaggio al centro del tempo**.
+- `Outpost In Space` era già presente; l'ID incompleto `cHkB0PLd7o` non era stato aggiunto.
+- Catalogo aggiornato da **60 a 62 opere**.
+
+### 24 agosto 2026 — Outpost In Space
+
+- Aggiunto **Outpost In Space** (1959); non aggiunti quattro ID incompleti.
+- Catalogo aggiornato da **59 a 60 opere**.
+
+### 15 agosto 2026 — Giochi stellari in due lingue
+
+- Aggiunto **Giochi stellari (The Last Starfighter)** (1984) con versioni italiana e inglese.
+- Catalogo aggiornato da **58 a 59 opere**.
+
+### 8 agosto 2026 — La morte viene dallo spazio
+
+- Sostituita la vecchia copia di **The Day the Sky Exploded** con **La morte viene dallo spazio**. Totale invariato a **58 titoli**.
+
+### 8 agosto 2026 — Link incompleti
+
+- Verificati `oatidpzLWI` e `ACCdklsU4`: non aggiunti.
+
+### 6 agosto 2026 — Film non identificato e importazione
+
+- Aggiunto un film non identificato (`k801osUdBxI`).
+- Importati 10 titoli da `newfilms` e aggiornate tre copie.
+- Catalogo portato a **58 titoli**.
+
+### 5 agosto 2026 — Nuovi serial e film
+
+- Aggiunti serial e film; aggiornate le copie di **Kronos** e **Project Moonbase**.
+- Catalogo portato a **47 titoli**.
+
+### 4 agosto 2026 — Identità e collegamenti
+
+- Aggiunto `marcoparenzan.it` nell'intestazione e aggiornati i crediti.
+
+### 3 agosto 2026 — Interfaccia e pagine editoriali
+
+- Creati menu **I preferiti di Marco**, dossier su **Pattuglia Spaziale**, pagina **Canali YouTube** e pagina **Il pianeta proibito**.
+- Resa fissa la navigazione, organizzata la homepage in tab e completata la revisione mobile.
+- Mitigato YouTube Error 153 e aggiunti collegamenti a GitHub, Issue, RalfAI e sito personale.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player e link Wikipedia/IMDb.
+
+## Procedura
+
+La checklist completa per gli aggiornamenti è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+result: OK — written log.md (3227 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:03:22
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico è l'ordine di inserimento: aggiungere sempre in fondo.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI'],
+      ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E'],
+      ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
+        { label: 'Italiano', videoId: 'zDz2y97-CVk' },
+        { label: 'English', videoId: '_pOuA7NTNj8' }
+      ]],
+      ['Outpost In Space',1959,'Serie TV, Avventura spaziale','Interpreti non dichiarati','o4RwpqwCAps'],
+      ['Cat-Women of the Moon',1953,'Fantascienza, Avventura','Sonny Tufts, Victor Jory','9ru5d0oWRaY'],
+      ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
+      ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
+      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o'],
+      ['Cosmo 2000 - Battaglie negli spazi stellari',1978,'Fantascienza, Azione','John Richardson, Yanti Somer','7qnXIgPwNEo']
+    ];
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      versions: versions || [{ label: 'Video', videoId }],
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:03:22
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco delle **64 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+
+Ultimo aggiornamento: **26 agosto 2026**.
+
+## Anni 1930
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1953 — [Cat-Women of the Moon](https://www.youtube.com/watch?v=9ru5d0oWRaY)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [La morte viene dallo spazio](https://www.youtube.com/watch?v=yc8AjjOQ_3E)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=p1mLRCsSWKM)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+- **1959 — [Outpost In Space](https://www.youtube.com/watch?v=o4RwpqwCAps)**
+
+## Anni 1960
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Viaggio al centro del tempo](https://www.youtube.com/watch?v=QHu6G2RCvfo)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1967 — [Captain Scarlet: Point 783](https://www.youtube.com/watch?v=4uzBZSM1t-s)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1978 — [Cosmo 2000 - Battaglie negli spazi stellari](https://www.youtube.com/watch?v=7qnXIgPwNEo)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1983 — [WarGames](https://www.youtube.com/watch?v=cHkB0SPLd7o)** *(YouTube Movies; disponibilità e condizioni possono variare)*
+- **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. L'ultimo inserimento è **Cosmo 2000 - Battaglie negli spazi stellari**; è stato aggiunto alle Novità esistenti.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:03:22
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri vanno aggiunti in cima alla cronologia.
+
+## Cronologia
+
+### 26 agosto 2026 — Cosmo 2000
+
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `7qnXIgPwNEo`, pubblicato da **Artflix - Film Classici**.
+- Aggiunto in fondo **Cosmo 2000 - Battaglie negli spazi stellari** (1978), diretto da Alfonso Brescia, con John Richardson e Yanti Somer.
+- Mantenute tutte le Novità correnti e aggiunto il nuovo film al gruppo.
+- Catalogo aggiornato da **63 a 64 opere**.
+
+### 24 agosto 2026 — WarGames
+
+- Verificato l'ID completo `cHkB0SPLd7o`: YouTube oEmbed lo identifica come **WarGames** (1983), pubblicato da YouTube Movies.
+- Aggiunto in fondo con Matthew Broderick e Ally Sheedy e mantenute tutte le Novità precedenti.
+- Segnalato nel catalogo che disponibilità e condizioni di visione possono variare per paese e account.
+- Catalogo aggiornato da **62 a 63 opere**.
+
+### 24 agosto 2026 — Cat-Women, Captain Scarlet e Viaggio al centro del tempo
+
+- Aggiunti **Cat-Women of the Moon** (1953) e **Captain Scarlet: Point 783** (1967).
+- Sostituita la precedente copia di **Journey to the Center of Time** con **Viaggio al centro del tempo**.
+- `Outpost In Space` era già presente; l'ID incompleto `cHkB0PLd7o` non era stato aggiunto.
+- Catalogo aggiornato da **60 a 62 opere**.
+
+### 24 agosto 2026 — Outpost In Space
+
+- Aggiunto **Outpost In Space** (1959); non aggiunti quattro ID incompleti.
+- Catalogo aggiornato da **59 a 60 opere**.
+
+### 15 agosto 2026 — Giochi stellari in due lingue
+
+- Aggiunto **Giochi stellari (The Last Starfighter)** (1984) con versioni italiana e inglese.
+- Catalogo aggiornato da **58 a 59 opere**.
+
+### 8 agosto 2026 — La morte viene dallo spazio
+
+- Sostituita la vecchia copia di **The Day the Sky Exploded** con **La morte viene dallo spazio**. Totale invariato a **58 titoli**.
+
+### 8 agosto 2026 — Link incompleti
+
+- Verificati `oatidpzLWI` e `ACCdklsU4`: non aggiunti.
+
+### 6 agosto 2026 — Film non identificato e importazione
+
+- Aggiunto un film non identificato (`k801osUdBxI`).
+- Importati 10 titoli da `newfilms` e aggiornate tre copie.
+- Catalogo portato a **58 titoli**.
+
+### 5 agosto 2026 — Nuovi serial e film
+
+- Aggiunti serial e film; aggiornate le copie di **Kronos** e **Project Moonbase**.
+- Catalogo portato a **47 titoli**.
+
+### 4 agosto 2026 — Identità e collegamenti
+
+- Aggiunto `marcoparenzan.it` nell'intestazione e aggiornati i crediti.
+
+### 3 agosto 2026 — Interfaccia e pagine editoriali
+
+- Creati menu **I preferiti di Marco**, dossier su **Pattuglia Spaziale**, pagina **Canali YouTube** e pagina **Il pianeta proibito**.
+- Resa fissa la navigazione, organizzata la homepage in tab e completata la revisione mobile.
+- Mitigato YouTube Error 153 e aggiunti collegamenti a GitHub, Issue, RalfAI e sito personale.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player e link Wikipedia/IMDb.
+
+## Procedura
+
+La checklist completa per gli aggiornamenti è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+---
+
+### TOOL — FileSystem.ReadFile — 18:03:22
+
+args: relativePath=src/js/main.js
+result: import { FilmRepository } from './FilmRepository.js';
+import { PlayerModal } from './PlayerModal.js';
+import { Catalog } from './Catalog.js';
+import { FilmShelf } from './FilmShelf.js';
+import { YouTubeChannel } from './YouTubeChannel.js';
+import { FavoriteLink } from './FavoriteLink.js';
+import { StickyHeader } from './StickyHeader.js';
+import { HomeTabs } from './HomeTabs.js';
+import { IssueInvitation } from './IssueInvitation.js';
+import { RalfAILink } from './RalfAILink.js';
+import { MarcoParenzanLink } from './MarcoParenzanLink.js';
+import { ResponsiveLayout } from './ResponsiveLayout.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const films = new FilmRepository().getAll();
+  const header = document.querySelector('header');
+  const navigation = header.querySelector('nav');
+  document.querySelector('#hero-count').textContent = films.length;
+  new FavoriteLink(navigation).render();
+  new MarcoParenzanLink().render();
+  new StickyHeader(header, navigation).render();
+  new IssueInvitation(document.querySelector('footer')).render();
+  new RalfAILink(document.querySelector('footer')).render();
+
+  const player = new PlayerModal(document.querySelector('#player-dialog'), document.querySelector('#player-frame'), document.querySelector('#player-title'), document.querySelector('#close-player'));
+  const channelService = new YouTubeChannel();
+  new FilmShelf(films, {
+    news: document.querySelector('#new-grid'), featured: document.querySelector('#featured-grid'),
+    newsSection: document.querySelector('#novita'), featuredSection: document.querySelector('#evidenza')
+  }, player, channelService).render();
+  new Catalog(films, {
+    form: document.querySelector('#filters'), search: document.querySelector('#search'), decade: document.querySelector('#decade'), genre: document.querySelector('#genre'), sort: document.querySelector('#sort'), grid: document.querySelector('#film-grid'), count: document.querySelector('#result-count'), empty: document.querySelector('#empty'), reset: document.querySelector('#reset'), more: document.querySelector('#load-more')
+  }, player, channelService);
+  new HomeTabs(document.querySelector('main'), [
+    document.querySelector('#novita'),
+    document.querySelector('#evidenza'),
+    document.querySelector('#catalogo')
+  ], 'catalogo').render();
+  new ResponsiveLayout().apply();
+});
+
+
+---
+
+### TOOL — StaticServer.Start — 18:03:25
+
+args: port=0
+result: http://127.0.0.1:57851
+
+---
+
+### AGENT — 18:03:29
+
+Registro la richiesta e verifico il nuovo video, eventuali duplicati e i metadati. Se valido, lo aggiungerò in fondo al repository e alle **Novità già esistenti**, quindi sincronizzerò catalogo Markdown e log.
+Il video è pubblico e incorporabile; oEmbed lo identifica come **“Cosmo 2000 - Battaglie negli spazi stellari”** (1978), in italiano, pubblicato da **Artflix - Film Classici**. Verifico il titolo originale e il cast prima di creare la scheda, evitando metadati dedotti solo dal titolo promozionale.
+Le fonti confermano titolo, anno e interpreti: film italiano del 1978 diretto da Alfonso Brescia, con **John Richardson** e **Yanti Somer**. Lo aggiungo in fondo come nuova scheda, mantenendo tutte le Novità attuali come richiesto negli ultimi aggiornamenti.
+Aggiunto **Cosmo 2000 - Battaglie negli spazi stellari** (1978):
+
+https://www.youtube.com/watch?v=7qnXIgPwNEo
+
+- Regia: Alfonso Brescia
+- Protagonisti: John Richardson e Yanti Somer
+- Generi: fantascienza e azione
+- Video pubblico e incorporabile
+- Canale: **Artflix - Film Classici**
+- Inserito in fondo al repository
+- Aggiunto alle **Novità esistenti**
+- Catalogo aggiornato a **64 opere**
+
+Aggiornati anche `docs/CATALOGO.md`, `log.md` e `PROMPTS.md`.
+
+**Anteprima:** http://127.0.0.1:57851/
+
+---
+
