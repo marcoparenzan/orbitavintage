@@ -35,3 +35,6 @@
 
 12. **Richiesta:** "Puoi aggiungere questo film? https://www.youtube.com/watch?v=7qnXIgPwNEo"
     **Intervento previsto:** verificare video, metadati e duplicati, aggiungere il film in fondo al repository e alle Novità correnti, quindi sincronizzare catalogo e log.
+
+13. **Richiesta:** aggiungere i dieci URL YouTube forniti, eliminando gli indici temporali prima della pubblicazione.
+    **Intervento previsto:** normalizzare gli URL (incluso `wach`), rimuovere tutti i parametri temporali, verificare disponibilità e duplicati, aggiungere in fondo i nuovi film mantenendo le Novità esistenti e sincronizzare catalogo e log.

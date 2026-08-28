@@ -15,7 +15,6 @@
       ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
       ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
       ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
-      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','p1mLRCsSWKM'],
       ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
       ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
       ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
@@ -68,9 +67,15 @@
       ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
       ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
       ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o'],
-      ['Cosmo 2000 - Battaglie negli spazi stellari',1978,'Fantascienza, Azione','John Richardson, Yanti Somer','7qnXIgPwNEo']
+      ['Cosmo 2000 - Battaglie negli spazi stellari',1978,'Fantascienza, Azione','John Richardson, Yanti Somer','7qnXIgPwNEo'],
+      ['Star Trek Continues: Lolani',2014,'Serie web, Fantascienza','Vic Mignogna, Fiona Vroom','X55Ac6oD6Sk'],
+      ['SpaceCamp',1986,'Avventura spaziale, Avventura','Kate Capshaw, Lea Thompson','OvNH3vzXGOc'],
+      ['Il pianeta del terrore (Galaxy of Terror)',1981,'Horror, Fantascienza','Edward Albert, Erin Moran','N6EFdJTHXvg'],
+      ['A Fire in the Sky',1978,'Catastrofico, Dramma','Richard Crenna, Elizabeth Ashley','cz0cujp3izA'],
+      ['Man in the Moon',1960,'Commedia, Fantascienza','Kenneth More, Shirley Anne Field','eOXrBIvt5XM'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','v0Nml7PeRdQ']
     ];
-    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo']);
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo','X55Ac6oD6Sk','OvNH3vzXGOc','N6EFdJTHXvg','cz0cujp3izA','eOXrBIvt5XM','v0Nml7PeRdQ']);
     const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
     return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
       id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,

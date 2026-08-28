@@ -4,6 +4,16 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 27 agosto 2026 — Sei video verificati e URL ripuliti
+
+- Rimossi prima della pubblicazione tutti i parametri temporali (`t=4022s`, `t=2538s`, `t=2303s`) e corretto il percorso `wach` in `watch`.
+- Aggiunti **Star Trek Continues: Lolani** (2014), **SpaceCamp** (1986), **Il pianeta del terrore / Galaxy of Terror** (1981), **A Fire in the Sky** (1978) e **Man in the Moon** (1960).
+- Sostituita la precedente copia di **The Cosmic Man** con la nuova versione restaurata `v0Nml7PeRdQ`, spostando il record aggiornato in fondo.
+- Riconosciuti come già presenti, senza duplicarli: **Flight to Mars**, **Battle Beyond the Stars** e **Cosmo 2000**.
+- Escluso `dlc17LcqAVs`: è un breve estratto/intervista su Tim Matheson e non un film.
+- Mantenute le Novità precedenti e aggiunti i sei record nuovi o aggiornati.
+- Catalogo aggiornato da **64 a 69 opere**.
+
 ### 26 agosto 2026 — Cosmo 2000
 
 - Verificato tramite YouTube oEmbed il video pubblico e incorporabile `7qnXIgPwNEo`, pubblicato da **Artflix - Film Classici**.
