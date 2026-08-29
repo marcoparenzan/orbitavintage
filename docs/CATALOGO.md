@@ -1,8 +1,8 @@
 ﻿# Catalogo cronologico — Orbita Vintage
 
-Elenco delle **69 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+Elenco delle **70 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
 
-Ultimo aggiornamento: **27 agosto 2026**.
+Ultimo aggiornamento: **28 agosto 2026**.
 
 ## Anni 1930
 - **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
@@ -20,7 +20,7 @@ Ultimo aggiornamento: **27 agosto 2026**.
 ## Anni 1950
 - **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
 - **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
-- **1950 — [Destination Moon](https://www.youtube.com/watch?v=UbRWcpLs9fw)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=t8sxUMOiP2M)**
 - **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
 - **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
 - **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
@@ -88,12 +88,13 @@ Ultimo aggiornamento: **27 agosto 2026**.
 - **2014 — [Star Trek Continues: Lolani](https://www.youtube.com/watch?v=X55Ac6oD6Sk)**
 - **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
 - **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+- **2020 — [2067 - Battaglia per il futuro](https://www.youtube.com/watch?v=pyFJpHaRm4A)**
 
 ---
 
 ## Nota sull'ordine di inserimento
 
-Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. L'ultimo record inserito è la nuova copia restaurata di **The Cosmic Man**. Gli URL pubblicati non contengono indici temporali.
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. Gli ultimi record elaborati sono **2067 - Battaglia per il futuro** e la nuova copia di **Destination Moon**, aggiunti fisicamente in fondo. Gli URL pubblicati non contengono indici temporali.
 
 ## Diritti
 

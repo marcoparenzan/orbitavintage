@@ -55,7 +55,6 @@
       ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
       ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
       ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
-      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','UbRWcpLs9fw'],
       ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI'],
       ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E'],
       ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
@@ -73,9 +72,11 @@
       ['Il pianeta del terrore (Galaxy of Terror)',1981,'Horror, Fantascienza','Edward Albert, Erin Moran','N6EFdJTHXvg'],
       ['A Fire in the Sky',1978,'Catastrofico, Dramma','Richard Crenna, Elizabeth Ashley','cz0cujp3izA'],
       ['Man in the Moon',1960,'Commedia, Fantascienza','Kenneth More, Shirley Anne Field','eOXrBIvt5XM'],
-      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','v0Nml7PeRdQ']
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','v0Nml7PeRdQ'],
+      ['2067 - Battaglia per il futuro',2020,'Post-apocalittico, Viaggi nel tempo','Kodi Smit-McPhee, Ryan Kwanten','pyFJpHaRm4A'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','t8sxUMOiP2M']
     ];
-    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo','X55Ac6oD6Sk','OvNH3vzXGOc','N6EFdJTHXvg','cz0cujp3izA','eOXrBIvt5XM','v0Nml7PeRdQ']);
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo','X55Ac6oD6Sk','OvNH3vzXGOc','N6EFdJTHXvg','cz0cujp3izA','eOXrBIvt5XM','v0Nml7PeRdQ','pyFJpHaRm4A','t8sxUMOiP2M']);
     const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
     return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
       id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,

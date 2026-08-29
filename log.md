@@ -4,6 +4,14 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 28 agosto 2026 — 2067 e nuova copia di Destination Moon
+
+- Verificati tramite YouTube oEmbed entrambi i video, pubblici e incorporabili.
+- Aggiunto **2067 - Battaglia per il futuro** (2020), con Kodi Smit-McPhee e Ryan Kwanten, dal canale **Moviedome IT**.
+- Riconosciuto **Destination Moon** (1950) come opera già catalogata: sostituita la precedente copia `UbRWcpLs9fw` con `t8sxUMOiP2M`, pubblicata da **FilmIsNow Movies Max**, senza creare duplicati.
+- I due record elaborati sono stati collocati in fondo al repository e aggiunti alle Novità già esistenti.
+- Catalogo aggiornato da **69 a 70 opere**.
+
 ### 27 agosto 2026 — Sei video verificati e URL ripuliti
 
 - Rimossi prima della pubblicazione tutti i parametri temporali (`t=4022s`, `t=2538s`, `t=2303s`) e corretto il percorso `wach` in `watch`.
@@ -70,7 +78,7 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ### 3 agosto 2026 — Interfaccia e pagine editoriali
 
-- Creati menu **I preferiti di Marco**, dossier su **Pattuglia Spaziale**, pagina **Canali YouTube** e pagina **Il pianeta proibito**.
+- Creati menu **I preferiti di Marco**, pagina **Canali YouTube**, dossier su **Pattuglia Spaziale** e pagina **Il pianeta proibito**.
 - Resa fissa la navigazione, organizzata la homepage in tab e completata la revisione mobile.
 - Mitigato YouTube Error 153 e aggiunti collegamenti a GitHub, Issue, RalfAI e sito personale.
 

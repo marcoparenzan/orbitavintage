@@ -38,3 +38,6 @@
 
 13. **Richiesta:** aggiungere i dieci URL YouTube forniti, eliminando gli indici temporali prima della pubblicazione.
     **Intervento previsto:** normalizzare gli URL (incluso `wach`), rimuovere tutti i parametri temporali, verificare disponibilità e duplicati, aggiungere in fondo i nuovi film mantenendo le Novità esistenti e sincronizzare catalogo e log.
+
+14. **Richiesta:** "https://www.youtube.com/watch?v=pyFJpHaRm4A, https://www.youtube.com/watch?v=t8sxUMOiP2M"
+    **Intervento previsto:** verificare i due video, identificarne metadati e duplicati, aggiungere in fondo i film validi mantenendo le Novità correnti e sincronizzare repository, catalogo e log.
