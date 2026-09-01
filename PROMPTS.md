@@ -41,3 +41,6 @@
 
 14. **Richiesta:** "https://www.youtube.com/watch?v=pyFJpHaRm4A, https://www.youtube.com/watch?v=t8sxUMOiP2M"
     **Intervento previsto:** verificare i due video, identificarne metadati e duplicati, aggiungere in fondo i film validi mantenendo le Novità correnti e sincronizzare repository, catalogo e log.
+
+15. **Richiesta:** "https://www.youtube.com/watch?v=epRyUAXWo9k, https://www.youtube.com/watch?v=cQWj26605gc, https://www.youtube.com/watch?v=SfBsLLsDyT4 — Puoi aggiungerli?"
+    **Intervento previsto:** verificare disponibilità, identità e duplicati dei tre video, aggiungere in fondo i film validi mantenendo le Novità correnti e sincronizzare repository, catalogo e log.

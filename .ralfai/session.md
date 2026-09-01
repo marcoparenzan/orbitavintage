@@ -43767,3 +43767,3291 @@ Aggiornati anche `docs/CATALOGO.md`, `log.md` e `PROMPTS.md`.
 
 ---
 
+### USER — 07:31:01
+
+https://www.youtube.com/watch?v=epRyUAXWo9k
+https://www.youtube.com/watch?v=cQWj26605gc
+https://www.youtube.com/watch?v=SfBsLLsDyT4
+Puoi aggiungerli?
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:31:03
+
+args: relativePath=PROMPTS.md
+result: # Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+4. **Richiesta:** "Nel file newfilms. ci sono nuovi film da aggiungere+"
+   **Intervento previsto:** individuare e leggere il file `newfilms`, verificare i link e i duplicati, aggiungere i film validi in fondo al repository come unico lotto Novità e sincronizzare catalogo e log.
+
+5. **Richiesta:** "Aggiungi questo https://www.youtube.co/watch?v=k801osUdBxI"
+   **Intervento previsto:** correggere il dominio YouTube, identificare e verificare il video, aggiungerlo in fondo come unico titolo Novità se valido e sincronizzare catalogo e log.
+
+6. **Richiesta:** "Puoi aggiungere? htps://www.youtube.com/watch?v=oatidpzLWI&list=PLb3T98jckitA2gZwW8Q3awTfQSg9mRVI&index=3, htps://www.youube.cm/wac?v=ACCdklsU4"
+   **Intervento previsto:** correggere i due URL malformati, verificare identità, disponibilità e duplicati dei video, aggiungere in fondo i film validi come nuovo lotto Novità e sincronizzare catalogo e changelog.
+
+7. **Richiesta:** "Aggiungi anche questo...https://www.youtube.com/watch?v=yc8AjjOQ_3E ma aggiungi ai new che ci sono, non spostarli"
+   **Intervento previsto:** verificare il video e i duplicati, aggiungerlo in fondo al repository e sommarlo agli ID già marcati Novità senza rimuovere o spostare quelli esistenti; sincronizzare catalogo e log.
+
+8. **Richiesta:** "Due nuovi film...in realtà lo stesso solo che sono lo stesso film, in taliano e in inglese: htps://www.youtube.com/watch?v=_pOuA7NTNj8 https://www.outube.com/watch?v=zDz2y97-CVk&t=4141s"
+   **Intervento previsto:** correggere entrambi gli URL, identificare il film e le due versioni linguistiche, modellarle come un’unica opera con due collegamenti video, preservare le Novità correnti e aggiornare catalogo e log.
+
+9. **Richiesta:** "Aggiungi questi film: https://www.youtube.com/watch?v=QHuG2RCvfo, https://www.youtube.comwatch?v=o4RwpqwCAps, https:/www.youtube.com/watch?v=PcfYBl_nn0&list=PL0e0v1z2u91z1rHNrYAF7zvMm1sFkils, htps://www.youtube.cm/watch?v=ckB0SPLd7o, htts://ww.youtub.com/watc?=9ru5d0oWaY"
+   **Intervento previsto:** normalizzare i cinque URL dai rispettivi ID, verificare disponibilità, metadati e duplicati, aggiungere in fondo i film validi preservando le Novità correnti e sincronizzare repository, catalogo e log.
+
+10. **Richiesta:** "https://www.youtube.com/watch?v=9ru5d0oWRaY, https://ww.youtube.com/watch?v=cHkB0PLd7o, http://www.youtube.com/wach?v=4uzBZSM1t-s, https://ww.youtube.com/watch?v=o4RwpqwCAps, https://www.youtub.com/watch?v=QHu6G2RCvfo"
+    **Intervento previsto:** correggere domini e percorso dei cinque URL, verificare metadati e duplicati, aggiungere in fondo i nuovi film validi mantenendo le Novità esistenti e sincronizzare catalogo e log.
+
+11. **Richiesta:** "cHkB0SPLd7o War Games"
+    **Intervento previsto:** verificare l’ID YouTube corretto e l’identità del film WarGames, aggiungerlo in fondo al repository mantenendo le Novità correnti e sincronizzare catalogo cronologico e log.
+
+12. **Richiesta:** "Puoi aggiungere questo film? https://www.youtube.com/watch?v=7qnXIgPwNEo"
+    **Intervento previsto:** verificare video, metadati e duplicati, aggiungere il film in fondo al repository e alle Novità correnti, quindi sincronizzare catalogo e log.
+
+13. **Richiesta:** aggiungere i dieci URL YouTube forniti, eliminando gli indici temporali prima della pubblicazione.
+    **Intervento previsto:** normalizzare gli URL (incluso `wach`), rimuovere tutti i parametri temporali, verificare disponibilità e duplicati, aggiungere in fondo i nuovi film mantenendo le Novità esistenti e sincronizzare catalogo e log.
+
+14. **Richiesta:** "https://www.youtube.com/watch?v=pyFJpHaRm4A, https://www.youtube.com/watch?v=t8sxUMOiP2M"
+    **Intervento previsto:** verificare i due video, identificarne metadati e duplicati, aggiungere in fondo i film validi mantenendo le Novità correnti e sincronizzare repository, catalogo e log.
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 07:31:15
+
+args: relativePath=PROMPTS.md, content=# Registro degli obiettivi
+
+1. **Richiesta:** "puoi aggiungere questi film? https:/www.youtube.com/watch?v=GaTrckJ0jBU, http://www.youtube.com/watch?v=i0PH4O6RcA8, https://www.youtube.comwatch?v=8P63B6SpWZo, https://www.youtube.com/watch?v=UEJmIqs5OY"
+   **Intervento previsto:** correggere e verificare i quattro URL YouTube, identificare i film, aggiungerli in fondo al catalogo come nuovo lotto e sincronizzare documentazione e log.
+
+2. **Richiesta:** "Aggiungi film: https://www.youtbe.com/watch?v=G2TyAvCx_8s&t=1s, https://www.youtube.com/watc?v=iqYpk5zGUxk&t4012s, https://www.youube.com/watch?v=fhyMqb8ahlM, https://www.youtube.com/wath?v=8Hy6iFOwBes, https://www.youtbe.com/watch?v=UJBAO42VPak"
+   **Intervento previsto:** normalizzare i cinque URL, verificare video e duplicati, aggiungere in fondo soltanto i film pubblici validi come nuovo lotto e aggiornare catalogo e log.
+
+3. **Richiesta:** "fai partire il web"
+   **Intervento previsto:** avviare il server statico locale per rendere disponibile l’anteprima del sito.
+
+4. **Richiesta:** "Nel file newfilms. ci sono nuovi film da aggiungere+"
+   **Intervento previsto:** individuare e leggere il file `newfilms`, verificare i link e i duplicati, aggiungere i film validi in fondo al repository come unico lotto Novità e sincronizzare catalogo e log.
+
+5. **Richiesta:** "Aggiungi questo https://www.youtube.co/watch?v=k801osUdBxI"
+   **Intervento previsto:** correggere il dominio YouTube, identificare e verificare il video, aggiungerlo in fondo come unico titolo Novità se valido e sincronizzare catalogo e log.
+
+6. **Richiesta:** "Puoi aggiungere? htps://www.youtube.com/watch?v=oatidpzLWI&list=PLb3T98jckitA2gZwW8Q3awTfQSg9mRVI&index=3, htps://www.youube.cm/wac?v=ACCdklsU4"
+   **Intervento previsto:** correggere i due URL malformati, verificare identità, disponibilità e duplicati dei video, aggiungere in fondo i film validi come nuovo lotto Novità e sincronizzare catalogo e changelog.
+
+7. **Richiesta:** "Aggiungi anche questo...https://www.youtube.com/watch?v=yc8AjjOQ_3E ma aggiungi ai new che ci sono, non spostarli"
+   **Intervento previsto:** verificare il video e i duplicati, aggiungerlo in fondo al repository e sommarlo agli ID già marcati Novità senza rimuovere o spostare quelli esistenti; sincronizzare catalogo e log.
+
+8. **Richiesta:** "Due nuovi film...in realtà lo stesso solo che sono lo stesso film, in taliano e in inglese: htps://www.youtube.com/watch?v=_pOuA7NTNj8 https://www.outube.com/watch?v=zDz2y97-CVk&t=4141s"
+   **Intervento previsto:** correggere entrambi gli URL, identificare il film e le due versioni linguistiche, modellarle come un’unica opera con due collegamenti video, preservare le Novità correnti e aggiornare catalogo e log.
+
+9. **Richiesta:** "Aggiungi questi film: https://www.youtube.com/watch?v=QHuG2RCvfo, https://www.youtube.comwatch?v=o4RwpqwCAps, https:/www.youtube.com/watch?v=PcfYBl_nn0&list=PL0e0v1z2u91z1rHNrYAF7zvMm1sFkils, htps://www.youtube.cm/watch?v=ckB0SPLd7o, htts://ww.youtub.com/watc?=9ru5d0oWaY"
+   **Intervento previsto:** normalizzare i cinque URL dai rispettivi ID, verificare disponibilità, metadati e duplicati, aggiungere in fondo i film validi preservando le Novità correnti e sincronizzare repository, catalogo e log.
+
+10. **Richiesta:** "https://www.youtube.com/watch?v=9ru5d0oWRaY, https://ww.youtube.com/watch?v=cHkB0PLd7o, http://www.youtube.com/wach?v=4uzBZSM1t-s, https://ww.youtube.com/watch?v=o4RwpqwCAps, https://www.youtub.com/watch?v=QHu6G2RCvfo"
+    **Intervento previsto:** correggere domini e percorso dei cinque URL, verificare metadati e duplicati, aggiungere in fondo i nuovi film validi mantenendo le Novità esistenti e sincronizzare catalogo e log.
+
+11. **Richiesta:** "cHkB0SPLd7o War Games"
+    **Intervento previsto:** verificare l’ID YouTube corretto e l’identità del film WarGames, aggiungerlo in fondo al repository mantenendo le Novità correnti e sincronizzare catalogo cronologico e log.
+
+12. **Richiesta:** "Puoi aggiungere questo film? https://www.youtube.com/watch?v=7qnXIgPwNEo"
+    **Intervento previsto:** verificare video, metadati e duplicati, aggiungere il film in fondo al repository e alle Novità correnti, quindi sincronizzare catalogo e log.
+
+13. **Richiesta:** aggiungere i dieci URL YouTube forniti, eliminando gli indici temporali prima della pubblicazione.
+    **Intervento previsto:** normalizzare gli URL (incluso `wach`), rimuovere tutti i parametri temporali, verificare disponibilità e duplicati, aggiungere in fondo i nuovi film mantenendo le Novità esistenti e sincronizzare catalogo e log.
+
+14. **Richiesta:** "https://www.youtube.com/watch?v=pyFJpHaRm4A, https://www.youtube.com/watch?v=t8sxUMOiP2M"
+    **Intervento previsto:** verificare i due video, identificarne metadati e duplicati, aggiungere in fondo i film validi mantenendo le Novità correnti e sincronizzare repository, catalogo e log.
+
+15. **Richiesta:** "https://www.youtube.com/watch?v=epRyUAXWo9k, https://www.youtube.com/watch?v=cQWj26605gc, https://www.youtube.com/watch?v=SfBsLLsDyT4 — Puoi aggiungerli?"
+    **Intervento previsto:** verificare disponibilità, identità e duplicati dei tre video, aggiungere in fondo i film validi mantenendo le Novità correnti e sincronizzare repository, catalogo e log.
+
+result: OK — written PROMPTS.md (5268 chars)
+
+---
+
+### TOOL — FileSystem.ListFiles — 07:31:18
+
+args: subdirectory=
+result: [DIR]  .git
+[FILE] .git\COMMIT_EDITMSG
+[FILE] .git\config
+[FILE] .git\description
+[FILE] .git\FETCH_HEAD
+[FILE] .git\HEAD
+[DIR]  .git\hooks
+[FILE] .git\hooks\applypatch-msg.sample
+[FILE] .git\hooks\commit-msg.sample
+[FILE] .git\hooks\fsmonitor-watchman.sample
+[FILE] .git\hooks\post-update.sample
+[FILE] .git\hooks\pre-applypatch.sample
+[FILE] .git\hooks\pre-commit.sample
+[FILE] .git\hooks\pre-merge-commit.sample
+[FILE] .git\hooks\pre-push.sample
+[FILE] .git\hooks\pre-rebase.sample
+[FILE] .git\hooks\pre-receive.sample
+[FILE] .git\hooks\prepare-commit-msg.sample
+[FILE] .git\hooks\push-to-checkout.sample
+[FILE] .git\hooks\sendemail-validate.sample
+[FILE] .git\hooks\update.sample
+[FILE] .git\index
+[DIR]  .git\info
+[FILE] .git\info\exclude
+[DIR]  .git\logs
+[FILE] .git\logs\HEAD
+[DIR]  .git\logs\refs
+[DIR]  .git\logs\refs\heads
+[FILE] .git\logs\refs\heads\main
+[DIR]  .git\logs\refs\remotes
+[DIR]  .git\logs\refs\remotes\origin
+[FILE] .git\logs\refs\remotes\origin\HEAD
+[FILE] .git\logs\refs\remotes\origin\main
+[DIR]  .git\objects
+[DIR]  .git\objects\01
+[FILE] .git\objects\01\00c0d553d29e7408183c2f1b9c844aba81f687
+[FILE] .git\objects\01\8fbe2d94cbf5c7e61d49fa352ebd5553e5ffcc
+[DIR]  .git\objects\02
+[FILE] .git\objects\02\54db4ac6ff202c67459a330949756113e42233
+[DIR]  .git\objects\03
+[FILE] .git\objects\03\3538c8de1b1559c3665ef20855b04dacf38f0f
+[FILE] .git\objects\03\b98db59437ec70096da2ec06da88c2eb15c1e3
+[DIR]  .git\objects\04
+[FILE] .git\objects\04\bbd5cb9d961083b6a09d0a3d8ea14506b5893f
+[FILE] .git\objects\04\d3f1af1a3765bab2dd1db490ede503d7cfc7db
+[DIR]  .git\objects\05
+[FILE] .git\objects\05\861ec6b82fa4594842380868bcb5a53429a391
+[FILE] .git\objects\05\b2c9d19d6fe7195931303c384ef037097d90f5
+[DIR]  .git\objects\06
+[FILE] .git\objects\06\c5f9ef72c8c27c5c4be074d308c6225820c987
+[DIR]  .git\objects\09
+[FILE] .git\objects\09\5eaa7e65eb3ff72dd2cc3223b4b1a020c15723
+[FILE] .git\objects\09\c251b627039b388dccf93cc8819939071127ca
+[DIR]  .git\objects\0c
+[FILE] .git\objects\0c\1717df412deb7be09079383e5448a47b4bb537
+[FILE] .git\objects\0c\8153fd7754d978b8b842bd2fafc924f1bed40a
+[FILE] .git\objects\0c\a7a8ff4a48c20ba0cdfd469d5843e292151d7e
+[DIR]  .git\objects\0d
+[FILE] .git\objects\0d\36f33ea084850a05c3f81bf516397245ea3779
+[FILE] .git\objects\0d\59d06d3255f5fcad51751fbb3123f7be6816a7
+[DIR]  .git\objects\0e
+[FILE] .git\objects\0e\255d60ee9a90dfffc71f8031201b2e85dde3f3
+[DIR]  .git\objects\11
+[FILE] .git\objects\11\faeb0e016e702d126bae225de8c1893097e2f6
+[DIR]  .git\objects\12
+[FILE] .git\objects\12\cac6647afd3bbd4d082a680732b83a12f3c163
+[DIR]  .git\objects\13
+[FILE] .git\objects\13\1e6fa66eef3c65b3694dd357bcc525ffcaa827
+[DIR]  .git\objects\14
+[FILE] .git\objects\14\92bdf9dc669f42b11dc3034c343c9aa6e7df3f
+[FILE] .git\objects\14\fa28bfd98ba1359ce6702cccdab8d91c7c4e2e
+[DIR]  .git\objects\16
+[FILE] .git\objects\16\d4650986b792629d563e83ab2e8a5ba2af70ff
+[FILE] .git\objects\16\ee9c5a5d1c283442a017bb7c7523ef0c6c2b76
+[FILE] .git\objects\16\ef5c0d14506da3c499fd70c19dfff4f9174909
+[DIR]  .git\objects\18
+[FILE] .git\objects\18\12e35532d34f766d052323115f1d998434c291
+[DIR]  .git\objects\1a
+[FILE] .git\objects\1a\1a54d4ba4104ad68fa5c6ca12d72383fd84c7c
+[FILE] .git\objects\1a\435d4ceccec5718a314af9ca2a3e6971722541
+[FILE] .git\objects\1a\5a17cc1dd40f445dce49e4b51df802ca89c811
+[FILE] .git\objects\1a\920b322a2a01b6f330cdfa2993ed33242cdf86
+[FILE] .git\objects\1a\c3da312e387aab0be96ea5638b0fadd831bf81
+[FILE] .git\objects\1a\d5db200294227aa2fac9d9cfeeb35c4cb1b12c
+[DIR]  .git\objects\1b
+[FILE] .git\objects\1b\764658c58b64dacb1a5cbcf79019204e188d6c
+[DIR]  .git\objects\1d
+[FILE] .git\objects\1d\288d5cf5252c4cdd3982191eba16024d6a74b3
+[DIR]  .git\objects\1e
+[FILE] .git\objects\1e\d90f50807e28cd9948c7aa3b28a0300af3e77e
+[DIR]  .git\objects\20
+[FILE] .git\objects\20\29d0a18d46dbe66ed47ad7fd6a81b592973338
+[FILE] .git\objects\20\5c015361d9fbb95655e4ff02a0e052aa1e66b2
+[DIR]  .git\objects\21
+[FILE] .git\objects\21\55e5115c9d58f4906b9c5a0813bd7a82a4acd9
+[DIR]  .git\objects\23
+[FILE] .git\objects\23\00c84df3ac78ca0de1bc03c4a3bd33d05b773f
+[FILE] .git\objects\23\3557f9c89e8a99843741e4e4b548c6fdc18604
+[DIR]  .git\objects\24
+[FILE] .git\objects\24\1802103dc3c5f3eedc579d89af7ed0b796f8f7
+[FILE] .git\objects\24\e9248e2ad2150fdf645a31c18011fa9b764d8d
+[DIR]  .git\objects\25
+[FILE] .git\objects\25\43f8bcd4b73dff243ce5dd91df66ea526e9af4
+[DIR]  .git\objects\26
+[FILE] .git\objects\26\62c18ba0b2dd9400bb8c60523e66c38c68244a
+[DIR]  .git\objects\27
+[FILE] .git\objects\27\0982d69ec9fdb39e3b424fc45a38f4de7cd0c3
+[FILE] .git\objects\27\0e7767e7af189b93792041c12630bb73dcba9d
+[FILE] .git\objects\27\ca6bbb523551795abce2d4ed36e708d24bdfbc
+[FILE] .git\objects\27\fea9fad84355840dfb884c179cca3da20db583
+[DIR]  .git\objects\28
+[FILE] .git\objects\28\3e01db55f69e7c2d420894d0c61abcaf3a8855
+[DIR]  .git\objects\2b
+[FILE] .git\objects\2b\5d86e7e46c7e20113dcaab2f7c15e4394b477c
+[FILE] .git\objects\2b\815c204e7c2dd3b106ee379fd9ca928b5dacac
+[DIR]  .git\objects\2c
+[FILE] .git\objects\2c\b71f590e4e6185035f0c8b6b85301171588fb0
+[DIR]  .git\objects\2e
+[FILE] .git\objects\2e\2bc6f21ad51bd65fd195afff33f01683c21c73
+[FILE] .git\objects\2e\2fa5c90f81fb1416553f12f45e1af433b7a8ac
+[FILE] .git\objects\2e\5369d83a183f012eaae87b8b1ff343dee27da5
+[FILE] .git\objects\2e\8c953eec8c71815677f3bf96227d48b77e44fa
+[FILE] .git\objects\2e\b015390c8f42e0b550f7c15d1305e41df293cf
+[DIR]  .git\objects\30
+[FILE] .git\objects\30\17b92e45cd105ab7d2f00d2d4a7a68f5757c03
+[DIR]  .git\objects\32
+[FILE] .git\objects\32\b6dc61e53ea908b65ae951189f77d73c1e9b45
+[FILE] .git\objects\32\dfd43a6e8b1cd0f36547449bd75b8702ea6645
+[DIR]  .git\objects\33
+[FILE] .git\objects\33\54942211a126fd9f27d786f1e40f95e6a3ab19
+[FILE] .git\objects\33\e302f00bb7801f69a158132e6ce012d56c5555
+[DIR]  .git\objects\35
+[FILE] .git\objects\35\9e7ad1cb0ec6be1914557fb93fd9bb4547b873
+[FILE] .git\objects\35\ba91c0690f2da02cf98f0006c321776d51061d
+[FILE] .git\objects\35\f50af5dbd2842fa7e3405f8adef125c4e5c17b
+[DIR]  .git\objects\36
+[FILE] .git\objects\36\1f5bd4c50da5a86859bfd2ef3f71a12c597ee3
+[FILE] .git\objects\36\b3f0e1c68d280654b9420b4b9b5d2f23c01b50
+[DIR]  .git\objects\37
+[FILE] .git\objects\37\3ce1e8110e9d59732038f2aaf53e025e68379a
+[DIR]  .git\objects\39
+[FILE] .git\objects\39\571d0ec5eb80711f44e3abd7601a383d67509b
+[FILE] .git\objects\39\8c0276ada185cd9794699bf73892e69ab3f766
+[FILE] .git\objects\39\c029a0362d91de477b3f1848178e973ba1697d
+[DIR]  .git\objects\3a
+[FILE] .git\objects\3a\97f0db52bcccd2f0ce8ae61c66d7fe6f251549
+[FILE] .git\objects\3a\c09a0765c296619c63f9548be72ca273963d1c
+[FILE] .git\objects\3a\f544ceac764860aa6c594517bc87b2dc96b651
+[DIR]  .git\objects\3d
+[FILE] .git\objects\3d\bc9efe2bcfa3b40466454bfb37dbeb84fb881b
+[DIR]  .git\objects\3e
+[FILE] .git\objects\3e\3524a9c59ffd9118d4bc2d19f36bca13d79c56
+[DIR]  .git\objects\3f
+[FILE] .git\objects\3f\d277fc11de096ecae99d736c811411b3692952
+[DIR]  .git\objects\40
+[FILE] .git\objects\40\0f252c52633116405890393f86eaf0178c51d4
+[FILE] .git\objects\40\4b28c2839ff53e806cb4283a61613f4234cf70
+[FILE] .git\objects\40\c1f9fa525cc7b41efcd024dd3b3cc42faaeae8
+[DIR]  .git\objects\41
+[FILE] .git\objects\41\563569fe473b8d699ea5f9b73c19345be65079
+[FILE] .git\objects\41\d9b094ed237eb9cbf35d6c8a3fc99693bb2b56
+[DIR]  .git\objects\42
+[FILE] .git\objects\42\8f7c0c18be79be1227505954b597d91c5be574
+[FILE] .git\objects\42\cfe622d0d5a9a22be1108da025edfa8ba5e8ad
+[DIR]  .git\objects\43
+[FILE] .git\objects\43\983153c1cc7351cefdb3843eb8ddb1b6645990
+[FILE] .git\objects\43\c16c49afcf8332de02fd3335019c11a9270856
+[DIR]  .git\objects\46
+[FILE] .git\objects\46\49b074a7716a577fab1aa72a1d3dc56a089282
+[DIR]  .git\objects\47
+[FILE] .git\objects\47\268ce26c10a762fa87d811e64c9f9d92e7224d
+[DIR]  .git\objects\49
+[FILE] .git\objects\49\6a9bab0fccb34130839f9b3de7f0108b61211c
+[FILE] .git\objects\49\a5c5e84eb356b28e0ab1c500c26f0e6945bf43
+[FILE] .git\objects\49\fcdc23bb00075ca72300088152a0d79346b0ce
+[DIR]  .git\objects\4c
+[FILE] .git\objects\4c\898b18c48b7d8952c9fa797e336d04d4ba8283
+[DIR]  .git\objects\4d
+[FILE] .git\objects\4d\73a440eb3f2ac9760ec0ba67bd10fb3c53546d
+[FILE] .git\objects\4d\a0de782f88d12531f1d927b91921b09dd8313c
+[DIR]  .git\objects\4f
+[FILE] .git\objects\4f\29e9ff61c4f8849dffa9a0fb80e673999455dd
+[DIR]  .git\objects\51
+[FILE] .git\objects\51\126eb8a1802f39b2a4981de805102de18b8d3f
+[FILE] .git\objects\51\73951aade062e8512425ad5c5130f65bd6c7fa
+[DIR]  .git\objects\53
+[FILE] .git\objects\53\245e0deea499b88b8d2ed5c81df4a5baa4a13b
+[DIR]  .git\objects\55
+[FILE] .git\objects\55\5cc0d51f420f469f2256ceea84e41f118338cc
+[DIR]  .git\objects\56
+[FILE] .git\objects\56\f1cd07c7bd9534111077bf701e12b49f4ad70e
+[DIR]  .git\objects\58
+[FILE] .git\objects\58\745d4a3e6a1ffdb525f1d36b7d7963b30757fb
+[DIR]  .git\objects\59
+[FILE] .git\objects\59\43648c4e3dc2d9b51dbfcf610113de614b819e
+[FILE] .git\objects\59\71e2364e986f668f8539ed37f64d1672a3e481
+[FILE] .git\objects\59\a7c185d56b07065efa3cbc19063f9d12370a97
+[FILE] .git\objects\59\ad9ee28978d17a51773d39ff4b42cb79ea3076
+[FILE] .git\objects\59\c17f7136cb9be1d7b73181892a8f931fc30a7d
+[DIR]  .git\objects\5a
+[FILE] .git\objects\5a\60417fe9016048d62b6e547b42453c3fa0f069
+[FILE] .git\objects\5a\6334f6f8b43f9e11156e6e672c41f2a2201a0f
+[FILE] .git\objects\5a\a9564d4242064196ee96ec0e97a3b6bc8160a4
+[DIR]  .git\objects\5b
+[FILE] .git\objects\5b\0e0011759ff77c971901b3c9e709b932aee805
+[FILE] .git\objects\5b\22c4f2c82d8768dfcdd28980a31d623a481adc
+[DIR]  .git\objects\5c
+[FILE] .git\objects\5c\f52b481ee9f81fbb619ed81e7ab73fb03875fc
+[DIR]  .git\objects\5d
+[FILE] .git\objects\5d\bfb5c77a8bb0bfab0b218cb4405b04ef545e6a
+[DIR]  .git\objects\5e
+[FILE] .git\objects\5e\d19aba49f77e0275514b9e0ecac727af8bce22
+[DIR]  .git\objects\5f
+[FILE] .git\objects\5f\7d5ebcedaf8c824409577cb71bb2beab670656
+[FILE] .git\objects\5f\a3fad0a41afab54cb5ec2ac0594b975c80776f
+[DIR]  .git\objects\60
+[FILE] .git\objects\60\4da7da6d9db1624e0c66d8cd41e5611aa3464f
+[FILE] .git\objects\60\d5b83f564903824f3ae86f964ece5978eb75eb
+[DIR]  .git\objects\61
+[FILE] .git\objects\61\31a693e6896b3a864529350c2a156676bc2032
+[DIR]  .git\objects\63
+[FILE] .git\objects\63\8d835665b83f9306b28044ad354e73a6b26492
+[DIR]  .git\objects\64
+[FILE] .git\objects\64\5d17fe5266ba01d5433c9d8e983665ace7197f
+[DIR]  .git\objects\65
+[FILE] .git\objects\65\2e0faa8a9389f8d9c5aabe23a7820c3ed21c60
+[DIR]  .git\objects\66
+[FILE] .git\objects\66\0de3fa693ebde5375c3dcd99f1b7396babba2a
+[FILE] .git\objects\66\7b3d4f068eb48fbd1c0bd639722fbb6976253b
+[DIR]  .git\objects\67
+[FILE] .git\objects\67\7d4f7a5511aabbdbe46eba84ee2e77b833341b
+[DIR]  .git\objects\68
+[FILE] .git\objects\68\c8072c2bf41f507222d62b7c01a0d6f04b5b1e
+[DIR]  .git\objects\69
+[FILE] .git\objects\69\88ebb9bf38172bfe2608df2a47020426acb5ff
+[FILE] .git\objects\69\b139f78e3dcfeb871551c0919b7c727182287e
+[DIR]  .git\objects\6a
+[FILE] .git\objects\6a\739c3a625c7718ce3d2ed782e48a3a9330515c
+[DIR]  .git\objects\6b
+[FILE] .git\objects\6b\26410a660ccc601e53a5a15cd06af76e6f07ee
+[FILE] .git\objects\6b\3f91d97a5d0d7467cb63bc77dfc90bbcf97b67
+[DIR]  .git\objects\6c
+[FILE] .git\objects\6c\320d17bd4d6fabaa2de9e19308a122025f1335
+[DIR]  .git\objects\6d
+[FILE] .git\objects\6d\026b3295f2b1b07a6d404cdf6be9427f182741
+[FILE] .git\objects\6d\c2cc7b3f5d53456b85783f591ccb69bddfcfdd
+[DIR]  .git\objects\6e
+[FILE] .git\objects\6e\d8645a3234341cd3316170e021c424f6ce15d8
+[DIR]  .git\objects\70
+[FILE] .git\objects\70\dbf34b6d6fd41e4d4e06d23ea9cbfba30f8dae
+[DIR]  .git\objects\71
+[FILE] .git\objects\71\463e7677e341e3c4fa246afa1b689a956cfad2
+[FILE] .git\objects\71\a51e4f5008ff1653f184d86d2d8aca9a1604bd
+[DIR]  .git\objects\72
+[FILE] .git\objects\72\e0747e195a45cc3c72ad362e77fd0307244269
+[DIR]  .git\objects\73
+[FILE] .git\objects\73\400e1fad2f4f412d0443111778700f9294887d
+[FILE] .git\objects\73\d21e9a957f9fa3f889c059b4d00078705a6a1e
+[DIR]  .git\objects\74
+[FILE] .git\objects\74\1f529a6b2e1b208735d139f8d91e0785c2e891
+[DIR]  .git\objects\7a
+[FILE] .git\objects\7a\d7c7b6d20d2e8119e027ef0aca0f452ee52ebd
+[FILE] .git\objects\7a\eefd854f0a886adf186291d4fdf0b9874a2f90
+[DIR]  .git\objects\7b
+[FILE] .git\objects\7b\c9597bc054a048dc1d17d3eeb3b9f623374ed4
+[FILE] .git\objects\7b\ff322e3d8bb9943bd5c7787898a9dcd2c1b2cf
+[DIR]  .git\objects\7c
+[FILE] .git\objects\7c\ce10ec82cee4bd8a1c40f10718a5b6709900af
+[DIR]  .git\objects\7d
+[FILE] .git\objects\7d\57f838200875f2f720555fa2dbab6338201724
+[FILE] .git\objects\7d\ec4d917353c88a80d9afb4a6a9ca7173eb778c
+[DIR]  .git\objects\7e
+[FILE] .git\objects\7e\1d7ad980367a59ce1753cef7b379d14288c8fa
+[FILE] .git\objects\7e\f8844b5cfca09e6edf32f1534b6298c08bdb7a
+[DIR]  .git\objects\81
+[FILE] .git\objects\81\926aa4d8eb6e417362205a8592dda4621642bf
+[FILE] .git\objects\81\a42527bd58a4fef7a32dc0224edddb83881031
+[DIR]  .git\objects\82
+[FILE] .git\objects\82\4c239fd79bd293026519cd38f835d22075a904
+[DIR]  .git\objects\83
+[FILE] .git\objects\83\6ac70542546554e0d7fbdcad40418ac1e3465f
+[FILE] .git\objects\83\75dc7b267986bc9efb68fada44cd4913f47f7f
+[DIR]  .git\objects\84
+[FILE] .git\objects\84\828c0ef8f58e31a9684a5ec64222db37d572dd
+[DIR]  .git\objects\86
+[FILE] .git\objects\86\4598bc92873737675c1cc226a1ad1109772227
+[DIR]  .git\objects\87
+[FILE] .git\objects\87\1d67da1950466be288ca73a8ce5e27ac5a28cf
+[DIR]  .git\objects\88
+[FILE] .git\objects\88\2621bdfd4a74b56d43ecd749caf402dd2e7f23
+[DIR]  .git\objects\89
+[FILE] .git\objects\89\ecbafb06b47bba156374c4bc314f889520ff53
+[DIR]  .git\objects\8a
+[FILE] .git\objects\8a\0bcdadad3741b1af6fb4e40a4bdb6291937b3d
+[DIR]  .git\objects\8b
+[FILE] .git\objects\8b\0a2f1edc33cd11a960fcec66b2a6f25e2031f0
+[FILE] .git\objects\8b\5de22ae0502d9b7a807fb0062e058a9f2f2b6b
+[DIR]  .git\objects\8e
+[FILE] .git\objects\8e\0e95dc163f6f9a64a9a2108457d3fb0c7c3cb5
+[DIR]  .git\objects\8f
+[FILE] .git\objects\8f\53ca2a50afdab6ca3b3134cc257ca5f8c52ee4
+[FILE] .git\objects\8f\cf27f2d2d20aa7885f4db529dba68ee0885ba2
+[DIR]  .git\objects\90
+[FILE] .git\objects\90\f96c64045db8e9eda3b4fd9e95d06ae5fb184a
+[DIR]  .git\objects\91
+[FILE] .git\objects\91\d33bc97238c1978ba21120495197c319f16b7e
+[DIR]  .git\objects\92
+[FILE] .git\objects\92\baf68fd06e260fd8128fe091a1d22ee9638703
+[DIR]  .git\objects\93
+[FILE] .git\objects\93\597259596c1a73ed043bf64e440ceae917506c
+[FILE] .git\objects\93\ca015d6034aa107e80b73d128d5973a2f83260
+[DIR]  .git\objects\94
+[FILE] .git\objects\94\cab20e665a1389cf23713ad57826d39d89be3e
+[DIR]  .git\objects\95
+[FILE] .git\objects\95\670280e5609613afb4e25c221607f0f9742169
+[DIR]  .git\objects\96
+[FILE] .git\objects\96\47ce729b6e4c5043b8cc50c4f9fcff2a128e80
+[FILE] .git\objects\96\57df5043fcbc03f7a86c2d58c5a23cb5a60020
+[FILE] .git\objects\96\fb383a6b4fd266022f93d2f7a8d5cda9ec773c
+[DIR]  .git\objects\99
+[FILE] .git\objects\99\2fe932f04ca092b6bf282fb45bce5b20c84ca1
+[DIR]  .git\objects\9d
+[FILE] .git\objects\9d\beacc2e061d9ebddad2fb6dea2ee2a3c5b58cf
+[DIR]  .git\objects\a0
+[FILE] .git\objects\a0\820439896206c3bc9bc2e99dd0666b85d014c1
+[DIR]  .git\objects\a1
+[FILE] .git\objects\a1\89ee4dd8516d9ba6a16f448d198055b305fea9
+[FILE] .git\objects\a1\b8df99adb0285c86ba59fee480d457e6b60923
+[FILE] .git\objects\a1\baed72c817b07e487237d218cf25373917203a
+[DIR]  .git\objects\a2
+[FILE] .git\objects\a2\2bc1ac48c0b732619b6ce0468e6dd6120ad745
+[FILE] .git\objects\a2\e8102f109108dd56ce7518bd746935f28d8324
+[DIR]  .git\objects\a3
+[FILE] .git\objects\a3\eade0701bbfa090171f5098ca9eb9f35a51f86
+[FILE] .git\objects\a3\ee2ea84d79590f0ab367ba0bbdaace37e56b3d
+[DIR]  .git\objects\a4
+[FILE] .git\objects\a4\a2ec8c3cf5ff502c77bbc66f6087b20c5e74c6
+[FILE] .git\objects\a4\a7fc48d32be6e1b6d1907dbc218b2994f64132
+[DIR]  .git\objects\a7
+[FILE] .git\objects\a7\177ee175649b48a054a08f7adb5c372da5c494
+[FILE] .git\objects\a7\5108d8d8eac0bc0493a3e2ea7ea17dd9bf1fd5
+[DIR]  .git\objects\a8
+[FILE] .git\objects\a8\3d2156ff444a2fdfb5308b281361173d04a690
+[DIR]  .git\objects\a9
+[FILE] .git\objects\a9\07a1b0054d5e92a6b47fede68276c2258f299e
+[DIR]  .git\objects\aa
+[FILE] .git\objects\aa\4750cdb8e4607d3483cd69f3b6dd6a3b629141
+[FILE] .git\objects\aa\69041b68892c418a8df1a7e847338b6bb8db14
+[DIR]  .git\objects\ab
+[FILE] .git\objects\ab\b31b40bbe56fd84dae274daceb967fd4b1c0f0
+[DIR]  .git\objects\ac
+[FILE] .git\objects\ac\7a4a7975e351b5373dcb46f2ce59c927e809b3
+[DIR]  .git\objects\ad
+[FILE] .git\objects\ad\7e4035e0a9db6279aa4320c3b0e81bd0ce941e
+[DIR]  .git\objects\ae
+[FILE] .git\objects\ae\d80a876a39eba4b3b8a06e7349ff43ad143b46
+[DIR]  .git\objects\b0
+[FILE] .git\objects\b0\18d3a0e0e92b1836e586cb6d760864774e8c79
+[FILE] .git\objects\b0\3c3bd7178c482c650133c1f9db1e719a7a8b1f
+[FILE] .git\objects\b0\62a7b9e41448283a38a4265d611f677fb51f15
+[FILE] .git\objects\b0\9d337f106bb6f0f6a0c3f98c221240711f019d
+[DIR]  .git\objects\b3
+[FILE] .git\objects\b3\41b8ecb6a91939e8adabf09e819102404e9873
+[FILE] .git\objects\b3\f77d2a64a6ce866ddc4d7bb99c53d6f0fb90c9
+[DIR]  .git\objects\b4
+[FILE] .git\objects\b4\fb3d7207f3df5e041e2faf232c1eec38da7dcf
+[DIR]  .git\objects\b5
+[FILE] .git\objects\b5\fc3e807cb967d7dfe798591da5c84ac3cdcac6
+[DIR]  .git\objects\ba
+[FILE] .git\objects\ba\02e914b05aeca9d0c30f4b449c2f9958a53dcd
+[DIR]  .git\objects\bb
+[FILE] .git\objects\bb\21417dd0270376548f0a5b3134634edefd822a
+[DIR]  .git\objects\bc
+[FILE] .git\objects\bc\162e142aa8e5a57b395aef3ac9aa5845d5072d
+[DIR]  .git\objects\be
+[FILE] .git\objects\be\93a354d8c97237a7866503c288b4128031168c
+[DIR]  .git\objects\bf
+[FILE] .git\objects\bf\bf33a0c7a8874e25dd980396966d0abc8108ef
+[DIR]  .git\objects\c0
+[FILE] .git\objects\c0\8dbe37e7951ac7b26f7cbb1313de7b0cfb03df
+[FILE] .git\objects\c0\a451bedeb0f24b4b608d7649a56bbe6a83a9c0
+[DIR]  .git\objects\c1
+[FILE] .git\objects\c1\5034fb8e00a63297794b352f9bd9c47488b26f
+[DIR]  .git\objects\c2
+[FILE] .git\objects\c2\a88039b462610a858d96a0d3a54c513528bfc3
+[DIR]  .git\objects\c3
+[FILE] .git\objects\c3\53d48f1d0ddbe039ed02b085b6a9c4858365ca
+[FILE] .git\objects\c3\91c1a453a4cd492cfc5db3a76beffb7fe271e1
+[DIR]  .git\objects\c4
+[FILE] .git\objects\c4\24c43dcf082d0c38bc9f4b329b18c0bd895f9d
+[FILE] .git\objects\c4\f75a3e93c23b59048b152106ee6f5c357b7420
+[DIR]  .git\objects\c7
+[FILE] .git\objects\c7\0986ef8cc89788fb22173c7d1c4981c3f73bdb
+[FILE] .git\objects\c7\27d7331aa38dc1d7e902ee78a9c45ac68742f3
+[DIR]  .git\objects\c8
+[FILE] .git\objects\c8\4c3179aec233f7f6d72ab0dbe92a3524f92029
+[DIR]  .git\objects\c9
+[FILE] .git\objects\c9\41a5a846a47ff81e92622ee3adff5d333e7663
+[DIR]  .git\objects\ca
+[FILE] .git\objects\ca\10a019915ba061d0d41973a1a63830f7370593
+[FILE] .git\objects\ca\26e4fbf3053f07a651c7e2a103d3b97e39d759
+[FILE] .git\objects\ca\53be77d95de897f2701879f08b97844f20d504
+[DIR]  .git\objects\cc
+[FILE] .git\objects\cc\1a0ef4f94f1c3d822c4ed716e1042a2f58cef1
+[FILE] .git\objects\cc\84f0ca05cb0efeae95d257c9d3ee6f7513f98f
+[DIR]  .git\objects\cd
+[FILE] .git\objects\cd\1ebc0ae2d7425888e27bd199e4ba9cdea5bf30
+[DIR]  .git\objects\ce
+[FILE] .git\objects\ce\30c62c1c180d6083972527fe6af67c01c47b27
+[FILE] .git\objects\ce\6140333e79f0b1ca14aa065a3d3449da277b5b
+[DIR]  .git\objects\cf
+[FILE] .git\objects\cf\7ccf48731f19f174bccb0957ffa8fdd855b4dc
+[DIR]  .git\objects\d0
+[FILE] .git\objects\d0\20691f4861a57cfaf71bc02e1c74a5da4a3b3c
+[FILE] .git\objects\d0\8c0c6b8e54f26c178175122f5e9dbf9f14a949
+[DIR]  .git\objects\d1
+[FILE] .git\objects\d1\d69dc0583b9c37b85501e3a38091a84d8d3e4a
+[DIR]  .git\objects\d3
+[FILE] .git\objects\d3\d8f6b45d096bbe6ab0417c37c8b60beeef67d2
+[DIR]  .git\objects\d4
+[FILE] .git\objects\d4\f8b9894b6e5207a86f5c7ba51adf1aa1ce8546
+[DIR]  .git\objects\d5
+[FILE] .git\objects\d5\2278b3f9b5943433608d6c90f3b4103763f1a1
+[FILE] .git\objects\d5\260dc635e9977a335c39cbeaec78a64276dd47
+[FILE] .git\objects\d5\31fbc178938200f7498775388b381db49516c3
+[FILE] .git\objects\d5\4d63a941898a5cb73c1cd8f793eea6c08e4ffb
+[FILE] .git\objects\d5\7d6fdcca8db2012548c50f9c0a41ee040d3f34
+[DIR]  .git\objects\d7
+[FILE] .git\objects\d7\7be9c7cb06071b9c5fc9876da42e20a897c874
+[DIR]  .git\objects\d8
+[FILE] .git\objects\d8\cb077647868cb671691aa516f390fa826b5942
+[FILE] .git\objects\d8\e2cbe004eed84920a5287e47b889077466d26d
+[DIR]  .git\objects\d9
+[FILE] .git\objects\d9\610b57d9c5c57df619591f1f861652df1e396d
+[FILE] .git\objects\d9\c11a39b5e2f0fe17dd1a3480cabc1f966d4931
+[DIR]  .git\objects\da
+[FILE] .git\objects\da\48d75aae865367503d5395f8f3d7d38dd0a4e7
+[DIR]  .git\objects\de
+[FILE] .git\objects\de\510716e35e25b0e8ed67c9408d93cb030a5ddc
+[FILE] .git\objects\de\9eda44a5f2bfaea9f38353e5ca0eedd5f5f6a6
+[DIR]  .git\objects\df
+[FILE] .git\objects\df\5252e7992f1801bb3b96f350be2c48a47b5f20
+[FILE] .git\objects\df\ad3d083c8274a451b485c856c61b1fea6a67e7
+[DIR]  .git\objects\e1
+[FILE] .git\objects\e1\03b988f4fcc88a7760632dc7f5a126659052f7
+[FILE] .git\objects\e1\40b4d84b5b60f42f2144b89b0f7f6933756595
+[DIR]  .git\objects\e2
+[FILE] .git\objects\e2\21d445c92725d7fa4971112169abcc9e575c88
+[DIR]  .git\objects\e3
+[FILE] .git\objects\e3\878480dc97e69c8466f37a0027e664602800de
+[DIR]  .git\objects\e4
+[FILE] .git\objects\e4\90cf4445bd8082a86ede1ba7a4d3f812ab0da9
+[FILE] .git\objects\e4\9cfeeacbc1b5278dcf58c6b1866b77243d2fc0
+[DIR]  .git\objects\e5
+[FILE] .git\objects\e5\0b71a1661a47da9bf3e413012851be1402207c
+[FILE] .git\objects\e5\9115176e3c0155bca58a7fdc0883577c4df94d
+[DIR]  .git\objects\e6
+[FILE] .git\objects\e6\71378a630ad2573f23c8548916909dc416eac6
+[DIR]  .git\objects\e7
+[FILE] .git\objects\e7\3eb5b953d7581ad5cc43e3b3fb37faff2ed2a5
+[DIR]  .git\objects\e9
+[FILE] .git\objects\e9\6d12f63dfd5ea4312df72f4870422c3c3a13a9
+[FILE] .git\objects\e9\c00ca2ea8a47274455c38d12238904d10cff3e
+[DIR]  .git\objects\ea
+[FILE] .git\objects\ea\7f480b6de008e3cf75cc981fb50bdc41cfeb21
+[DIR]  .git\objects\eb
+[FILE] .git\objects\eb\3d5b3fda69f234652b28a96b7825f174d16688
+[DIR]  .git\objects\ec
+[FILE] .git\objects\ec\0544a9563f59de44fd0f4468d7cc92887576f3
+[DIR]  .git\objects\ed
+[FILE] .git\objects\ed\77059395fd70a801d48c47f9b975909d361234
+[FILE] .git\objects\ed\f32e38d95472e79b1ba044776004d7660df113
+[DIR]  .git\objects\ee
+[FILE] .git\objects\ee\b5a031c2cece1550cb1e345cffbd3338d7dfef
+[FILE] .git\objects\ee\d75be5aed03e129aa062877a25138765331b86
+[DIR]  .git\objects\f0
+[FILE] .git\objects\f0\8c970f29a839e8c6cf113d320a96179f92ff74
+[DIR]  .git\objects\f1
+[FILE] .git\objects\f1\13a5df36cc1b3546a9d394f98ee05e0aee0c3b
+[FILE] .git\objects\f1\a67a6b63da77d6103581338ae7b3cf28f42673
+[DIR]  .git\objects\f4
+[FILE] .git\objects\f4\7203161bea0d2f55e733c43edf08c9c5c7ee3d
+[FILE] .git\objects\f4\b0eedc2b346ba91537d5d63f029df39eeb7e1d
+[DIR]  .git\objects\f7
+[FILE] .git\objects\f7\954178bc67f9c4f6bdfb9d4a1c088c822ec53b
+[FILE] .git\objects\f7\c5c15e87136128ce16d071eca443dcfbf3507c
+[DIR]  .git\objects\f8
+[FILE] .git\objects\f8\a5459dbb593506c1f0b6a9879df7a66915b90d
+[FILE] .git\objects\f8\f7c9578b16224fcecc96f926462c2d53f1c128
+[DIR]  .git\objects\fa
+[FILE] .git\objects\fa\a894e525940787ee99a2af523e20e015e58798
+[FILE] .git\objects\fa\f12cce2550ec20fbd48cbb0188cb4ae096bb52
+[DIR]  .git\objects\fc
+[FILE] .git\objects\fc\c0058dd07cbcd6ab52c40341b7671b9567200f
+[DIR]  .git\objects\fd
+[FILE] .git\objects\fd\2b99779ca99672bc5f7209741a36811ccf61c2
+[DIR]  .git\objects\ff
+[FILE] .git\objects\ff\b1a628d0aacaa82f99edcb08bef616e4c3e376
+[FILE] .git\objects\ff\f705c6a17f0f746d8cb03f36b8a51cda05703b
+[DIR]  .git\objects\info
+[DIR]  .git\objects\pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.idx
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.pack
+[FILE] .git\objects\pack\pack-1d269d09de1403eb3254021084b270418912437a.rev
+[FILE] .git\ORIG_HEAD
+[FILE] .git\packed-refs
+[DIR]  .git\refs
+[DIR]  .git\refs\heads
+[FILE] .git\refs\heads\main
+[DIR]  .git\refs\remotes
+[DIR]  .git\refs\remotes\origin
+[FILE] .git\refs\remotes\origin\HEAD
+[FILE] .git\refs\remotes\origin\main
+[DIR]  .git\refs\tags
+[DIR]  .github
+[DIR]  .github\workflows
+[FILE] .github\workflows\azure-static-web-apps-polite-forest-01433bd03.yml
+[FILE] .gitignore
+[DIR]  .ralfai
+[FILE] .ralfai\config.yaml
+[FILE] .ralfai\cost-history.jsonl
+[FILE] .ralfai\session.md
+[DIR]  docs
+[FILE] docs\CANALI.md
+[FILE] docs\CATALOGO.md
+[FILE] docs\ORION.md
+[FILE] docs\README.md
+[FILE] docs\UPDATE_WORKFLOW.md
+[FILE] LICENSE
+[DIR]  links
+[DIR]  links\__toadd__
+[FILE] links\(1) THEY CAME FROM BEYOND SPACE 🎬 Exclusive Full Sci-Fi Movie Premiere 🎬 English HD 2022 - YouTube.url
+[FILE] links\(1063) Leonard Nimoy’s Classic Sci-Fi Debut! - Zombies of the Stratosphere (1952) FULL MOVIE HD - YouTube.url
+[FILE] links\(1063) Tobor the Great 1954 Sci-Fi (colorized) - YouTube.url
+[FILE] links\(13) ITV Retro - YouTube.url
+[FILE] links\(1699) Meteor - Film Fantascienza Di Sean Connery Doppiato In Italiano - YouTube.url
+[FILE] links\(1717) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(1953) Frankenstein Meets the Space Monster (1965) - The Most Outrageous B-Movie Concept Ever Attempted- - YouTube.url
+[FILE] links\(1953) NEW HD RESTORATION 🍕Flight to Mars (1951) 🍕SCI-FI CLASSIC 🍕CAMERON MITCHELL🍕 FULL MOVIE - YouTube.url
+[FILE] links\(1960) Space： Above and Beyond 1995 E01&E02 Pilot Full Episode - YouTube.url
+[FILE] links\(2173) Viaggio Al Centro Del Tempo (1967) - YouTube.url
+[FILE] links\(2598) SPACEWALKER- IL TEMPO DEI PRIMI - Dai Produttori di Apollo 13 - Film Completo in Italiano - YouTube.url
+[FILE] links\(2615) Space-Age Sci-Fi - The Phantom Planet (Adventure, 1961) by William Marshall - Colorized Movie - YouTube.url
+[FILE] links\(2628) Battle of the Worlds (1961 Sci-Fi) An armed meteor is sent to destroy Earth... in 4K - YouTube.url
+[FILE] links\(2628) First Spaceship on Venus (1960 Sci-Fi) You are there... on man's most incredible journey! 4K - YouTube.url
+[FILE] links\(2628) The Atomic Brain (Sci-Fi, 1963) The Ultimate Experiment in Terror! Colorized HD Quality - YouTube.url
+[FILE] links\(2628) The Shape of Things to Come (1936 Sci-Fi) Directed by William Cameron Menzies - YouTube.url
+[FILE] links\(2628) Vincent Price - The Last Man on Earth (1964) Horror Movie directed by Ubaldo Ragona - Colorized - YouTube.url
+[FILE] links\(2631) The Aztec Mummy Against the Humanoid Robot 1958 (Horror, Sci-Fi) Directed by Rafael Portillo - YouTube.url
+[FILE] links\(2645) Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\(2658) Le avventure dell'astronave Orion 01 Aggressione dal Cosmo - YouTube.url
+[FILE] links\(2658) The Cosmic Man (1959) John Carradine, Bruce Bennett, Angela Greene - Sci-Fi Movie - YouTube.url
+[FILE] links\(2658) Thunderbirds Ep.4 - Terror in New York City - Full Episode - HD Remastered - YouTube.url
+[FILE] links\(2671) Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\(2682) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2682) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2682) Fire and Chaos Consume the Earth - SOLAR IMPACT - Sci-Fi, Action - Full Movie - YouTube.url
+[FILE] links\(2682) FIRST SPACESHIP ON VENUS (1960) - Full Movie - Space Sci-Fi Classic - YouTube.url
+[FILE] links\(2682) PHANTOM FROM SPACE (1953) - Full Movie - Sci-fi Horror Classic - YouTube.url
+[FILE] links\(2704) Battle Beyond the Sun 1959 (Adventure, Sci-Fi) Roger Corman - Movie - YouTube.url
+[FILE] links\(2704) Battle In Outer Space (1959 Sci-Fi) Space Wages War on Earth! Directed by Ishiro Honda - YouTube.url
+[FILE] links\(2704) DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\(2704) Patricia Laffan - Devil Girl from Mars (1954, Sci-Fi) Colorized Movie - Classic Sci-Fi - Subtitles - YouTube.url
+[FILE] links\(2704) Roger Corman - The Wasp Woman (1959) Susan Cabot - Horror, Sci-Fi - Full Movie, Subtitles - YouTube.url
+[FILE] links\(2704) War of the Satellites (Horror, 1958) Dick Miller, Susan Cabot, Richard Devon - Movie - YouTube.url
+[FILE] links\(2723) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(2738) KRONOS (1957) – The Giant Alien Machine That Eats Energy - Full Sci-Fi Movie - YouTube.url
+[FILE] links\(2738) Roger Corman - War of the Satellites 1958 (Thriller, Sci-Fi) Colorized Movie - YouTube.url
+[FILE] links\(2750) Colorized - First Man Into Space (1959) Bill Edwards, Marla Landi - Sci-Fi Movie - subtitles - YouTube.url
+[FILE] links\(2750) Creature from Galaxy 27 (1958) Alien Horror - Directed by Bernard L. Kowalski + Commentary - YouTube.url
+[FILE] links\(2750) Post World War II Sci-Fi - The Day The Earth Stood Still - Full Movie - YouTube.url
+[FILE] links\(2771) Earth vs the Flying Saucers 1956 Film in English, Hugh Marlowe, Joan Taylor, Donald Curtis - YouTube.url
+[FILE] links\(2771) HEINLEIN'S EARLY SCIENCE FICTION MOVIES - Destination Moon & Project Moon Base. - YouTube.url
+[FILE] links\(2771) ROCKETSHIP X-M 🎬 Exclusive Full Adventure Sci-Fi Movie Premiere 🎬 English HD 2025 - YouTube.url
+[FILE] links\(2771) Target Earth 1954 Film in English, Richard Denning, Kathleen Crowley, Virginia Grey - YouTube.url
+[FILE] links\(2771) THE BLOB 1958 starring Steve McQueen - YouTube.url
+[FILE] links\(3) Meteor - Film Catastrofico Doppiato In Italiano! - YouTube.url
+[FILE] links\(30) The Day the Sky Exploded (Sci-Fi, 1958) Paul Hubschmid, Madeleine Fischer - Movie, Subtitles - YouTube.url
+[FILE] links\(31) It Will Steal Your Body! The Brain from Planet Arous (1957, Sci-Fi) Directed by Nathan Juran - YouTube.url
+[FILE] links\(333) 🚀 Earth Star Voyager (1988) – Full Movie - Sci-Fi Adventure Classic 🌌 - YouTube.url
+[FILE] links\(39) Space Probe Taurus (1965) - FULL MOVIE - YouTube.url
+[FILE] links\(433) A 1960s Space Masterpiece- THE PHANTOM PLANET (Full Classic Film) - YouTube.url
+[FILE] links\(507) Battle Beyond the Stars - 1980 - George Peppard - Classic Sci-Fi Movie - YouTube.url
+[FILE] links\(521) DESTINATION MOON - The First Great Space Adventure - Full Free Sci-Fi Movie - YouTube.url
+[FILE] links\(536) Saturn 3 - 1980 - Kirk Douglas - Full Movie - YouTube.url
+[FILE] links\(577) 1966 - Terence Young's Triple Cross - MASTER-CRIMINAL! SUPER-SPY! AND ALL TRUE! - YouTube.url
+[FILE] links\(577) BALLE SPAZIALI e l’accordo SEGRETO con GEORGE LUCAS - YouTube.url
+[FILE] links\(577) IL MOSTRO DELL'ASTRONAVE - Film Completo in Italiano - Horror - YouTube.url
+[FILE] links\(577) ITA - HD - Segnali dal futuro - Knowing - con Nicolas Cage - Fantascienza - YouTube.url
+[FILE] links\(581) La 'cosa' da un altro mondo - Horror - Fantascienza - HD - Film completo in italiano - YouTube.url
+[FILE] links\(581) Un film cult degli anni ’50 che non si può scordare!! Un classico leggendario - Film di fantascienza - YouTube.url
+[FILE] links\(582) Capricorn One 1978 ITALIA ( Film Completo HD ) - YouTube.url
+[FILE] links\(582) I Conquistatori Della Luna (Fantascienza 1952) - YouTube.url
+[FILE] links\(582) L' Isola Sconosciuta (Fantascienza 1948) - YouTube.url
+[FILE] links\(582) Pattuglia Spaziale - Episodio 4 - I disertori - YouTube.url
+[FILE] links\(582) Peter Thomas und die Raumpatrouille - YouTube.url
+[FILE] links\(582) Una Missione negli Abissi Risveglia una Creatura Mostruosa - Film d'Avventura Completo in Italiano - YouTube.url
+[FILE] links\(706) I magnifici sette nello spazio - 1980 - Film completo in italiano - YouTube.url
+[FILE] links\(800) The Champions - TV Series (1968-1969) Ep. 26 - Full Circle (Enhanced and Upscaled to 1080p) - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Deadly Invasion🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(807) Voyage to the Bottom of the Sea 🐬🐬Thing From Inner Space🦑🦑 An Unforgettable Deep-Sea Adventure - YouTube.url
+[FILE] links\(867) BATMAN (1943) - 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(867) WAR OF THE SATELLITES (1958) - B&W 𝙁𝙪𝙡𝙡 𝙈𝙤𝙫𝙞𝙚 🎥 𝙃𝘿 - YouTube.url
+[FILE] links\(900) NEW 4K RESTORATION🍕 Gorgo (1961) FULL 4K SPECIAL EDITION - YouTube.url
+[FILE] links\(901) Spacecraft Heist Sparks A Spy’s Romantic Adventure - FREE MOVIE - YouTube.url
+[FILE] links\(901) Twilight Zone Cool Space Car - YouTube.url
+[FILE] links\(94) Atomic-Age Adventure- Missile to the Moon (1958) Directed by Richard E. Cunha - YouTube.url
+[FILE] links\(943) Earth vs. the Flying Saucers — From Beyond The Stars… They Attack! - The Best Classic Films #1080p - YouTube.url
+[FILE] links\13 Best Sci-Fi Films of the 1960s That Everyone Overlooked - YouTube.url
+[FILE] links\15 Greatest Sci-Fi Movies Ever Made In 1960s That Are Still Incredible Today - YouTube.url
+[FILE] links\15 Sci-Fi Movies From the '50s That Still Hold Up Today - YouTube.url
+[FILE] links\Commando Cody- Sky Marshal of the Universe (1953) Marathon TV Series chapters 1-12 - YouTube.url
+[FILE] links\DESTINATION MOON (1950) - Space Sci-Fi - Full Movie - YouTube.url
+[FILE] links\Flash Gordon Conquers the Universe (1940) Sci-Fi, Adventure - 12 Chapters - TV Serial Marathon - YouTube.url
+[FILE] links\Lunar She-Devils - Missile to the Moon 1958 - Colorized - Sci-Fi - Cult Movie - Subtitles - YouTube.url
+[FILE] links\Missile to the Moon 1958 - Sci-Fi, Drama - Richard Travis, Cathy Downs, K.T. Stevens - Subtitles - YouTube.url
+[FILE] log.md
+[FILE] newfilms
+[FILE] PROMPTS.md
+[FILE] README.md
+[DIR]  src
+[DIR]  src\assets
+[DIR]  src\assets\forbiddenplanet
+[FILE] src\assets\forbiddenplanet\5f09ba4e46d6141a95c9ebc1_Forbidden_Planet_Krell_lab_SMALL.jpeg
+[FILE] src\assets\forbiddenplanet\5f09ba4ece6fe3d7fe3d79aa_Forbidden_Planet_Krell_MachinebestC.png
+[FILE] src\assets\forbiddenplanet\image-w1280.webp
+[FILE] src\assets\forbiddenplanet\images (1).jpg
+[FILE] src\assets\forbiddenplanet\images (2).jpg
+[FILE] src\assets\forbiddenplanet\images (3).jpg
+[FILE] src\assets\forbiddenplanet\images.jpg
+[FILE] src\assets\forbiddenplanet\qd2e2HirVELvSKukcphg6n.jpg
+[FILE] src\assets\forbiddenplanet\s-l400.jpg
+[FILE] src\assets\forbiddenplanet\u148.jpg
+[FILE] src\assets\Forbiddenplanetposter.jpg
+[FILE] src\canali-youtube.html
+[FILE] src\il-pianeta-proibito.html
+[FILE] src\index.html
+[DIR]  src\js
+[FILE] src\js\Catalog.js
+[FILE] src\js\ChannelDirectory.js
+[FILE] src\js\channels.js
+[FILE] src\js\favorite.js
+[FILE] src\js\FavoriteFilmPage.js
+[FILE] src\js\FavoriteLink.js
+[FILE] src\js\FavoriteMenu.js
+[FILE] src\js\favorites.js
+[FILE] src\js\FilmCard.js
+[FILE] src\js\FilmRepository.js
+[FILE] src\js\FilmShelf.js
+[FILE] src\js\ForbiddenPlanetGallery.js
+[FILE] src\js\HomeTabs.js
+[FILE] src\js\IssueInvitation.js
+[FILE] src\js\KrellCivilization.js
+[FILE] src\js\LinkedInProfile.js
+[FILE] src\js\main.js
+[FILE] src\js\MarcoParenzanLink.js
+[FILE] src\js\orion.js
+[FILE] src\js\OrionEpisodeRepository.js
+[FILE] src\js\OrionSeriesPage.js
+[FILE] src\js\PlayerModal.js
+[FILE] src\js\PosterArtwork.js
+[FILE] src\js\RalfAILink.js
+[FILE] src\js\ResponsiveLayout.js
+[FILE] src\js\StickyHeader.js
+[FILE] src\js\YouTubeChannel.js
+[FILE] src\preferiti.html
+[FILE] src\raumpatrouille-orion.html
+
+---
+
+### TOOL — Web.FetchUrl — 07:31:19
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=epRyUAXWo9k&format=json
+result: {"title":"NEW HD RESTORATION\ud83c\udf55 Target Earth (1954) COLD WAR SCI-FI\ud83c\udf55 FULL MOVIE","author_name":"PizzaFlix","author_url":"https://www.youtube.com/@PizzaFLIX","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/epRyUAXWo9k/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/epRyUAXWo9k?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022NEW HD RESTORATION\ud83c\udf55 Target Earth (1954) COLD WAR SCI-FI\ud83c\udf55 FULL MOVIE\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 07:31:19
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=cQWj26605gc&format=json
+result: {"title":"The Final Countdown | USS Nimitz Time Travel | Full Movie","author_name":"Free Movies By CONtv","author_url":"https://www.youtube.com/@FreeMoviesByCONtv","type":"video","height":113,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/cQWj26605gc/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022113\u0022 src=\u0022https://www.youtube.com/embed/cQWj26605gc?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022The Final Countdown | USS Nimitz Time Travel | Full Movie\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — Web.FetchUrl — 07:31:19
+
+args: url=https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=SfBsLLsDyT4&format=json
+result: {"title":"\ud835\udc0b\ud835\udc0e\ud835\udc12\ud835\udc13 \ud835\udc08\ud835\udc0d \ud835\udc12\ud835\udc0f\ud835\udc00\ud835\udc02\ud835\udc04 BLU-RAY \u0022Invaders From The Fifth Dimension\u0022","author_name":"Retro Sci-Fi Channel \ud83c\uddfa\ud83c\uddf8 ","author_url":"https://www.youtube.com/@RetroSciFiChannel","type":"video","height":150,"width":200,"version":"1.0","provider_name":"YouTube","provider_url":"https://www.youtube.com/","thumbnail_height":360,"thumbnail_width":480,"thumbnail_url":"https://i.ytimg.com/vi/SfBsLLsDyT4/hqdefault.jpg","html":"\u003ciframe width=\u0022200\u0022 height=\u0022150\u0022 src=\u0022https://www.youtube.com/embed/SfBsLLsDyT4?feature=oembed\u0022 frameborder=\u00220\u0022 allow=\u0022accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\u0022 referrerpolicy=\u0022strict-origin-when-cross-origin\u0022 allowfullscreen title=\u0022\ud835\udc0b\ud835\udc0e\ud835\udc12\ud835\udc13 \ud835\udc08\ud835\udc0d \ud835\udc12\ud835\udc0f\ud835\udc00\ud835\udc02\ud835\udc04 BLU-RAY \u0026quot;Invaders From The Fifth Dimension\u0026quot;\u0022\u003e\u003c/iframe\u003e"}
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:31:24
+
+args: relativePath=docs/UPDATE_WORKFLOW.md
+result: # Procedura di aggiornamento del catalogo
+
+Questa checklist è la memoria operativa persistente di Orbita Vintage. Deve essere riletta ogni volta che Marco fornisce nuovi nomi o collegamenti da aggiungere.
+
+## Regole fondamentali
+
+1. **Non riordinare fisicamente `rows`.** La posizione in `src/js/FilmRepository.js` rappresenta l'ordine storico di inserimento.
+2. **Aggiungere sempre in fondo.** Anche se un film è più vecchio degli altri, il suo nuovo record va in coda.
+3. **Un solo lotto “Novità”.** Quando arriva un nuovo lotto, tutti i precedenti smettono di essere nuovi e `newIds` deve contenere soltanto gli ID appena aggiunti.
+4. **Non inventare disponibilità.** Un video privato, rimosso, non incorporabile o dubbio va segnalato e non presentato come funzionante.
+5. **Tenere sincronizzati sito e documentazione.** `FilmRepository.js`, `docs/CATALOGO.md` e `log.md` devono descrivere lo stesso catalogo.
+
+## Checklist per ogni nuovo titolo
+
+### 1. Interpretazione e verifica
+
+- Correggere refusi evidenti nei titoli e nei protocolli URL, per esempio `htps://` → `https://`.
+- Se viene fornito un URL, estrarre e verificare l'ID YouTube.
+- Provare YouTube oEmbed quando possibile per controllare titolo, disponibilità e canale.
+- Controllare che l'ID e il titolo non siano già presenti nel repository.
+- Controllare separatamente se il proprietario consente l'incorporamento: un link funzionante non garantisce che il player embedded sia autorizzato.
+- Se il collegamento non è verificabile automaticamente, dichiararlo senza sostenere che sia sicuramente funzionante.
+
+### 2. Raccolta dei metadati
+
+Per ogni film determinare:
+
+- titolo corretto;
+- anno dell'opera;
+- uno o più generi coerenti con quelli già usati;
+- protagonisti principali;
+- ID del video YouTube;
+- eventuale scelta manuale `featured`.
+
+I collegamenti YouTube, Wikipedia e IMDb vengono derivati dal repository. Verificare comunque che le ricerche generate siano sensate.
+
+### 3. Aggiornamento di `FilmRepository.js`
+
+- Aggiungere ogni nuovo record **alla fine** dell'array `rows`.
+- Non spostare i record esistenti per anno o titolo.
+- Sostituire `newIds` con l'insieme degli ID del nuovo lotto.
+- Lasciare invariato `featuredIds`, salvo richiesta di Marco o necessità dovuta a una rimozione.
+- Se un titolo viene rimosso, cancellarlo anche da `newIds` e `featuredIds`.
+
+Formato corrente del record:
+
+```js
+['Titolo', 1956, 'Genere, Altro genere', 'Interprete, Interprete', 'youtubeId']
+```
+
+### 4. Aggiornamento del catalogo Markdown
+
+Aggiornare `docs/CATALOGO.md`:
+
+- inserire il titolo nella sezione del decennio corretto;
+- mantenere l'ordinamento per anno all'interno del documento;
+- aggiungere il link YouTube completo;
+- aggiornare data e numero totale dei titoli;
+- aggiornare la nota sull'ultimo inserimento, se necessario.
+
+Il catalogo Markdown è cronologico per anno; il repository JavaScript resta invece ordinato per inserimento.
+
+### 5. Aggiornamento del log
+
+Aggiungere in cima alla cronologia di `log.md` data, titoli aggiunti/rimossi/sostituiti, URL corretti, variazioni ai film in evidenza e nuovo totale.
+
+### 6. Controllo tecnico
+
+- Rileggere i file modificati.
+- Controllare virgole, parentesi, import/export e ID duplicati.
+- Verificare che `newIds` contenga soltanto il lotto corrente.
+- Verificare che repository e catalogo Markdown siano sincronizzati.
+- Avviare il server statico e controllare homepage, schede, ricerca e player.
+- Controllare il player anche sul dominio pubblico: YouTube Error 153 può dipendere dall'assenza del referrer o dalle policy di hosting.
+- Non impostare sul sito `Referrer-Policy: no-referrer`; il player usa `strict-origin-when-cross-origin`.
+- Conservare sempre il fallback “Apri su YouTube”, perché il proprietario può disabilitare l'incorporamento.
+
+## Rimozione o sostituzione di un video
+
+Quando Marco segnala un video privato o non funzionante:
+
+- se non esiste un'alternativa, rimuovere il titolo dal repository e dal catalogo Markdown;
+- se viene fornita un'alternativa, rimuovere il vecchio record e aggiungere il nuovo **in fondo**;
+- aggiornare `newIds` se la sostituzione deve essere presentata come novità;
+- aggiornare `featuredIds` se conteneva il vecchio ID;
+- registrare l'operazione in `log.md`.
+
+## File da controllare sempre
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `README.md`, solo quando cambiano struttura, funzioni o istruzioni
+- `docs/README.md`, solo quando cambia il flusso operativo
+
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:31:24
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico è l'ordine di inserimento: aggiungere sempre in fondo.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI'],
+      ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E'],
+      ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
+        { label: 'Italiano', videoId: 'zDz2y97-CVk' },
+        { label: 'English', videoId: '_pOuA7NTNj8' }
+      ]],
+      ['Outpost In Space',1959,'Serie TV, Avventura spaziale','Interpreti non dichiarati','o4RwpqwCAps'],
+      ['Cat-Women of the Moon',1953,'Fantascienza, Avventura','Sonny Tufts, Victor Jory','9ru5d0oWRaY'],
+      ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
+      ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
+      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o'],
+      ['Cosmo 2000 - Battaglie negli spazi stellari',1978,'Fantascienza, Azione','John Richardson, Yanti Somer','7qnXIgPwNEo'],
+      ['Star Trek Continues: Lolani',2014,'Serie web, Fantascienza','Vic Mignogna, Fiona Vroom','X55Ac6oD6Sk'],
+      ['SpaceCamp',1986,'Avventura spaziale, Avventura','Kate Capshaw, Lea Thompson','OvNH3vzXGOc'],
+      ['Il pianeta del terrore (Galaxy of Terror)',1981,'Horror, Fantascienza','Edward Albert, Erin Moran','N6EFdJTHXvg'],
+      ['A Fire in the Sky',1978,'Catastrofico, Dramma','Richard Crenna, Elizabeth Ashley','cz0cujp3izA'],
+      ['Man in the Moon',1960,'Commedia, Fantascienza','Kenneth More, Shirley Anne Field','eOXrBIvt5XM'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','v0Nml7PeRdQ'],
+      ['2067 - Battaglia per il futuro',2020,'Post-apocalittico, Viaggi nel tempo','Kodi Smit-McPhee, Ryan Kwanten','pyFJpHaRm4A'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','t8sxUMOiP2M']
+    ];
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo','X55Ac6oD6Sk','OvNH3vzXGOc','N6EFdJTHXvg','cz0cujp3izA','eOXrBIvt5XM','v0Nml7PeRdQ','pyFJpHaRm4A','t8sxUMOiP2M']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      versions: versions || [{ label: 'Video', videoId }],
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:31:24
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco delle **70 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+
+Ultimo aggiornamento: **28 agosto 2026**.
+
+## Anni 1930
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=t8sxUMOiP2M)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1953 — [Cat-Women of the Moon](https://www.youtube.com/watch?v=9ru5d0oWRaY)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [La morte viene dallo spazio](https://www.youtube.com/watch?v=yc8AjjOQ_3E)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=v0Nml7PeRdQ)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+- **1959 — [Outpost In Space](https://www.youtube.com/watch?v=o4RwpqwCAps)**
+
+## Anni 1960
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1960 — [Man in the Moon](https://www.youtube.com/watch?v=eOXrBIvt5XM)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Viaggio al centro del tempo](https://www.youtube.com/watch?v=QHu6G2RCvfo)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1967 — [Captain Scarlet: Point 783](https://www.youtube.com/watch?v=4uzBZSM1t-s)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1978 — [Cosmo 2000 - Battaglie negli spazi stellari](https://www.youtube.com/watch?v=7qnXIgPwNEo)**
+- **1978 — [A Fire in the Sky](https://www.youtube.com/watch?v=cz0cujp3izA)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1981 — [Il pianeta del terrore (Galaxy of Terror)](https://www.youtube.com/watch?v=N6EFdJTHXvg)**
+- **1983 — [WarGames](https://www.youtube.com/watch?v=cHkB0SPLd7o)** *(YouTube Movies; disponibilità e condizioni possono variare)*
+- **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
+- **1986 — [SpaceCamp](https://www.youtube.com/watch?v=OvNH3vzXGOc)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2014 — [Star Trek Continues: Lolani](https://www.youtube.com/watch?v=X55Ac6oD6Sk)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+- **2020 — [2067 - Battaglia per il futuro](https://www.youtube.com/watch?v=pyFJpHaRm4A)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. Gli ultimi record elaborati sono **2067 - Battaglia per il futuro** e la nuova copia di **Destination Moon**, aggiunti fisicamente in fondo. Gli URL pubblicati non contengono indici temporali.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:31:24
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri vanno aggiunti in cima alla cronologia.
+
+## Cronologia
+
+### 28 agosto 2026 — 2067 e nuova copia di Destination Moon
+
+- Verificati tramite YouTube oEmbed entrambi i video, pubblici e incorporabili.
+- Aggiunto **2067 - Battaglia per il futuro** (2020), con Kodi Smit-McPhee e Ryan Kwanten, dal canale **Moviedome IT**.
+- Riconosciuto **Destination Moon** (1950) come opera già catalogata: sostituita la precedente copia `UbRWcpLs9fw` con `t8sxUMOiP2M`, pubblicata da **FilmIsNow Movies Max**, senza creare duplicati.
+- I due record elaborati sono stati collocati in fondo al repository e aggiunti alle Novità già esistenti.
+- Catalogo aggiornato da **69 a 70 opere**.
+
+### 27 agosto 2026 — Sei video verificati e URL ripuliti
+
+- Rimossi prima della pubblicazione tutti i parametri temporali (`t=4022s`, `t=2538s`, `t=2303s`) e corretto il percorso `wach` in `watch`.
+- Aggiunti **Star Trek Continues: Lolani** (2014), **SpaceCamp** (1986), **Il pianeta del terrore / Galaxy of Terror** (1981), **A Fire in the Sky** (1978) e **Man in the Moon** (1960).
+- Sostituita la precedente copia di **The Cosmic Man** con la nuova versione restaurata `v0Nml7PeRdQ`, spostando il record aggiornato in fondo.
+- Riconosciuti come già presenti, senza duplicarli: **Flight to Mars**, **Battle Beyond the Stars** e **Cosmo 2000**.
+- Escluso `dlc17LcqAVs`: è un breve estratto/intervista su Tim Matheson e non un film.
+- Mantenute le Novità precedenti e aggiunti i sei record nuovi o aggiornati.
+- Catalogo aggiornato da **64 a 69 opere**.
+
+### 26 agosto 2026 — Cosmo 2000
+
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `7qnXIgPwNEo`, pubblicato da **Artflix - Film Classici**.
+- Aggiunto in fondo **Cosmo 2000 - Battaglie negli spazi stellari** (1978), diretto da Alfonso Brescia, con John Richardson e Yanti Somer.
+- Mantenute tutte le Novità correnti e aggiunto il nuovo film al gruppo.
+- Catalogo aggiornato da **63 a 64 opere**.
+
+### 24 agosto 2026 — WarGames
+
+- Verificato l'ID completo `cHkB0SPLd7o`: YouTube oEmbed lo identifica come **WarGames** (1983), pubblicato da YouTube Movies.
+- Aggiunto in fondo con Matthew Broderick e Ally Sheedy e mantenute tutte le Novità precedenti.
+- Segnalato nel catalogo che disponibilità e condizioni di visione possono variare per paese e account.
+- Catalogo aggiornato da **62 a 63 opere**.
+
+### 24 agosto 2026 — Cat-Women, Captain Scarlet e Viaggio al centro del tempo
+
+- Aggiunti **Cat-Women of the Moon** (1953) e **Captain Scarlet: Point 783** (1967).
+- Sostituita la precedente copia di **Journey to the Center of Time** con **Viaggio al centro del tempo**.
+- `Outpost In Space` era già presente; l'ID incompleto `cHkB0PLd7o` non era stato aggiunto.
+- Catalogo aggiornato da **60 a 62 opere**.
+
+### 24 agosto 2026 — Outpost In Space
+
+- Aggiunto **Outpost In Space** (1959); non aggiunti quattro ID incompleti.
+- Catalogo aggiornato da **59 a 60 opere**.
+
+### 15 agosto 2026 — Giochi stellari in due lingue
+
+- Aggiunto **Giochi stellari (The Last Starfighter)** (1984) con versioni italiana e inglese.
+- Catalogo aggiornato da **58 a 59 opere**.
+
+### 8 agosto 2026 — La morte viene dallo spazio
+
+- Sostituita la vecchia copia di **The Day the Sky Exploded** con **La morte viene dallo spazio**. Totale invariato a **58 titoli**.
+
+### 8 agosto 2026 — Link incompleti
+
+- Verificati `oatidpzLWI` e `ACCdklsU4`: non aggiunti.
+
+### 6 agosto 2026 — Film non identificato e importazione
+
+- Aggiunto un film non identificato (`k801osUdBxI`).
+- Importati 10 titoli da `newfilms` e aggiornate tre copie.
+- Catalogo portato a **58 titoli**.
+
+### 5 agosto 2026 — Nuovi serial e film
+
+- Aggiunti serial e film; aggiornate le copie di **Kronos** e **Project Moonbase**.
+- Catalogo portato a **47 titoli**.
+
+### 4 agosto 2026 — Identità e collegamenti
+
+- Aggiunto `marcoparenzan.it` nell'intestazione e aggiornati i crediti.
+
+### 3 agosto 2026 — Interfaccia e pagine editoriali
+
+- Creati menu **I preferiti di Marco**, pagina **Canali YouTube**, dossier su **Pattuglia Spaziale** e pagina **Il pianeta proibito**.
+- Resa fissa la navigazione, organizzata la homepage in tab e completata la revisione mobile.
+- Mitigato YouTube Error 153 e aggiunti collegamenti a GitHub, Issue, RalfAI e sito personale.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player e link Wikipedia/IMDb.
+
+## Procedura
+
+La checklist completa per gli aggiornamenti è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+---
+
+### TOOL — Web.FetchUrl — 07:31:24
+
+args: url=https://en.wikipedia.org/wiki/Target_Earth_(film)
+result: <!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Target Earth (film) - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"d3435d8f-1ab5-40ec-b3fb-19155812d07c","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Target_Earth_(film)","wgTitle":"Target Earth (film)","wgCurRevisionId":1369272289,"wgRevisionId":1369272289,"wgArticleId":14265334,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description matches Wikidata","Use mdy dates from February 2026","Use American English from January 2025","All Wikipedia articles written in American English","Template film date with 1 release date","1954 films","1954 directorial debut films","American science fiction films","Venus in film","Allied Artists films","Films scored by Paul Dunlap","American black-and-white films","1954 English-language films","1954 American films","Films based on science fiction short stories","English-language science fiction films","1954 science fiction films"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Target_Earth_(film)","wgRelevantArticleId":14265334,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}},"namespaces":[0,4]},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditForceShowCaptcha":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgMediaViewerMobileBeta":false,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":10000,"wgParsoidHtmlVersion":"2.8.0","parsermigration-parsoid":true,"wgPageAssessments":{"Film":{"class":"Start","importance":""},"Film/American cinema":{"class":"Start","importance":""},"Project-independent assessment":{"class":"Start","importance":""},"Science Fiction":{"class":"Start","importance":"Low"}},"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]},"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgULSLanguageSelectorV2Enabled":true,"wgWikibaseItemId":"Q7685860","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgPersonalDashboardMenuVisible":false};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.cite.parsoid.styles":"ready","ext.cite.styles":"ready","mediawiki.skinning.content.parsoid":"ready","ext.wikimediamessages.styles":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready"};RLPAGEMODULES=["ext.cite.ux-enhancements","site","mediawiki.page.ready","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","ext.testKitchen","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.quicksurveys.init"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.parsoid.styles%7Cext.cite.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cmediawiki.skinning.content.parsoid%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.47.0-wmf.17">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Target_Earth_poster_1954.jpg/960px-Target_Earth_poster_1954.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail">
+<meta property="og:image:width" content="809">
+<meta property="og:image:height" content="1200">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Target Earth (film) - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=Target_Earth_(film)&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/Target_Earth_(film)">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Target_Earth_film rootpage-Target_Earth_film skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"   >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin" aria-label="Move Main menu to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin" aria-label="Hide Main menu">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search cdx-button__icon"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"   >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Target+Earth+%28film%29" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Target+Earth+%28film%29" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out vector-user-links-dropdown--collapsible"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"   >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart cdx-button__icon"></span>
+
+<span>Donate</span></a>
+</li>
+<li id="pt-createaccount" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Target+Earth+%28film%29" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span>Create account</span></a>
+</li>
+<li id="pt-login" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Target+Earth+%28film%29" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn cdx-button__icon"></span>
+
+<span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin" aria-label="Move Contents to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin" aria-label="Hide Contents">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Plot"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Plot">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Plot</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Plot-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Cast"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Cast">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Cast</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Cast-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Production"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Production">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Production</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Production-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Reception"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Reception">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Reception</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Reception-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-References"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#References">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>References</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-References-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle References subsection</span>
+			</button>
+		
+		<ul id="toc-References-sublist" class="vector-toc-list">
+			<li id="toc-Notes"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Notes">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.1</span>
+					<span>Notes</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Notes-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Citations"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Citations">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.2</span>
+					<span>Citations</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Citations-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Bibliography"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Bibliography">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.3</span>
+					<span>Bibliography</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Bibliography-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"   >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><i>Target Earth</i> (film)</h1>
+			
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector"  aria-label="5 languages" aria-description="Go to an article in another language. Available in 5 languages"  >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-5" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">5 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-cy mw-list-item"><a href="https://cy.wikipedia.org/wiki/Target_Earth" title="Target Earth – Welsh" lang="cy" hreflang="cy" data-title="Target Earth" data-language-autonym="Cymraeg" data-language-local-name="Welsh" class="interlanguage-link-target"><span>Cymraeg</span></a></li><li class="interlanguage-link interwiki-de mw-list-item"><a href="https://de.wikipedia.org/wiki/Target_Earth_(1954)" title="Target Earth (1954) – German" lang="de" hreflang="de" data-title="Target Earth (1954)" data-language-autonym="Deutsch" data-language-local-name="German" class="interlanguage-link-target"><span>Deutsch</span></a></li><li class="interlanguage-link interwiki-fa mw-list-item"><a href="https://fa.wikipedia.org/wiki/%D9%87%D8%AF%D9%81_%D8%B2%D9%85%DB%8C%D9%86" title="هدف زمین – Persian" lang="fa" hreflang="fa" data-title="هدف زمین" data-language-autonym="فارسی" data-language-local-name="Persian" class="interlanguage-link-target"><span>فارسی</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Objectif_Terre" title="Objectif Terre – French" lang="fr" hreflang="fr" data-title="Objectif Terre" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-ro mw-list-item"><a href="https://ro.wikipedia.org/wiki/Target_Earth_(film)" title="Target Earth (film) – Romanian" lang="ro" hreflang="ro" data-title="Target Earth (film)" data-language-autonym="Română" data-language-local-name="Romanian" class="interlanguage-link-target"><span>Română</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q7685860#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-nstab-main" class="selected mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Target_Earth_(film)" title="View the content page [c]" accesskey="c" class=""><span>Article</span></a>
+</li>
+<li id="ca-talk" class="mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Talk:Target_Earth_(film)" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t" class=""><span>Talk</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"    >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+			    
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view" class="selected mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/wiki/Target_Earth_(film)" class=""><span>Read</span></a>
+</li>
+<li id="ca-edit" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Target_Earth_(film)&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span>Edit</span></a>
+</li>
+<li id="ca-history" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Target_Earth_(film)&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+			</nav>
+
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"   >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-verticalEllipsis mw-ui-icon-wikimedia-verticalEllipsis cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin" aria-label="Move Tools to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin" aria-label="Hide Tools">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet vector-has-collapsible-items"  >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view-more" class="selected mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/wiki/Target_Earth_(film)" class=""><span class="vector-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye cdx-button__icon"></span>
+
+<span>Read</span></a>
+</li>
+<li id="ca-edit-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Target_Earth_(film)&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span class="vector-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit cdx-button__icon"></span>
+
+<span>Edit</span></a>
+</li>
+<li id="ca-history-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Target_Earth_(film)&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span class="vector-icon mw-ui-icon-history mw-ui-icon-wikimedia-history cdx-button__icon"></span>
+
+<span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Target_Earth_(film)" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Target_Earth_(film)" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Target_Earth_(film)&amp;oldid=1369272289" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Target_Earth_(film)&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Target_Earth_%28film%29&amp;id=1369272289&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTarget_Earth_%28film%29"><span>Get shortened URL</span></a></li><li class="mw-list-item"><a href="/w/index.php?title=Target_Earth_(film)&amp;useparsoid=0"><span>Switch to legacy parser</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Target_Earth_%28film%29&amp;action=show-download-screen" title="Download this page as a PDF file"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="/w/index.php?title=Target_Earth_(film)&amp;printable=yes" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li class="wb-otherproject-link wb-otherproject-wikiquote mw-list-item"><a href="https://en.wikiquote.org/wiki/Target_Earth_(film)" hreflang="en"><span>Wikiquote</span></a></li><li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q7685860" title="Structured data on this page hosted by Wikidata [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin" aria-label="Move Appearance to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin" aria-label="Hide Appearance">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikipedia, the free encyclopedia</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.0.0-alpha21" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div class="shortdescription nomobile noexcerpt noprint searchaux" style="display:none" about="#mwt1" typeof="mw:Transclusion" id="mwAg" data-mw='{"parts":[{"template":{"target":{"wt":"Short description","href":"./Template:Short_description"},"params":{"1":{"wt":"1954 science fiction film"}},"i":0}}]}'>1954 science fiction film</div><span class="mw-empty-elt" about="#mwt1"><link rel="mw:PageProp/Category" href="./Category:Articles_with_short_description"/><link rel="mw:PageProp/Category" href="./Category:Short_description_matches_Wikidata"/></span>
+<p class="mw-empty-elt" id="mwAw"><span typeof="mw:Nowiki mw:Transclusion" about="#mwt2" id="mwBA" data-mw='{"parts":[{"template":{"target":{"wt":"Use mdy dates","href":"./Template:Use_mdy_dates"},"params":{"date":{"wt":"February 2026"}},"i":0}}]}'></span><link rel="mw:PageProp/Category" href="./Category:Use_mdy_dates_from_February_2026" about="#mwt2" id="mwBQ"/>
+<span typeof="mw:Nowiki mw:Transclusion" about="#mwt3" id="mwBg" data-mw='{"parts":[{"template":{"target":{"wt":"Use American English","href":"./Template:Use_American_English"},"params":{"date":{"wt":"January 2025"}},"i":0}}]}'></span><link rel="mw:PageProp/Category" href="./Category:Use_American_English_from_January_2025" about="#mwt3"/><link rel="mw:PageProp/Category" href="./Category:All_Wikipedia_articles_written_in_American_English" about="#mwt3" id="mwBw"/></p>
+<span class="mw-empty-elt" about="#mwt4" typeof="mw:Transclusion" id="mwCA" data-mw='{"parts":[{"template":{"target":{"wt":"Infobox film\n","href":"./Template:Infobox_film"},"params":{"name":{"wt":"Target Earth"},"image":{"wt":"Target Earth poster 1954.jpg"},"caption":{"wt":"Theatrical release poster"},"director":{"wt":"Sherman A. Rose"},"producer":{"wt":"[[Herman Cohen]]"},"screenplay":{"wt":"{{plainlist|\n* [[James H. Nicholson]]\n* Wyott Ordung\n* William Raynor\n}}"},"story":{"wt":"\"Deadly City\" by [[Paul W. Fairman]]&lt;ref>Warren, Bill. Keep Watching The Skies, American Science Fiction Movies of the Fifties, Vol I: 1950–1957. pg. 434. Jefferson, North Carolina: McFarland &amp; Company, 1982. ISBN 0-89950-032-3.&lt;/ref>"},"starring":{"wt":"{{plainlist|\n* [[Richard Denning]]\n* [[Kathleen Crowley]]\n* [[Virginia Grey]]\n* [[Richard Reeves (actor)|Richard Reeves]]\n* Robert Roark\n* Mort Marshall\n}}"},"music":{"wt":"Paul Dunlap"},"cinematography":{"wt":"Guy Roe"},"editing":{"wt":"Sherman A. Rose"},"studio":{"wt":"Abtcon Pictures, Inc."},"distributor":{"wt":"[[Allied Artists Pictures Corporation]]"},"released":{"wt":"{{Film date|1954|11|07}}"},"runtime":{"wt":"75 minutes"},"country":{"wt":"United States"},"language":{"wt":"English"},"budget":{"wt":"$85,000&lt;ref name=\"TCM review\">Stafford, Jeff. [https://web.archive.org/web/20110910214636/http://www.tcm.com/tcmdb/title/92356/Target-Earth/#articles-reviews \"Video Reviews: &apos;Target Earth&apos;.\"] &apos;&apos;Turner Classic Movies&apos;&apos;. Retrieved: April 7, 2015.&lt;/ref>"}},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r1358620234" typeof="mw:Extension/templatestyles" about="#mwt5" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Infobox/styles.css"},"body":{"extsrc":""}}'>@media(min-width:640px){.mw-parser-output .infobox{margin-left:1em;float:right;clear:right;width:22em}}.mw-parser-output .infobox-subbox{padding:0;border:none;margin:-3px;width:auto;min-width:100%;font-size:100%;clear:none;float:none;background-color:transparent;color:inherit}.mw-parser-output .infobox-3cols-child{margin:-3px}.mw-parser-output .infobox .navbar{font-size:100%}.mw-parser-output .infobox-hiddenrow,body.skin--responsive.skin--responsive .mw-parser-output .infobox .infobox-hiddenrow{display:none}@media screen{html.skin-theme-clientpref-night .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media(min-width:640px){body.skin--responsive .mw-parser-output .infobox-table{display:table!important}body.skin--responsive .mw-parser-output .infobox-table>caption{display:table-caption!important}body.skin--responsive .mw-parser-output .infobox-table>tbody{display:table-row-group}body.skin--responsive .mw-parser-output .infobox-table th,body.skin--responsive .mw-parser-output .infobox-table td{padding-left:inherit;padding-right:inherit}}</style></span><table class="infobox vevent" about="#mwt4" id="mwCQ"><tbody><tr><th colspan="2" class="infobox-above summary" style="font-size: 125%; font-style: italic;">Target Earth</th></tr><tr><td colspan="2" class="infobox-image"><span class="mw-default-size" typeof="mw:File/Frameless"><a href="https://en.wikipedia.org/wiki/File:Target_Earth_poster_1954.jpg" class="mw-file-description"><img resource="https://en.wikipedia.org/wiki/File:Target_Earth_poster_1954.jpg" src="//upload.wikimedia.org/wikipedia/commons/thumb/2/23/Target_Earth_poster_1954.jpg/250px-Target_Earth_poster_1954.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/2/23/Target_Earth_poster_1954.jpg/500px-Target_Earth_poster_1954.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x" data-file-width="1327" data-file-height="1969" data-file-type="bitmap" height="371" width="250" class="mw-file-element mw-file-upright" style="--mw-file-upright: 1"/></a></span><div class="infobox-caption">Theatrical release poster</div></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Directed by</th><td class="infobox-data">Sherman A. Rose</td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Screenplay by</th><td class="infobox-data"><span class="mw-empty-elt"><style data-mw-deduplicate="TemplateStyles:r1126788409" typeof="mw:Extension/templatestyles" about="#mwt6" data-mw='{"name":"templatestyles","attrs":{"src":"Plainlist/styles.css"}}'>.mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0}</style></span><div class="plainlist ">
+<ul><li><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/James_H._Nicholson" title="James H. Nicholson">James H. Nicholson</a></li>
+<li>Wyott Ordung</li>
+<li>William Raynor</li></ul>
+
+</div></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Story by</th><td class="infobox-data">"Deadly City" by <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Paul_W._Fairman" title="Paul W. Fairman">Paul W. Fairman</a><sup about="#mwt7" class="mw-ref reference" id="cite_ref-1" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-1"}}'><a href="#cite_note-1" id="mwCg"><span class="mw-reflink-text" id="mwCw"><span class="cite-bracket" id="mwDA">[</span>1<span class="cite-bracket" id="mwDQ">]</span></span></a></sup></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Produced by</th><td class="infobox-data"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Herman_Cohen" title="Herman Cohen">Herman Cohen</a></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Starring</th><td class="infobox-data"><span class="mw-empty-elt"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1126788409" about="#mwt9" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"Plainlist/styles.css"}}'/></span><div class="plainlist ">
+<ul><li><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Richard_Denning" title="Richard Denning">Richard Denning</a></li>
+<li><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Kathleen_Crowley" title="Kathleen Crowley">Kathleen Crowley</a></li>
+<li><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Virginia_Grey" title="Virginia Grey">Virginia Grey</a></li>
+<li><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Richard_Reeves_(actor)" title="Richard Reeves (actor)">Richard Reeves</a></li>
+<li>Robert Roark</li>
+<li>Mort Marshall</li></ul>
+
+</div></td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; padding-right: 0.65em;">Cinematography</th><td class="infobox-data">Guy Roe</td></tr><tr><th scope="row" class="infobox-label" style="white-space: nowrap; pad
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 07:31:25
+
+args: url=https://en.wikipedia.org/wiki/The_Final_Countdown_(film)
+result: <!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>The Final Countdown (film) - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"0d81c205-5198-48f2-8603-22413202e877","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"The_Final_Countdown_(film)","wgTitle":"The Final Countdown (film)","wgCurRevisionId":1371177974,"wgRevisionId":1371177974,"wgArticleId":187616,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description matches Wikidata","Use mdy dates from February 2026","Use American English from January 2025","All Wikipedia articles written in American English","Template film date with 1 release date","Webarchive template wayback links","Rotten Tomatoes ID same as Wikidata","Rotten Tomatoes template using name parameter","1980 films","1980s science fiction war films","American aviation films","American alternate history films","American science fiction war films","Bryna Productions films","Films directed by Don Taylor","Films produced by Kirk Douglas","Films scored by John Scott (composer)","Films set in 1941","Films set in 1980","Films set on ships","Films about the attack on Pearl Harbor","Seafaring films","1980s films about time travel","United Artists films","World War II aviation films","Films about the United States Navy","Films about the United States Navy in World War II","Works about the Pacific War","Films set on aircraft carriers","1980 English-language films","1980 American films","Films with screenplays by David Ambrose","Films with screenplays by Gerry Davis (screenwriter)","Films with screenplays by Thomas Hunter (actor)","Films produced by Peter Douglas","Films produced by Lloyd Kaufman","1980 science fiction films","English-language science fiction war films","American films about time travel","Films set in Florida"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"The_Final_Countdown_(film)","wgRelevantArticleId":187616,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}},"namespaces":[0,4]},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditForceShowCaptcha":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgMediaViewerMobileBeta":false,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":30000,"wgParsoidHtmlVersion":"2.8.0","parsermigration-parsoid":true,"wgPageAssessments":{"Aviation":{"class":"C","importance":""},"Film":{"class":"C","importance":""},"Film/American cinema":{"class":"C","importance":""},"Film/War films":{"class":"C","importance":""},"Military history":{"class":"C","importance":""},"Military history/North American military history task force":{"class":"C","importance":""},"Military history/United States military history task force":{"class":"C","importance":""},"Military history/War films task force":{"class":"C","importance":""},"Military history/World War II task force":{"class":"C","importance":""},"Project-independent assessment":{"class":"C","importance":""},"Science Fiction":{"class":"C","importance":"Mid"}},"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]},"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgULSLanguageSelectorV2Enabled":true,"wgWikibaseItemId":"Q503033","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgPersonalDashboardMenuVisible":false};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.cite.parsoid.styles":"ready","ext.cite.styles":"ready","mediawiki.skinning.content.parsoid":"ready","ext.wikimediamessages.styles":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","jquery.makeCollapsible.styles":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready"};RLPAGEMODULES=["ext.cite.ux-enhancements","mediawiki.page.media","site","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","ext.testKitchen","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.quicksurveys.init"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.parsoid.styles%7Cext.cite.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cjquery.makeCollapsible.styles%7Cmediawiki.skinning.content.parsoid%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.47.0-wmf.17">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/en/2/28/Final_countdown_1980.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail_unscaled">
+<meta property="og:image:width" content="770">
+<meta property="og:image:height" content="1200">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="The Final Countdown (film) - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=The_Final_Countdown_(film)&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/The_Final_Countdown_(film)">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-The_Final_Countdown_film rootpage-The_Final_Countdown_film skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"   >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin" aria-label="Move Main menu to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin" aria-label="Hide Main menu">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search cdx-button__icon"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"   >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=The+Final+Countdown+%28film%29" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=The+Final+Countdown+%28film%29" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out vector-user-links-dropdown--collapsible"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"   >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart cdx-button__icon"></span>
+
+<span>Donate</span></a>
+</li>
+<li id="pt-createaccount" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=The+Final+Countdown+%28film%29" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span>Create account</span></a>
+</li>
+<li id="pt-login" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=The+Final+Countdown+%28film%29" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn cdx-button__icon"></span>
+
+<span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin" aria-label="Move Contents to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin" aria-label="Hide Contents">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Plot"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Plot">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Plot</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Plot-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Cast"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Cast">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Cast</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Cast-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Production"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Production">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Production</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Production-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle Production subsection</span>
+			</button>
+		
+		<ul id="toc-Production-sublist" class="vector-toc-list">
+			<li id="toc-Aircraft_appearing_in_the_production"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Aircraft_appearing_in_the_production">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">3.1</span>
+					<span>Aircraft appearing in the production</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Aircraft_appearing_in_the_production-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-Release"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Release">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Release</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Release-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle Release subsection</span>
+			</button>
+		
+		<ul id="toc-Release-sublist" class="vector-toc-list">
+			<li id="toc-Home_media"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Home_media">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">4.1</span>
+					<span>Home media</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Home_media-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-Reception"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Reception">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>Reception</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Reception-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle Reception subsection</span>
+			</button>
+		
+		<ul id="toc-Reception-sublist" class="vector-toc-list">
+			<li id="toc-Critical_reception"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Critical_reception">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.1</span>
+					<span>Critical reception</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Critical_reception-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Box_office"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Box_office">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.2</span>
+					<span>Box office</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Box_office-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-Awards"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Awards">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>Awards</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Awards-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-See_also"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#See_also">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>See also</span>
+			</div>
+		</a>
+		
+		<ul id="toc-See_also-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Notes"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Notes">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">8</span>
+				<span>Notes</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Notes-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-References"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#References">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">9</span>
+				<span>References</span>
+			</div>
+		</a>
+		
+		<ul id="toc-References-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Sources"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Sources">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">10</span>
+				<span>Sources</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Sources-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">11</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"   >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><i>The Final Countdown</i> (film)</h1>
+			
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector"  aria-label="24 languages" aria-description="Go to an article in another language. Available in 24 languages"  >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-24" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">24 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-an mw-list-item"><a href="https://an.wikipedia.org/wiki/The_Final_Countdown_(cinta)" title="The Final Countdown (cinta) – Aragonese" lang="an" hreflang="an" data-title="The Final Countdown (cinta)" data-language-autonym="Aragonés" data-language-local-name="Aragonese" class="interlanguage-link-target"><span>Aragonés</span></a></li><li class="interlanguage-link interwiki-cs mw-list-item"><a href="https://cs.wikipedia.org/wiki/Tajemn%C3%A1_z%C3%A1%C5%99e_nad_Pacifikem" title="Tajemná záře nad Pacifikem – Czech" lang="cs" hreflang="cs" data-title="Tajemná záře nad Pacifikem" data-language-autonym="Čeština" data-language-local-name="Czech" class="interlanguage-link-target"><span>Čeština</span></a></li><li class="interlanguage-link interwiki-de mw-list-item"><a href="https://de.wikipedia.org/wiki/Der_letzte_Countdown" title="Der letzte Countdown – German" lang="de" hreflang="de" data-title="Der letzte Countdown" data-language-autonym="Deutsch" data-language-local-name="German" class="interlanguage-link-target"><span>Deutsch</span></a></li><li class="interlanguage-link interwiki-es mw-list-item"><a href="https://es.wikipedia.org/wiki/El_final_de_la_cuenta_atr%C3%A1s" title="El final de la cuenta atrás – Spanish" lang="es" hreflang="es" data-title="El final de la cuenta atrás" data-language-autonym="Español" data-language-local-name="Spanish" class="interlanguage-link-target"><span>Español</span></a></li><li class="interlanguage-link interwiki-eu mw-list-item"><a href="https://eu.wikipedia.org/wiki/The_Final_Countdown_(filma)" title="The Final Countdown (filma) – Basque" lang="eu" hreflang="eu" data-title="The Final Countdown (filma)" data-language-autonym="Euskara" data-language-local-name="Basque" class="interlanguage-link-target"><span>Euskara</span></a></li><li class="interlanguage-link interwiki-fa mw-list-item"><a href="https://fa.wikipedia.org/wiki/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86_%D8%B4%D9%85%D8%A7%D8%B1%D8%B4_%D9%85%D8%B9%DA%A9%D9%88%D8%B3_(%D9%81%DB%8C%D9%84%D9%85)" title="آخرین شمارش معکوس (فیلم) – Persian" lang="fa" hreflang="fa" data-title="آخرین شمارش معکوس (فیلم)" data-language-autonym="فارسی" data-language-local-name="Persian" class="interlanguage-link-target"><span>فارسی</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Nimitz,_retour_vers_l%27enfer" title="Nimitz, retour vers l&#039;enfer – French" lang="fr" hreflang="fr" data-title="Nimitz, retour vers l&#039;enfer" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-hu mw-list-item"><a href="https://hu.wikipedia.org/wiki/V%C3%A9gs%C5%91_visszasz%C3%A1ml%C3%A1l%C3%A1s" title="Végső visszaszámlálás – Hungarian" lang="hu" hreflang="hu" data-title="Végső visszaszámlálás" data-language-autonym="Magyar" data-language-local-name="Hungarian" class="interlanguage-link-target"><span>Magyar</span></a></li><li class="interlanguage-link interwiki-id mw-list-item"><a href="https://id.wikipedia.org/wiki/The_Final_Countdown_(film)" title="The Final Countdown (film) – Indonesian" lang="id" hreflang="id" data-title="The Final Countdown (film)" data-language-autonym="Bahasa Indonesia" data-language-local-name="Indonesian" class="interlanguage-link-target"><span>Bahasa Indonesia</span></a></li><li class="interlanguage-link interwiki-it mw-list-item"><a href="https://it.wikipedia.org/wiki/Countdown_dimensione_zero" title="Countdown dimensione zero – Italian" lang="it" hreflang="it" data-title="Countdown dimensione zero" data-language-autonym="Italiano" data-language-local-name="Italian" class="interlanguage-link-target"><span>Italiano</span></a></li><li class="interlanguage-link interwiki-ja mw-list-item"><a href="https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB%E3%83%BB%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3_(%E6%98%A0%E7%94%BB)" title="ファイナル・カウントダウン (映画) – Japanese" lang="ja" hreflang="ja" data-title="ファイナル・カウントダウン (映画)" data-language-autonym="日本語" data-language-local-name="Japanese" class="interlanguage-link-target"><span>日本語</span></a></li><li class="interlanguage-link interwiki-ko mw-list-item"><a href="https://ko.wikipedia.org/wiki/%EC%B5%9C%ED%9B%84%EC%9D%98_%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4_(1980%EB%85%84_%EC%98%81%ED%99%94)" title="최후의 카운트다운 (1980년 영화) – Korean" lang="ko" hreflang="ko" data-title="최후의 카운트다운 (1980년 영화)" data-language-autonym="한국어" data-language-local-name="Korean" class="interlanguage-link-target"><span>한국어</span></a></li><li class="interlanguage-link interwiki-lb mw-list-item"><a href="https://lb.wikipedia.org/wiki/The_Final_Countdown_(Film_1980)" title="The Final Countdown (Film 1980) – Luxembourgish" lang="lb" hreflang="lb" data-title="The Final Countdown (Film 1980)" data-language-autonym="Lëtzebuergesch" data-language-local-name="Luxembourgish" class="interlanguage-link-target"><span>Lëtzebuergesch</span></a></li><li class="interlanguage-link interwiki-nds mw-list-item"><a href="https://nds.wikipedia.org/wiki/The_Final_Countdown" title="The Final Countdown – Low German" lang="nds" hreflang="nds" data-title="The Final Countdown" data-language-autonym="Plattdüütsch" data-language-local-name="Low German" class="interlanguage-link-target"><span>Plattdüütsch</span></a></li><li class="interlanguage-link interwiki-nl mw-list-item"><a href="https://nl.wikipedia.org/wiki/The_Final_Countdown_(film)" title="The Final Countdown (film) – Dutch" lang="nl" hreflang="nl" data-title="The Final Countdown (film)" data-language-autonym="Nederlands" data-language-local-name="Dutch" class="interlanguage-link-target"><span>Nederlands</span></a></li><li class="interlanguage-link interwiki-no mw-list-item"><a href="https://no.wikipedia.org/wiki/USS_Nimitz_%E2%80%A6_forsvunnet_i_Stillehavet" title="USS Nimitz … forsvunnet i Stillehavet – Norwegian Bokmål" lang="nb" hreflang="nb" data-title="USS Nimitz … forsvunnet i Stillehavet" data-language-autonym="Norsk bokmål" data-language-local-name="Norwegian Bokmål" class="interlanguage-link-target"><span>Norsk bokmål</span></a></li><li class="interlanguage-link interwiki-pl mw-list-item"><a href="https://pl.wikipedia.org/wiki/Jeszcze_raz_Pearl_Harbor" title="Jeszcze raz Pearl Harbor – Polish" lang="pl" hreflang="pl" data-title="Jeszcze raz Pearl Harbor" data-language-autonym="Polski" data-language-local-name="Polish" class="interlanguage-link-target"><span>Polski</span></a></li><li class="interlanguage-link interwiki-ro mw-list-item"><a href="https://ro.wikipedia.org/wiki/Num%C4%83r%C4%83toare_invers%C4%83_(film_din_1980)" title="Numărătoare inversă (film din 1980) – Romanian" lang="ro" hreflang="ro" data-title="Numărătoare inversă (film din 1980)" data-language-autonym="Română" data-language-local-name="Romanian" class="interlanguage-link-target"><span>Română</span></a></li><li class="interlanguage-link interwiki-ru mw-list-item"><a href="https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BE%D1%82%D1%81%D1%87%D1%91%D1%82_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_1980)" title="Последний отсчёт (фильм, 1980) – Russian" lang="ru" hreflang="ru" data-title="Последний отсчёт (фильм, 1980)" data-language-autonym="Русский" data-language-local-name="Russian" class="interlanguage-link-target"><span>Русский</span></a></li><li class="interlanguage-link interwiki-sh mw-list-item"><a href="https://sh.wikipedia.org/wiki/The_Final_Countdown_(film)" title="The Final Countdown (film) – Serbo-Croatian" lang="sh" hreflang="sh" data-title="The Final Countdown (film)" data-language-autonym="Srpskohrvatski / српскохрватски" data-language-local-name="Serbo-Croatian" class="interlanguage-link-target"><span>Srpskohrvatski / српскохрватски</span></a></li><li class="interlanguage-link interwiki-sv mw-list-item"><a href="https://sv.wikipedia.org/wiki/Timmen_noll" title="Timmen noll – Swedish" lang="sv" hreflang="sv" data-title="Timmen noll" data-language-autonym="Svenska" data-language-local-name="Swedish" class="interlanguage-link-target"><span>Svenska</span></a></li><li class="interlanguage-link interwiki-tr mw-list-item"><a href="https://tr.wikipedia.org/wiki/Beklenmeyen_Bask%C4%B1n" title="Beklenmeyen Baskın – Turkish" lang="tr" hreflang="tr" data-title="Beklenmeyen Baskın" data-language-autonym="Türkçe" data-language-local-name="Turkish" class="interlanguage-link-target"><span>Türkçe</span></a></li><li class="interlanguage-link interwiki-uk mw-list-item"><a href="https://uk.wikipedia.org/wiki/%D0%97%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D1%96%D0%B9_%D0%B2%D1%96%D0%B4%D0%BB%D1%96%D0%BA_(%D1%84%D1%96%D0%BB%D1%8C%D0%BC,_1980)" title="Зворотній відлік (фільм, 1980) – Ukrainian" lang="uk" hreflang="uk" data-title="Зворотній відлік (фільм, 1980)" data-language-autonym="Українська" data-language-local-name="Ukrainian" class="interlanguage-link-target"><span>Українська</span></a></li><li class="interlanguage-link interwiki-zh mw-list-item"><a href="https://zh.wikipedia.org/wiki/%E6%9C%80%E5%90%8E%E7%9A%84%E5%80%92%E8%AE%A1%E6%97%B6" title="最后的倒计时 – Chinese" lang="zh" hreflang="zh" data-title="最后的倒计时" data-language-autonym="中文" data-language-local-name="Chinese" class="interlanguage-link-target"><span>中文</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q503033#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-nstab-main" class="selected mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/The_Final_Countdown_(film)" title="View the content page [c]" accesskey="c" class=""><span>Article</span></a>
+</li>
+<li id="ca-talk" class="mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Talk:The_Final_Countdown_(film)" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t" class=""><span>Talk</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"    >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+			    
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view" class="selected mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/wiki/The_Final_Countdown_(film)" class=""><span>Read</span></a>
+</li>
+<li id="ca-edit" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=The_Final_Countdown_(film)&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span>Edit</span></a>
+</li>
+<li id="ca-history" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=The_Final_Countdown_(film)&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+			</nav>
+
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"   >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-verticalEllipsis mw-ui-icon-wikimedia-verticalEllipsis cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin" aria-label="Move Tools to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin" aria-label="Hide Tools">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet vector-has-collapsible-items"  >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view-more" class="selected mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/wiki/The_Final_Countdown_(film)" class=""><span class="vector-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye cdx-button__icon"></span>
+
+<span>Read</span></a>
+</li>
+<li id="ca-edit-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=The_Final_Countdown_(film)&amp;action=edit" title="Edit this page [e]" accesskey="e" class=""><span class="vector-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit cdx-button__icon"></span>
+
+<span>Edit</span></a>
+</li>
+<li id="ca-history-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=The_Final_Countdown_(film)&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span class="vector-icon mw-ui-icon-history mw-ui-icon-wikimedia-history cdx-button__icon"></span>
+
+<span>View history</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/The_Final_Countdown_(film)" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/The_Final_Countdown_(film)" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=The_Final_Countdown_(film)&amp;oldid=1371177974" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=The_Final_Countdown_(film)&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=The_Final_Countdown_%28film%29&amp;id=1371177974&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FThe_Final_Countdown_%28film%29"><span>Get shortened URL</span></a></li><li class="mw-list-item"><a href="/w/index.php?title=The_Final_Countdown_(film)&amp;useparsoid=0"><span>Switch to legacy parser</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Sp
+
+… [content truncated at 50 000 chars]
+
+---
+
+### TOOL — Web.FetchUrl — 07:31:25
+
+args: url=https://en.wikipedia.org/wiki/Invaders_from_the_Fifth_Dimension
+result: ERROR fetching https://en.wikipedia.org/wiki/Invaders_from_the_Fifth_Dimension: Response status code does not indicate success: 404 (Not Found).
+
+---
+
+### TOOL — AI.Ask — 07:31:41
+
+args: prompt=Provide concise verified metadata for the 1965 Lost in Space TV episode "Invaders from the Fifth Dimension": original air date/year, season/episode number, and two principal credited actors. Also state whether it is a film or TV episode.
+result: | Title | Type | Original air date | Season / episode | Principal credited actors |
+|---|---|---|---|---|
+| **“Invaders from the Fifth Dimension”** | Television episode of *Lost in Space* | **November 3, 1965** | **Season 1, Episode 8 (S1E8)** | **Guy Williams** (John Robinson); **June Lockhart** (Maureen Robinson) |
+
+It is a **TV episode, not a film**.
+
+---
+
+### TOOL — FileSystem.WriteFile — 07:32:08
+
+args: relativePath=src/js/FilmRepository.js, content=export class FilmRepository {
+  getAll() {
+    // L'ordine fisico è l'ordine di inserimento: aggiungere sempre in fondo.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI'],
+      ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E'],
+      ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
+        { label: 'Italiano', videoId: 'zDz2y97-CVk' },
+        { label: 'English', videoId: '_pOuA7NTNj8' }
+      ]],
+      ['Outpost In Space',1959,'Serie TV, Avventura spaziale','Interpreti non dichiarati','o4RwpqwCAps'],
+      ['Cat-Women of the Moon',1953,'Fantascienza, Avventura','Sonny Tufts, Victor Jory','9ru5d0oWRaY'],
+      ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
+      ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
+      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o'],
+      ['Cosmo 2000 - Battaglie negli spazi stellari',1978,'Fantascienza, Azione','John Richardson, Yanti Somer','7qnXIgPwNEo'],
+      ['Star Trek Continues: Lolani',2014,'Serie web, Fantascienza','Vic Mignogna, Fiona Vroom','X55Ac6oD6Sk'],
+      ['SpaceCamp',1986,'Avventura spaziale, Avventura','Kate Capshaw, Lea Thompson','OvNH3vzXGOc'],
+      ['Il pianeta del terrore (Galaxy of Terror)',1981,'Horror, Fantascienza','Edward Albert, Erin Moran','N6EFdJTHXvg'],
+      ['A Fire in the Sky',1978,'Catastrofico, Dramma','Richard Crenna, Elizabeth Ashley','cz0cujp3izA'],
+      ['Man in the Moon',1960,'Commedia, Fantascienza','Kenneth More, Shirley Anne Field','eOXrBIvt5XM'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','v0Nml7PeRdQ'],
+      ['2067 - Battaglia per il futuro',2020,'Post-apocalittico, Viaggi nel tempo','Kodi Smit-McPhee, Ryan Kwanten','pyFJpHaRm4A'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','t8sxUMOiP2M'],
+      ['Target Earth',1954,'Invasione, Robot','Richard Denning, Kathleen Crowley','epRyUAXWo9k'],
+      ['Countdown dimensione zero (The Final Countdown)',1980,'Viaggi nel tempo, Guerra','Kirk Douglas, Martin Sheen','cQWj26605gc'],
+      ['Lost in Space: Invaders from the Fifth Dimension',1965,'Serie TV, Avventura spaziale','Guy Williams, June Lockhart','SfBsLLsDyT4']
+    ];
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo','X55Ac6oD6Sk','OvNH3vzXGOc','N6EFdJTHXvg','cz0cujp3izA','eOXrBIvt5XM','v0Nml7PeRdQ','pyFJpHaRm4A','t8sxUMOiP2M','epRyUAXWo9k','cQWj26605gc','SfBsLLsDyT4']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      versions: versions || [{ label: 'Video', videoId }],
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+result: OK — written src/js/FilmRepository.js (9040 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 07:32:42
+
+args: relativePath=docs/CATALOGO.md, content=# Catalogo cronologico — Orbita Vintage
+
+Elenco delle **73 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+
+Ultimo aggiornamento: **1 settembre 2026**.
+
+## Anni 1930
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=t8sxUMOiP2M)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1953 — [Cat-Women of the Moon](https://www.youtube.com/watch?v=9ru5d0oWRaY)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1954 — [Target Earth](https://www.youtube.com/watch?v=epRyUAXWo9k)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [La morte viene dallo spazio](https://www.youtube.com/watch?v=yc8AjjOQ_3E)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=v0Nml7PeRdQ)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+- **1959 — [Outpost In Space](https://www.youtube.com/watch?v=o4RwpqwCAps)**
+
+## Anni 1960
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1960 — [Man in the Moon](https://www.youtube.com/watch?v=eOXrBIvt5XM)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1965 — [Lost in Space: Invaders from the Fifth Dimension](https://www.youtube.com/watch?v=SfBsLLsDyT4)** *(episodio TV)*
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Viaggio al centro del tempo](https://www.youtube.com/watch?v=QHu6G2RCvfo)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1967 — [Captain Scarlet: Point 783](https://www.youtube.com/watch?v=4uzBZSM1t-s)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1978 — [Cosmo 2000 - Battaglie negli spazi stellari](https://www.youtube.com/watch?v=7qnXIgPwNEo)**
+- **1978 — [A Fire in the Sky](https://www.youtube.com/watch?v=cz0cujp3izA)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1980 — [Countdown dimensione zero (The Final Countdown)](https://www.youtube.com/watch?v=cQWj26605gc)**
+- **1981 — [Il pianeta del terrore (Galaxy of Terror)](https://www.youtube.com/watch?v=N6EFdJTHXvg)**
+- **1983 — [WarGames](https://www.youtube.com/watch?v=cHkB0SPLd7o)** *(YouTube Movies; disponibilità e condizioni possono variare)*
+- **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
+- **1986 — [SpaceCamp](https://www.youtube.com/watch?v=OvNH3vzXGOc)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2014 — [Star Trek Continues: Lolani](https://www.youtube.com/watch?v=X55Ac6oD6Sk)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+- **2020 — [2067 - Battaglia per il futuro](https://www.youtube.com/watch?v=pyFJpHaRm4A)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. Gli ultimi record aggiunti sono **Target Earth**, **Countdown dimensione zero** e l'episodio **Lost in Space: Invaders from the Fifth Dimension**, collocati fisicamente in fondo. Gli URL pubblicati non contengono indici temporali.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+result: OK — written docs/CATALOGO.md (7131 chars)
+
+---
+
+### TOOL — FileSystem.WriteFile — 07:32:42
+
+args: relativePath=log.md, content=# Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri vanno aggiunti in cima alla cronologia.
+
+## Cronologia
+
+### 1 settembre 2026 — Target Earth, Countdown dimensione zero e Lost in Space
+
+- Verificati tramite YouTube oEmbed i tre video, tutti pubblici e incorporabili.
+- Reinserito **Target Earth** (1954) con la nuova copia restaurata `epRyUAXWo9k`, pubblicata da **PizzaFlix**.
+- Aggiunto **Countdown dimensione zero / The Final Countdown** (1980), con Kirk Douglas e Martin Sheen, dal canale **Free Movies By CONtv**.
+- Aggiunto **Lost in Space: Invaders from the Fifth Dimension** (1965), indicato correttamente come episodio TV e non come lungometraggio, dal **Retro Sci-Fi Channel**.
+- I tre record sono stati aggiunti in fondo al repository e sommati alle Novità già esistenti.
+- Catalogo aggiornato da **70 a 73 opere e contenuti**.
+
+### 28 agosto 2026 — 2067 e nuova copia di Destination Moon
+
+- Verificati tramite YouTube oEmbed entrambi i video, pubblici e incorporabili.
+- Aggiunto **2067 - Battaglia per il futuro** (2020), con Kodi Smit-McPhee e Ryan Kwanten, dal canale **Moviedome IT**.
+- Riconosciuto **Destination Moon** (1950) come opera già catalogata: sostituita la precedente copia `UbRWcpLs9fw` con `t8sxUMOiP2M`, pubblicata da **FilmIsNow Movies Max**, senza creare duplicati.
+- I due record elaborati sono stati collocati in fondo al repository e aggiunti alle Novità già esistenti.
+- Catalogo aggiornato da **69 a 70 opere**.
+
+### 27 agosto 2026 — Sei video verificati e URL ripuliti
+
+- Rimossi prima della pubblicazione tutti i parametri temporali (`t=4022s`, `t=2538s`, `t=2303s`) e corretto il percorso `wach` in `watch`.
+- Aggiunti **Star Trek Continues: Lolani** (2014), **SpaceCamp** (1986), **Il pianeta del terrore / Galaxy of Terror** (1981), **A Fire in the Sky** (1978) e **Man in the Moon** (1960).
+- Sostituita la precedente copia di **The Cosmic Man** con la nuova versione restaurata `v0Nml7PeRdQ`, spostando il record aggiornato in fondo.
+- Riconosciuti come già presenti, senza duplicarli: **Flight to Mars**, **Battle Beyond the Stars** e **Cosmo 2000**.
+- Escluso `dlc17LcqAVs`: è un breve estratto/intervista su Tim Matheson e non un film.
+- Mantenute le Novità precedenti e aggiunti i sei record nuovi o aggiornati.
+- Catalogo aggiornato da **64 a 69 opere**.
+
+### 26 agosto 2026 — Cosmo 2000
+
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `7qnXIgPwNEo`, pubblicato da **Artflix - Film Classici**.
+- Aggiunto in fondo **Cosmo 2000 - Battaglie negli spazi stellari** (1978), diretto da Alfonso Brescia, con John Richardson e Yanti Somer.
+- Mantenute tutte le Novità correnti e aggiunto il nuovo film al gruppo.
+- Catalogo aggiornato da **63 a 64 opere**.
+
+### 24 agosto 2026 — WarGames
+
+- Verificato l'ID completo `cHkB0SPLd7o`: YouTube oEmbed lo identifica come **WarGames** (1983), pubblicato da YouTube Movies.
+- Aggiunto in fondo con Matthew Broderick e Ally Sheedy e mantenute tutte le Novità precedenti.
+- Segnalato nel catalogo che disponibilità e condizioni di visione possono variare per paese e account.
+- Catalogo aggiornato da **62 a 63 opere**.
+
+### 24 agosto 2026 — Cat-Women, Captain Scarlet e Viaggio al centro del tempo
+
+- Aggiunti **Cat-Women of the Moon** (1953) e **Captain Scarlet: Point 783** (1967).
+- Sostituita la precedente copia di **Journey to the Center of Time** con **Viaggio al centro del tempo**.
+- `Outpost In Space` era già presente; l'ID incompleto `cHkB0PLd7o` non era stato aggiunto.
+- Catalogo aggiornato da **60 a 62 opere**.
+
+### 24 agosto 2026 — Outpost In Space
+
+- Aggiunto **Outpost In Space** (1959); non aggiunti quattro ID incompleti.
+- Catalogo aggiornato da **59 a 60 opere**.
+
+### 15 agosto 2026 — Giochi stellari in due lingue
+
+- Aggiunto **Giochi stellari (The Last Starfighter)** (1984) con versioni italiana e inglese.
+- Catalogo aggiornato da **58 a 59 opere**.
+
+### 8 agosto 2026 — La morte viene dallo spazio
+
+- Sostituita la vecchia copia di **The Day the Sky Exploded** con **La morte viene dallo spazio**. Totale invariato a **58 titoli**.
+
+### 8 agosto 2026 — Link incompleti
+
+- Verificati `oatidpzLWI` e `ACCdklsU4`: non aggiunti.
+
+### 6 agosto 2026 — Film non identificato e importazione
+
+- Aggiunto un film non identificato (`k801osUdBxI`).
+- Importati 10 titoli da `newfilms` e aggiornate tre copie.
+- Catalogo portato a **58 titoli**.
+
+### 5 agosto 2026 — Nuovi serial e film
+
+- Aggiunti serial e film; aggiornate le copie di **Kronos** e **Project Moonbase**.
+- Catalogo portato a **47 titoli**.
+
+### 4 agosto 2026 — Identità e collegamenti
+
+- Aggiunto `marcoparenzan.it` nell'intestazione e aggiornati i crediti.
+
+### 3 agosto 2026 — Interfaccia e pagine editoriali
+
+- Creati menu **I preferiti di Marco**, pagina **Canali YouTube**, dossier su **Pattuglia Spaziale** e pagina **Il pianeta proibito**.
+- Resa fissa la navigazione, organizzata la homepage in tab e completata la revisione mobile.
+- Mitigato YouTube Error 153 e aggiunti collegamenti a GitHub, Issue, RalfAI e sito personale.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player e link Wikipedia/IMDb.
+
+## Procedura
+
+La checklist completa per gli aggiornamenti è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+result: OK — written log.md (5427 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:32:45
+
+args: relativePath=src/js/FilmRepository.js
+result: export class FilmRepository {
+  getAll() {
+    // L'ordine fisico è l'ordine di inserimento: aggiungere sempre in fondo.
+    const rows = [
+      ['Things to Come',1936,'Fantascienza, Dramma','Raymond Massey, Edward Chapman','eB_DxSZO6mA'],
+      ['Flash Gordon Conquers the Universe',1940,'Serial, Avventura','Buster Crabbe, Carol Hughes','XEKaDrTN5Kk'],
+      ['Batman',1943,'Serial, Avventura','Lewis Wilson, Douglas Croft','gMc-ofJ1t-E'],
+      ['Unknown Island',1948,'Avventura, Mostri','Virginia Grey, Phillip Reed','Koy93joVUAM'],
+      ['Flight to Mars',1951,'Avventura spaziale','Marguerite Chapman, Cameron Mitchell','iqYpk5zGUxk'],
+      ['The Thing from Another World',1951,'Horror, Alieni','Kenneth Tobey, Margaret Sheridan','h0N9WQJVPLM'],
+      ['Zombies of the Stratosphere',1952,'Serial, Avventura','Judd Holdren, Leonard Nimoy','qoLg7P2kaPs'],
+      ['Phantom from Space',1953,'Horror, Alieni','Ted Cooper, Noreen Nash','llfa7hThVaA'],
+      ['Commando Cody: Sky Marshal of the Universe',1953,'Serial, Avventura','Judd Holdren, Aline Towne','Y1ov_bmZPJE'],
+      ['Tobor the Great',1954,'Robot, Avventura','Charles Drake, Karin Booth','tcTo1sKAJyk'],
+      ['The Aztec Mummy Against the Humanoid Robot',1958,'Horror, Robot','Ramón Gay, Rosa Arenas','7F1T8YOMtvE'],
+      ['War of the Satellites',1958,'Invasione, Avventura','Dick Miller, Susan Cabot','zvJAHgjHAqs'],
+      ['First Man into Space',1959,'Horror, Avventura spaziale','Marshall Thompson, Marla Landi','IuTW8S-qU-E'],
+      ['Battle in Outer Space',1959,'Invasione, Avventura spaziale','Ryō Ikebe, Kyōko Anzai','0tDnW5Xhg44'],
+      ['Battle Beyond the Sun',1959,'Avventura spaziale','Ivan Pereverzev, Aleksandr Shvorin','wLMMbCTGMaw'],
+      ['The Wasp Woman',1959,'Horror, Mostri','Susan Cabot, Anthony Eisley','JpPAN6frZmU'],
+      ['First Spaceship on Venus',1960,'Avventura spaziale','Yoko Tani, Oldřich Lukeš','VpTz3V03AKE'],
+      ['The Phantom Planet',1961,'Avventura spaziale','Dean Fredericks, Coleen Gray','JvudhelWYXQ'],
+      ['Gorgo',1961,'Mostri, Catastrofico','Bill Travers, William Sylvester','7Q7EdmVt5So'],
+      ['The Atomic Brain',1963,'Horror, Esperimenti','Marjorie Eaton, Frank Gerstle','UX1EamYbqXc'],
+      ['The Last Man on Earth',1964,'Horror, Post-apocalittico','Vincent Price, Franca Bettoia','ovXE-vdSAL4'],
+      ['Space Probe Taurus',1965,'Avventura spaziale','Francine York, James Brown','U_R7LoJCR2E'],
+      ['Thunderbirds: Terror in New York City',1965,'Serie TV, Avventura','Peter Dyneley, Sylvia Anderson','VlwqQxTu-Rk'],
+      ['Raumpatrouille Orion',1966,'Serie TV, Avventura spaziale','Dietmar Schönherr, Eva Pflug','k6ds_wsBFQI'],
+      ['The Champions: Full Circle',1969,'Serie TV, Spionaggio','Stuart Damon, Alexandra Bastedo','vBwaGmQ4NY4'],
+      ['Capricorn One',1977,'Thriller, Spazio','Elliott Gould, James Brolin','79hEis6oV9I'],
+      ['Battle Beyond the Stars',1980,'Avventura spaziale','Richard Thomas, George Peppard','5BuCTvYlfJc'],
+      ['Saturn 3',1980,'Horror, Robot','Kirk Douglas, Farrah Fawcett','P2Yl4aCeU6k'],
+      ['Earth Star Voyager',1988,'Avventura spaziale','Duncan Regehr, Brian McNamara','KDFF9sIT6jE'],
+      ['Space: Above and Beyond',1995,'Serie TV, Avventura spaziale','Morgan Weisser, Kristen Cloke','6UtO7eABQ10'],
+      ['Knowing',2009,'Catastrofico, Thriller','Nicolas Cage, Rose Byrne','flMImZ3bRJI'],
+      ['Spacewalker',2017,'Storico, Avventura spaziale','Yevgeny Mironov, Konstantin Khabensky','3ryQzz9TTtw'],
+      ['Solar Impact',2019,'Catastrofico, Azione','Grace Dixon, Oliver Goodwill','4saG52cRqPg'],
+      ['They Came from Beyond Space',1967,'Alieni, Invasione','Robert Hutton, Jennifer Jayne','26Fp2afzsPA'],
+      ['Meteor',1979,'Catastrofico','Sean Connery, Natalie Wood','vQNqyjvd1Jg'],
+      ['Voyage to the Planet of Prehistoric Women',1968,'Avventura spaziale, Fantascienza','Mamie Van Doren, Mary Marr','GaTrckJ0jBU'],
+      ['Project Moonbase',1953,'Avventura spaziale','Donna Martell, Hayden Rorke','i0PH4O6RcA8'],
+      ['The Alpha Incident',1978,'Thriller, Fantascienza','Ralph Meeker, Stafford Morgan','8P63B6SpWZo'],
+      ['Kronos',1957,'Robot, Alieni','Jeff Morrow, Barbara Lawrence','G2TyAvCx_8s'],
+      ['Secret Agent X-9',1945,'Serial, Spionaggio','Lloyd Bridges, Keye Luke','fhyMqb8ahlM'],
+      ['The Green Hornet',1940,'Serial, Avventura','Gordon Jones, Keye Luke','8Hy6iFOwBes'],
+      ['Rocketship X-M',1950,'Avventura spaziale','Lloyd Bridges, Osa Massen','xrXkJw6NiO8'],
+      ['Battle of the Worlds',1961,'Alieni, Avventura','Claude Rains, Bill Carter','FXKxEyh6A5k'],
+      ['The Phantom',1943,'Serial, Avventura','Tom Tyler, Jeanne Bates','mewRC9y_mMM'],
+      ['Gamera vs. Guiron',1969,'Mostri, Avventura spaziale','Nobuhiro Kajima, Christopher Murphy','UppWqgsKF_Q'],
+      ['Superargo and the Faceless Giants',1968,'Supereroi, Fantascienza','Giovanni Cianfriglia, Guy Madison','3GumuFLYf3s'],
+      ['Adventures of Captain Marvel',1941,'Serial, Supereroi','Tom Tyler, Frank Coghlan Jr.','QSseP8A-S9s'],
+      ['Fire Maidens from Outer Space',1956,'Alieni, Avventura spaziale','Anthony Dexter, Susan Shaw','cKhZjQ1YtBU'],
+      ['Cyborg 2087',1966,'Viaggi nel tempo, Cyborg','Michael Rennie, Karen Steele','9vGu55liVMM'],
+      ['Buck Rogers',1939,'Serial, Avventura spaziale','Buster Crabbe, Constance Moore','jI1k35m-aG8'],
+      ['Mission Mars',1968,'Avventura spaziale, Alieni','Darren McGavin, Nick Adams','hZQJCdIaG28'],
+      ['Earth vs. the Flying Saucers',1956,'Invasione, Alieni','Hugh Marlowe, Joan Taylor','giV-Kz9qe_o'],
+      ['Captain Video: Master of the Stratosphere',1951,'Serial, Avventura spaziale','Judd Holdren, Larry Stewart','rw-bMtsjVc8'],
+      ["Film cult di fantascienza degli anni '50",1950,'Fantascienza','Titolo e interpreti non dichiarati','k801osUdBxI'],
+      ['La morte viene dallo spazio',1958,'Catastrofico, Fantascienza','Paul Hubschmid, Madeleine Fischer','yc8AjjOQ_3E'],
+      ['Giochi stellari (The Last Starfighter)',1984,'Avventura spaziale, Fantascienza','Lance Guest, Robert Preston','zDz2y97-CVk',[
+        { label: 'Italiano', videoId: 'zDz2y97-CVk' },
+        { label: 'English', videoId: '_pOuA7NTNj8' }
+      ]],
+      ['Outpost In Space',1959,'Serie TV, Avventura spaziale','Interpreti non dichiarati','o4RwpqwCAps'],
+      ['Cat-Women of the Moon',1953,'Fantascienza, Avventura','Sonny Tufts, Victor Jory','9ru5d0oWRaY'],
+      ['Captain Scarlet: Point 783',1967,'Serie TV, Fantascienza','Francis Matthews, Ed Bishop','4uzBZSM1t-s'],
+      ['Viaggio al centro del tempo',1967,'Viaggi nel tempo','Scott Brady, Anthony Eisley','QHu6G2RCvfo'],
+      ['WarGames',1983,'Fantascienza, Thriller','Matthew Broderick, Ally Sheedy','cHkB0SPLd7o'],
+      ['Cosmo 2000 - Battaglie negli spazi stellari',1978,'Fantascienza, Azione','John Richardson, Yanti Somer','7qnXIgPwNEo'],
+      ['Star Trek Continues: Lolani',2014,'Serie web, Fantascienza','Vic Mignogna, Fiona Vroom','X55Ac6oD6Sk'],
+      ['SpaceCamp',1986,'Avventura spaziale, Avventura','Kate Capshaw, Lea Thompson','OvNH3vzXGOc'],
+      ['Il pianeta del terrore (Galaxy of Terror)',1981,'Horror, Fantascienza','Edward Albert, Erin Moran','N6EFdJTHXvg'],
+      ['A Fire in the Sky',1978,'Catastrofico, Dramma','Richard Crenna, Elizabeth Ashley','cz0cujp3izA'],
+      ['Man in the Moon',1960,'Commedia, Fantascienza','Kenneth More, Shirley Anne Field','eOXrBIvt5XM'],
+      ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','v0Nml7PeRdQ'],
+      ['2067 - Battaglia per il futuro',2020,'Post-apocalittico, Viaggi nel tempo','Kodi Smit-McPhee, Ryan Kwanten','pyFJpHaRm4A'],
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','t8sxUMOiP2M'],
+      ['Target Earth',1954,'Invasione, Robot','Richard Denning, Kathleen Crowley','epRyUAXWo9k'],
+      ['Countdown dimensione zero (The Final Countdown)',1980,'Viaggi nel tempo, Guerra','Kirk Douglas, Martin Sheen','cQWj26605gc'],
+      ['Lost in Space: Invaders from the Fifth Dimension',1965,'Serie TV, Avventura spaziale','Guy Williams, June Lockhart','SfBsLLsDyT4']
+    ];
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo','X55Ac6oD6Sk','OvNH3vzXGOc','N6EFdJTHXvg','cz0cujp3izA','eOXrBIvt5XM','v0Nml7PeRdQ','pyFJpHaRm4A','t8sxUMOiP2M','epRyUAXWo9k','cQWj26605gc','SfBsLLsDyT4']);
+    const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
+    return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
+      id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,
+      versions: versions || [{ label: 'Video', videoId }],
+      added: index, isNew: newIds.has(videoId), featured: featuredIds.has(videoId),
+      youtube: `https://www.youtube.com/watch?v=${videoId}`,
+      wikipedia: `https://it.wikipedia.org/wiki/Speciale:Ricerca?search=${encodeURIComponent(title + ' film')}`,
+      imdb: `https://www.imdb.com/find/?q=${encodeURIComponent(title + ' ' + year)}&s=tt`
+    }));
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:32:45
+
+args: relativePath=docs/CATALOGO.md
+result: # Catalogo cronologico — Orbita Vintage
+
+Elenco delle **73 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+
+Ultimo aggiornamento: **1 settembre 2026**.
+
+## Anni 1930
+- **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
+- **1939 — [Buck Rogers](https://www.youtube.com/watch?v=jI1k35m-aG8)**
+
+## Anni 1940
+- **1940 — [Flash Gordon Conquers the Universe](https://www.youtube.com/watch?v=XEKaDrTN5Kk)**
+- **1940 — [The Green Hornet](https://www.youtube.com/watch?v=8Hy6iFOwBes)**
+- **1941 — [Adventures of Captain Marvel](https://www.youtube.com/watch?v=QSseP8A-S9s)**
+- **1943 — [Batman](https://www.youtube.com/watch?v=gMc-ofJ1t-E)**
+- **1943 — [The Phantom](https://www.youtube.com/watch?v=mewRC9y_mMM)**
+- **1945 — [Secret Agent X-9](https://www.youtube.com/watch?v=fhyMqb8ahlM)**
+- **1948 — [Unknown Island](https://www.youtube.com/watch?v=Koy93joVUAM)**
+
+## Anni 1950
+- **Anni '50 — [Film cult di fantascienza — titolo originale non dichiarato](https://www.youtube.com/watch?v=k801osUdBxI)**
+- **1950 — [Rocketship X-M](https://www.youtube.com/watch?v=xrXkJw6NiO8)**
+- **1950 — [Destination Moon](https://www.youtube.com/watch?v=t8sxUMOiP2M)**
+- **1951 — [Flight to Mars](https://www.youtube.com/watch?v=iqYpk5zGUxk)**
+- **1951 — [The Thing from Another World](https://www.youtube.com/watch?v=h0N9WQJVPLM)**
+- **1951 — [Captain Video: Master of the Stratosphere](https://www.youtube.com/watch?v=rw-bMtsjVc8)**
+- **1952 — [Zombies of the Stratosphere](https://www.youtube.com/watch?v=qoLg7P2kaPs)**
+- **1953 — [Phantom from Space](https://www.youtube.com/watch?v=llfa7hThVaA)**
+- **1953 — [Commando Cody](https://www.youtube.com/watch?v=Y1ov_bmZPJE)**
+- **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
+- **1953 — [Cat-Women of the Moon](https://www.youtube.com/watch?v=9ru5d0oWRaY)**
+- **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1954 — [Target Earth](https://www.youtube.com/watch?v=epRyUAXWo9k)**
+- **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
+- **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
+- **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
+- **1958 — [The Aztec Mummy Against the Humanoid Robot](https://www.youtube.com/watch?v=7F1T8YOMtvE)**
+- **1958 — [War of the Satellites](https://www.youtube.com/watch?v=zvJAHgjHAqs)**
+- **1958 — [La morte viene dallo spazio](https://www.youtube.com/watch?v=yc8AjjOQ_3E)**
+- **1959 — [First Man into Space](https://www.youtube.com/watch?v=IuTW8S-qU-E)**
+- **1959 — [The Cosmic Man](https://www.youtube.com/watch?v=v0Nml7PeRdQ)**
+- **1959 — [Battle in Outer Space](https://www.youtube.com/watch?v=0tDnW5Xhg44)**
+- **1959 — [Battle Beyond the Sun](https://www.youtube.com/watch?v=wLMMbCTGMaw)**
+- **1959 — [The Wasp Woman](https://www.youtube.com/watch?v=JpPAN6frZmU)**
+- **1959 — [Outpost In Space](https://www.youtube.com/watch?v=o4RwpqwCAps)**
+
+## Anni 1960
+- **1960 — [First Spaceship on Venus](https://www.youtube.com/watch?v=VpTz3V03AKE)**
+- **1960 — [Man in the Moon](https://www.youtube.com/watch?v=eOXrBIvt5XM)**
+- **1961 — [The Phantom Planet](https://www.youtube.com/watch?v=JvudhelWYXQ)**
+- **1961 — [Battle of the Worlds](https://www.youtube.com/watch?v=FXKxEyh6A5k)**
+- **1961 — [Gorgo](https://www.youtube.com/watch?v=7Q7EdmVt5So)**
+- **1963 — [The Atomic Brain](https://www.youtube.com/watch?v=UX1EamYbqXc)**
+- **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
+- **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
+- **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1965 — [Lost in Space: Invaders from the Fifth Dimension](https://www.youtube.com/watch?v=SfBsLLsDyT4)** *(episodio TV)*
+- **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
+- **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
+- **1967 — [Viaggio al centro del tempo](https://www.youtube.com/watch?v=QHu6G2RCvfo)**
+- **1967 — [They Came from Beyond Space](https://www.youtube.com/watch?v=26Fp2afzsPA)**
+- **1967 — [Captain Scarlet: Point 783](https://www.youtube.com/watch?v=4uzBZSM1t-s)**
+- **1968 — [Voyage to the Planet of Prehistoric Women](https://www.youtube.com/watch?v=GaTrckJ0jBU)**
+- **1968 — [Superargo and the Faceless Giants](https://www.youtube.com/watch?v=3GumuFLYf3s)**
+- **1968 — [Mission Mars](https://www.youtube.com/watch?v=hZQJCdIaG28)**
+- **1969 — [The Champions: Full Circle](https://www.youtube.com/watch?v=vBwaGmQ4NY4)**
+- **1969 — [Gamera vs. Guiron](https://www.youtube.com/watch?v=UppWqgsKF_Q)**
+
+## Anni 1970
+- **1977 — [Capricorn One](https://www.youtube.com/watch?v=79hEis6oV9I)**
+- **1978 — [The Alpha Incident](https://www.youtube.com/watch?v=8P63B6SpWZo)**
+- **1978 — [Cosmo 2000 - Battaglie negli spazi stellari](https://www.youtube.com/watch?v=7qnXIgPwNEo)**
+- **1978 — [A Fire in the Sky](https://www.youtube.com/watch?v=cz0cujp3izA)**
+- **1979 — [Meteor](https://www.youtube.com/watch?v=vQNqyjvd1Jg)**
+
+## Anni 1980
+- **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
+- **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1980 — [Countdown dimensione zero (The Final Countdown)](https://www.youtube.com/watch?v=cQWj26605gc)**
+- **1981 — [Il pianeta del terrore (Galaxy of Terror)](https://www.youtube.com/watch?v=N6EFdJTHXvg)**
+- **1983 — [WarGames](https://www.youtube.com/watch?v=cHkB0SPLd7o)** *(YouTube Movies; disponibilità e condizioni possono variare)*
+- **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
+- **1986 — [SpaceCamp](https://www.youtube.com/watch?v=OvNH3vzXGOc)**
+- **1988 — [Earth Star Voyager](https://www.youtube.com/watch?v=KDFF9sIT6jE)**
+
+## Anni 1990
+- **1995 — [Space: Above and Beyond](https://www.youtube.com/watch?v=6UtO7eABQ10)**
+
+## Anni 2000 e successivi
+- **2009 — [Knowing](https://www.youtube.com/watch?v=flMImZ3bRJI)**
+- **2014 — [Star Trek Continues: Lolani](https://www.youtube.com/watch?v=X55Ac6oD6Sk)**
+- **2017 — [Spacewalker](https://www.youtube.com/watch?v=3ryQzz9TTtw)**
+- **2019 — [Solar Impact](https://www.youtube.com/watch?v=4saG52cRqPg)**
+- **2020 — [2067 - Battaglia per il futuro](https://www.youtube.com/watch?v=pyFJpHaRm4A)**
+
+---
+
+## Nota sull'ordine di inserimento
+
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. Gli ultimi record aggiunti sono **Target Earth**, **Countdown dimensione zero** e l'episodio **Lost in Space: Invaders from the Fifth Dimension**, collocati fisicamente in fondo. Gli URL pubblicati non contengono indici temporali.
+
+## Diritti
+
+I contenuti appartengono ai rispettivi titolari. Orbita Vintage non ospita i video: raccoglie collegamenti pubblici a YouTube per finalità gratuite, culturali e di intrattenimento.
+
+---
+
+### TOOL — FileSystem.ReadFile — 07:32:45
+
+args: relativePath=log.md
+result: # Log degli aggiornamenti — Orbita Vintage
+
+Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri vanno aggiunti in cima alla cronologia.
+
+## Cronologia
+
+### 1 settembre 2026 — Target Earth, Countdown dimensione zero e Lost in Space
+
+- Verificati tramite YouTube oEmbed i tre video, tutti pubblici e incorporabili.
+- Reinserito **Target Earth** (1954) con la nuova copia restaurata `epRyUAXWo9k`, pubblicata da **PizzaFlix**.
+- Aggiunto **Countdown dimensione zero / The Final Countdown** (1980), con Kirk Douglas e Martin Sheen, dal canale **Free Movies By CONtv**.
+- Aggiunto **Lost in Space: Invaders from the Fifth Dimension** (1965), indicato correttamente come episodio TV e non come lungometraggio, dal **Retro Sci-Fi Channel**.
+- I tre record sono stati aggiunti in fondo al repository e sommati alle Novità già esistenti.
+- Catalogo aggiornato da **70 a 73 opere e contenuti**.
+
+### 28 agosto 2026 — 2067 e nuova copia di Destination Moon
+
+- Verificati tramite YouTube oEmbed entrambi i video, pubblici e incorporabili.
+- Aggiunto **2067 - Battaglia per il futuro** (2020), con Kodi Smit-McPhee e Ryan Kwanten, dal canale **Moviedome IT**.
+- Riconosciuto **Destination Moon** (1950) come opera già catalogata: sostituita la precedente copia `UbRWcpLs9fw` con `t8sxUMOiP2M`, pubblicata da **FilmIsNow Movies Max**, senza creare duplicati.
+- I due record elaborati sono stati collocati in fondo al repository e aggiunti alle Novità già esistenti.
+- Catalogo aggiornato da **69 a 70 opere**.
+
+### 27 agosto 2026 — Sei video verificati e URL ripuliti
+
+- Rimossi prima della pubblicazione tutti i parametri temporali (`t=4022s`, `t=2538s`, `t=2303s`) e corretto il percorso `wach` in `watch`.
+- Aggiunti **Star Trek Continues: Lolani** (2014), **SpaceCamp** (1986), **Il pianeta del terrore / Galaxy of Terror** (1981), **A Fire in the Sky** (1978) e **Man in the Moon** (1960).
+- Sostituita la precedente copia di **The Cosmic Man** con la nuova versione restaurata `v0Nml7PeRdQ`, spostando il record aggiornato in fondo.
+- Riconosciuti come già presenti, senza duplicarli: **Flight to Mars**, **Battle Beyond the Stars** e **Cosmo 2000**.
+- Escluso `dlc17LcqAVs`: è un breve estratto/intervista su Tim Matheson e non un film.
+- Mantenute le Novità precedenti e aggiunti i sei record nuovi o aggiornati.
+- Catalogo aggiornato da **64 a 69 opere**.
+
+### 26 agosto 2026 — Cosmo 2000
+
+- Verificato tramite YouTube oEmbed il video pubblico e incorporabile `7qnXIgPwNEo`, pubblicato da **Artflix - Film Classici**.
+- Aggiunto in fondo **Cosmo 2000 - Battaglie negli spazi stellari** (1978), diretto da Alfonso Brescia, con John Richardson e Yanti Somer.
+- Mantenute tutte le Novità correnti e aggiunto il nuovo film al gruppo.
+- Catalogo aggiornato da **63 a 64 opere**.
+
+### 24 agosto 2026 — WarGames
+
+- Verificato l'ID completo `cHkB0SPLd7o`: YouTube oEmbed lo identifica come **WarGames** (1983), pubblicato da YouTube Movies.
+- Aggiunto in fondo con Matthew Broderick e Ally Sheedy e mantenute tutte le Novità precedenti.
+- Segnalato nel catalogo che disponibilità e condizioni di visione possono variare per paese e account.
+- Catalogo aggiornato da **62 a 63 opere**.
+
+### 24 agosto 2026 — Cat-Women, Captain Scarlet e Viaggio al centro del tempo
+
+- Aggiunti **Cat-Women of the Moon** (1953) e **Captain Scarlet: Point 783** (1967).
+- Sostituita la precedente copia di **Journey to the Center of Time** con **Viaggio al centro del tempo**.
+- `Outpost In Space` era già presente; l'ID incompleto `cHkB0PLd7o` non era stato aggiunto.
+- Catalogo aggiornato da **60 a 62 opere**.
+
+### 24 agosto 2026 — Outpost In Space
+
+- Aggiunto **Outpost In Space** (1959); non aggiunti quattro ID incompleti.
+- Catalogo aggiornato da **59 a 60 opere**.
+
+### 15 agosto 2026 — Giochi stellari in due lingue
+
+- Aggiunto **Giochi stellari (The Last Starfighter)** (1984) con versioni italiana e inglese.
+- Catalogo aggiornato da **58 a 59 opere**.
+
+### 8 agosto 2026 — La morte viene dallo spazio
+
+- Sostituita la vecchia copia di **The Day the Sky Exploded** con **La morte viene dallo spazio**. Totale invariato a **58 titoli**.
+
+### 8 agosto 2026 — Link incompleti
+
+- Verificati `oatidpzLWI` e `ACCdklsU4`: non aggiunti.
+
+### 6 agosto 2026 — Film non identificato e importazione
+
+- Aggiunto un film non identificato (`k801osUdBxI`).
+- Importati 10 titoli da `newfilms` e aggiornate tre copie.
+- Catalogo portato a **58 titoli**.
+
+### 5 agosto 2026 — Nuovi serial e film
+
+- Aggiunti serial e film; aggiornate le copie di **Kronos** e **Project Moonbase**.
+- Catalogo portato a **47 titoli**.
+
+### 4 agosto 2026 — Identità e collegamenti
+
+- Aggiunto `marcoparenzan.it` nell'intestazione e aggiornati i crediti.
+
+### 3 agosto 2026 — Interfaccia e pagine editoriali
+
+- Creati menu **I preferiti di Marco**, pagina **Canali YouTube**, dossier su **Pattuglia Spaziale** e pagina **Il pianeta proibito**.
+- Resa fissa la navigazione, organizzata la homepage in tab e completata la revisione mobile.
+- Mitigato YouTube Error 153 e aggiunti collegamenti a GitHub, Issue, RalfAI e sito personale.
+
+### Prima versione del progetto
+
+- Creato il sito statico responsive con HTML, JavaScript vanilla e Tailwind CSS via CDN.
+- Implementati ricerca, filtri, ordinamento, anteprime, player e link Wikipedia/IMDb.
+
+## Procedura
+
+La checklist completa per gli aggiornamenti è in [`docs/UPDATE_WORKFLOW.md`](docs/UPDATE_WORKFLOW.md).
+
+---
+
+### TOOL — StaticServer.Start — 07:32:45
+
+args: port=0
+result: http://127.0.0.1:57566
+
+---
+
+### AGENT — 07:32:49
+
+Verifico i tre video, i relativi metadati e gli eventuali duplicati. I titoli validi saranno aggiunti fisicamente in fondo a `FilmRepository.js` e sommati alle **Novità già esistenti**, quindi aggiornerò catalogo Markdown e log.
+I tre video sono pubblici e incorporabili. Corrispondono a **Target Earth** (1954), **Countdown dimensione zero / The Final Countdown** (1980) e all’episodio di *Lost in Space* **Invaders from the Fifth Dimension** (1965); il primo era stato rimosso in passato, ma il nuovo URL permette di reinserirlo come nuova copia. Aggiungo tutti e tre in fondo, mantenendo le Novità correnti.
+Aggiunti tutti e tre i contenuti:
+
+- **Target Earth** (1954)  
+  https://www.youtube.com/watch?v=epRyUAXWo9k
+- **Countdown dimensione zero / The Final Countdown** (1980)  
+  https://www.youtube.com/watch?v=cQWj26605gc
+- **Lost in Space: Invaders from the Fifth Dimension** (1965)  
+  https://www.youtube.com/watch?v=SfBsLLsDyT4  
+  Segnalato correttamente come episodio TV.
+
+I record sono stati inseriti in fondo al repository e aggiunti alle **Novità esistenti**. Il catalogo contiene ora **73 opere e contenuti**.
+
+Aggiornati:
+
+- `src/js/FilmRepository.js`
+- `docs/CATALOGO.md`
+- `log.md`
+- `PROMPTS.md`
+
+**Anteprima:** http://127.0.0.1:57566/
+
+---
+

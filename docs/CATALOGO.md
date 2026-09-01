@@ -1,8 +1,8 @@
 ﻿# Catalogo cronologico — Orbita Vintage
 
-Elenco delle **70 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
+Elenco delle **73 opere e contenuti** presenti in Orbita Vintage, ordinati per anno. I video sono ospitati da YouTube e disponibilità o incorporamento possono cambiare nel tempo.
 
-Ultimo aggiornamento: **28 agosto 2026**.
+Ultimo aggiornamento: **1 settembre 2026**.
 
 ## Anni 1930
 - **1936 — [Things to Come](https://www.youtube.com/watch?v=eB_DxSZO6mA)**
@@ -30,6 +30,7 @@ Ultimo aggiornamento: **28 agosto 2026**.
 - **1953 — [Project Moonbase](https://www.youtube.com/watch?v=i0PH4O6RcA8)**
 - **1953 — [Cat-Women of the Moon](https://www.youtube.com/watch?v=9ru5d0oWRaY)**
 - **1954 — [Tobor the Great](https://www.youtube.com/watch?v=tcTo1sKAJyk)**
+- **1954 — [Target Earth](https://www.youtube.com/watch?v=epRyUAXWo9k)**
 - **1956 — [Fire Maidens from Outer Space](https://www.youtube.com/watch?v=cKhZjQ1YtBU)**
 - **1956 — [Earth vs. the Flying Saucers](https://www.youtube.com/watch?v=giV-Kz9qe_o)**
 - **1957 — [Kronos](https://www.youtube.com/watch?v=G2TyAvCx_8s)**
@@ -53,6 +54,7 @@ Ultimo aggiornamento: **28 agosto 2026**.
 - **1964 — [The Last Man on Earth](https://www.youtube.com/watch?v=ovXE-vdSAL4)**
 - **1965 — [Space Probe Taurus](https://www.youtube.com/watch?v=U_R7LoJCR2E)**
 - **1965 — [Thunderbirds: Terror in New York City](https://www.youtube.com/watch?v=VlwqQxTu-Rk)**
+- **1965 — [Lost in Space: Invaders from the Fifth Dimension](https://www.youtube.com/watch?v=SfBsLLsDyT4)** *(episodio TV)*
 - **1966 — [Raumpatrouille Orion](https://www.youtube.com/watch?v=k6ds_wsBFQI)**
 - **1966 — [Cyborg 2087](https://www.youtube.com/watch?v=9vGu55liVMM)**
 - **1967 — [Viaggio al centro del tempo](https://www.youtube.com/watch?v=QHu6G2RCvfo)**
@@ -74,6 +76,7 @@ Ultimo aggiornamento: **28 agosto 2026**.
 ## Anni 1980
 - **1980 — [Battle Beyond the Stars](https://www.youtube.com/watch?v=5BuCTvYlfJc)**
 - **1980 — [Saturn 3](https://www.youtube.com/watch?v=P2Yl4aCeU6k)**
+- **1980 — [Countdown dimensione zero (The Final Countdown)](https://www.youtube.com/watch?v=cQWj26605gc)**
 - **1981 — [Il pianeta del terrore (Galaxy of Terror)](https://www.youtube.com/watch?v=N6EFdJTHXvg)**
 - **1983 — [WarGames](https://www.youtube.com/watch?v=cHkB0SPLd7o)** *(YouTube Movies; disponibilità e condizioni possono variare)*
 - **1984 — Giochi stellari / The Last Starfighter:** [italiano](https://www.youtube.com/watch?v=zDz2y97-CVk) · [English](https://www.youtube.com/watch?v=_pOuA7NTNj8)
@@ -94,7 +97,7 @@ Ultimo aggiornamento: **28 agosto 2026**.
 
 ## Nota sull'ordine di inserimento
 
-Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. Gli ultimi record elaborati sono **2067 - Battaglia per il futuro** e la nuova copia di **Destination Moon**, aggiunti fisicamente in fondo. Gli URL pubblicati non contengono indici temporali.
+Il documento è ordinato per anno. Nel sito l'ordine di inserimento segue invece `src/js/FilmRepository.js`. Gli ultimi record aggiunti sono **Target Earth**, **Countdown dimensione zero** e l'episodio **Lost in Space: Invaders from the Fifth Dimension**, collocati fisicamente in fondo. Gli URL pubblicati non contengono indici temporali.
 
 ## Diritti
 

@@ -74,9 +74,12 @@
       ['Man in the Moon',1960,'Commedia, Fantascienza','Kenneth More, Shirley Anne Field','eOXrBIvt5XM'],
       ['The Cosmic Man',1959,'Alieni, Dramma','John Carradine, Bruce Bennett','v0Nml7PeRdQ'],
       ['2067 - Battaglia per il futuro',2020,'Post-apocalittico, Viaggi nel tempo','Kodi Smit-McPhee, Ryan Kwanten','pyFJpHaRm4A'],
-      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','t8sxUMOiP2M']
+      ['Destination Moon',1950,'Avventura spaziale','John Archer, Warner Anderson','t8sxUMOiP2M'],
+      ['Target Earth',1954,'Invasione, Robot','Richard Denning, Kathleen Crowley','epRyUAXWo9k'],
+      ['Countdown dimensione zero (The Final Countdown)',1980,'Viaggi nel tempo, Guerra','Kirk Douglas, Martin Sheen','cQWj26605gc'],
+      ['Lost in Space: Invaders from the Fifth Dimension',1965,'Serie TV, Avventura spaziale','Guy Williams, June Lockhart','SfBsLLsDyT4']
     ];
-    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo','X55Ac6oD6Sk','OvNH3vzXGOc','N6EFdJTHXvg','cz0cujp3izA','eOXrBIvt5XM','v0Nml7PeRdQ','pyFJpHaRm4A','t8sxUMOiP2M']);
+    const newIds = new Set(['k801osUdBxI','yc8AjjOQ_3E','zDz2y97-CVk','o4RwpqwCAps','9ru5d0oWRaY','4uzBZSM1t-s','QHu6G2RCvfo','cHkB0SPLd7o','7qnXIgPwNEo','X55Ac6oD6Sk','OvNH3vzXGOc','N6EFdJTHXvg','cz0cujp3izA','eOXrBIvt5XM','v0Nml7PeRdQ','pyFJpHaRm4A','t8sxUMOiP2M','epRyUAXWo9k','cQWj26605gc','SfBsLLsDyT4']);
     const featuredIds = new Set(['eB_DxSZO6mA','ovXE-vdSAL4']);
     return rows.map(([title,year,genres,cast,videoId,versions], index) => ({
       id: videoId, title, year, genres: genres.split(', '), cast: cast.split(', '), videoId,

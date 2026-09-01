@@ -4,6 +4,15 @@ Registro delle principali modifiche apportate al sito. Gli aggiornamenti futuri 
 
 ## Cronologia
 
+### 1 settembre 2026 — Target Earth, Countdown dimensione zero e Lost in Space
+
+- Verificati tramite YouTube oEmbed i tre video, tutti pubblici e incorporabili.
+- Reinserito **Target Earth** (1954) con la nuova copia restaurata `epRyUAXWo9k`, pubblicata da **PizzaFlix**.
+- Aggiunto **Countdown dimensione zero / The Final Countdown** (1980), con Kirk Douglas e Martin Sheen, dal canale **Free Movies By CONtv**.
+- Aggiunto **Lost in Space: Invaders from the Fifth Dimension** (1965), indicato correttamente come episodio TV e non come lungometraggio, dal **Retro Sci-Fi Channel**.
+- I tre record sono stati aggiunti in fondo al repository e sommati alle Novità già esistenti.
+- Catalogo aggiornato da **70 a 73 opere e contenuti**.
+
 ### 28 agosto 2026 — 2067 e nuova copia di Destination Moon
 
 - Verificati tramite YouTube oEmbed entrambi i video, pubblici e incorporabili.
